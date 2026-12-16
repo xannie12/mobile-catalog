@@ -1,0 +1,4055 @@
+{
+  "commit": "612932fc3fcab6f3c6b4f809b1ee0480f4139ac0",
+  "generatedUtc": "2026-12-13T16:37:11Z",
+  "revision": 22,
+  "schema": 1,
+  "statsTitles": {
+    "1000604311": {
+      "name": "RESIDENT EVIL REVELATIONS 2 (Episode One)",
+      "path": "titles/1000604311.4b1d784ed35f.json",
+      "revision": 2,
+      "sha256": "4b1d784ed35f7e77e53c502fd998d09fcc7bbaa8ba6058e7798c244df62625e3",
+      "size": 5407
+    },
+    "1003093254": {
+      "name": "Just Dance 2017",
+      "path": "titles/1003093254.12856ca2feb1.json",
+      "revision": 2,
+      "sha256": "12856ca2feb158c5ea653f7005779f219ffb2ad4029e489852c560806742b434",
+      "size": 4077
+    },
+    "1006362568": {
+      "name": "Just Dance 2014",
+      "path": "titles/1006362568.fa30eac1b6c4.json",
+      "revision": 2,
+      "sha256": "fa30eac1b6c465063f69e6b4d257f717e858e5bd85d2ef554f75eb554dc80f24",
+      "size": 3216
+    },
+    "1012187815": {
+      "name": "Syndrome",
+      "path": "titles/1012187815.c3829d0c0e45.json",
+      "revision": 16,
+      "sha256": "c3829d0c0e4532022179fee8e4ef4237df8c220ded09fa301150774e2cccd881",
+      "size": 4166
+    },
+    "1013213714": {
+      "name": "FRU",
+      "path": "titles/1013213714.47791a38154c.json",
+      "revision": 2,
+      "sha256": "47791a38154cdc32d5c19a42a2e6e32bc99f00864ed0e43ce713a2c3fb5a53b1",
+      "size": 3158
+    },
+    "101393300": {
+      "name": "LEGO Batman 3: Beyond Gotham",
+      "path": "titles/101393300.5e05625260e8.json",
+      "revision": 2,
+      "sha256": "5e05625260e81a7e25599d3716876ee76f4770f7a0982b26e20d680df058a6c3",
+      "size": 3240
+    },
+    "1015066519": {
+      "name": "The Walking Dead: Season 2",
+      "path": "titles/1015066519.03c549305069.json",
+      "revision": 2,
+      "sha256": "03c5493050690d467a903da3003b77ccbd13af6453ffe8ed563456adacbfa61b",
+      "size": 3224
+    },
+    "1015340672": {
+      "name": "Thimbleweed Park",
+      "path": "titles/1015340672.15cad4a28f4d.json",
+      "revision": 2,
+      "sha256": "15cad4a28f4da36396ff87cd6f7cd6f5c717045da98d70c6543b21d769ea8cbc",
+      "size": 3187
+    },
+    "1019460860": {
+      "name": "DRAGON BALL XENOVERSE 2",
+      "path": "titles/1019460860.da7545ef59ba.json",
+      "revision": 2,
+      "sha256": "da7545ef59ba6be74721da549e71112d8e9d09dab03c316013ab0adfe66f1c53",
+      "size": 6556
+    },
+    "1019936697": {
+      "name": "#IDARB",
+      "path": "titles/1019936697.4ee81808658f.json",
+      "revision": 7,
+      "sha256": "4ee81808658f31a39eda34e4cae7889e2da2452731eac84163a68e2923ee95b7",
+      "size": 4109
+    },
+    "1022228933": {
+      "name": "Shenmue II",
+      "path": "titles/1022228933.0bf6bc526647.json",
+      "revision": 16,
+      "sha256": "0bf6bc526647f653f07ae4f63605d82375378cdb635ced4943e0a65f53895f8b",
+      "size": 3962
+    },
+    "1026198597": {
+      "name": "ACA NEOGEO MAGICIAN LORD",
+      "path": "titles/1026198597.22c4d2fa320a.json",
+      "revision": 2,
+      "sha256": "22c4d2fa320a04f56092879b075d5bddc738895d471b1db3a2043d88ecbe29df",
+      "size": 3341
+    },
+    "1028912261": {
+      "name": "ACA NEOGEO Money Puzzle Exchanger",
+      "path": "titles/1028912261.9bbaf79572b8.json",
+      "revision": 2,
+      "sha256": "9bbaf79572b8f331ef1c011c0984cb94374a4bd5a50bf7a3640941f260be66e6",
+      "size": 3350
+    },
+    "1029188769": {
+      "name": "Marvel\u2019s Guardians of the Galaxy: The Telltale Series - Episode 1",
+      "path": "titles/1029188769.0537c792cb49.json",
+      "revision": 2,
+      "sha256": "0537c792cb499d370a85d8229d53f595a3a58f2e5d3fd734d7bcb0ac5540ae65",
+      "size": 3266
+    },
+    "1029263181": {
+      "name": "ACA NEOGEO 3 COUNT BOUT",
+      "path": "titles/1029263181.234efd3e6154.json",
+      "revision": 2,
+      "sha256": "234efd3e61544a018df13fc69e3c392c03b41ec9c3749aa1d35b8e037b54e545",
+      "size": 3328
+    },
+    "1029347426": {
+      "name": "ACA NEOGEO FATAL FURY",
+      "path": "titles/1029347426.d43a7dbfb4a6.json",
+      "revision": 2,
+      "sha256": "d43a7dbfb4a670d4fdb90eb89cb7fd8b3463c0f6603ebcdfd03e1ef04ca878a0",
+      "size": 3338
+    },
+    "1029888556": {
+      "name": "LEGO Jurassic World",
+      "path": "titles/1029888556.54fe2dc9074c.json",
+      "revision": 2,
+      "sha256": "54fe2dc9074cb95106e6903eab0a86b1ab7728f95dcc2fcab3dc2654ae3ce4f7",
+      "size": 3284
+    },
+    "1030018025": {
+      "name": "Halo Wars: Definitive Edition (PC)",
+      "path": "titles/1030018025.468b114e4bf0.json",
+      "revision": 2,
+      "sha256": "468b114e4bf07fda5277c41005f634ec283eddb55a65ae5648623ee6ccab233e",
+      "size": 20535
+    },
+    "1030370884": {
+      "name": "Battle Of The Bulge",
+      "path": "titles/1030370884.c542fbce4522.json",
+      "revision": 16,
+      "sha256": "c542fbce4522e06e99d9adfb468c56ac503137885665ba8e99fecd9b8f14d7e1",
+      "size": 4617
+    },
+    "1032108691": {
+      "name": "ACA NEOGEO Gururin",
+      "path": "titles/1032108691.f49f39ff87bf.json",
+      "revision": 2,
+      "sha256": "f49f39ff87bfbd2fa3edb4f7e590fbe613911127e4b2539a1f32595c6aab8a13",
+      "size": 3335
+    },
+    "1033012343": {
+      "name": "D4: Dark Dreams Don't Die",
+      "path": "titles/1033012343.0d854212ae9e.json",
+      "revision": 2,
+      "sha256": "0d854212ae9efb87de6fa9744ecc7140e85685eda2d68957d248e4fa6f750bdf",
+      "size": 3272
+    },
+    "1033937373": {
+      "name": "Don't Starve Together: Console Edition",
+      "path": "titles/1033937373.b4dc374485be.json",
+      "revision": 2,
+      "sha256": "b4dc374485bef4d9a2e03e74211c3442b2799204371ea2f089d41604de42c9d4",
+      "size": 5820
+    },
+    "103559008": {
+      "name": "ACA NEOGEO SENGOKU 3",
+      "path": "titles/103559008.1e8982a346fa.json",
+      "revision": 2,
+      "sha256": "1e8982a346fafd9341b89d99b78400587cd3b6fbf27dda5419447286825af804",
+      "size": 3310
+    },
+    "1037514907": {
+      "name": "Burnout Paradise Remastered",
+      "path": "titles/1037514907.4731a57da937.json",
+      "revision": 2,
+      "sha256": "4731a57da937b8bfa1bbc41ab77bbce492cd49feef17c7803abd729fb3066d97",
+      "size": 3151
+    },
+    "1041197334": {
+      "name": "Marvel's Guardians of the Galaxy: The Telltale Series",
+      "path": "titles/1041197334.d3e107034e1f.json",
+      "revision": 2,
+      "sha256": "d3e107034e1f8ba9abeb00bf90d05c585e8695d32dacd6e28a93c17178fa973c",
+      "size": 3221
+    },
+    "1041486048": {
+      "name": "DARK SOULS III",
+      "path": "titles/1041486048.1c8e13a3ef6a.json",
+      "revision": 2,
+      "sha256": "1c8e13a3ef6abd30af1242d88b156bd0bf1df2b01289cdf85355f20665bbc96a",
+      "size": 3927
+    },
+    "1046363979": {
+      "name": "Rise of the Tomb Raider",
+      "path": "titles/1046363979.ae188c6bc1ee.json",
+      "revision": 2,
+      "sha256": "ae188c6bc1eefdc0a4d7abde22031405224b67d46e8d45d68f08dfb5925dc6cf",
+      "size": 3239
+    },
+    "1047964830": {
+      "name": "Microsoft Bingo",
+      "path": "titles/1047964830.746665060425.json",
+      "revision": 2,
+      "sha256": "7466650604256f0c7e6aaa1dbd06c1b215af10bd573831c77735e42f3311d8f3",
+      "size": 60036
+    },
+    "1048340327": {
+      "name": "ACA NEOGEO NEO GEO CUP '98: THE ROAD TO THE VICTORY",
+      "path": "titles/1048340327.f1962ac180e7.json",
+      "revision": 2,
+      "sha256": "f1962ac180e78b0b4439bb0556b6ac7dec2c0fe77d1c94f71e96bc30a4af7879",
+      "size": 3344
+    },
+    "1050025307": {
+      "name": "Grand Theft Auto V",
+      "path": "titles/1050025307.107fe670a3e3.json",
+      "revision": 7,
+      "sha256": "107fe670a3e3e3288e0694b3ff693d11dd5edf2ac33a77ae00f94cf51a9b2765",
+      "size": 6937
+    },
+    "1052909776": {
+      "name": "ACA NEOGEO ART OF FIGHTING 3",
+      "path": "titles/1052909776.fedfcd4b0be7.json",
+      "revision": 2,
+      "sha256": "fedfcd4b0be7046381cc7b54fa7ae9969b42c1915bdec210d5b81a01d67868ff",
+      "size": 3337
+    },
+    "1053016727": {
+      "name": "Air Guitar Warrior for Kinect",
+      "path": "titles/1053016727.f06d52dd68b1.json",
+      "revision": 2,
+      "sha256": "f06d52dd68b16a2359bf008c73c2337425b69bf45c45e5b7735b365a966a8861",
+      "size": 3257
+    },
+    "1056122017": {
+      "name": "Bedlam",
+      "path": "titles/1056122017.c1facc01cc68.json",
+      "revision": 2,
+      "sha256": "c1facc01cc681f438cfb982096d2d716fdb8c3680e24fbb0a7c53c758a0545f7",
+      "size": 3979
+    },
+    "1060271764": {
+      "name": "ACA NEOGEO AERO FIGHTERS 2",
+      "path": "titles/1060271764.bfee981abe4b.json",
+      "revision": 2,
+      "sha256": "bfee981abe4b20d6ae6c7d4a94480d9f4328ff44c174f29ce9b16e7b747ad501",
+      "size": 3343
+    },
+    "1070225934": {
+      "name": "ACA NEOGEO KING OF THE MONSTERS",
+      "path": "titles/1070225934.69f3167c31db.json",
+      "revision": 2,
+      "sha256": "69f3167c31dbde679753b1a4f53931f6d2b3968f46dabcc36e4c04d2287c80b3",
+      "size": 3348
+    },
+    "1072246689": {
+      "name": "ACA NEOGEO WORLD HEROES PERFECT",
+      "path": "titles/1072246689.8e2b00b17a60.json",
+      "revision": 2,
+      "sha256": "8e2b00b17a604f6943f44152d86b5947f9ba3dcd1873219cf6bf13c8a27def43",
+      "size": 3330
+    },
+    "1074352212": {
+      "name": "Shovel Knight: Treasure Trove",
+      "path": "titles/1074352212.9c4b3ccb0dfd.json",
+      "revision": 2,
+      "sha256": "9c4b3ccb0dfd683702afd0a8f5e92e6db70bb834918dcdc5cddc9fd60a21c61c",
+      "size": 3193
+    },
+    "1079518187": {
+      "name": "FINAL FANTASY TYPE-0 HD [US]",
+      "path": "titles/1079518187.d2b671371f0c.json",
+      "revision": 2,
+      "sha256": "d2b671371f0c9a61310ea071ca93880e343e9aa8b42d6ff5f92eb2cce56b8d35",
+      "size": 3573
+    },
+    "1100121502": {
+      "name": "Dishonored\u00ae Definitive Edition",
+      "path": "titles/1100121502.bd9b62c71073.json",
+      "revision": 2,
+      "sha256": "bd9b62c71073ef09b981a82ad1cd09042d086b73e09cd64db282cde6566b656f",
+      "size": 8133
+    },
+    "1117499725": {
+      "name": "Just Dance 2015",
+      "path": "titles/1117499725.7bc879205761.json",
+      "revision": 2,
+      "sha256": "7bc87920576132897f59f5326cf5137adfa679c8013918cfb1662c2cd9a8f0e2",
+      "size": 3219
+    },
+    "1128640842": {
+      "name": "The Escapists",
+      "path": "titles/1128640842.073bdafa584c.json",
+      "revision": 2,
+      "sha256": "073bdafa584c73eeada72802478039aedcf25ba562387c354f7154f9e4f247ee",
+      "size": 4782
+    },
+    "113676173": {
+      "name": "NOT A HERO: SUPER SNAZZY EDITION",
+      "path": "titles/113676173.7c192b6aa4e1.json",
+      "revision": 16,
+      "sha256": "7c192b6aa4e1d5442adca11e0d5628c1b0b874fcf1ff076b3cf630d09e8278d1",
+      "size": 8965
+    },
+    "114172147": {
+      "name": "Shenmue",
+      "path": "titles/114172147.a3c270a6e6b8.json",
+      "revision": 16,
+      "sha256": "a3c270a6e6b851f051a5b7cc37baac69a65f90d96ff1926a65baa21a7b3ceb53",
+      "size": 3925
+    },
+    "1144039928": {
+      "name": "Halo: The Master Chief Collection",
+      "path": "titles/1144039928.0b68bec4feb7.json",
+      "revision": 2,
+      "sha256": "0b68bec4feb7821dc0af0902d973c7c4cdc08695cc5dcfcf7db6593e85961176",
+      "size": 18718
+    },
+    "1145574011": {
+      "name": "Titanfall 2",
+      "path": "titles/1145574011.21f901da31cf.json",
+      "revision": 2,
+      "sha256": "21f901da31cfd259250be61eb64674f5938c4945e6b964e68057912c36b68ba6",
+      "size": 3832
+    },
+    "1147123126": {
+      "name": "Skylanders Trap Team",
+      "path": "titles/1147123126.7022983a290e.json",
+      "revision": 2,
+      "sha256": "7022983a290e976c17beb83793fb97ee5bb4d642c74e5dcd44bf1a861fb6b9c7",
+      "size": 5534
+    },
+    "1147540192": {
+      "name": "Shape Up",
+      "path": "titles/1147540192.e3382b58a076.json",
+      "revision": 2,
+      "sha256": "e3382b58a076531fd38ef133667fc7c483af1dded6b6d5baa4bc2b1ee9011d05",
+      "size": 4048
+    },
+    "1159891781": {
+      "name": "Wolfenstein: The Old Blood",
+      "path": "titles/1159891781.e3f4440a8128.json",
+      "revision": 2,
+      "sha256": "e3f4440a81282f0b0f3a1ba0361963c426de84baa680962a26ae695828d2737c",
+      "size": 3858
+    },
+    "1166935255": {
+      "name": "Slender: The Arrival (2015)",
+      "path": "titles/1166935255.1998bb89ac52.json",
+      "revision": 2,
+      "sha256": "1998bb89ac5266e155488f874fd5f4f640b1c2758cc66aeac8affe2ad026c1c1",
+      "size": 3187
+    },
+    "117254224": {
+      "name": "ACA NEOGEO ZED BLADE",
+      "path": "titles/117254224.67407dc091ca.json",
+      "revision": 2,
+      "sha256": "67407dc091cab90ff54888af99e12563ca08f9aa16b62509a00ce54ee07e18c1",
+      "size": 3333
+    },
+    "1175562227": {
+      "name": "Just Cause 3",
+      "path": "titles/1175562227.677f063f4294.json",
+      "revision": 2,
+      "sha256": "677f063f4294a9f2c3bf2a698156c6a3045a598e2455d5bc2d1175a7dbaf1f61",
+      "size": 3141
+    },
+    "1181281124": {
+      "name": "Thief",
+      "path": "titles/1181281124.833846c69ce6.json",
+      "revision": 2,
+      "sha256": "833846c69ce681fdb214623f4996cea1a0e0af63aa1b6969b288f5b69f1e0135",
+      "size": 3136
+    },
+    "118523577": {
+      "name": "ACA NEOGEO PREHISTORIC ISLE 2",
+      "path": "titles/118523577.449082bc5371.json",
+      "revision": 2,
+      "sha256": "449082bc5371fb2733d75469cec700d883ad3b4b5c1eaceafccd5539b84cba70",
+      "size": 3336
+    },
+    "1198088771": {
+      "name": "FOR HONOR",
+      "path": "titles/1198088771.96895031ecb0.json",
+      "revision": 2,
+      "sha256": "96895031ecb0a715e7e24737fd63fe59d4679abd793b4de812b2a1af0a3640ec",
+      "size": 3898
+    },
+    "1204533074": {
+      "name": "Borderlands 2",
+      "path": "titles/1204533074.c41af71c76fe.json",
+      "revision": 2,
+      "sha256": "c41af71c76fede14ace01db5de73cec9fd96094b3bea432b6933e6708a2dcbbb",
+      "size": 5305
+    },
+    "1206122062": {
+      "name": "Just Dance 2016",
+      "path": "titles/1206122062.ae9c0d004ca1.json",
+      "revision": 2,
+      "sha256": "ae9c0d004ca196e6c89b7fd267d74ab7957d5fd8b953422fcba80da57259705e",
+      "size": 3303
+    },
+    "1207405244": {
+      "name": "Onigiri",
+      "path": "titles/1207405244.53b2c7417c40.json",
+      "revision": 16,
+      "sha256": "53b2c7417c401d881683912cd750d0f2fb60e27b1c4b7c1e0ab515f97f4bacbe",
+      "size": 4760
+    },
+    "122277778": {
+      "name": "Bastion",
+      "path": "titles/122277778.68fe599629e7.json",
+      "revision": 20,
+      "sha256": "68fe599629e7dc3b345b4beb2f20468d2eea8776deb01515a07a032c7ed0258f",
+      "size": 3965
+    },
+    "1223839444": {
+      "name": "RIDE",
+      "path": "titles/1223839444.403e84ff6b64.json",
+      "revision": 2,
+      "sha256": "403e84ff6b64bfcbf57b71763a65f564b5c91729180ee3c499cac1e840e14616",
+      "size": 3931
+    },
+    "124122787": {
+      "name": "Armikrog",
+      "path": "titles/124122787.bd37d61c1090.json",
+      "revision": 16,
+      "sha256": "bd37d61c1090f3693b00aecdacb8f9e70ade6ee0dedfe16d1988b73563084430",
+      "size": 3883
+    },
+    "1246613109": {
+      "name": "Borderlands: The Pre-Sequel",
+      "path": "titles/1246613109.859337f98901.json",
+      "revision": 2,
+      "sha256": "859337f98901fdb51df1f91840a7a081a35135c83abe967f2737d23f30167c11",
+      "size": 5326
+    },
+    "1249526091": {
+      "name": "Madden NFL 16",
+      "path": "titles/1249526091.9884a48abfbd.json",
+      "revision": 2,
+      "sha256": "9884a48abfbd25130ecec2423063e044b7ca864e32edea45a6edb4e7f9f8d508",
+      "size": 3999
+    },
+    "1251455286": {
+      "name": "Metro 2033 Redux",
+      "path": "titles/1251455286.21e3175850ee.json",
+      "revision": 2,
+      "sha256": "21e3175850ee846bd5f126588719069da0876df3650f5e8290f9f170614b53cd",
+      "size": 7673
+    },
+    "125226722": {
+      "name": "DARK SOULS: REMASTERED",
+      "path": "titles/125226722.28b15f9243c0.json",
+      "revision": 20,
+      "sha256": "28b15f9243c0c6de61655fe33bdc654b8cd37ae984a2c3069c7f30ae1a972270",
+      "size": 3956
+    },
+    "125341318": {
+      "name": "Night in the Woods",
+      "path": "titles/125341318.ab21d4e204a9.json",
+      "revision": 2,
+      "sha256": "ab21d4e204a92573df0d0bc4bd9da3d21eae00b5fced44579f9876edcbcc3a62",
+      "size": 3199
+    },
+    "1256782258": {
+      "name": "Fallout 4",
+      "path": "titles/1256782258.01a9aab02df3.json",
+      "revision": 2,
+      "sha256": "01a9aab02df3c7ef401fb3b522117f028b04d7cf8025db70aecbb8105071adbc",
+      "size": 3249
+    },
+    "125965001": {
+      "name": "The Escapists: The Walking Dead",
+      "path": "titles/125965001.d8d53bbdd316.json",
+      "revision": 2,
+      "sha256": "d8d53bbdd3165cb91ca8f4800910405f691e93fedde81e167437ac85a88aec88",
+      "size": 4825
+    },
+    "1270951403": {
+      "name": "Dead Rising 4",
+      "path": "titles/1270951403.ecb0e3d49c5a.json",
+      "revision": 2,
+      "sha256": "ecb0e3d49c5a86b4e0bd025fd5ff3f52b3f4db3098ed9669b311057c581d9624",
+      "size": 5433
+    },
+    "1271641024": {
+      "name": "Lords of the Fallen (2014)",
+      "path": "titles/1271641024.d1d7c591c2fb.json",
+      "revision": 2,
+      "sha256": "d1d7c591c2fbfdcda598f07455e322727fb493404c805a580f2a02f27e1d0181",
+      "size": 4012
+    },
+    "1278031123": {
+      "name": "Resident Evil",
+      "path": "titles/1278031123.98f49b13d898.json",
+      "revision": 2,
+      "sha256": "98f49b13d898300b5bfd378ae26a472570923e771d19adf55700d789fe08721b",
+      "size": 7732
+    },
+    "1285166951": {
+      "name": "The Elder Scrolls Online",
+      "path": "titles/1285166951.8202f40d5e89.json",
+      "revision": 7,
+      "sha256": "8202f40d5e890975913c1254be8a587b6e77fa6216eddc87d32b1685c83eaf81",
+      "size": 9089
+    },
+    "1289871275": {
+      "name": "Forza Horizon 3",
+      "path": "titles/1289871275.2290bb3c8670.json",
+      "revision": 2,
+      "sha256": "2290bb3c86706b5b44c91bff82ea93d70b0f9f42c2daacb111af1610ebeaace3",
+      "size": 6286
+    },
+    "1292135256": {
+      "name": "Titanfall",
+      "path": "titles/1292135256.ae86d8382075.json",
+      "revision": 2,
+      "sha256": "ae86d8382075fb08bce821077fb82a0641f2172415d060aca0ce99262de2437b",
+      "size": 3266
+    },
+    "129325438": {
+      "name": "Sonic Forces",
+      "path": "titles/129325438.19e10f622a2e.json",
+      "revision": 12,
+      "sha256": "19e10f622a2e19d13539b9756e8ac369f761dd43946bac2ca98ced80cc025a89",
+      "size": 5343
+    },
+    "129773809": {
+      "name": "The Disney Afternoon Collection",
+      "path": "titles/129773809.0ef1eec80eb5.json",
+      "revision": 16,
+      "sha256": "0ef1eec80eb54870609bf19138b1f03732459012af5f7a0959d83e52dca7fd55",
+      "size": 6405
+    },
+    "132590840": {
+      "name": "Assassin's Creed Chronicles: India",
+      "path": "titles/132590840.944cb187e51b.json",
+      "revision": 2,
+      "sha256": "944cb187e51b8b0d18052e07bc2ac4ecf7198336d4532fb2036806e7d89ec724",
+      "size": 4643
+    },
+    "1327376519": {
+      "name": "DOOM",
+      "path": "titles/1327376519.7ba8a659ef03.json",
+      "revision": 2,
+      "sha256": "7ba8a659ef03baf6468f2f09e9a895e89decc84883121ed21791dd4e6c0e4955",
+      "size": 4583
+    },
+    "1328778537": {
+      "name": "SteamWorld Dig",
+      "path": "titles/1328778537.fb236257f92c.json",
+      "revision": 2,
+      "sha256": "fb236257f92cdbb2400eb574df214a85228b829ccdff1bf0e17a5ab8d36afe3b",
+      "size": 3881
+    },
+    "133113455": {
+      "name": "Voodoo Vince: Remastered",
+      "path": "titles/133113455.af4d673580d0.json",
+      "revision": 15,
+      "sha256": "af4d673580d0d83616d1110a34be3b89034548b61dc628d696c419119e2274bd",
+      "size": 3822
+    },
+    "1342420348": {
+      "name": "FINAL FANTASY \u96f6\u5f0f HD [JP]",
+      "path": "titles/1342420348.41aed6ae0155.json",
+      "revision": 2,
+      "sha256": "41aed6ae0155983a3a305de0137139861ded6eaffb1fbaca4e438aa2165f218e",
+      "size": 3690
+    },
+    "134413498": {
+      "name": "EA SPORTS\u2122 NHL\u00ae 18",
+      "path": "titles/134413498.31b30a3b21ef.json",
+      "revision": 20,
+      "sha256": "31b30a3b21ef42b20e01173d718217832fded4598b60b2a544af6336fe22fda2",
+      "size": 5483
+    },
+    "136671143": {
+      "name": "FINAL FANTASY XV MULTIPLAYER: COMRADES",
+      "path": "titles/136671143.a81ccc5e30f8.json",
+      "revision": 2,
+      "sha256": "a81ccc5e30f8cc90dbd0a61a612791bf65d46736a8d1d655ce26708fb384695d",
+      "size": 3893
+    },
+    "1367952835": {
+      "name": "Far Cry 4",
+      "path": "titles/1367952835.a60055ecb4a3.json",
+      "revision": 21,
+      "sha256": "a60055ecb4a36104dd5bd98b407e7f88ba0466aecbca52886ab99c914d698473",
+      "size": 3191
+    },
+    "137470980": {
+      "name": "R.B.I. Baseball 14",
+      "path": "titles/137470980.fd72fa34dd8b.json",
+      "revision": 2,
+      "sha256": "fd72fa34dd8bfd8710dc96a9f554e61a9a33f40cc2ceb6e24a5438336a992ad0",
+      "size": 6011
+    },
+    "137510457": {
+      "name": "Dishonored\u00ae: Death of the Outsider\u2122",
+      "path": "titles/137510457.ff679c7d0c81.json",
+      "revision": 2,
+      "sha256": "ff679c7d0c81045e57dbd2ae3d35691bc985cacd4fd4af5c2bd07fda529cfdb7",
+      "size": 3230
+    },
+    "1386529057": {
+      "name": "Battlefield 1",
+      "path": "titles/1386529057.c03b6c1c655d.json",
+      "revision": 7,
+      "sha256": "c03b6c1c655d710659118994c690b0864fc508aab54c46fc1993d6e11078d074",
+      "size": 3165
+    },
+    "1412270296": {
+      "name": "R.B.I. Baseball 15",
+      "path": "titles/1412270296.4a20d97dcb07.json",
+      "revision": 2,
+      "sha256": "4a20d97dcb075928594e2e0fc74afb591f2e5ac9e5f80c43d95d539b6de214e2",
+      "size": 3138
+    },
+    "14233261": {
+      "name": "Minecraft: Story Mode - Season Two - Episode 1",
+      "path": "titles/14233261.e4a9da88b366.json",
+      "revision": 2,
+      "sha256": "e4a9da88b366eb798e773dcfb83318e31a6ca73a7ecf5fbe41b9eb2b0390f591",
+      "size": 3223
+    },
+    "142841733": {
+      "name": "Madden NFL 25",
+      "path": "titles/142841733.fe84028beb90.json",
+      "revision": 2,
+      "sha256": "fe84028beb908d68a0cdbc7b7a0400da48a30155fe8186c2c40fc17e7a9feb2c",
+      "size": 3230
+    },
+    "144389848": {
+      "name": "Destiny 2",
+      "path": "titles/144389848.12dc1f4f986f.json",
+      "revision": 2,
+      "sha256": "12dc1f4f986fba5c884696be8d2bfad421cdcccb05a44e8e5bb794fb876320fd",
+      "size": 8565
+    },
+    "144439061": {
+      "name": "The Evil Within",
+      "path": "titles/144439061.3e043b11fe5c.json",
+      "revision": 2,
+      "sha256": "3e043b11fe5cbef7a8f64f87db79afc17fd5e462ad3de61d9b9bac18c986c44f",
+      "size": 3270
+    },
+    "1445607414": {
+      "name": "Assassin's Creed Chronicles: Russia",
+      "path": "titles/1445607414.a14bb9299bca.json",
+      "revision": 2,
+      "sha256": "a14bb9299bca15df13f3b25b01e1196f8370d4a8ab0e950ea8e09ae82d0191a1",
+      "size": 4651
+    },
+    "1469186547": {
+      "name": "Resident Evil 0",
+      "path": "titles/1469186547.ce3e9465e6f2.json",
+      "revision": 2,
+      "sha256": "ce3e9465e6f2340dcc616e55be2d1c14f0760fa727f9f3ec8947ac836702a5d1",
+      "size": 7687
+    },
+    "1475571605": {
+      "name": "Gears of War: Ultimate Edition",
+      "path": "titles/1475571605.f6c8ba8d7fae.json",
+      "revision": 2,
+      "sha256": "f6c8ba8d7fae8b4690a143ff581bc6beb8f00c0daad2d3da6405d75a8998395a",
+      "size": 7290
+    },
+    "1479758055": {
+      "name": "Batman\u2122: Arkham Knight",
+      "path": "titles/1479758055.8462343d4f7a.json",
+      "revision": 9,
+      "sha256": "8462343d4f7a8c0f0bddde0d968e21ef1059bd8698d421482511b3a4dba92f00",
+      "size": 23275
+    },
+    "1479895282": {
+      "name": "PAYDAY 2: CRIMEWAVE EDITION",
+      "path": "titles/1479895282.c9333e18b4e6.json",
+      "revision": 2,
+      "sha256": "c9333e18b4e6a0479cd30eca8ad76ec8629670eeea326338172fa7229e32e57b",
+      "size": 3961
+    },
+    "148020354": {
+      "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+      "path": "titles/148020354.409560bdd141.json",
+      "revision": 2,
+      "sha256": "409560bdd141b68edc7bbb52f40195c0dc3841b5f12b4b738750f74b3f537df7",
+      "size": 4776
+    },
+    "148078765": {
+      "name": "Madden NFL 20",
+      "path": "titles/148078765.b89f1b103b79.json",
+      "revision": 2,
+      "sha256": "b89f1b103b79e14075692e78cab46aafcc201fc0a968ae6562a3c237cb285e45",
+      "size": 3976
+    },
+    "1482870140": {
+      "name": "Warframe",
+      "path": "titles/1482870140.ec7a393219f4.json",
+      "revision": 2,
+      "sha256": "ec7a393219f4af0913bf9ef32abc7b233eba34198aeef5a9061cba6b72e6c41b",
+      "size": 5309
+    },
+    "148376670": {
+      "name": "Minecraft: Story Mode - Season Two",
+      "path": "titles/148376670.1eb27069992b.json",
+      "revision": 2,
+      "sha256": "1eb27069992b9b5e6294e6f312fae32defa966d146eff66432e1ab07bd449df3",
+      "size": 3209
+    },
+    "1484511986": {
+      "name": "Battlefield 4",
+      "path": "titles/1484511986.4e600d91e907.json",
+      "revision": 2,
+      "sha256": "4e600d91e9075ce74572346add91a8df94dc4bbac022f7d51f6611647fb05ade",
+      "size": 3184
+    },
+    "1519874468": {
+      "name": "Forza Horizon 2 Presents Fast & Furious",
+      "path": "titles/1519874468.89d9ef3f3657.json",
+      "revision": 20,
+      "sha256": "89d9ef3f3657655f26875da6fa9c550def95763a619be299e442be5505735d5d",
+      "size": 3201
+    },
+    "1529724759": {
+      "name": "Transformers: Rise of the Dark Spark",
+      "path": "titles/1529724759.f527593d3104.json",
+      "revision": 2,
+      "sha256": "f527593d3104ebc3e29fbcc779cf3b67bcd78e896e36b0df910a0d1a402d2779",
+      "size": 4704
+    },
+    "153292310": {
+      "name": "Disney Infinity 3.0: Play Without Limits",
+      "path": "titles/153292310.4cb003a22549.json",
+      "revision": 2,
+      "sha256": "4cb003a2254998cb85839e55f932417f67c3bf60b44ca3d2694ba60d24cc4434",
+      "size": 4020
+    },
+    "1535750831": {
+      "name": "Mega Man\u2122 Legacy Collection",
+      "path": "titles/1535750831.f89e117d9426.json",
+      "revision": 2,
+      "sha256": "f89e117d94263cfa9f923bdbb72f3c876c308c262c289825dbc1553b519cad57",
+      "size": 3138
+    },
+    "1540549950": {
+      "name": "DARK SOULS II: Scholar of the First Sin",
+      "path": "titles/1540549950.0270c7a5d5e6.json",
+      "revision": 2,
+      "sha256": "0270c7a5d5e6eb28dae9ef11fb7638a5a41886d36816912b72ec86f09e802cd1",
+      "size": 3963
+    },
+    "1542414577": {
+      "name": "Plague Inc: Evolved",
+      "path": "titles/1542414577.d661dd9b36c5.json",
+      "revision": 2,
+      "sha256": "d661dd9b36c5419e93a9a0b26e1a1845f1bb2d6c57a41393103e80a45f9e3f96",
+      "size": 3163
+    },
+    "154672501": {
+      "name": "ACA NEOGEO MUTATION NATION",
+      "path": "titles/154672501.efd4d5bf9583.json",
+      "revision": 2,
+      "sha256": "efd4d5bf9583a951be46d9df5f73938fba727b2bf7e8ab242a175a954c641dbd",
+      "size": 3339
+    },
+    "15605529": {
+      "name": "ACA NEOGEO WORLD HEROES 2 JET",
+      "path": "titles/15605529.07ddb107d8f3.json",
+      "revision": 2,
+      "sha256": "07ddb107d8f31576652770a36bdd8c6509a9b22684968f84094ad3448955dfcf",
+      "size": 3338
+    },
+    "1569388578": {
+      "name": "Fighter Within",
+      "path": "titles/1569388578.9aec251df9b3.json",
+      "revision": 2,
+      "sha256": "9aec251df9b3821be6bfdc384fb0d447dbeab03f33d1b9ef55e2ebb9e0e56190",
+      "size": 4047
+    },
+    "1579532320": {
+      "name": "Sunset Overdrive",
+      "path": "titles/1579532320.7a1bd1631b2c.json",
+      "revision": 2,
+      "sha256": "7a1bd1631b2cfebb187cd1256053bee48e87f755a26b9a9134f2470f6b12e71a",
+      "size": 5515
+    },
+    "157973080": {
+      "name": "NeuroVoider",
+      "path": "titles/157973080.7679cf2da373.json",
+      "revision": 16,
+      "sha256": "7679cf2da373184afe79b18472b219e91dcce74d20d6fa355dd5831c70f02db7",
+      "size": 3983
+    },
+    "1590411380": {
+      "name": "Mass Effect: Andromeda",
+      "path": "titles/1590411380.c0fef1977b35.json",
+      "revision": 2,
+      "sha256": "c0fef1977b3512eb3ad849a3c720c6cbf4531ea5c7ad261649bb273e4e488505",
+      "size": 5487
+    },
+    "159107312": {
+      "name": "ACA NEOGEO AERO FIGHTERS 3",
+      "path": "titles/159107312.948c6b0799b1.json",
+      "revision": 2,
+      "sha256": "948c6b0799b1a4a597b3d99c492f5313898bbf582d07aecfdff28cc440eb5fbf",
+      "size": 3328
+    },
+    "1616270757": {
+      "name": "NBA LIVE 14",
+      "path": "titles/1616270757.a9e6df40568a.json",
+      "revision": 3,
+      "sha256": "a9e6df40568a02974ca844fa0fbe960a38a2631e4e92570a19ee0f5ff6b8a8d8",
+      "size": 3216
+    },
+    "161766155": {
+      "name": "ACA NEOGEO ART OF FIGHTING 2",
+      "path": "titles/161766155.b36e76552b32.json",
+      "revision": 2,
+      "sha256": "b36e76552b320b428d4fe0470f73aa2fe771a27295c6ee9362522910a16bdbdb",
+      "size": 3341
+    },
+    "161766595": {
+      "name": "Shantae and the Pirate's Curse",
+      "path": "titles/161766595.58b361efb3e3.json",
+      "revision": 16,
+      "sha256": "58b361efb3e3cf87e459d1bc1bfb196defc49fa11c76f10d754823252d4f300c",
+      "size": 4110
+    },
+    "1624350228": {
+      "name": "Project Spark",
+      "path": "titles/1624350228.51fd4d207338.json",
+      "revision": 2,
+      "sha256": "51fd4d2073389965a8697c5b761c3b804969da25f12a09b57381ce28f9107af6",
+      "size": 4650
+    },
+    "1627819535": {
+      "name": "Dishonored\u00ae Definitive Edition (PC)",
+      "path": "titles/1627819535.2afc8cb37dd4.json",
+      "revision": 2,
+      "sha256": "2afc8cb37dd415155f9b8f06b4de705a0b542bf15358ed9d2a567d451ec86148",
+      "size": 7400
+    },
+    "1649675719": {
+      "name": "Max: The Curse of Brotherhood",
+      "path": "titles/1649675719.d7b4b58ba779.json",
+      "revision": 21,
+      "sha256": "d7b4b58ba779147e3d3da67c8413ccace3001910d26863bba3d133cc8ddbaf1b",
+      "size": 5433
+    },
+    "1653663875": {
+      "name": "EA SPORTS FC\u2122 25 Xbox Series X|S",
+      "path": "titles/1653663875.0b8c9c43bb31.json",
+      "revision": 2,
+      "sha256": "0b8c9c43bb318e4b0cc26610629f3c69156e4cd3c51b195c5a2797c6e9a02f16",
+      "size": 3150
+    },
+    "1653696130": {
+      "name": "Microsoft Mahjong",
+      "path": "titles/1653696130.a64b716c5ec5.json",
+      "revision": 2,
+      "sha256": "a64b716c5ec57a27997b57c5527fb5a0aa40faf5c3963db583626b73ca16fae6",
+      "size": 7058
+    },
+    "1665590945": {
+      "name": "Infinity Blade: Saga",
+      "path": "titles/1665590945.53573dd9e257.json",
+      "revision": 2,
+      "sha256": "53573dd9e2574ba72cb1e71e1d1afc03c4dd23c7599877f8171e60b78816bd75",
+      "size": 8064
+    },
+    "1667928394": {
+      "name": "Halo Wars 2",
+      "path": "titles/1667928394.cd2cd6b6333a.json",
+      "revision": 2,
+      "sha256": "cd2cd6b6333a9178a5784ce818724a92784212aa71853ab0e15211a956e9ee1c",
+      "size": 9300
+    },
+    "1669996905": {
+      "name": "Train Sim World\u00ae 3",
+      "path": "titles/1669996905.d46695f42c17.json",
+      "revision": 2,
+      "sha256": "d46695f42c17fc47bb5ff012f3ef43222b681b39a21e54bc6dcf63e980ce5cf5",
+      "size": 2488
+    },
+    "1674561712": {
+      "name": "KALIMBA",
+      "path": "titles/1674561712.ec6a94858e22.json",
+      "revision": 2,
+      "sha256": "ec6a94858e22b9c35ba7221a5505dc9e0342e83427bfddcc342e7bbfc4b21e7d",
+      "size": 4030
+    },
+    "1677025209": {
+      "name": "Wolfenstein: The New Order (PC)",
+      "path": "titles/1677025209.4b09a7e0fa73.json",
+      "revision": 2,
+      "sha256": "4b09a7e0fa730f1a6e0304d5e803377a875fe75fea9e25235d43bcba804215d3",
+      "size": 3873
+    },
+    "1678543324": {
+      "name": "Aragami 2",
+      "path": "titles/1678543324.8329e68d5989.json",
+      "revision": 2,
+      "sha256": "8329e68d5989503386737e418f20cf271fc1c376dd7cf2906cf589ea6dfb02b8",
+      "size": 4502
+    },
+    "1681220621": {
+      "name": "STAR WARS Battlefront",
+      "path": "titles/1681220621.cd0bc88bd009.json",
+      "revision": 2,
+      "sha256": "cd0bc88bd009eb20646a355dcda07855619e7504df9b788f69eadb5af175a601",
+      "size": 3139
+    },
+    "1686524250": {
+      "name": "Train Sim World\u00ae 4",
+      "path": "titles/1686524250.b46cdef4c742.json",
+      "revision": 2,
+      "sha256": "b46cdef4c74223f4f466a32abed75466484a5d8801df88e828a48e8136be6b0f",
+      "size": 2534
+    },
+    "1688839217": {
+      "name": "The Elder Scrolls V: Skyrim Special Edition (PC)",
+      "path": "titles/1688839217.8bff4d7d5dff.json",
+      "revision": 2,
+      "sha256": "8bff4d7d5dff96b3534ed9f5adaf292d888927783b2661690d614ea349fdac16",
+      "size": 3270
+    },
+    "1689264723": {
+      "name": "FIFA 15",
+      "path": "titles/1689264723.72eabeb6c6cc.json",
+      "revision": 2,
+      "sha256": "72eabeb6c6ccce4146bb017d76c49b3dad94137d4b98cfb5286a39a84f7931e7",
+      "size": 3152
+    },
+    "1694054782": {
+      "name": "Forza Motorsport 6",
+      "path": "titles/1694054782.4c652e07f0d0.json",
+      "revision": 20,
+      "sha256": "4c652e07f0d00e234677366144ae680d574651f7563a1995c26e9cf51c63e399",
+      "size": 3126
+    },
+    "170773198": {
+      "name": "The Evil Within\u00ae 2",
+      "path": "titles/170773198.225b180c1a35.json",
+      "revision": 2,
+      "sha256": "225b180c1a35d28116fc87e67cc45b95b333dceb2d0a5d6671ca34f4eb916e2f",
+      "size": 3513
+    },
+    "1708767297": {
+      "name": "Ryse: Son of Rome",
+      "path": "titles/1708767297.380af6c212fd.json",
+      "revision": 2,
+      "sha256": "380af6c212fdf344343d6f3a9629e8c8e61cdb85a0877a443ae5c0f9f94f31c5",
+      "size": 3096
+    },
+    "1717071867": {
+      "name": "ZOMBI",
+      "path": "titles/1717071867.5c1ab727c077.json",
+      "revision": 2,
+      "sha256": "5c1ab727c0779e3ef467ba0c94d0ea7d2e5c0561e144afacc7de9e2c23d6b3e0",
+      "size": 3149
+    },
+    "1721636964": {
+      "name": "LocoCycle",
+      "path": "titles/1721636964.42df4419808d.json",
+      "revision": 16,
+      "sha256": "42df4419808d928072c10a794f3e14eb24765b1415eda0a0bf18c21fe062f2b5",
+      "size": 3962
+    },
+    "173777692": {
+      "name": "Alto's Adventure",
+      "path": "titles/173777692.511dc75abd88.json",
+      "revision": 2,
+      "sha256": "511dc75abd88848230daac108abcd6e7929416fb49f2979ab60dd69ffe86a5a8",
+      "size": 3230
+    },
+    "1739947436": {
+      "name": "Minecraft for Android",
+      "path": "titles/1739947436.5c2733c7cb3b.json",
+      "revision": 2,
+      "sha256": "5c2733c7cb3b93a68a5b67145837bbf16cbaf18c878647ee2ef5e04296e161e5",
+      "size": 3256
+    },
+    "174349332": {
+      "name": "ACA NEOGEO MAGICAL DROP III",
+      "path": "titles/174349332.5442ed791b69.json",
+      "revision": 2,
+      "sha256": "5442ed791b69fde437bb42ca0bae2f04a073376fdc60e4759eda0169a5db75e6",
+      "size": 3349
+    },
+    "1751973977": {
+      "name": "Gears of War: Ultimate Edition for Windows 10",
+      "path": "titles/1751973977.6bdcb4b89896.json",
+      "revision": 2,
+      "sha256": "6bdcb4b89896086ddc7aaf8af9a07e2952d6a990519f92d62b1eead49c2068fc",
+      "size": 7293
+    },
+    "1755825192": {
+      "name": "The LEGO Movie Videogame",
+      "path": "titles/1755825192.a024298a14da.json",
+      "revision": 2,
+      "sha256": "a024298a14da73006a23a3823f0916952b07327b32cfa80fb988770d6996e489",
+      "size": 3288
+    },
+    "1761060600": {
+      "name": "Happy Wars",
+      "path": "titles/1761060600.7b7677c599d2.json",
+      "revision": 2,
+      "sha256": "7b7677c599d274fe4a57ee7778d234d32575dca5648f2873976246fb9b2134a0",
+      "size": 3842
+    },
+    "1761289795": {
+      "name": "FIFA 21 Xbox One",
+      "path": "titles/1761289795.845dc61e4854.json",
+      "revision": 2,
+      "sha256": "845dc61e4854c4540979af9f644d6798f525d638aed9ab4bb71d1b64feb9757f",
+      "size": 3126
+    },
+    "1763742865": {
+      "name": "Train Sim World\u00ae 2",
+      "path": "titles/1763742865.ae461ee611f7.json",
+      "revision": 2,
+      "sha256": "ae461ee611f72936bcc10cf3df7954799a76e8e7fb23cf5187e846269e9af5b9",
+      "size": 3987
+    },
+    "1764536463": {
+      "name": "LEGO The Hobbit",
+      "path": "titles/1764536463.b6828ef1572d.json",
+      "revision": 2,
+      "sha256": "b6828ef1572db7fd7c4bc779f3d97c827325fe179cd3ac6c4fd0cb68b26cb783",
+      "size": 3250
+    },
+    "1766089184": {
+      "name": "GoldenEye 007",
+      "path": "titles/1766089184.f62a32bc0832.json",
+      "revision": 2,
+      "sha256": "f62a32bc08328243b260b759ac4b0b84581bcf6aca7bfc795717ce0566ed4c4e",
+      "size": 4675
+    },
+    "1778348973": {
+      "name": "Grand Theft Auto Online (Xbox Series X|S)",
+      "path": "titles/1778348973.f9ac3308d091.json",
+      "revision": 2,
+      "sha256": "f9ac3308d091575aa448453fbdd2bdba2e9a67e34b26b130c801ca2808889fac",
+      "size": 6960
+    },
+    "1787967632": {
+      "name": "\u30d6\u30ea\u30c3\u30b8\u30b3\u30f3\u30b9\u30c8\u30e9\u30af\u30bf\u30fc\uff1a\u30a6\u30a9\u30fc\u30ad\u30f3\u30b0\u30fb\u30c7\u30c3\u30c9",
+      "path": "titles/1787967632.a30f9673cc06.json",
+      "revision": 2,
+      "sha256": "a30f9673cc061fd49d003ab7e0c62962706dd9647a799851cf876442895ad589",
+      "size": 3374
+    },
+    "1790482525": {
+      "name": "Call of Duty\u00ae: Black Ops Cold War - Xbox Series X|S",
+      "path": "titles/1790482525.38ad990af31e.json",
+      "revision": 16,
+      "sha256": "38ad990af31e7ff1aee3843784033468a56ca02e790e46a7d518c0dd005860fd",
+      "size": 891
+    },
+    "1790921256": {
+      "name": "The Evil Within\u00ae 2 (PC)",
+      "path": "titles/1790921256.a22e30b8766a.json",
+      "revision": 2,
+      "sha256": "a22e30b8766ae45a5394638a03dc709d221e4a0bb94e5695c137f91ce8b9f979",
+      "size": 3542
+    },
+    "1795379754": {
+      "name": "The Walking Dead: The Complete First Season",
+      "path": "titles/1795379754.82fed6dd865d.json",
+      "revision": 2,
+      "sha256": "82fed6dd865d85969b98456a05e0810491807935a3d5f987662ac15c73c0b269",
+      "size": 3243
+    },
+    "1798197019": {
+      "name": "1001 Spikes",
+      "path": "titles/1798197019.93d272b10672.json",
+      "revision": 2,
+      "sha256": "93d272b10672f6050dee6c78cbbaa9f262ca98f300643724fab5cae1f6b0d590",
+      "size": 3144
+    },
+    "1799887933": {
+      "name": "The Witcher 3: Wild Hunt",
+      "path": "titles/1799887933.92111180b891.json",
+      "revision": 2,
+      "sha256": "92111180b891afd999e997a19e81f7fa81d25236bdd9e7bef82f9eaa74e89241",
+      "size": 3367
+    },
+    "1805483741": {
+      "name": "Dishonored\u00ae: Death of the Outsider\u2122 (PC)",
+      "path": "titles/1805483741.0916912543a5.json",
+      "revision": 2,
+      "sha256": "0916912543a52965bafe495302a1ba3e83479ca70d4dd15467ce6609d6a43ace",
+      "size": 3268
+    },
+    "1807962365": {
+      "name": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+      "path": "titles/1807962365.d2bbe34226df.json",
+      "revision": 2,
+      "sha256": "d2bbe34226df936a4c29d2e896442c9aa271e8977a92d0aca786d41cf165299f",
+      "size": 5392
+    },
+    "1808064759": {
+      "name": "FIFA 22 Xbox One",
+      "path": "titles/1808064759.9bbc4274c891.json",
+      "revision": 2,
+      "sha256": "9bbc4274c891b1bf7fb9f8f0032cd63c519d4c6a216966033e4c865ab6932c2a",
+      "size": 3129
+    },
+    "1810924247": {
+      "name": "Minecraft for iOS",
+      "path": "titles/1810924247.3f8c32c77113.json",
+      "revision": 2,
+      "sha256": "3f8c32c77113a1dff2a84e725d7fe4e30da1df1275291724c3ba6225c65bcea0",
+      "size": 3252
+    },
+    "181110324": {
+      "name": "The Bunker",
+      "path": "titles/181110324.b8525c49e7b9.json",
+      "revision": 2,
+      "sha256": "b8525c49e7b94286816e86929fe23102beed03143740d76e656a4eb11e2205be",
+      "size": 4642
+    },
+    "1813362885": {
+      "name": "FIFA 14",
+      "path": "titles/1813362885.cadd8728b433.json",
+      "revision": 2,
+      "sha256": "cadd8728b4336a3ff5635ada56e9af7af5f70d0b7271d85004d6458907f43012",
+      "size": 3251
+    },
+    "1818736509": {
+      "name": "Pinball FX2 Windows 10 Edition",
+      "path": "titles/1818736509.f0c0ac3a53cb.json",
+      "revision": 2,
+      "sha256": "f0c0ac3a53cbdd9ea9a0082843585815dfb5b4c6b5383bfaef53d9d38784b8be",
+      "size": 3896
+    },
+    "1824138520": {
+      "name": "Mirror's Edge Catalyst",
+      "path": "titles/1824138520.6e493b870f9c.json",
+      "revision": 2,
+      "sha256": "6e493b870f9c9ca35b13a47e30f581385c9531afd6ca2928d98be95ca16029f7",
+      "size": 3162
+    },
+    "1828326430": {
+      "name": "Minecraft",
+      "path": "titles/1828326430.6cb286d5baa3.json",
+      "revision": 2,
+      "sha256": "6cb286d5baa3e27f0a61fc5773242633234f3cb4d812bd6a3f73db4ae5d7425b",
+      "size": 3226
+    },
+    "1835298427": {
+      "name": "Minecraft for Apple TV",
+      "path": "titles/1835298427.7c898924775e.json",
+      "revision": 2,
+      "sha256": "7c898924775eb43471e2de1ff6e9f655c7b25908ff44e9b24bd5a9c16d89c244",
+      "size": 3257
+    },
+    "1835497756": {
+      "name": "Agents of Mayhem",
+      "path": "titles/1835497756.c156dde49afd.json",
+      "revision": 2,
+      "sha256": "c156dde49afd86be4de6f867db1475442ebf5712d56a1054b1295c2fb47ad1a2",
+      "size": 5390
+    },
+    "1835818566": {
+      "name": "CHAOS;CHILD",
+      "path": "titles/1835818566.fc53b51b52b6.json",
+      "revision": 2,
+      "sha256": "fc53b51b52b6062cb3f9845ae72c9aba914afe983e5d08707a5822048ef19a50",
+      "size": 3401
+    },
+    "183968596": {
+      "name": "UNO",
+      "path": "titles/183968596.48cf82bfac31.json",
+      "revision": 2,
+      "sha256": "48cf82bfac3125608a30d05ede8d9e6ce3bdf310ba9867650daf109ebb19413d",
+      "size": 3218
+    },
+    "184042097": {
+      "name": "Fe",
+      "path": "titles/184042097.4ce5a78270a5.json",
+      "revision": 2,
+      "sha256": "4ce5a78270a5d09d5733c9bb29f2c836f40486339b013d2153952597d7953750",
+      "size": 3150
+    },
+    "1840996916": {
+      "name": "Kinect Sports Rivals",
+      "path": "titles/1840996916.855f5b3be3f5.json",
+      "revision": 2,
+      "sha256": "855f5b3be3f591c0d4cbf5488afba99b77c7f2123336120bc41caf135b586269",
+      "size": 12798
+    },
+    "1847402697": {
+      "name": "ScreamRide",
+      "path": "titles/1847402697.7a0b3698742d.json",
+      "revision": 2,
+      "sha256": "7a0b3698742d6eb2992e22945266554d4994e2e42217412d18636aad44d41964",
+      "size": 4852
+    },
+    "1847979820": {
+      "name": "FIFA 22 Xbox Series X|S",
+      "path": "titles/1847979820.42effd9bad77.json",
+      "revision": 2,
+      "sha256": "42effd9bad77aaf4b2b95316555d45c9d3d47b430f068600d97c2348c62e0f03",
+      "size": 3137
+    },
+    "1852068331": {
+      "name": "EA SPORTS FC\u2122 26 Xbox One",
+      "path": "titles/1852068331.908371a85ad9.json",
+      "revision": 2,
+      "sha256": "908371a85ad948d814f9fe65769fa10cb2414ff521acf54df47ccaa5df5d00a2",
+      "size": 3142
+    },
+    "1852502655": {
+      "name": "EA SPORTS FC\u2122 24 Xbox Series X|S",
+      "path": "titles/1852502655.53b25ef92f2d.json",
+      "revision": 2,
+      "sha256": "53b25ef92f2d6e3a54c085964c81ed1c51a35b6ddf64232d2da6df7342d9533b",
+      "size": 3154
+    },
+    "1856172970": {
+      "name": "Game of Thrones - Episode 1: Iron from Ice",
+      "path": "titles/1856172970.45c5ae780acf.json",
+      "revision": 2,
+      "sha256": "45c5ae780acf96b9ced3cf7140450949a664408857f33421d667c9a067823a3b",
+      "size": 3215
+    },
+    "1857859131": {
+      "name": "Lara Croft and the Temple of Osiris",
+      "path": "titles/1857859131.8fd51c14be30.json",
+      "revision": 2,
+      "sha256": "8fd51c14be3006f3e9fbf6396ac810e7e0004a901c696c9b65c9c9c6173e6e94",
+      "size": 3246
+    },
+    "1863651407": {
+      "name": "Battleborn",
+      "path": "titles/1863651407.c7af2459826f.json",
+      "revision": 2,
+      "sha256": "c7af2459826fac12bf942adad3f55a98b44c21d6fcae5b0c1e6634091683e672",
+      "size": 4902
+    },
+    "188051424": {
+      "name": "Anodyne",
+      "path": "titles/188051424.c51a22c5e3d8.json",
+      "revision": 16,
+      "sha256": "c51a22c5e3d8cacf4a41120d758517d9b6c747f316f72415b882a62764b81478",
+      "size": 3901
+    },
+    "1882096658": {
+      "name": "EA SPORTS FC\u2122 25 Xbox One",
+      "path": "titles/1882096658.9340d368ed37.json",
+      "revision": 2,
+      "sha256": "9340d368ed37032719cf3f4f8523092de5a78a2333e1a1e19334cb4ac2923f50",
+      "size": 3147
+    },
+    "19060482": {
+      "name": "Trials Rising",
+      "path": "titles/19060482.4507eb2707d1.json",
+      "revision": 2,
+      "sha256": "4507eb2707d1af80cb13f6e5db48ebb4d482c88ca995e037ed45f60a1694a4f0",
+      "size": 3335
+    },
+    "1907337607": {
+      "name": "NHL\u00ae 15 Full Game",
+      "path": "titles/1907337607.4ae6472e9fcb.json",
+      "revision": 20,
+      "sha256": "4ae6472e9fcbef1184f4469070650580c5e2720f624b746a3e7db0f1123e7e7f",
+      "size": 3941
+    },
+    "1907381044": {
+      "name": "Project Cars",
+      "path": "titles/1907381044.5175c2fd58c9.json",
+      "revision": 2,
+      "sha256": "5175c2fd58c95c71733d1d7e83dd065567952fe826a32c14d009006293826593",
+      "size": 5586
+    },
+    "1909043648": {
+      "name": "Minecraft for Gear VR",
+      "path": "titles/1909043648.d4ccbd3f5c4a.json",
+      "revision": 2,
+      "sha256": "d4ccbd3f5c4aab83bd3d8a5a32fe255f07fabdd30f2aba92edd4c34b873a5862",
+      "size": 3256
+    },
+    "1909324253": {
+      "name": "EA SPORTS FC\u2122 26 Xbox Series X|S",
+      "path": "titles/1909324253.ad271f4afc49.json",
+      "revision": 2,
+      "sha256": "ad271f4afc49c87ab861e9cb687b0f4c21c887098d77e731c34f2ebb892968e8",
+      "size": 3150
+    },
+    "1909396590": {
+      "name": "Wolfenstein: The Old Blood (PC)",
+      "path": "titles/1909396590.164a7341d525.json",
+      "revision": 2,
+      "sha256": "164a7341d525df5c1447e8aaa8cfe563b9cbbda4032f0a4034124669947844c1",
+      "size": 3872
+    },
+    "1916611344": {
+      "name": "Minecraft for Windows 10 Mobile",
+      "path": "titles/1916611344.255ca491ac0e.json",
+      "revision": 2,
+      "sha256": "255ca491ac0e25034d8a6db3ba081ddbdfe15a0de206e735ef8b9abd6e9bc164",
+      "size": 3246
+    },
+    "1918441274": {
+      "name": "MONOPOLY PLUS",
+      "path": "titles/1918441274.c906deabdd0e.json",
+      "revision": 2,
+      "sha256": "c906deabdd0e672235905037b2d0a0b270fe1856c5ddf966ef0a5fa3897683c1",
+      "size": 3110
+    },
+    "1923160643": {
+      "name": "Dead Rising 3",
+      "path": "titles/1923160643.9e9be898f7d0.json",
+      "revision": 2,
+      "sha256": "9e9be898f7d0dee6bcea1f3c46f92f7bb749284b097c5505694b19a0deadf660",
+      "size": 3178
+    },
+    "192928167": {
+      "name": "Rocksmith 2014",
+      "path": "titles/192928167.3c14754675a0.json",
+      "revision": 2,
+      "sha256": "3c14754675a0fbb46a39f99bbe31412132c4b8142d46a3d1994be99a1af7157f",
+      "size": 3102
+    },
+    "193310209": {
+      "name": "The Witness",
+      "path": "titles/193310209.a5fb5c90fa96.json",
+      "revision": 16,
+      "sha256": "a5fb5c90fa96d630902f85fcae88bdfa02d4dcc9437c31de107af67a1ff2a0b3",
+      "size": 3985
+    },
+    "1935604508": {
+      "name": "Train Sim World\u00ae 5: Free Starter Pack",
+      "path": "titles/1935604508.2fd44dfa1bd9.json",
+      "revision": 2,
+      "sha256": "2fd44dfa1bd92a89cbc41b0499755f80c4e1387d2784ac102a5cf44dd501a27b",
+      "size": 5057
+    },
+    "1935747145": {
+      "name": "PROTOTYPE 2",
+      "path": "titles/1935747145.143dc9a0fec6.json",
+      "revision": 2,
+      "sha256": "143dc9a0fec6e7ea1e976202ab66fb7114c3535010c8c3ab2b69f4a25b2820b8",
+      "size": 3292
+    },
+    "1936671821": {
+      "name": "CODE VEIN",
+      "path": "titles/1936671821.eea8f59afc18.json",
+      "revision": 2,
+      "sha256": "eea8f59afc1885f942b58504be3d80fa9412a045a9a3bd1e57054a3535ea0521",
+      "size": 4079
+    },
+    "1938834516": {
+      "name": "State of Decay 2: Juggernaut Edition",
+      "path": "titles/1938834516.d05414d667f5.json",
+      "revision": 2,
+      "sha256": "d05414d667f5f723099304dc9662d490db0bb31243625347cb737afb0fd3730f",
+      "size": 13544
+    },
+    "1944307183": {
+      "name": "Minecraft for Kindle Fire",
+      "path": "titles/1944307183.e347fd93d85e.json",
+      "revision": 2,
+      "sha256": "e347fd93d85e86f800ef1b6eed16b752a822c452f6c65e1550dfd5c3500593fd",
+      "size": 3260
+    },
+    "1945255835": {
+      "name": "Bunny Factory",
+      "path": "titles/1945255835.4b1213c6c870.json",
+      "revision": 2,
+      "sha256": "4b1213c6c870c3fc8154a8cfb5214dab85da2376b08bce4b8690467af0c9c0a1",
+      "size": 3277
+    },
+    "195304463": {
+      "name": "ACA NEOGEO PUZZLED",
+      "path": "titles/195304463.370d9ab26285.json",
+      "revision": 2,
+      "sha256": "370d9ab26285daa6dc6b9b952071693ca7eceb33935e151a744028f7e7770229",
+      "size": 3331
+    },
+    "1953382311": {
+      "name": "Metro Redux",
+      "path": "titles/1953382311.ec6dfac00866.json",
+      "revision": 2,
+      "sha256": "ec6dfac0086637dd65d07dc0792ed517a471b962f78d6eb3a9b24b77fadf5235",
+      "size": 7657
+    },
+    "1958071699": {
+      "name": "Guacamelee! Super Turbo Championship Edition",
+      "path": "titles/1958071699.83ad7c18ead3.json",
+      "revision": 2,
+      "sha256": "83ad7c18ead38f0aeeee5ce3a910e31b9b80b68e213c631f8d12b2c88c761085",
+      "size": 3186
+    },
+    "196423588": {
+      "name": "Outlast",
+      "path": "titles/196423588.ada314fc16f6.json",
+      "revision": 16,
+      "sha256": "ada314fc16f6f328e84e259e94e5d34305ea4baa1d839d6e61a5eb8b1a2a7755",
+      "size": 3968
+    },
+    "196631666": {
+      "name": "EA SPORTS\u2122 FIFA 20",
+      "path": "titles/196631666.a53e1c6ddcf7.json",
+      "revision": 2,
+      "sha256": "a53e1c6ddcf7cb76a8acb43ed9b24a1b6784e975f7466b4aa908e507481d9c80",
+      "size": 3129
+    },
+    "1970109802": {
+      "name": "Madden NFL 21 Xbox One",
+      "path": "titles/1970109802.af4b5e78549b.json",
+      "revision": 2,
+      "sha256": "af4b5e78549bb4152369771d5a313e1e9895aa4d55f1a895e171cbf93951d885",
+      "size": 3990
+    },
+    "1970954956": {
+      "name": "Rabbids Invasion : The Interactive TV Show",
+      "path": "titles/1970954956.672289f99c7a.json",
+      "revision": 2,
+      "sha256": "672289f99c7ae116eab3f3b45ab85c1cee0a9f03e342832faf6eb9179e5ee2da",
+      "size": 3198
+    },
+    "1979014977": {
+      "name": "The Crew",
+      "path": "titles/1979014977.39002a9e306d.json",
+      "revision": 2,
+      "sha256": "39002a9e306ddf5ea5c807a2d3097ef25469767b11ba6574ee28e3fae22cb682",
+      "size": 7626
+    },
+    "1981403899": {
+      "name": "Wolfenstein: The New Order",
+      "path": "titles/1981403899.009196659ff8.json",
+      "revision": 2,
+      "sha256": "009196659ff812efc7dcfaa1cd3a3ad2028875242e9a6232596b2a54e8abffd1",
+      "size": 3848
+    },
+    "1994003829": {
+      "name": "EA SPORTS\u2122 FIFA 23 Standard Edition Xbox One",
+      "path": "titles/1994003829.738df25740f9.json",
+      "revision": 2,
+      "sha256": "738df25740f9727d05fa979f70868e285187f6018f6d99f2c6d8097cd6761c82",
+      "size": 3162
+    },
+    "199746733": {
+      "name": "Conan Exiles",
+      "path": "titles/199746733.55458eefc882.json",
+      "revision": 2,
+      "sha256": "55458eefc88221ff4a297f1634909c06f932765671536d355440e5cc0b817fbf",
+      "size": 3311
+    },
+    "1998461943": {
+      "name": "Assassin's Creed Unity",
+      "path": "titles/1998461943.bcee1c683d98.json",
+      "revision": 2,
+      "sha256": "bcee1c683d98849a5bf8c8ee58390e89e87ef098cdd582bf9cb165d285faffa6",
+      "size": 7749
+    },
+    "199875921": {
+      "name": "The Escapists: The Walking Dead",
+      "path": "titles/199875921.e37191809430.json",
+      "revision": 2,
+      "sha256": "e37191809430bb899ce3d4545c074a0058815856efefeff96392874238d090bb",
+      "size": 4826
+    },
+    "1999574456": {
+      "name": "Forza Motorsport 7",
+      "path": "titles/1999574456.c8bb4e19a4e4.json",
+      "revision": 2,
+      "sha256": "c8bb4e19a4e48cc6efcec333e67ea7bcf6f561ff6c7b47ddb881bbb5a1ce74de",
+      "size": 10702
+    },
+    "1999803984": {
+      "name": "The Amazing Spider-Man 2\u2122",
+      "path": "titles/1999803984.3722c4a478c3.json",
+      "revision": 2,
+      "sha256": "3722c4a478c3ebc607d94de3d502cb211e28efd8f43e265d4d551a5c9bbadf76",
+      "size": 3314
+    },
+    "200732952": {
+      "name": "Project CARS 2",
+      "path": "titles/200732952.1ef6a2e0645a.json",
+      "revision": 2,
+      "sha256": "1ef6a2e0645a72692fac5c210f888958a445bd8ce4a95f236d3027560968c75d",
+      "size": 3189
+    },
+    "2014650813": {
+      "name": "Minecraft: Story Mode - Episode 1: The Order of the Stone",
+      "path": "titles/2014650813.8c853acad08d.json",
+      "revision": 2,
+      "sha256": "8c853acad08d2009798c7a70051680a3ba50be3c05e4bdff0339150ae5a30fca",
+      "size": 3253
+    },
+    "2014880780": {
+      "name": "Madden NFL 17",
+      "path": "titles/2014880780.622d5a772ace.json",
+      "revision": 2,
+      "sha256": "622d5a772ace49c43ac7b713b5ee3d5d6d88092b60e5e5ec2f6c1970b39e0082",
+      "size": 3981
+    },
+    "2019181131": {
+      "name": "Wasteland 2: Director's Cut",
+      "path": "titles/2019181131.9990a3ee1770.json",
+      "revision": 2,
+      "sha256": "9990a3ee1770fb8f9e1d4ceb17a187b08b9191fdea375c72a57df0c4313ac3b3",
+      "size": 3248
+    },
+    "2029730324": {
+      "name": "Mad Max",
+      "path": "titles/2029730324.8b3b63fbd7b3.json",
+      "revision": 2,
+      "sha256": "8b3b63fbd7b3b7432a8c9fd56dc2a26106d7e1c55c552db53a00c91cbf53162f",
+      "size": 4002
+    },
+    "2030417191": {
+      "name": "Bridge Constructor: The Walking Dead",
+      "path": "titles/2030417191.a4ca5bde71a2.json",
+      "revision": 2,
+      "sha256": "a4ca5bde71a219c9fba43f7434f228d4c3e763f7d009a9885dda59b268dac6b3",
+      "size": 3294
+    },
+    "2038811741": {
+      "name": "Blue Estate",
+      "path": "titles/2038811741.a42211e8084a.json",
+      "revision": 2,
+      "sha256": "a42211e8084ab42f742bec5e23e476842c0130f34837b48e984326e9799ab7a7",
+      "size": 5459
+    },
+    "20391045": {
+      "name": "Batman: Return to Arkham - Arkham Asylum",
+      "path": "titles/20391045.3ac5e2317f86.json",
+      "revision": 2,
+      "sha256": "3ac5e2317f86e1bd9c4e17281a00f0dd6e984b98ea55220ec57aaebfd5f60ff7",
+      "size": 3980
+    },
+    "2047319603": {
+      "name": "Minecraft for Nintendo Switch",
+      "path": "titles/2047319603.8f8c4fa392d1.json",
+      "revision": 2,
+      "sha256": "8f8c4fa392d139c3f15ac8fb3cd2ab87b6a9e37120647fdecc3ed8bfe8afb7a9",
+      "size": 3264
+    },
+    "2052426459": {
+      "name": "EA SPORTS\u2122 FIFA 16",
+      "path": "titles/2052426459.92f8925d4e90.json",
+      "revision": 2,
+      "sha256": "92f8925d4e90870ea1efedd89a46e44235f318c457ecc81150e1c31613febd2a",
+      "size": 3156
+    },
+    "2054354492": {
+      "name": "Fruit Ninja Kinect 2",
+      "path": "titles/2054354492.814431dd852c.json",
+      "revision": 2,
+      "sha256": "814431dd852c3482ba705b1207a4d4aee20fb0d71ae22e58eced1255262e3eda",
+      "size": 3190
+    },
+    "205568590": {
+      "name": "ACA NEOGEO FATAL FURY 2",
+      "path": "titles/205568590.e915b9936589.json",
+      "revision": 2,
+      "sha256": "e915b9936589ac43be04594fa5cde235d4da7d0d5761bdbff9979bb10f943181",
+      "size": 3336
+    },
+    "2061746629": {
+      "name": "Don't Starve: Giant Edition",
+      "path": "titles/2061746629.9f07620ad362.json",
+      "revision": 2,
+      "sha256": "9f07620ad36251e9ba21456b32b123afa47017408113f18d7e7327913737bb79",
+      "size": 3575
+    },
+    "2063484815": {
+      "name": "Train Sim World\u00ae 6: Free Starter Pack",
+      "path": "titles/2063484815.9dfaa9fe4117.json",
+      "revision": 2,
+      "sha256": "9dfaa9fe41172ea1aa9116f70d38946ed15c9892f506b1cd8f6bf43e6b09b3ce",
+      "size": 2510
+    },
+    "2067126551": {
+      "name": "Forza Motorsport 5",
+      "path": "titles/2067126551.cdd32e12dcca.json",
+      "revision": 20,
+      "sha256": "cdd32e12dcca477d63fee59e5552303282f32a933ab0c503ab5f84cda3e31881",
+      "size": 3167
+    },
+    "2067761315": {
+      "name": "EA SPORTS\u2122 NBA LIVE 16",
+      "path": "titles/2067761315.695d56189bda.json",
+      "revision": 3,
+      "sha256": "695d56189bda957bd74d8fb0a57bd210b313f9a152d427f828f1b8a6cc39804f",
+      "size": 3207
+    },
+    "2071676002": {
+      "name": "EA SPORTS\u2122 FIFA 23 Standard Edition Xbox Series X|S",
+      "path": "titles/2071676002.58933b1fc2cc.json",
+      "revision": 2,
+      "sha256": "58933b1fc2ccbb509479873bb8863442f26a7fec1aca4cedd1d628414ef838e4",
+      "size": 3170
+    },
+    "2076385443": {
+      "name": "Train Sim World\u00ae 2020",
+      "path": "titles/2076385443.fd7df952aa9b.json",
+      "revision": 2,
+      "sha256": "fd7df952aa9b1f0fc62962b9c137a99181d52a87ae6f4cc97eee1866a16c2470",
+      "size": 4010
+    },
+    "208741763": {
+      "name": "SUBJECT 13",
+      "path": "titles/208741763.3804fda4f937.json",
+      "revision": 2,
+      "sha256": "3804fda4f93706fa02f818f0a332678ae576c15c31a7b6a7196567ff26aa5c41",
+      "size": 3162
+    },
+    "209206780": {
+      "name": "ACA NEOGEO SPIN MASTER",
+      "path": "titles/209206780.2468467fcfc3.json",
+      "revision": 2,
+      "sha256": "2468467fcfc3cac8ed5c8ced90c3b26186f9cb07ffdde7ffce7ff335eb4f5d3c",
+      "size": 3317
+    },
+    "2095867988": {
+      "name": "The Evil Within (PC)",
+      "path": "titles/2095867988.e4d6af8337cd.json",
+      "revision": 2,
+      "sha256": "e4d6af8337cd50473324ae37bcedbeb3e8193f343094462e32c41ff2e5d58715",
+      "size": 3291
+    },
+    "2098741842": {
+      "name": "EA SPORTS FC\u2122 24 Xbox One",
+      "path": "titles/2098741842.d59e7ab183b2.json",
+      "revision": 2,
+      "sha256": "d59e7ab183b228d4e793c836000a1aa1bc592ed747df374a0e78c305ce43bb1b",
+      "size": 3147
+    },
+    "2109344129": {
+      "name": "FINAL FANTASY XV WINDOWS EDITION",
+      "path": "titles/2109344129.40ef42125f17.json",
+      "revision": 2,
+      "sha256": "40ef42125f17be875ed2f5fd843003ac0e6db00e2b0915706390c13dd6aa7f17",
+      "size": 8280
+    },
+    "2112431452": {
+      "name": "\u30b5\u30a4\u30b3\u30d6\u30ec\u30a4\u30af (The Evil Within JP)",
+      "path": "titles/2112431452.5dfd87555063.json",
+      "revision": 2,
+      "sha256": "5dfd87555063e7c3979b5d746a6824925b01a09e7a1a6d1d5101b3a3db6eb443",
+      "size": 3321
+    },
+    "2117764661": {
+      "name": "Diablo III: Reaper of Souls \u2013 Ultimate Evil Edition",
+      "path": "titles/2117764661.ad20035f24b0.json",
+      "revision": 16,
+      "sha256": "ad20035f24b07fce682964ddce54de7c2b56fcb2b5ad20eec25ff73d756d8fb6",
+      "size": 5584
+    },
+    "2125289543": {
+      "name": "TRANSFORMERS: Devastation",
+      "path": "titles/2125289543.44483a7c2908.json",
+      "revision": 2,
+      "sha256": "44483a7c290810c7e129e53beaf7ad4ba5f81988fcd4c597adf89b2f8b954a10",
+      "size": 6894
+    },
+    "2137885631": {
+      "name": "FIFA 21 Xbox Series X|S",
+      "path": "titles/2137885631.07c42f21e206.json",
+      "revision": 2,
+      "sha256": "07c42f21e206ab1e5388953e9ed2667abd1edbd8a3ed0249113bd5b3e388374e",
+      "size": 3141
+    },
+    "213848957": {
+      "name": "ACA NEOGEO KIZUNA ENCOUNTER",
+      "path": "titles/213848957.5ceca99d7958.json",
+      "revision": 2,
+      "sha256": "5ceca99d795809ac748387eaa8f5836189f1748d2e6258841f8c8c8b82efd045",
+      "size": 3333
+    },
+    "2141647881": {
+      "name": "Tales from the Borderlands - Episode 1: Zer0 Sum",
+      "path": "titles/2141647881.a2a09d03a1ec.json",
+      "revision": 2,
+      "sha256": "a2a09d03a1ec77598075fa40bf3ecbf85c674d021b5cda356ac5b15db431ef6e",
+      "size": 3221
+    },
+    "2142027917": {
+      "name": "Fallout Shelter",
+      "path": "titles/2142027917.b9db07935251.json",
+      "revision": 20,
+      "sha256": "b9db0793525117e3796735192e9a9c3ff65d18be4f7fdeb9994b5ea32e020ad8",
+      "size": 4612
+    },
+    "2143725369": {
+      "name": "ABZU",
+      "path": "titles/2143725369.ee5fd0fd2b5d.json",
+      "revision": 2,
+      "sha256": "ee5fd0fd2b5df222db2939bb574b07e2d022d6b1a3c7b7fce7daf14acf37a551",
+      "size": 4188
+    },
+    "2146688994": {
+      "name": "Fallout 4 (PC)",
+      "path": "titles/2146688994.e177182c0a29.json",
+      "revision": 2,
+      "sha256": "e177182c0a29eca623131e1894f8eab17043b0e8e021302fc7623ab72aa85ec1",
+      "size": 3248
+    },
+    "2147358433": {
+      "name": "Madden NFL 15",
+      "path": "titles/2147358433.7b3b6b5306fc.json",
+      "revision": 2,
+      "sha256": "7b3b6b5306fc6d472561659ae658ebff1688aa8a51755978d0c5948b6ce7bf52",
+      "size": 3234
+    },
+    "2154930": {
+      "name": "Call of Duty\u00ae: Modern Warfare\u00ae Remastered",
+      "path": "titles/2154930.480dd677e016.json",
+      "revision": 2,
+      "sha256": "480dd677e0167ec22f66e5b8b041678daec0d02711824587205c1054510f69e0",
+      "size": 4622
+    },
+    "217258585": {
+      "name": "Killing Floor 2",
+      "path": "titles/217258585.ed10e383c170.json",
+      "revision": 2,
+      "sha256": "ed10e383c1706fed6d6f1a1313b34245135fedf28c17475884ab6a913b0d475f",
+      "size": 3266
+    },
+    "219630713": {
+      "name": "Halo 5: Guardians",
+      "path": "titles/219630713.61bf79d6a122.json",
+      "revision": 2,
+      "sha256": "61bf79d6a1228ac174e2fad4e21fa7b925e823e5f9e88c29eef1b46c5b5deb44",
+      "size": 4197
+    },
+    "226038481": {
+      "name": "ACA NEOGEO BLUE'S JOURNEY",
+      "path": "titles/226038481.577c641c3564.json",
+      "revision": 2,
+      "sha256": "577c641c3564e9abe3009be48a91f3cc60cc5107f4ce2451e072e5b3e2c07a30",
+      "size": 3338
+    },
+    "231674300": {
+      "name": "The Walking Dead: Season Two",
+      "path": "titles/231674300.617a9d59c1eb.json",
+      "revision": 2,
+      "sha256": "617a9d59c1eb9a6d527fcba756ff0965242582fad71862d60a261b4bac5dae55",
+      "size": 3211
+    },
+    "231858691": {
+      "name": "Bomber Crew",
+      "path": "titles/231858691.948cf252a552.json",
+      "revision": 2,
+      "sha256": "948cf252a552e7cd60c96a4c327d0039a19518c6b2305f54e1c14196d45c0988",
+      "size": 4007
+    },
+    "234402163": {
+      "name": "ACA NEOGEO RAGNAGARD",
+      "path": "titles/234402163.a73a4ef0a318.json",
+      "revision": 2,
+      "sha256": "a73a4ef0a318e2319869cf78b7e3d7129590bbfcaa48a51b2ab5984caa4f4f0a",
+      "size": 3315
+    },
+    "23570566": {
+      "name": "Batman - The Telltale Series - Episode 1: Realm of Shadows",
+      "path": "titles/23570566.f53d01f267d6.json",
+      "revision": 2,
+      "sha256": "f53d01f267d6bcc61070bdb3f4d8a5ec6b183b131e2441b8f4c8bb149287a482",
+      "size": 3234
+    },
+    "240091546": {
+      "name": "SUPERHOT",
+      "path": "titles/240091546.c03f9365dd9a.json",
+      "revision": 2,
+      "sha256": "c03f9365dd9a996bc0aa1f53f212d831bec1aa51140863dfb1d4ef3da8ae625c",
+      "size": 3201
+    },
+    "241082371": {
+      "name": "ACA NEOGEO SAMURAI SHODOWN",
+      "path": "titles/241082371.ca4311d76f84.json",
+      "revision": 2,
+      "sha256": "ca4311d76f84ebefcbc5fe07c434d9011d74bcd1bbe95b09381d79c31e0b0ece",
+      "size": 3345
+    },
+    "242301355": {
+      "name": "EA SPORTS\u2122 NHL\u00ae 16",
+      "path": "titles/242301355.545817c71bce.json",
+      "revision": 20,
+      "sha256": "545817c71bced05d3b9fe57c9248a9d789cd3a4c3ab5b0733f83d3ead39dc8d7",
+      "size": 3942
+    },
+    "242573625": {
+      "name": "ACA NEOGEO CROSSED SWORDS",
+      "path": "titles/242573625.af8b909ed704.json",
+      "revision": 2,
+      "sha256": "af8b909ed704034a8da61e62800711574355648ec68f440c9cfb88fc8252802c",
+      "size": 3329
+    },
+    "243517096": {
+      "name": "ACA NEOGEO ALPHA MISSION II",
+      "path": "titles/243517096.fb074ec414e0.json",
+      "revision": 2,
+      "sha256": "fb074ec414e02c987c6378576085fbf34b8c9f0fb00b29567526ce461f3efa4b",
+      "size": 3340
+    },
+    "244792213": {
+      "name": "Morphite",
+      "path": "titles/244792213.8c0783afee78.json",
+      "revision": 2,
+      "sha256": "8c0783afee7889c170f410b8fc8345b64c412af774e9c097c6562d0dfa56d3b8",
+      "size": 4075
+    },
+    "244952910": {
+      "name": "Aragami",
+      "path": "titles/244952910.7ce30febb7d4.json",
+      "revision": 2,
+      "sha256": "7ce30febb7d4f5e363a1812228e9e197501cbee002cdb99996b8d52f5de8eebc",
+      "size": 3143
+    },
+    "24728415": {
+      "name": "The Town of Light",
+      "path": "titles/24728415.ca0e3ed9e602.json",
+      "revision": 2,
+      "sha256": "ca0e3ed9e602d7b4316400f68dff84307ebe1d8eec772a4665e132ec622b2553",
+      "size": 3146
+    },
+    "247546985": {
+      "name": "Destiny",
+      "path": "titles/247546985.58e543d58e01.json",
+      "revision": 8,
+      "sha256": "58e543d58e011bcf1ae8cc692210c89e54fd157dbbae8cb57d93282a82365843",
+      "size": 1733
+    },
+    "252034287": {
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "path": "titles/252034287.89dd06f033ab.json",
+      "revision": 2,
+      "sha256": "89dd06f033ab6eefb81b43c6dbbab8df043529ae0f59dd92f02bfd61077e9313",
+      "size": 3247
+    },
+    "254946653": {
+      "name": "ACA NEOGEO FATAL FURY SPECIAL",
+      "path": "titles/254946653.033fdefe5c88.json",
+      "revision": 2,
+      "sha256": "033fdefe5c8892aca51acdaf5207b1e10ebd1582f6dd256cc5f2c2c728c20753",
+      "size": 3342
+    },
+    "256364670": {
+      "name": "Battlefield V",
+      "path": "titles/256364670.079664b22e5a.json",
+      "revision": 2,
+      "sha256": "079664b22e5a499bd7525b7bbb04694b161add23dc2e674f645c450fa27ce4cd",
+      "size": 2424
+    },
+    "256509266": {
+      "name": "ACA NEOGEO ART OF FIGHTING",
+      "path": "titles/256509266.d02c29976449.json",
+      "revision": 2,
+      "sha256": "d02c2997644935d3dd49a7277bc65cf84ce18dbbe779bdf289d52d2dc7acc5e2",
+      "size": 3344
+    },
+    "256748826": {
+      "name": "Spheroids",
+      "path": "titles/256748826.4e6d00d576ef.json",
+      "revision": 14,
+      "sha256": "4e6d00d576efabfbb2e7aadaaf275ac31b69e4f7b1ba75b2cc77b0bca953aeff",
+      "size": 9787
+    },
+    "259480539": {
+      "name": "Just Dance 2015 (second title ID)",
+      "path": "titles/259480539.77d18780372e.json",
+      "revision": 2,
+      "sha256": "77d18780372e993875325fe1b660b1848f44bc4945f7a6a56281893d3a934e6f",
+      "size": 3209
+    },
+    "261362691": {
+      "name": "ACA NEOGEO OVER TOP",
+      "path": "titles/261362691.f2c54935005a.json",
+      "revision": 2,
+      "sha256": "f2c54935005acaf966f0c48a0054c4549cb7c032e8d44cebcd86dc01e489c3d2",
+      "size": 3338
+    },
+    "264259050": {
+      "name": "Ori and the Blind Forest",
+      "path": "titles/264259050.3dc015035523.json",
+      "revision": 2,
+      "sha256": "3dc0150355234fb911541e15f2a41b1bbef38c693f3342b22a5f9a58dac46faf",
+      "size": 3184
+    },
+    "265691378": {
+      "name": "STEEP",
+      "path": "titles/265691378.b56d4a1185a1.json",
+      "revision": 2,
+      "sha256": "b56d4a1185a1e3358fc51594b2a7de2caa71acbe155ef735f80595745430a524",
+      "size": 3188
+    },
+    "267248679": {
+      "name": "Phantom Dust",
+      "path": "titles/267248679.3403c17d5a5c.json",
+      "revision": 2,
+      "sha256": "3403c17d5a5c28ae976e5222942218a2c90c95fc8d12c51bec4baa51e22e8341",
+      "size": 4934
+    },
+    "267695549": {
+      "name": "Fortnite",
+      "path": "titles/267695549.aeb7177735d9.json",
+      "revision": 2,
+      "sha256": "aeb7177735d9f3c6904490011c15ab725caba92445632f2db302780af5356570",
+      "size": 4835
+    },
+    "268236555": {
+      "name": "Disney Infinity [2.0]",
+      "path": "titles/268236555.5d74ebb9f9eb.json",
+      "revision": 2,
+      "sha256": "5d74ebb9f9eb3ac0f688a7beb6bef01a2d38c457ca06c1c6e22abcaeafa8e80f",
+      "size": 4016
+    },
+    "274219762": {
+      "name": "Dead Rising 2 Off the Record",
+      "path": "titles/274219762.87a26796da3c.json",
+      "revision": 2,
+      "sha256": "87a26796da3c426775137bc6f26c02234e6bcd1ee2dee3d0274e053d65ba4e05",
+      "size": 3892
+    },
+    "278981929": {
+      "name": "[PROTOTYPE]",
+      "path": "titles/278981929.85db08441575.json",
+      "revision": 2,
+      "sha256": "85db08441575769b213f0d7857c3cb333d333da8e369c7e7790597405a90be12",
+      "size": 3310
+    },
+    "282062756": {
+      "name": "The Walking Dead: A New Frontier - Episode 1",
+      "path": "titles/282062756.fd2c0f1e9a0f.json",
+      "revision": 2,
+      "sha256": "fd2c0f1e9a0f7b147fc93d5f53f7b9355ab7112e4106384e93b5a7ccad20afdb",
+      "size": 3229
+    },
+    "284143677": {
+      "name": "Momodora: Reverie Under the Moonlight",
+      "path": "titles/284143677.84e4c748e5c4.json",
+      "revision": 16,
+      "sha256": "84e4c748e5c493cdc487e429a5229569c7e602311f8fdd4343b6216a749f092a",
+      "size": 3995
+    },
+    "286890904": {
+      "name": "TRANSFORMERS: Fall of Cybertron",
+      "path": "titles/286890904.582ace3b4e86.json",
+      "revision": 2,
+      "sha256": "582ace3b4e86af4c916181ab7839cb1dd233da027171e0b44e438301f8100d44",
+      "size": 3288
+    },
+    "297019183": {
+      "name": "ACA NEOGEO ROBO ARMY",
+      "path": "titles/297019183.790f83f6c02d.json",
+      "revision": 2,
+      "sha256": "790f83f6c02d5b5c8a6b0a17785cd2a66f2e5951ed300de8d60af2d1f8b7e133",
+      "size": 3333
+    },
+    "298354887": {
+      "name": "BIOHAZARD 7 resident evil \u30b0\u30ed\u30c6\u30b9\u30afVer.",
+      "path": "titles/298354887.96f992effe0a.json",
+      "revision": 2,
+      "sha256": "96f992effe0ac3d0a62be0df72c3d86f6d52dbb02882e55ddec9241a110951a7",
+      "size": 3250
+    },
+    "300527443": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS '94",
+      "path": "titles/300527443.05f7d2f8b956.json",
+      "revision": 2,
+      "sha256": "05f7d2f8b9562d0a4f4ff37863c5d3c95dcca51ab23b0c08eb91e0aa302028e2",
+      "size": 3336
+    },
+    "301917535": {
+      "name": "Battlefield Hardline",
+      "path": "titles/301917535.49f33a282138.json",
+      "revision": 6,
+      "sha256": "49f33a282138098aea73bd8ad409b7a8463201284c84386724132c5b046c26ee",
+      "size": 3885
+    },
+    "304633817": {
+      "name": "ACA NEOGEO METAL SLUG 4",
+      "path": "titles/304633817.419c0d04251a.json",
+      "revision": 2,
+      "sha256": "419c0d04251ae68235e5d7866a34163ce62acc2680bc33fbe791792a4c8f2357",
+      "size": 3324
+    },
+    "306230746": {
+      "name": "Stardew Valley",
+      "path": "titles/306230746.c1ae648881a4.json",
+      "revision": 2,
+      "sha256": "c1ae648881a4a2199399a0d7df4ce4ba4f76faf764b3d723c8af4c3dba4803ac",
+      "size": 6327
+    },
+    "309144982": {
+      "name": "ACA NEOGEO ZUPAPA!",
+      "path": "titles/309144982.c5bbb14e6996.json",
+      "revision": 2,
+      "sha256": "c5bbb14e699639a6c883245ecd07a9931b81422fc96c60fd8b5c054716a39493",
+      "size": 3315
+    },
+    "311788161": {
+      "name": "ACA NEOGEO RIDING HERO",
+      "path": "titles/311788161.c5db46b249a7.json",
+      "revision": 2,
+      "sha256": "c5db46b249a7f06c5751ecd769c252bd502459181ee04091d9308f9bdf05928c",
+      "size": 3335
+    },
+    "312881568": {
+      "name": "Human Fall Flat",
+      "path": "titles/312881568.d0e81bc1ec50.json",
+      "revision": 2,
+      "sha256": "d0e81bc1ec50664166d241650c4d2c40da38de6baf76d3a8246e3ac179fb688c",
+      "size": 7815
+    },
+    "317593469": {
+      "name": "ACA NEOGEO THE ULTIMATE 11: SNK FOOTBALL CHAMPIONSHIP",
+      "path": "titles/317593469.7eb3d7cb0670.json",
+      "revision": 2,
+      "sha256": "7eb3d7cb067057aaaadb05ac25eb79086365ad1ac340472b13611a23ac27b9fd",
+      "size": 3351
+    },
+    "320447882": {
+      "name": "ACA NEOGEO SOCCER BRAWL",
+      "path": "titles/320447882.9ff5c887e9b6.json",
+      "revision": 2,
+      "sha256": "9ff5c887e9b698cff7e5acac68363a3ba65b62d6eea9df29ad7bebf6f204f0b6",
+      "size": 3316
+    },
+    "320506923": {
+      "name": "Dead Rising 2",
+      "path": "titles/320506923.06be0b1f92d8.json",
+      "revision": 2,
+      "sha256": "06be0b1f92d882cc65524284c352e6821c6759b0f8f3dddf70248269c9bd360c",
+      "size": 3852
+    },
+    "32122245": {
+      "name": "Tony Hawk's Pro Skater 5",
+      "path": "titles/32122245.617ffa0adce1.json",
+      "revision": 2,
+      "sha256": "617ffa0adce100dd17e6b488bdd000c70785343168be765678b0830396a33163",
+      "size": 4668
+    },
+    "326835485": {
+      "name": "Rise of Nations: Extended Edition",
+      "path": "titles/326835485.219b21b4f64b.json",
+      "revision": 2,
+      "sha256": "219b21b4f64b62bbf6d58764e7beab9c53f01bbefd3151969bb4b23c7ee0d5ec",
+      "size": 6051
+    },
+    "328764378": {
+      "name": "ACA NEOGEO GALAXY FIGHT: UNIVERSAL WARRIORS",
+      "path": "titles/328764378.671ddd12f7f0.json",
+      "revision": 2,
+      "sha256": "671ddd12f7f092a2c07c8f25487af2bd2edf6240d38cd0e1ead328fb13231166",
+      "size": 3356
+    },
+    "33016317": {
+      "name": "Beatsplosion for Kinect",
+      "path": "titles/33016317.ebeb065af37d.json",
+      "revision": 2,
+      "sha256": "ebeb065af37df9640441c80052b60d9785b6d7c884f998615541db5e363a09e9",
+      "size": 3203
+    },
+    "333628240": {
+      "name": "Quantum Break",
+      "path": "titles/333628240.52697f62be20.json",
+      "revision": 2,
+      "sha256": "52697f62be207efd5adf378c75de4ddf927a0438aa42632a4c4a08879db3f33c",
+      "size": 19232
+    },
+    "333693662": {
+      "name": "The Walking Dead: A New Frontier",
+      "path": "titles/333693662.0b36efd66fc5.json",
+      "revision": 2,
+      "sha256": "0b36efd66fc50a2114cb10e59d9a007fc6c0d026ae10db1f73d9b1eaff6c94fb",
+      "size": 3226
+    },
+    "338995079": {
+      "name": "Batman: The Enemy Within - Episode 1",
+      "path": "titles/338995079.9e9ae05bed0b.json",
+      "revision": 2,
+      "sha256": "9e9ae05bed0bc0d6131080bbc2f5397b20328f9c2cce5fa6e23d90c310c0b3fc",
+      "size": 3228
+    },
+    "33936946": {
+      "name": "Zoo Tycoon: Ultimate Animal Collection",
+      "path": "titles/33936946.fff25e4bac65.json",
+      "revision": 2,
+      "sha256": "fff25e4bac65987574df8289f1db0d3c81ff67c742b080bbc910b5cc3c347980",
+      "size": 15304
+    },
+    "340920273": {
+      "name": "Overcooked",
+      "path": "titles/340920273.f143e91b97d5.json",
+      "revision": 2,
+      "sha256": "f143e91b97d533557fdbde6aa7c78a19fab101cf786bbfaedad024a4292642ef",
+      "size": 3232
+    },
+    "342226876": {
+      "name": "Roblox - Xbox",
+      "path": "titles/342226876.635d47eb66dd.json",
+      "revision": 2,
+      "sha256": "635d47eb66dd0b0f36a2fdb5c1f6f8f33aa37cd90ed955658a4bcb550e0bfe76",
+      "size": 3158
+    },
+    "345903534": {
+      "name": "Minecraft: Xbox One Edition",
+      "path": "titles/345903534.799cd3106374.json",
+      "revision": 2,
+      "sha256": "799cd31063744c58f2ac79ff63ba5491d86ab9ae65953aa226cb054644e7e93b",
+      "size": 3154
+    },
+    "346683864": {
+      "name": "Tom Clancy's Ghost Recon Wildlands",
+      "path": "titles/346683864.106ad50c23da.json",
+      "revision": 2,
+      "sha256": "106ad50c23dabd0364b0c77a045971b4638070ee607f4274a3c87c1fdb2af546",
+      "size": 3170
+    },
+    "347840480": {
+      "name": "ACA NEOGEO SUPER SIDEKICKS 3 : THE NEXT GLORY",
+      "path": "titles/347840480.c3d4d1aadaf8.json",
+      "revision": 2,
+      "sha256": "c3d4d1aadaf87329421ec244425c8fa2bc703dda48a60f26d38e18b3dae89e09",
+      "size": 3340
+    },
+    "349397095": {
+      "name": "Train Simulator World",
+      "path": "titles/349397095.d4958a399a9e.json",
+      "revision": 2,
+      "sha256": "d4958a399a9e0c2152563532e81154cdec2567583431763b0ec9f72207cc4713",
+      "size": 5451
+    },
+    "356219446": {
+      "name": "ACA NEOGEO REAL BOUT FATAL FURY",
+      "path": "titles/356219446.d15df6d69253.json",
+      "revision": 2,
+      "sha256": "d15df6d69253890dd4bfe0666644d7dd208a911ca2e161410aad0c46fa20e55d",
+      "size": 3344
+    },
+    "35717019": {
+      "name": "Oxenfree",
+      "path": "titles/35717019.069b68a8e41e.json",
+      "revision": 2,
+      "sha256": "069b68a8e41e9ebe3f3d41dff5a69b30b7e66cf7e908c4786814a0c85c4d568a",
+      "size": 3216
+    },
+    "357771563": {
+      "name": "ChromaGun",
+      "path": "titles/357771563.207170b63b95.json",
+      "revision": 16,
+      "sha256": "207170b63b952759c92847a8130a8e95f472e5a02b8801990c8e499458134a6d",
+      "size": 4622
+    },
+    "360551610": {
+      "name": "Batman: The Enemy Within - The Telltale Series",
+      "path": "titles/360551610.2fefbdb01ba2.json",
+      "revision": 2,
+      "sha256": "2fefbdb01ba24d37f742d94eca8e55a5d4b2e4087043eb491842c7a79239989b",
+      "size": 3211
+    },
+    "366603565": {
+      "name": "BATTLE GAREGGA Rev.2016",
+      "path": "titles/366603565.6d57660b6659.json",
+      "revision": 2,
+      "sha256": "6d57660b66597bd91a19b5942a347e973183da7b02ce1e59ca2e814bfc8fb7b5",
+      "size": 7631
+    },
+    "367004125": {
+      "name": "BioShock Remastered",
+      "path": "titles/367004125.8fa17339de62.json",
+      "revision": 20,
+      "sha256": "8fa17339de62bb0d29774cf0c2cec3b4d114941a2e8bcfc7b36736b7fcb18c8a",
+      "size": 4850
+    },
+    "367254866": {
+      "name": "Sleeping Dogs\u2122 Definitive Edition",
+      "path": "titles/367254866.8fc91638f87f.json",
+      "revision": 2,
+      "sha256": "8fc91638f87f4d832b1ebb47b57b4e378695643b5249de010496bf8d1f471434",
+      "size": 4728
+    },
+    "383880849": {
+      "name": "Transference\u2122",
+      "path": "titles/383880849.6bed0f06e270.json",
+      "revision": 2,
+      "sha256": "6bed0f06e27043ea831da47ccbceb92ad36b9521978a4afc012086b72189d621",
+      "size": 3161
+    },
+    "386788672": {
+      "name": "Cars 3: Driven to Win",
+      "path": "titles/386788672.cd89485e95fe.json",
+      "revision": 2,
+      "sha256": "cd89485e95fe2adb907e98f25d05f26c301afb5c4b5ee1d85ea6b49602ceae31",
+      "size": 7613
+    },
+    "389571069": {
+      "name": "LEGO Dimensions",
+      "path": "titles/389571069.872e0d498ff3.json",
+      "revision": 2,
+      "sha256": "872e0d498ff309a61103393c47c0c3d1a99b8fefe17e6f55bb433f5544b83538",
+      "size": 3276
+    },
+    "389597738": {
+      "name": "Terraria",
+      "path": "titles/389597738.f02fb070d66f.json",
+      "revision": 2,
+      "sha256": "f02fb070d66f17fcbb7c6f383839c409eeb5bf112011807e5bad52a73b78e994",
+      "size": 3232
+    },
+    "390641336": {
+      "name": "ACA NEOGEO METAL SLUG",
+      "path": "titles/390641336.c77bda67ce45.json",
+      "revision": 2,
+      "sha256": "c77bda67ce45fc2c53771f6105c240f13929f3af27f55b76b6ad6a33879815a9",
+      "size": 3334
+    },
+    "398011207": {
+      "name": "LIMBO",
+      "path": "titles/398011207.4a660837dc00.json",
+      "revision": 2,
+      "sha256": "4a660837dc003b4300bd5e77ddc7e0273dfc6b9b99d24957b8306a6f1e70b680",
+      "size": 2453
+    },
+    "398132983": {
+      "name": "ACA NEOGEO METAL SLUG 2",
+      "path": "titles/398132983.d66810b206b9.json",
+      "revision": 2,
+      "sha256": "d66810b206b939e98230df5d3bb7d511e79739878357d2554e9b9b56ff18d8bd",
+      "size": 3336
+    },
+    "398726065": {
+      "name": "ACA NEOGEO NINJA COMBAT",
+      "path": "titles/398726065.4f6d990e9a12.json",
+      "revision": 2,
+      "sha256": "4f6d990e9a12702a3c75f163a61f7d2e4121d9b46217fb2383b05e95c93c7ea8",
+      "size": 3336
+    },
+    "401515813": {
+      "name": "Enter The Gungeon",
+      "path": "titles/401515813.35bded4400cb.json",
+      "revision": 2,
+      "sha256": "35bded4400cb57a12ca589d34a6d4e931e0b65d6a43b44209675201f298b077b",
+      "size": 7783
+    },
+    "405775731": {
+      "name": "Surviving Mars",
+      "path": "titles/405775731.1e6588fe5238.json",
+      "revision": 2,
+      "sha256": "1e6588fe5238787eabef5bdad6f76ffd92469b41bc7705a813b8f2b7a1f620cd",
+      "size": 6910
+    },
+    "406842057": {
+      "name": "Dead Rising",
+      "path": "titles/406842057.c1def22d0822.json",
+      "revision": 2,
+      "sha256": "c1def22d0822c711de4e8266dbdf143e5e6ddba95e0c4dfabbb951b8ef443ae2",
+      "size": 5327
+    },
+    "407534069": {
+      "name": "Neverwinter",
+      "path": "titles/407534069.8bd309cbcf6f.json",
+      "revision": 2,
+      "sha256": "8bd309cbcf6f36d6e772b2785c719e176cb199d934d9b6f8bf4f142d32ae8ca3",
+      "size": 3206
+    },
+    "412294483": {
+      "name": "Boom Ball 2 for Kinect",
+      "path": "titles/412294483.d123bdec8a91.json",
+      "revision": 2,
+      "sha256": "d123bdec8a915a3760cc44faacd949afd18f6913809ff88d536b2570b7e94d2a",
+      "size": 5468
+    },
+    "413691677": {
+      "name": "ACA NEOGEO CYBER-LIP",
+      "path": "titles/413691677.237f5c52f6f0.json",
+      "revision": 2,
+      "sha256": "237f5c52f6f019d94459f0d54a751ff350e519c14fd73c657f3b399852dec043",
+      "size": 3314
+    },
+    "414115213": {
+      "name": "ACA NEOGEO REAL BOUT FATAL FURY 2",
+      "path": "titles/414115213.c48f783b246e.json",
+      "revision": 2,
+      "sha256": "c48f783b246ec03256696230655cecd09ff47f6ab193ff891a8d4cf074eb6b67",
+      "size": 3346
+    },
+    "415619002": {
+      "name": "Watch Dogs 2",
+      "path": "titles/415619002.cadc6fd17ebf.json",
+      "revision": 2,
+      "sha256": "cadc6fd17ebf211c4156a5641eb043a0db1a67aa12c76effd52aa684c57c7e5e",
+      "size": 5509
+    },
+    "417991280": {
+      "name": "ACA NEOGEO NINJA MASTER'S",
+      "path": "titles/417991280.53affead6839.json",
+      "revision": 2,
+      "sha256": "53affead6839764b808990b817e756c9618feaf6cae23dc98686b78ac3a15ba2",
+      "size": 3320
+    },
+    "418426882": {
+      "name": "ACA NEOGEO REAL BOUT FATAL FURY SPECIAL",
+      "path": "titles/418426882.d99d69e1641d.json",
+      "revision": 2,
+      "sha256": "d99d69e1641de390249e57cdb86881021186c1cd1cf1b3245b460420207b7190",
+      "size": 3352
+    },
+    "419391420": {
+      "name": "EA SPORTS\u2122 NBA LIVE 15",
+      "path": "titles/419391420.bdd1fb9078bf.json",
+      "revision": 3,
+      "sha256": "bdd1fb9078bf0825b188efc0b60ff2d2d0f9fab16905aaef5d8c9b384d3e43b1",
+      "size": 3262
+    },
+    "419725624": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS '97",
+      "path": "titles/419725624.944bf308bd39.json",
+      "revision": 2,
+      "sha256": "944bf308bd3911ffd4bf09c155f592911957c152228ceb830b9085cc48804224",
+      "size": 3348
+    },
+    "420401391": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS 2000",
+      "path": "titles/420401391.1eff535d6cf0.json",
+      "revision": 2,
+      "sha256": "1eff535d6cf06238995203acf20e3b5536e20ae9b9393452697bbe18741cb834",
+      "size": 3349
+    },
+    "42119495": {
+      "name": "Killer Instinct Classic",
+      "path": "titles/42119495.83811a2e1d09.json",
+      "revision": 2,
+      "sha256": "83811a2e1d095081c5e1b120472206a57a2d8f33ea3c8d18d6424ce7667f6296",
+      "size": 4603
+    },
+    "426534329": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS '96",
+      "path": "titles/426534329.5d4bd3ad7a00.json",
+      "revision": 2,
+      "sha256": "5d4bd3ad7a0093a549457faa6bac475fd26377e75fbc65305111426f63116ae9",
+      "size": 3348
+    },
+    "428977306": {
+      "name": "ACA NEOGEO SAMURAI SHODOWN V SPECIAL",
+      "path": "titles/428977306.c56528c55bde.json",
+      "revision": 2,
+      "sha256": "c56528c55bde27d26addf96e3ebbddb71d12dec40def3467027cd3599602bbba",
+      "size": 3349
+    },
+    "429018095": {
+      "name": "Dungeon of the Endless",
+      "path": "titles/429018095.b2aa995ea917.json",
+      "revision": 2,
+      "sha256": "b2aa995ea917f9bf5f776709e49bda084f2b63de03467db7978392c10404e637",
+      "size": 3107
+    },
+    "429066719": {
+      "name": "Saints Row IV: Re-Elected (AUS)",
+      "path": "titles/429066719.138029a3ac50.json",
+      "revision": 2,
+      "sha256": "138029a3ac504141588f59fd4ad6b841581f53a973b0747249ee624700b37677",
+      "size": 4139
+    },
+    "432277292": {
+      "name": "6180 the moon",
+      "path": "titles/432277292.ebbecc205266.json",
+      "revision": 2,
+      "sha256": "ebbecc205266e684a163df7080d02fead89947b215b62514c8d6e05e99bd2f1b",
+      "size": 3151
+    },
+    "433376346": {
+      "name": "FIFA 18",
+      "path": "titles/433376346.edf1ac5c03fc.json",
+      "revision": 2,
+      "sha256": "edf1ac5c03fccd8243a2da99e1fff14e0575ad1658245cb4d72d9ca1ca9a745d",
+      "size": 3113
+    },
+    "434412541": {
+      "name": "Rise of the Tomb Raider",
+      "path": "titles/434412541.b03b3d8f86e5.json",
+      "revision": 2,
+      "sha256": "b03b3d8f86e54d374e7964e64594d25dd7b08fe6ca788d8b80497c1717d6ce9a",
+      "size": 3242
+    },
+    "436482050": {
+      "name": "ACA NEOGEO WAKU WAKU 7",
+      "path": "titles/436482050.3b8d04f2fafb.json",
+      "revision": 2,
+      "sha256": "3b8d04f2fafb46966cd00d955faadd47a5fc144ca60502e18b6c140f822665c1",
+      "size": 3335
+    },
+    "441478569": {
+      "name": "STEINS;GATE 0",
+      "path": "titles/441478569.241f9215c057.json",
+      "revision": 2,
+      "sha256": "241f9215c0578e9190b3616d6168b993d3d5ecb6586d3469817cbf94cc8174d8",
+      "size": 3241
+    },
+    "442527816": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS 2001",
+      "path": "titles/442527816.71146d761303.json",
+      "revision": 2,
+      "sha256": "71146d761303e54e826fd9cefb9ea27fa92d03ede9f35d432d53d578b7edd812",
+      "size": 3348
+    },
+    "442683589": {
+      "name": "ACA NEOGEO LAST RESORT",
+      "path": "titles/442683589.2aa4f1fd34d6.json",
+      "revision": 2,
+      "sha256": "2aa4f1fd34d6b058f29267ac4d5e99d4768508689b5b1896a6a0d2d1ef68de35",
+      "size": 3335
+    },
+    "444344386": {
+      "name": "ACA NEOGEO BLAZING STAR",
+      "path": "titles/444344386.abd130618849.json",
+      "revision": 2,
+      "sha256": "abd1306188499ff55fe8b6408fe9f284af733a719ae17f18a2b301e2d33194b7",
+      "size": 3336
+    },
+    "446059611": {
+      "name": "Forza Horizon 2",
+      "path": "titles/446059611.d340d38c9b4c.json",
+      "revision": 20,
+      "sha256": "d340d38c9b4c58d14738426d4a3e9827d297802cd639014c92e22ba38fb68f70",
+      "size": 14359
+    },
+    "45083076": {
+      "name": "Injustice 2",
+      "path": "titles/45083076.26f1e1830e0c.json",
+      "revision": 2,
+      "sha256": "26f1e1830e0c1febb5ac2f357e0062e51c40de3c05e1d08d1b192f0ee0dd17a9",
+      "size": 3249
+    },
+    "452142470": {
+      "name": "\u30b5\u30a4\u30b3\u30d6\u30ec\u30a4\u30af2 (The Evil Within 2 JP)",
+      "path": "titles/452142470.9b55dd0ace50.json",
+      "revision": 2,
+      "sha256": "9b55dd0ace50b83db4dc127edc3491caa9fcd1b1f1496b4caab82364919eb6ee",
+      "size": 3279
+    },
+    "453395486": {
+      "name": "Ultimate Chicken Horse",
+      "path": "titles/453395486.599453745060.json",
+      "revision": 2,
+      "sha256": "599453745060dcaab5c69c81fdd2d69a4d048306a6976648b38bff789a204c80",
+      "size": 5453
+    },
+    "453673951": {
+      "name": "Guitar Hero Live",
+      "path": "titles/453673951.a6238e4f4699.json",
+      "revision": 2,
+      "sha256": "a6238e4f46998a9abf2a23f58a1d812a88154f4e27283fcac56130f287fa32c3",
+      "size": 3153
+    },
+    "456990021": {
+      "name": "Gimme Five",
+      "path": "titles/456990021.6731446170d4.json",
+      "revision": 2,
+      "sha256": "6731446170d4cff8d0ba6b02dc3568dc9f37d9c75f9a475840f8249df1b6fb6c",
+      "size": 7448
+    },
+    "461173340": {
+      "name": "Crimson Dragon",
+      "path": "titles/461173340.3a5bd313299d.json",
+      "revision": 2,
+      "sha256": "3a5bd313299d063fd5f5a0f97fb92723c514f3f1895e81a8e92979f65b296eba",
+      "size": 3995
+    },
+    "465979625": {
+      "name": "UFC\u00ae 4",
+      "path": "titles/465979625.b8fb038dbae9.json",
+      "revision": 20,
+      "sha256": "b8fb038dbae91c3779da52d42410312073d33d0d726107eee71e29ab1462e575",
+      "size": 2606
+    },
+    "470244957": {
+      "name": "LEGO Marvel Super Heroes",
+      "path": "titles/470244957.7329d7276b57.json",
+      "revision": 2,
+      "sha256": "7329d7276b577453d5dd2ecd30359a63f7bb56dd1e508593e782b74c838c9222",
+      "size": 3237
+    },
+    "472512000": {
+      "name": "Resident Evil Revelations",
+      "path": "titles/472512000.5869a8c4cc93.json",
+      "revision": 2,
+      "sha256": "5869a8c4cc93f31894cd9168f0ef43b6d7862694984227bc3fabb4e5f6d415d9",
+      "size": 4609
+    },
+    "474481668": {
+      "name": "ACA NEOGEO NINJA COMMANDO",
+      "path": "titles/474481668.4c59fa7bbd9d.json",
+      "revision": 2,
+      "sha256": "4c59fa7bbd9dbee65fdf9d225fbe10e9b0376ef1fcc88de82329fa2412bdc44d",
+      "size": 3329
+    },
+    "480844745": {
+      "name": "Boom Ball for Kinect",
+      "path": "titles/480844745.46be72018569.json",
+      "revision": 2,
+      "sha256": "46be720185691173a77ff27d1fd482dad52f91af9f9bc5b22f67d191b4727ec4",
+      "size": 6166
+    },
+    "483384785": {
+      "name": "ACA NEOGEO PUZZLE BOBBLE 2",
+      "path": "titles/483384785.c719c5a17356.json",
+      "revision": 2,
+      "sha256": "c719c5a173569a5b4b415fcfe35d577e57a02e2c02487a47285bf17abaa9c119",
+      "size": 3339
+    },
+    "483389840": {
+      "name": "ACA NEOGEO STRIKERS 1945 PLUS",
+      "path": "titles/483389840.db0054214bdd.json",
+      "revision": 2,
+      "sha256": "db0054214bddc548c7a0f9eca299645d554358a22d4e0f500436a92a28dc0258",
+      "size": 3332
+    },
+    "487401027": {
+      "name": "ACA NEOGEO SAMURAI SHODOWN III",
+      "path": "titles/487401027.2cf5a10f4aec.json",
+      "revision": 2,
+      "sha256": "2cf5a10f4aec45f2d8f1b059c301cded70c1d523d795a2d8886d8030d9186059",
+      "size": 3343
+    },
+    "492699383": {
+      "name": "EA SPORTS\u2122 NHL\u2122 17",
+      "path": "titles/492699383.f6c1a6225aa0.json",
+      "revision": 20,
+      "sha256": "f6c1a6225aa0eaedff19cf7e9b4dc0967ac543c1436a987ff40a8276d07796cc",
+      "size": 5453
+    },
+    "498311847": {
+      "name": "Fire: Ungh's Quest",
+      "path": "titles/498311847.5200223c31cb.json",
+      "revision": 2,
+      "sha256": "5200223c31cb3f1a835a96fa0567e8aff3bb414594e0312aa0cffd8ea69ccd7b",
+      "size": 3255
+    },
+    "499338555": {
+      "name": "ACA NEOGEO SUPER SIDEKICKS 2",
+      "path": "titles/499338555.29b3363f34d9.json",
+      "revision": 2,
+      "sha256": "29b3363f34d9f6e420521031434000378f694e4ed9f8494199a6e7785adad36b",
+      "size": 3341
+    },
+    "500760956": {
+      "name": "OCCULTIC;NINE",
+      "path": "titles/500760956.f8bcde2c5568.json",
+      "revision": 2,
+      "sha256": "f8bcde2c5568e0a05337f525cd7ceebd075c69e41df52e90652d1aeb7ccc66c8",
+      "size": 3328
+    },
+    "502883447": {
+      "name": "Dead Island Retro Revenge",
+      "path": "titles/502883447.647ea0efc383.json",
+      "revision": 20,
+      "sha256": "647ea0efc3839d1eb9e714eba2a2071fbc85eed06da96ff99cb875a7cd548347",
+      "size": 4582
+    },
+    "504518218": {
+      "name": "L.A. Noire",
+      "path": "titles/504518218.d59482d32dd3.json",
+      "revision": 2,
+      "sha256": "d59482d32dd3c8b0011e660fb211fdf6c2b7876510cce5ecd3d2c1ab6bbcd856",
+      "size": 4700
+    },
+    "506071367": {
+      "name": "8-bit Adventure Anthology: Volume I",
+      "path": "titles/506071367.a4395bcdcfc5.json",
+      "revision": 2,
+      "sha256": "a4395bcdcfc55f84bf54c317e3fe632ab5f7e068f0c293fc5a44756c436ed8eb",
+      "size": 3146
+    },
+    "506903100": {
+      "name": "Madden NFL 18",
+      "path": "titles/506903100.21280971f1a6.json",
+      "revision": 2,
+      "sha256": "21280971f1a6c278e3c4b38be372b23a5132e35305bf89e0fedd5d0c532ba954",
+      "size": 3976
+    },
+    "511110146": {
+      "name": "Metro: Last Light Redux",
+      "path": "titles/511110146.81d06898c9bf.json",
+      "revision": 2,
+      "sha256": "81d06898c9bf237272fb7964c15c361d94bf72401e85919decbbf6e18136a5b8",
+      "size": 7647
+    },
+    "511809777": {
+      "name": "ACA NEOGEO NAM-1975",
+      "path": "titles/511809777.a6a9138313fb.json",
+      "revision": 2,
+      "sha256": "a6a9138313fb08e910eead9895f232b8396760a97b75d61093eeb86181aa9bc6",
+      "size": 3332
+    },
+    "513025136": {
+      "name": "The Wolf Among Us - A Telltale Games Series",
+      "path": "titles/513025136.6b5a65bcee4f.json",
+      "revision": 2,
+      "sha256": "6b5a65bcee4fa91ee8ee38edca65cab3654a9a52d7e2c5c89be2d009ebd7b660",
+      "size": 3212
+    },
+    "514006173": {
+      "name": "Batman: Return to Arkham - Arkham City",
+      "path": "titles/514006173.fd94c560b6d5.json",
+      "revision": 2,
+      "sha256": "fd94c560b6d5e549d2d9d4a84c98b2d13ba57f4277f4e070b45a3a3a92327b2d",
+      "size": 3982
+    },
+    "514291876": {
+      "name": "Assassin's Creed\u00ae The Ezio Collection",
+      "path": "titles/514291876.989513baaa99.json",
+      "revision": 2,
+      "sha256": "989513baaa99dc2107f8a30a0cb86d3f6d89265f826de83650ff0a9c8730a8bc",
+      "size": 6475
+    },
+    "515050978": {
+      "name": "Rare Replay",
+      "path": "titles/515050978.9fd2b5c8e7cd.json",
+      "revision": 2,
+      "sha256": "9fd2b5c8e7cd61355c0f6e652c8a9bd56e923cf2e067aa503ca61a976b22f184",
+      "size": 4857
+    },
+    "520926262": {
+      "name": "ACA NEOGEO AGGRESSORS OF DARK KOMBAT",
+      "path": "titles/520926262.96fdc76ff175.json",
+      "revision": 2,
+      "sha256": "96fdc76ff17555afba8e6e84174c3a9eb8ff82ab2b1654004ccbfc0f7ff25a58",
+      "size": 3343
+    },
+    "52417526": {
+      "name": "Candleman",
+      "path": "titles/52417526.10ba1d173378.json",
+      "revision": 16,
+      "sha256": "10ba1d1733781be96e8db551bde101a9f76d9dd7759a61badf5429ad502b9490",
+      "size": 3909
+    },
+    "524641908": {
+      "name": "Assassin's Creed Chronicles: China",
+      "path": "titles/524641908.db54282a2f8a.json",
+      "revision": 2,
+      "sha256": "db54282a2f8a6f66eacd603b96a0c2d151df88370ef5c318f7ab3c9954aff8b3",
+      "size": 4643
+    },
+    "527255540": {
+      "name": "Dishonored 2",
+      "path": "titles/527255540.912a54bc4ba5.json",
+      "revision": 2,
+      "sha256": "912a54bc4ba52a71a632b894298a7eb1a2c4e641e58f06e7ec895edc634d23d1",
+      "size": 3198
+    },
+    "528369592": {
+      "name": "Devil May Cry HD Collection",
+      "path": "titles/528369592.a2217933f709.json",
+      "revision": 2,
+      "sha256": "a2217933f70995ea4e97eb791afe1b2a38160f21acc258065b55fb06e2529fb4",
+      "size": 3292
+    },
+    "529515303": {
+      "name": "Gone Home",
+      "path": "titles/529515303.ecc6ca236dc1.json",
+      "revision": 16,
+      "sha256": "ecc6ca236dc1ae44c87ab23674221270b0733ee1fa3de2ec9c2b21fbbf5d51f4",
+      "size": 4042
+    },
+    "529578794": {
+      "name": "Ben-Hur",
+      "path": "titles/529578794.59abae2f5d2b.json",
+      "revision": 2,
+      "sha256": "59abae2f5d2bb8eba3c444d323f94ba59ddaafbd6ecdce80f3fbdc1f0800166c",
+      "size": 3193
+    },
+    "530462567": {
+      "name": "The Witcher 3: Wild Hunt \u2013 Complete Edition",
+      "path": "titles/530462567.097d7180992b.json",
+      "revision": 2,
+      "sha256": "097d7180992b85d4091efb12b15de6d3cd82ae205f757de0bf4d22e92a255817",
+      "size": 3364
+    },
+    "530599647": {
+      "name": "Homefront\u00ae: The Revolution",
+      "path": "titles/530599647.efd5071d7d82.json",
+      "revision": 2,
+      "sha256": "efd5071d7d82234c313780812775b3d928b467ebcf8697f955f8b46b42bbda54",
+      "size": 4675
+    },
+    "53182103": {
+      "name": "ACA NEOGEO PLEASURE GOAL\uff1a 5 ON 5 MINI SOCCER",
+      "path": "titles/53182103.1339a562bb2b.json",
+      "revision": 2,
+      "sha256": "1339a562bb2bcbe0fda3c1acc7a145985a35c18aa3c106ff3d658ea18052ef81",
+      "size": 3340
+    },
+    "534004979": {
+      "name": "Microsoft Ultimate Word Games",
+      "path": "titles/534004979.4ad6104b25d9.json",
+      "revision": 2,
+      "sha256": "4ad6104b25d92b2d5b4cdeb54090e204365f9e431abbae5ca7edc6e9f8fed16a",
+      "size": 20108
+    },
+    "537999743": {
+      "name": "ACA NEOGEO STREET HOOP",
+      "path": "titles/537999743.e06544c294d1.json",
+      "revision": 2,
+      "sha256": "e06544c294d1560fda7346a0140fa5e1ce333c3ae6f5b9c6c430e18d2224c4dd",
+      "size": 3335
+    },
+    "53958575": {
+      "name": "ACA NEOGEO SHOCK TROOPERS 2nd Squad",
+      "path": "titles/53958575.5e70618707b4.json",
+      "revision": 2,
+      "sha256": "5e70618707b4754ef14ef0ca4bf6652fcb82b5b29016220fda5e958454688d6a",
+      "size": 3344
+    },
+    "54254179": {
+      "name": "Oceanhorn - Monster of Uncharted Seas",
+      "path": "titles/54254179.b9ccc1411c96.json",
+      "revision": 16,
+      "sha256": "b9ccc1411c96634abd742c11c8ad23a4db8ac7878a8b22473c0f40fdb7476b4b",
+      "size": 3997
+    },
+    "545844082": {
+      "name": "Call of Duty\u00ae: WWII",
+      "path": "titles/545844082.6b8317bdb244.json",
+      "revision": 2,
+      "sha256": "6b8317bdb244d745c31ef46c34fa05ba658462970777c89b9c44e837e64574d7",
+      "size": 4588
+    },
+    "547436161": {
+      "name": "Atari Flashback Classics Vol. 2",
+      "path": "titles/547436161.b3f253a18c5c.json",
+      "revision": 10,
+      "sha256": "b3f253a18c5c587bbf1702405752dd4ead9a1caff14b907b9f62384aa08f5664",
+      "size": 2104
+    },
+    "548464799": {
+      "name": "EA SPORTS\u2122 UFC\u00ae",
+      "path": "titles/548464799.20fcf3977a3a.json",
+      "revision": 20,
+      "sha256": "20fcf3977a3af4052634ba1ea710728a0b52c91f23a5df5a0f22bd6a108ec2fc",
+      "size": 5917
+    },
+    "548573603": {
+      "name": "Boom Ball 3 for Kinect",
+      "path": "titles/548573603.446b3454dd29.json",
+      "revision": 2,
+      "sha256": "446b3454dd29cc04e05228ecb7f02687b675a794401328b7ec93d1a9481df5d6",
+      "size": 5468
+    },
+    "551470178": {
+      "name": "ACA NEOGEO TOP PLAYERS GOLF",
+      "path": "titles/551470178.4bc89c57f5f3.json",
+      "revision": 2,
+      "sha256": "4bc89c57f5f37f7bdc2a410140535b05edbf200cf5dafc72a78c2fcf85d1af4c",
+      "size": 3322
+    },
+    "552499398": {
+      "name": "Gears of War 4",
+      "path": "titles/552499398.1f0de14041b9.json",
+      "revision": 2,
+      "sha256": "1f0de14041b937243f9ec3f50a359f8608d2edff20d60631700f37d6f362aee4",
+      "size": 24020
+    },
+    "552749870": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS '98",
+      "path": "titles/552749870.ad8fe67ccb60.json",
+      "revision": 2,
+      "sha256": "ad8fe67ccb6052a46936aeffcba35416378e8e7ef082867415b0dbdbb79fdfc4",
+      "size": 3348
+    },
+    "552778408": {
+      "name": "EA SPORTS\u2122 UFC\u00ae 2",
+      "path": "titles/552778408.76915abb72c9.json",
+      "revision": 20,
+      "sha256": "76915abb72c95c95c0011d691c9138b2745bef004d9ef842de13867d168638b1",
+      "size": 5886
+    },
+    "55549300": {
+      "name": "Axiom Verge",
+      "path": "titles/55549300.1fd59181087f.json",
+      "revision": 2,
+      "sha256": "1fd59181087fd0cadb2ed50d0378032f4f659f4db5a17411d6047ebac7eb73c0",
+      "size": 3143
+    },
+    "556718860": {
+      "name": "Assassin's Creed IV Black Flag",
+      "path": "titles/556718860.f8187d97e77a.json",
+      "revision": 2,
+      "sha256": "f8187d97e77a43304d5c9347b10a5e1e5723cdf02ce8082469faadf8d27e72ff",
+      "size": 3983
+    },
+    "558708272": {
+      "name": "ACA NEOGEO SENGOKU",
+      "path": "titles/558708272.79bed90ee74f.json",
+      "revision": 6,
+      "sha256": "79bed90ee74f07b9e7cbc73abf207e2dcda93bb14185ce317781b3f69b6f80f7",
+      "size": 3331
+    },
+    "558797228": {
+      "name": "Rocket League\u00ae",
+      "path": "titles/558797228.7ff45d4599c8.json",
+      "revision": 2,
+      "sha256": "7ff45d4599c874f7d3d51153040e5f54bc20d51e92de2eef10fb4358e3e6d02c",
+      "size": 5299
+    },
+    "558961534": {
+      "name": "ACA NEOGEO STAKES WINNER",
+      "path": "titles/558961534.aaf3153a3317.json",
+      "revision": 2,
+      "sha256": "aaf3153a33179e2f7102d636e6f6213a4944860ae88a8e72668e9bb1b4b80011",
+      "size": 3337
+    },
+    "559544937": {
+      "name": "Ori and the Blind Forest: Definitive Edition",
+      "path": "titles/559544937.1a28c3379394.json",
+      "revision": 2,
+      "sha256": "1a28c33793942f8445d88ca777d0b5229bbda5f870b44c4dd3c6f3cd0c4a08cb",
+      "size": 3331
+    },
+    "562694050": {
+      "name": "R.B.I. Baseball 16",
+      "path": "titles/562694050.45a4eaaf8271.json",
+      "revision": 2,
+      "sha256": "45a4eaaf827162172ebd3256283ae355216b09259ef42ce71a338e34885f6d1b",
+      "size": 3134
+    },
+    "564131151": {
+      "name": "Kerbal Space Program Enhanced Edition",
+      "path": "titles/564131151.34a62558f1c8.json",
+      "revision": 2,
+      "sha256": "34a62558f1c8a3918cb9a094ee187882e241a32068026a20d5e49a21d5f5f074",
+      "size": 4077
+    },
+    "565406974": {
+      "name": "LEGO STAR WARS: The Force Awakens",
+      "path": "titles/565406974.cee98e1bd192.json",
+      "revision": 2,
+      "sha256": "cee98e1bd19242ee9272b1df6b23cbe3461f4551dbf8e8cba4496a375d2548e7",
+      "size": 4084
+    },
+    "568218779": {
+      "name": "Resident Evil 5",
+      "path": "titles/568218779.529bea462354.json",
+      "revision": 2,
+      "sha256": "529bea462354e375889332fd6aad960d91a08418073c57feba92b520deb671a9",
+      "size": 3287
+    },
+    "571417442": {
+      "name": "Gigantic",
+      "path": "titles/571417442.6e3ae4cc7747.json",
+      "revision": 2,
+      "sha256": "6e3ae4cc774725a17b7dbf844621e19d4b99cf94b60126bf675ffe7307955969",
+      "size": 43751
+    },
+    "572033429": {
+      "name": "The Walking Dead: Michonne",
+      "path": "titles/572033429.bff994572e72.json",
+      "revision": 2,
+      "sha256": "bff994572e72d111a957f54631349b8d57b49849f6bf93b696924a8a76461350",
+      "size": 3220
+    },
+    "572268056": {
+      "name": "Little Nightmares",
+      "path": "titles/572268056.155dc77ca741.json",
+      "revision": 2,
+      "sha256": "155dc77ca741060e80af7b98b583e6c513e7434fc8947e2038d5bed899a7e511",
+      "size": 4014
+    },
+    "572802557": {
+      "name": "Call of Duty\u00ae: Ghosts",
+      "path": "titles/572802557.08cff8132951.json",
+      "revision": 2,
+      "sha256": "08cff81329512fb1bc9b582bfe176304bd44129029cd9515c03fc5359a03f814",
+      "size": 1761
+    },
+    "573865743": {
+      "name": "ACA NEOGEO SENGOKU 2",
+      "path": "titles/573865743.ceddb9dcd1bc.json",
+      "revision": 2,
+      "sha256": "ceddb9dcd1bc4c36c152dc3b78dbb5b2b9621a3e5a83d4d2cd31a5dda3d39500",
+      "size": 3333
+    },
+    "57524562": {
+      "name": "ACA NEOGEO FATAL FURY 3",
+      "path": "titles/57524562.37e8b26ae9b8.json",
+      "revision": 2,
+      "sha256": "37e8b26ae9b87e4e80a7f1a9e3ac965cf1e619f1d1afdfa77effa70ecc8e17f1",
+      "size": 3332
+    },
+    "58039508": {
+      "name": "Bridge Constructor Portal",
+      "path": "titles/58039508.8a1af34f4aee.json",
+      "revision": 2,
+      "sha256": "8a1af34f4aee67302a10ece0591d86876c51be974b2a508ed2d8587bc84190da",
+      "size": 3269
+    },
+    "58472989": {
+      "name": "Killer Instinct",
+      "path": "titles/58472989.1f27b4099c4d.json",
+      "revision": 2,
+      "sha256": "1f27b4099c4d8e73babafd86c8dd28c171ade860ee17896aab551483643b2fb2",
+      "size": 3355
+    },
+    "585022010": {
+      "name": "FINAL FANTASY TYPE-0\u2122 HD [EU]",
+      "path": "titles/585022010.2fd5f13dd952.json",
+      "revision": 2,
+      "sha256": "2fd5f13dd95264c88bcc7471b3e066a02bb3d3628790065f12d35f2016e3032d",
+      "size": 3575
+    },
+    "586255311": {
+      "name": "WARRIORS OROCHI 3 Ultimate",
+      "path": "titles/586255311.48eccf2b7629.json",
+      "revision": 16,
+      "sha256": "48eccf2b76299125d9065a86d1e37564d49c84baaaf88ff0d2eb76c95d2872e5",
+      "size": 4813
+    },
+    "594585699": {
+      "name": "Nidhogg 2",
+      "path": "titles/594585699.f655b06008b9.json",
+      "revision": 2,
+      "sha256": "f655b06008b96bc80b4171cb2e08653136fc908d82f2d1f3627ec748643ebbb0",
+      "size": 5434
+    },
+    "595091631": {
+      "name": "Snake Pass",
+      "path": "titles/595091631.b7fc07fdcd3b.json",
+      "revision": 2,
+      "sha256": "b7fc07fdcd3bec326750403f3588fea58017f6c933f845ed02c9b0c0ec2e8b64",
+      "size": 3308
+    },
+    "59903186": {
+      "name": "Call of Duty\u00ae: Modern Warfare\u00ae 2 Campaign Remastered",
+      "path": "titles/59903186.2fa8c0d59552.json",
+      "revision": 2,
+      "sha256": "2fa8c0d5955216911aa01d6eac184dc6e735abe204e52d7889988f28e70de0d9",
+      "size": 3860
+    },
+    "605012161": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS '95",
+      "path": "titles/605012161.82e09db86818.json",
+      "revision": 2,
+      "sha256": "82e09db8681807cb5040700d72772232ac2a3e8d393aa3da1740ad605f1e2fcd",
+      "size": 3348
+    },
+    "606152324": {
+      "name": "GWENT: The Witcher Card Game",
+      "path": "titles/606152324.f4ad555ea600.json",
+      "revision": 3,
+      "sha256": "f4ad555ea600fd967c69eac07c0f867bba21bb97f415fba330fee5a5ddb151e6",
+      "size": 3311
+    },
+    "60633334": {
+      "name": "7 Days to Die",
+      "path": "titles/60633334.592cce53724e.json",
+      "revision": 2,
+      "sha256": "592cce53724e5539f5789c1533af462af22aa7a0c325fec0074ddca0c0cc8b9d",
+      "size": 3212
+    },
+    "608369389": {
+      "name": "Far Cry Primal",
+      "path": "titles/608369389.d49e9b6debe0.json",
+      "revision": 2,
+      "sha256": "d49e9b6debe024ebae13f701877851a0de7319f252d5795bbcf5dea1f9ef6bf8",
+      "size": 5351
+    },
+    "608710317": {
+      "name": "ACA NEOGEO PULSTAR",
+      "path": "titles/608710317.ced0491036a8.json",
+      "revision": 2,
+      "sha256": "ced0491036a8e842a851ddaf6dd6935c379d5e2ee5cef866893e7e599e72ab72",
+      "size": 3331
+    },
+    "610645839": {
+      "name": "ACA NEOGEO TWINKLE STAR SPRITES",
+      "path": "titles/610645839.251b805a4fd7.json",
+      "revision": 2,
+      "sha256": "251b805a4fd78984c65ad8b0e921491efe88475046df2e75604bc29b88685193",
+      "size": 3340
+    },
+    "61090031": {
+      "name": "Victor Vran",
+      "path": "titles/61090031.3d566b81770b.json",
+      "revision": 16,
+      "sha256": "3d566b81770be13dc3f27f10db019589b811a0be97e85df34b594f046fdc30be",
+      "size": 4927
+    },
+    "614295058": {
+      "name": "Age of Empires\u00ae: Castle Siege",
+      "path": "titles/614295058.23a3cb6d5893.json",
+      "revision": 2,
+      "sha256": "23a3cb6d589389cccbcda1c03208ae9fce18167080fe8a622553fc6f7a75d15f",
+      "size": 5800
+    },
+    "623325843": {
+      "name": "Cuphead",
+      "path": "titles/623325843.441ec3fee746.json",
+      "revision": 2,
+      "sha256": "441ec3fee746ad0aeefc74c61961b397e27c1a74c2c267a57f104303b90d57fd",
+      "size": 3481
+    },
+    "62572131": {
+      "name": "The Wolf Among Us",
+      "path": "titles/62572131.336d1ad81852.json",
+      "revision": 2,
+      "sha256": "336d1ad81852638a400fb8a4438423ade012a2d0958c9e60eaeb06ef6a46f67a",
+      "size": 3183
+    },
+    "625867999": {
+      "name": "ACA NEOGEO SHOCK TROOPERS",
+      "path": "titles/625867999.04b4d322f925.json",
+      "revision": 2,
+      "sha256": "04b4d322f9259f13270d64a4eb5f90bb9d527c436cbee80a2c5bc45953658d16",
+      "size": 3338
+    },
+    "625948041": {
+      "name": "Slime Rancher",
+      "path": "titles/625948041.04a4c0a5daab.json",
+      "revision": 2,
+      "sha256": "04a4c0a5daab7aca3f6f30f5592d62359f1a8d56ca73665550b903e122222c40",
+      "size": 3249
+    },
+    "629798227": {
+      "name": "Deadpool",
+      "path": "titles/629798227.05ab099c7d57.json",
+      "revision": 2,
+      "sha256": "05ab099c7d57bb69d7a699e0711b51d7c34d1b255ebb7240348a7006276ba788",
+      "size": 5951
+    },
+    "632819091": {
+      "name": "Kerbal Space Program",
+      "path": "titles/632819091.06e541ba2483.json",
+      "revision": 16,
+      "sha256": "06e541ba24839a467e15b169e63fed24e78b2f4fe69796888662ec5f2b235952",
+      "size": 4822
+    },
+    "634582679": {
+      "name": "ACA NEOGEO KING OF THE MONSTERS 2",
+      "path": "titles/634582679.48062073b85e.json",
+      "revision": 2,
+      "sha256": "48062073b85e57da2120748599e69fc7bce4d53a070218fc48493b679314bef5",
+      "size": 3342
+    },
+    "635298240": {
+      "name": "The Walking Dead: Michonne - Ep. 1, In Too Deep",
+      "path": "titles/635298240.0a930db50a92.json",
+      "revision": 2,
+      "sha256": "0a930db50a92ac65177645642c4ff5a7f173b3c2eb8eb59a4ea840a7d4717377",
+      "size": 3243
+    },
+    "640703885": {
+      "name": "LEGO Marvel's Avengers",
+      "path": "titles/640703885.fcde87628104.json",
+      "revision": 2,
+      "sha256": "fcde876281049de4cbdbe6f1eb72dbb3b895dc380291aa30c9304130003f3e20",
+      "size": 3225
+    },
+    "641616197": {
+      "name": "ACA NEOGEO GHOST PILOTS",
+      "path": "titles/641616197.bbddd287d73a.json",
+      "revision": 2,
+      "sha256": "bbddd287d73a5a0f140d15158ccda288b40925a5f80f8c99fa51f468bdc3afc8",
+      "size": 3336
+    },
+    "642353763": {
+      "name": "Injustice 2 - Standard Edition",
+      "path": "titles/642353763.470e82a858b6.json",
+      "revision": 2,
+      "sha256": "470e82a858b68ca5a5b86fadcb0f6f89bd512d287976f154b654770d6c529054",
+      "size": 3313
+    },
+    "649881449": {
+      "name": "Call of Duty\u00ae: Modern Warfare\u00ae Remastered",
+      "path": "titles/649881449.c72aeee3dbb6.json",
+      "revision": 2,
+      "sha256": "c72aeee3dbb6aa6ab273166ad0a1d0208f606b8dd05d46284856175872cd576f",
+      "size": 4646
+    },
+    "650249872": {
+      "name": "Metal Gear Solid V: Ground Zeroes",
+      "path": "titles/650249872.1363000671e6.json",
+      "revision": 2,
+      "sha256": "1363000671e68b2e5ab746d6a258bc4bdae51c022d5282f253808ecd4444f45c",
+      "size": 13997
+    },
+    "650424753": {
+      "name": "ACA NEOGEO THE LAST BLADE 2",
+      "path": "titles/650424753.aeba4345bc9f.json",
+      "revision": 2,
+      "sha256": "aeba4345bc9f6fd7f4c00ea38410bd7ca12cef210b25ddb1fe225b5e726cc022",
+      "size": 3340
+    },
+    "651668093": {
+      "name": "RESIDENT EVIL 7 biohazard",
+      "path": "titles/651668093.b4c3961d473c.json",
+      "revision": 2,
+      "sha256": "b4c3961d473c79cfcf578b4c7adae41457413fb787e5505aee33ec23deb82d37",
+      "size": 3215
+    },
+    "662536568": {
+      "name": "ACA NEOGEO WORLD HEROES",
+      "path": "titles/662536568.d7fe50b39899.json",
+      "revision": 2,
+      "sha256": "d7fe50b3989926621c9647ec500fcf1969257839788c1d64fb22697b57002292",
+      "size": 3336
+    },
+    "666757656": {
+      "name": "Rayman Legends",
+      "path": "titles/666757656.789738e2dc22.json",
+      "revision": 2,
+      "sha256": "789738e2dc22a9e207b46ffbd6964a25577cecf767434bc67e0135f954b288d9",
+      "size": 3977
+    },
+    "667599199": {
+      "name": "ACA NEOGEO BASEBALL STARS PROFESSIONAL",
+      "path": "titles/667599199.d302246bff6a.json",
+      "revision": 2,
+      "sha256": "d302246bff6ab1ebe067c7c2af494578638e5f988829d773489ec199b839fef5",
+      "size": 3342
+    },
+    "668438210": {
+      "name": "LEGO City Undercover",
+      "path": "titles/668438210.92605e1150ba.json",
+      "revision": 2,
+      "sha256": "92605e1150baf6131b82da9c4aa24f0ed71abb3cba6b1c4e7809db71ed0bff3c",
+      "size": 3275
+    },
+    "678033734": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS 2003",
+      "path": "titles/678033734.ef5eb3e24b95.json",
+      "revision": 2,
+      "sha256": "ef5eb3e24b958db5a7ea54084b4b346c48a85e6d220d5b3783ed96d9385a85ee",
+      "size": 3336
+    },
+    "682100179": {
+      "name": "Armello",
+      "path": "titles/682100179.1f61f1b6521e.json",
+      "revision": 2,
+      "sha256": "1f61f1b6521eb57eae0e7e2af10d4e809ae4a962d641d5ba56561a65b9315efe",
+      "size": 6960
+    },
+    "682562723": {
+      "name": "Halo: Spartan Assault",
+      "path": "titles/682562723.e8629ff4a494.json",
+      "revision": 2,
+      "sha256": "e8629ff4a4945881a6b662f8272ea89b05b80230c10319bc1f0d3771be6e63d1",
+      "size": 5513
+    },
+    "686748290": {
+      "name": "Atari Flashback Classics Vol. 1",
+      "path": "titles/686748290.9ab8d6ddcbc1.json",
+      "revision": 10,
+      "sha256": "9ab8d6ddcbc1e8e42aff745e7d010d344d1b1a6dafa974871d2c34ad2b6ca86a",
+      "size": 2068
+    },
+    "690285705": {
+      "name": "The Long Dark",
+      "path": "titles/690285705.a77b0cab4a1b.json",
+      "revision": 2,
+      "sha256": "a77b0cab4a1b8fc2a41124b249751d5096aac3a8f869351fa961c87ebafbe5de",
+      "size": 7090
+    },
+    "690811594": {
+      "name": "ACA NEOGEO WORLD HEROES 2",
+      "path": "titles/690811594.d86c315d87a4.json",
+      "revision": 2,
+      "sha256": "d86c315d87a4641dbd9d7f830025406e734fdc87d34ba5fa27dcd00d77406d31",
+      "size": 3325
+    },
+    "69094388": {
+      "name": "EA SPORTS\u2122 FIFA 17",
+      "path": "titles/69094388.9ddb63061292.json",
+      "revision": 2,
+      "sha256": "9ddb63061292917767d8a0b06fa4d038883e7654347c71876ad1804a1a4dbdec",
+      "size": 3148
+    },
+    "694107204": {
+      "name": "Dance Central Spotlight",
+      "path": "titles/694107204.9a28cd6cd86d.json",
+      "revision": 2,
+      "sha256": "9a28cd6cd86d4fba1e62e4b7799c78c59d297f2c210c59170689c4184b5bcad6",
+      "size": 3199
+    },
+    "699731308": {
+      "name": "BioShock Infinite: The Complete Edition",
+      "path": "titles/699731308.c16bcb597108.json",
+      "revision": 20,
+      "sha256": "c16bcb5971086e7eaee280fa81f42c1b815d00106bd039b5b1a42339ea32fe4a",
+      "size": 3205
+    },
+    "69975722": {
+      "name": "Dangun Feveron",
+      "path": "titles/69975722.8173d81445ff.json",
+      "revision": 2,
+      "sha256": "8173d81445fff9f3023b7517f67463916057747877c12eb6d91340cec062197f",
+      "size": 6067
+    },
+    "706918470": {
+      "name": "Crimsonland",
+      "path": "titles/706918470.f58f2182311c.json",
+      "revision": 10,
+      "sha256": "f58f2182311cd9c5eab9a271118572af0ac3cc9e2af1da47d21b5ed6894b1297",
+      "size": 6847
+    },
+    "70786264": {
+      "name": "ACA NEOGEO METAL SLUG 5",
+      "path": "titles/70786264.fc9e8d8830c3.json",
+      "revision": 2,
+      "sha256": "fc9e8d8830c3d3747e2d1f7170ac72e26bd4642e500b7e70c3c6d7183495adfb",
+      "size": 3320
+    },
+    "708445180": {
+      "name": "FINAL FANTASY TYPE-0 HD (Asian version) [ASIA]",
+      "path": "titles/708445180.d847e9b7bc23.json",
+      "revision": 2,
+      "sha256": "d847e9b7bc232db1466b7615ed5388f0735b9a364874c7d13f76bc79d785732f",
+      "size": 3680
+    },
+    "711381438": {
+      "name": "Zoo Tycoon",
+      "path": "titles/711381438.53f73cd7f97c.json",
+      "revision": 2,
+      "sha256": "53f73cd7f97ca6afb106a053f7e3f8e0ea2dc8d05a7b121114bd3969a9ce904b",
+      "size": 15251
+    },
+    "71300661": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS 2002",
+      "path": "titles/71300661.77418b58f912.json",
+      "revision": 2,
+      "sha256": "77418b58f912d5b4acd83e291b847afbc13228a3db399c42ebf0e8ff2e9f69f0",
+      "size": 3327
+    },
+    "716586524": {
+      "name": "ACA NEOGEO SAVAGE REIGN",
+      "path": "titles/716586524.56e4f8132260.json",
+      "revision": 2,
+      "sha256": "56e4f8132260f5e55c5f8286c4581d42b1e3fe1efd927e87a6087d4b1427578a",
+      "size": 3325
+    },
+    "716607571": {
+      "name": "ACA NEOGEO SAMURAI SHODOWN V",
+      "path": "titles/716607571.51e880ab587e.json",
+      "revision": 2,
+      "sha256": "51e880ab587e4b8ca1aa42acd11d2c0cb5f361035a1f754fda5b26d0637750ed",
+      "size": 3341
+    },
+    "717669198": {
+      "name": "Madden NFL 19",
+      "path": "titles/717669198.77fa10e0ff5c.json",
+      "revision": 2,
+      "sha256": "77fa10e0ff5c6932621ae1738a2a34de3b15f6cba73587a5d813dcb94c39a21c",
+      "size": 3976
+    },
+    "722006140": {
+      "name": "EA SPORTS\u2122 UFC\u00ae 3",
+      "path": "titles/722006140.1d8725c76da0.json",
+      "revision": 20,
+      "sha256": "1d8725c76da0c43d3ef5b146135bb36cb72288f3bcdb12d8edabac1535bac453",
+      "size": 5950
+    },
+    "725442241": {
+      "name": "Darksiders Warmastered Edition",
+      "path": "titles/725442241.cb5195e0648a.json",
+      "revision": 16,
+      "sha256": "cb5195e0648a620f7dd5ef1906f13ad7fbbcea65066fad1ef3e25c2d090e7308",
+      "size": 6282
+    },
+    "728655825": {
+      "name": "Plants vs. Zombies Garden Warfare 2",
+      "path": "titles/728655825.a98f6f081b33.json",
+      "revision": 2,
+      "sha256": "a98f6f081b33aaf375ac0fdcfb401a359531b2ccbedc5c145101647f6295799f",
+      "size": 3261
+    },
+    "729334030": {
+      "name": "ACA NEOGEO STAKES WINNER 2",
+      "path": "titles/729334030.a8694c937658.json",
+      "revision": 2,
+      "sha256": "a8694c9376586beb57826bd41b2965ec15ea74ff05103888c0f7caa03b59658f",
+      "size": 3330
+    },
+    "731026222": {
+      "name": "ACA NEOGEO METAL SLUG X",
+      "path": "titles/731026222.d8880a023632.json",
+      "revision": 2,
+      "sha256": "d8880a02363269a1cd63d11736e755dcb7a019d5fc212e16640613b6acc93bbc",
+      "size": 3336
+    },
+    "732054872": {
+      "name": "ACA NEOGEO BIG TOURNAMENT GOLF",
+      "path": "titles/732054872.f7015f1310a1.json",
+      "revision": 2,
+      "sha256": "f7015f1310a1576a534ea77db0fac3e8f44993951c00b9b4e727d5895894d849",
+      "size": 3326
+    },
+    "73782745": {
+      "name": "Brothers: a Tale of Two Sons",
+      "path": "titles/73782745.0ce89a408816.json",
+      "revision": 21,
+      "sha256": "0ce89a408816f9862c75214b0fc2e483ca9bd6bbbdb3838255a22ce4527eb5fa",
+      "size": 3167
+    },
+    "742489013": {
+      "name": "ACA NEOGEO LEAGUE BOWLING",
+      "path": "titles/742489013.468dec891eeb.json",
+      "revision": 2,
+      "sha256": "468dec891eebf2020a08cdbdcf3cae490d0d5b3017631940c1020459f21057bc",
+      "size": 3329
+    },
+    "74304278": {
+      "name": "Tom Clancy's The Division",
+      "path": "titles/74304278.3ef5208d374b.json",
+      "revision": 2,
+      "sha256": "3ef5208d374b45db1f9de46c7a3dd63812fd315aec9a5279d752932f5e697783",
+      "size": 5698
+    },
+    "743775769": {
+      "name": "ACA NEOGEO TOP HUNTER RODDY & CATHY",
+      "path": "titles/743775769.c261dccdaef3.json",
+      "revision": 2,
+      "sha256": "c261dccdaef38970ff53789b7334395035d2bd532b788ce798ae9ea78129fa11",
+      "size": 3336
+    },
+    "748474487": {
+      "name": "Cities: Skylines - Windows 10 Edition",
+      "path": "titles/748474487.ab765b6b9d8a.json",
+      "revision": 2,
+      "sha256": "ab765b6b9d8abaaa438f9be6e390f7196426edc978d71d93410b057582c35472",
+      "size": 4849
+    },
+    "749916287": {
+      "name": "Dead Rising 4 (PC)",
+      "path": "titles/749916287.ea25a3aa731e.json",
+      "revision": 2,
+      "sha256": "ea25a3aa731e3286cd8309a11482a8afddcd2608ac29b4d04c57ee3133d3a97c",
+      "size": 5388
+    },
+    "750338097": {
+      "name": "Fable Fortune",
+      "path": "titles/750338097.8c71c621aeb8.json",
+      "revision": 2,
+      "sha256": "8c71c621aeb8a36448c1e1c1a64409067d09bfc742f58a420cd85d630c5ebd44",
+      "size": 5545
+    },
+    "753024882": {
+      "name": "Red Faction Guerrilla Re-Mars-tered",
+      "path": "titles/753024882.29aa1d3f3a74.json",
+      "revision": 2,
+      "sha256": "29aa1d3f3a74fd2c0d8889e18d2597010340cfb70bf55d629d5776b678a63eff",
+      "size": 8650
+    },
+    "754791096": {
+      "name": "Call of Duty\u00ae: Infinite Warfare",
+      "path": "titles/754791096.be0f37c59fdc.json",
+      "revision": 2,
+      "sha256": "be0f37c59fdc675c79fb5bbfb0715bea4c66706576c7adc57504de14f0429e97",
+      "size": 3224
+    },
+    "759485819": {
+      "name": "The Escapists 2",
+      "path": "titles/759485819.da96044355ca.json",
+      "revision": 2,
+      "sha256": "da96044355cadab1f57c757977153d4fee898d7e8cff2f3572b730be11869f82",
+      "size": 8441
+    },
+    "766737132": {
+      "name": "Halo 5: Forge",
+      "path": "titles/766737132.18a9e1cfc37d.json",
+      "revision": 2,
+      "sha256": "18a9e1cfc37d0a7257a9be0d4735e3dd3882afb503b5dbb977dbbf4039747433",
+      "size": 8116
+    },
+    "767263759": {
+      "name": "Rock Band 4",
+      "path": "titles/767263759.1dc087ac1768.json",
+      "revision": 2,
+      "sha256": "1dc087ac1768bdf5b2f10d16050f8a3c9cee1fb38a89ae4353dfe214ced8a071",
+      "size": 3213
+    },
+    "779561878": {
+      "name": "Dungeons and Dragons: Sword Coast Legends",
+      "path": "titles/779561878.2424521e6721.json",
+      "revision": 2,
+      "sha256": "2424521e672103cc5990836de6a3ef5c96ca9541b0d032bfab470b6a04473ae0",
+      "size": 3228
+    },
+    "780447366": {
+      "name": "ACA NEOGEO 2020 SUPER BASEBALL",
+      "path": "titles/780447366.eb8d37b081a1.json",
+      "revision": 2,
+      "sha256": "eb8d37b081a1089ee8789652169cfa2bde7cbd0d7ab767d53bb3134bd409ea83",
+      "size": 3343
+    },
+    "791545701": {
+      "name": "Goat Simulator",
+      "path": "titles/791545701.e62cfcf852d9.json",
+      "revision": 2,
+      "sha256": "e62cfcf852d952a5ed410e5158b1b2fac6f5999472912ec55090fd890483b6f9",
+      "size": 3216
+    },
+    "793248549": {
+      "name": "ACA NEOGEO BURNING FIGHT",
+      "path": "titles/793248549.4be5d2c7e650.json",
+      "revision": 2,
+      "sha256": "4be5d2c7e6505d00fad338651448299b2c16b92d3e2712b048f60a3ba278b9c2",
+      "size": 3337
+    },
+    "793598300": {
+      "name": "CODE VEIN",
+      "path": "titles/793598300.b40c647fcf4e.json",
+      "revision": 2,
+      "sha256": "b40c647fcf4effe9711d41834d89e8cc91b43ace970e2858abcb0a138665396f",
+      "size": 4058
+    },
+    "794552001": {
+      "name": "The Binding of Isaac: Rebirth",
+      "path": "titles/794552001.9fa30d93802b.json",
+      "revision": 2,
+      "sha256": "9fa30d93802b852c6520984a19cd5f0bd3914b1cf5859504e74d2a34e3470336",
+      "size": 6107
+    },
+    "796798669": {
+      "name": "Call of Duty\u00ae: Infinite Warfare",
+      "path": "titles/796798669.64569635b0b7.json",
+      "revision": 2,
+      "sha256": "64569635b0b77ad96e9457120a2473a95b356ec6ae678bfc69d6a684075b42ba",
+      "size": 3213
+    },
+    "80579825": {
+      "name": "Call of Duty: Black Ops III",
+      "path": "titles/80579825.02ebe5e2a0cc.json",
+      "revision": 2,
+      "sha256": "02ebe5e2a0ccafd8772a9bdf68ce210954fbe1e6573a60342d0862e24a3a35e7",
+      "size": 3297
+    },
+    "811152542": {
+      "name": "R.B.I. Baseball 17",
+      "path": "titles/811152542.15f8a6df9ed0.json",
+      "revision": 2,
+      "sha256": "15f8a6df9ed0b997238de31ac06e3c8b05530153f67b1ac51bb95dfa28e0b568",
+      "size": 3134
+    },
+    "812065290": {
+      "name": "Halo: The Master Chief Collection (CN)",
+      "path": "titles/812065290.8f1da1367835.json",
+      "revision": 2,
+      "sha256": "8f1da1367835f49cb95096334adb047bb6b139dfc7ff9b0b9ac57a553f779b7e",
+      "size": 18645
+    },
+    "813411968": {
+      "name": "LEGO Marvel Super Heroes 2",
+      "path": "titles/813411968.c510903c7664.json",
+      "revision": 2,
+      "sha256": "c510903c766408de9bcf02f0258c9979dfc2fb4eff58fa4579c2f1e0c016416f",
+      "size": 3322
+    },
+    "816667289": {
+      "name": "Seasons after Fall",
+      "path": "titles/816667289.5a30ea85c605.json",
+      "revision": 2,
+      "sha256": "5a30ea85c60539bac4c7b9e948825d040f00cc268db0be9e85a4c6988bcdb241",
+      "size": 3176
+    },
+    "819060983": {
+      "name": "Pixel Piracy",
+      "path": "titles/819060983.53f681433610.json",
+      "revision": 2,
+      "sha256": "53f681433610687ae4fb11d04f0bcc1a47e1079efa8caf7451f437b6a5ad7af3",
+      "size": 3884
+    },
+    "826545257": {
+      "name": "Tomb Raider: Definitive Edition",
+      "path": "titles/826545257.23690cf0b9e5.json",
+      "revision": 2,
+      "sha256": "23690cf0b9e5abe22a8ae5a6e3da474519e706c33efd559675eade052e5d7fd4",
+      "size": 3302
+    },
+    "826772592": {
+      "name": "ACA NEOGEO THRASH RALLY",
+      "path": "titles/826772592.ad6d7f8f38c8.json",
+      "revision": 2,
+      "sha256": "ad6d7f8f38c80fa38c948aeb83d12daaef2c04e5ba83dc66f8906693300f190c",
+      "size": 3325
+    },
+    "828985924": {
+      "name": "Resident Evil 6",
+      "path": "titles/828985924.0742a0baf498.json",
+      "revision": 2,
+      "sha256": "0742a0baf498058e681e5ae5c066f63a09939f70f3712b06451dce99227fc2cc",
+      "size": 4726
+    },
+    "83029588": {
+      "name": "NBA LIVE 18: The One Edition",
+      "path": "titles/83029588.2913fbbe1499.json",
+      "revision": 3,
+      "sha256": "2913fbbe149901993fb088201a10eebf14d471618b2416c60f703d8c8db67041",
+      "size": 3147
+    },
+    "830649354": {
+      "name": "Dying Light",
+      "path": "titles/830649354.eefd1ea70da3.json",
+      "revision": 2,
+      "sha256": "eefd1ea70da3ea551468a933bdabb6d876ff3897fa73c3ec033c8bb6cd9d011c",
+      "size": 3930
+    },
+    "831464817": {
+      "name": "The Walking Dead: Season 1",
+      "path": "titles/831464817.8003d7026eef.json",
+      "revision": 2,
+      "sha256": "8003d7026eef898f45c48f1bbefd1ea5a9768bd741b8ff585e59e36b0d38ca81",
+      "size": 3220
+    },
+    "832603893": {
+      "name": "ACA NEOGEO FOOTBALL FRENZY",
+      "path": "titles/832603893.12cc528c667b.json",
+      "revision": 2,
+      "sha256": "12cc528c667be31693da334470039121cde39252c187f90b509d9a2baccf75a2",
+      "size": 3331
+    },
+    "832828665": {
+      "name": "Batman: The Telltale Series",
+      "path": "titles/832828665.6b6c0474e255.json",
+      "revision": 2,
+      "sha256": "6b6c0474e25514fcc513eadcb94317c75194ecf13367ce9b3ce51ebaac477071",
+      "size": 3192
+    },
+    "833960563": {
+      "name": "STAR WARS Battlefront II",
+      "path": "titles/833960563.4b1827a026ce.json",
+      "revision": 7,
+      "sha256": "4b1827a026ce1fa9f13b0ce7d115e8ae10d91e420b3b7b36b3256304a9113999",
+      "size": 3132
+    },
+    "834096794": {
+      "name": "ACA NEOGEO SAMURAI SHODOWN IV",
+      "path": "titles/834096794.73a54fb9a8df.json",
+      "revision": 2,
+      "sha256": "73a54fb9a8df1406508c1e24c5902f3df66edb40795e5053fbd7a00230bd1ff6",
+      "size": 3342
+    },
+    "835935489": {
+      "name": "ACA NEOGEO MAGICAL DROP II",
+      "path": "titles/835935489.9f2a3e1ff06f.json",
+      "revision": 2,
+      "sha256": "9f2a3e1ff06f40db4cfb676b0c4ad31b349a7a2eab3c47582a67c9f85c011c5a",
+      "size": 3339
+    },
+    "836467065": {
+      "name": "Disney Infinity 3.0 Edition",
+      "path": "titles/836467065.8859841409f8.json",
+      "revision": 2,
+      "sha256": "8859841409f89c209a89eb255e99f9cb87896ef352fef239861d43efbeddf05d",
+      "size": 20730
+    },
+    "848717329": {
+      "name": "Peggle 2",
+      "path": "titles/848717329.f7e9af8afe3f.json",
+      "revision": 2,
+      "sha256": "f7e9af8afe3f5d6c075c66048d6eb2287402ba7a47fd74a89b9e8f6605bcc4c1",
+      "size": 3218
+    },
+    "849609009": {
+      "name": "Minecraft: Story Mode - A Telltale Games Series",
+      "path": "titles/849609009.a30e29157ba6.json",
+      "revision": 2,
+      "sha256": "a30e29157ba69308c5106baaf9e85e440d068a2c27cb8f61473380ef460df4fd",
+      "size": 3222
+    },
+    "850034103": {
+      "name": "Killer Instinct 2 Classic",
+      "path": "titles/850034103.cf0510e56a00.json",
+      "revision": 2,
+      "sha256": "cf0510e56a004b3ba85df11002b56596ffc47ee1692a8dafc65574389a82750b",
+      "size": 4593
+    },
+    "852431422": {
+      "name": "ReCore",
+      "path": "titles/852431422.f008de052597.json",
+      "revision": 2,
+      "sha256": "f008de05259788b404cb1af0b5b85e91241e52baf3fb098bfae27ba6a3c380c2",
+      "size": 4091
+    },
+    "85494077": {
+      "name": "Microsoft Solitaire Collection",
+      "path": "titles/85494077.d9ab6b1cf162.json",
+      "revision": 2,
+      "sha256": "d9ab6b1cf162bbb2e5d895df3bd846f666defbeaaf443cf8d05a6d55663c740b",
+      "size": 9358
+    },
+    "856892583": {
+      "name": "Darksiders II Deathinitive Edition",
+      "path": "titles/856892583.a5a7a17d0705.json",
+      "revision": 2,
+      "sha256": "a5a7a17d0705f937790f4f087bff905386be5a00aeb3c25a3ffa9daa9286292b",
+      "size": 8985
+    },
+    "860666361": {
+      "name": "Plants vs. Zombies Garden Warfare",
+      "path": "titles/860666361.df9ca5bc0ec0.json",
+      "revision": 2,
+      "sha256": "df9ca5bc0ec0000a21fc915b5fd7365daab68383486d7b6f85c15e4ba76ad5e2",
+      "size": 3270
+    },
+    "86184092": {
+      "name": "Squid Hero for Kinect",
+      "path": "titles/86184092.e90c7103eef7.json",
+      "revision": 2,
+      "sha256": "e90c7103eef74db289a60f1a7369d5d0fed1563dbd747aff318d530ee712a6dd",
+      "size": 6970
+    },
+    "861949148": {
+      "name": "What Remains of Edith Finch",
+      "path": "titles/861949148.bd098c9e2c20.json",
+      "revision": 2,
+      "sha256": "bd098c9e2c202658a7cf388b91b4440b9c0b481bb746cf8066c56cc1175b9604",
+      "size": 3199
+    },
+    "867642949": {
+      "name": "LEGO Worlds",
+      "path": "titles/867642949.220aac82b38d.json",
+      "revision": 2,
+      "sha256": "220aac82b38d7efecba9766b1d90480487616c612952322e6c1a4a8a58317ed8",
+      "size": 4678
+    },
+    "869284932": {
+      "name": "T-Kara Puzzles",
+      "path": "titles/869284932.d1657ceb13d1.json",
+      "revision": 2,
+      "sha256": "d1657ceb13d1f0abe11240e70dc0bac19bf2b0718f0d83721c50d0e25b720e79",
+      "size": 3283
+    },
+    "875079140": {
+      "name": "Tapping Skill Test",
+      "path": "titles/875079140.5e9d6101bfca.json",
+      "revision": 2,
+      "sha256": "5e9d6101bfcae5e7de35b99035319d915385285397aad2ddf6f63f11845b568c",
+      "size": 7108
+    },
+    "875417719": {
+      "name": "Call of Duty\u00ae: Advanced Warfare",
+      "path": "titles/875417719.4c3b6f7467a2.json",
+      "revision": 2,
+      "sha256": "4c3b6f7467a2ca6ceaa5890c2f04c4b2c8b6a89df3e2b96a739223ce6407f0bc",
+      "size": 4602
+    },
+    "88086791": {
+      "name": "A KING'S TALE: FINAL FANTASY XV",
+      "path": "titles/88086791.fb4cadf7de88.json",
+      "revision": 2,
+      "sha256": "fb4cadf7de88cc1622e90068dd052dad4b898fd030d7661fd65aa134ed2708ef",
+      "size": 5625
+    },
+    "882816773": {
+      "name": "Animated Puzzles Star",
+      "path": "titles/882816773.01e6fedc4345.json",
+      "revision": 2,
+      "sha256": "01e6fedc434596cc5b060e2255fe4d40fa010f93b9ba8a2502af8c194323bdac",
+      "size": 4812
+    },
+    "885488152": {
+      "name": "INSIDE",
+      "path": "titles/885488152.876974a19441.json",
+      "revision": 2,
+      "sha256": "876974a19441d15ff4b90bf4ab9b9d3c97da31893412a586db5b42aba95249af",
+      "size": 3256
+    },
+    "886146124": {
+      "name": "Goat Simulator: Mmore Goatz Edition",
+      "path": "titles/886146124.f0592d31b5b1.json",
+      "revision": 2,
+      "sha256": "f0592d31b5b182bf69195187b3cfbc477e648cabbf112dc16d57d8d0d7b94273",
+      "size": 3245
+    },
+    "886999858": {
+      "name": "Duke Nukem 3D: 20th Anniversary World Tour",
+      "path": "titles/886999858.ee9f66dd45e6.json",
+      "revision": 2,
+      "sha256": "ee9f66dd45e6bbcc01a41c7c0a30ae55bc48dbbdbbd506071ee9aced31a2b43f",
+      "size": 8527
+    },
+    "887831702": {
+      "name": "ACA NEOGEO KARNOV'S REVENGE",
+      "path": "titles/887831702.8fee4af37c81.json",
+      "revision": 2,
+      "sha256": "8fee4af37c810d35d41a879473f850c1d1fcca92aaf9c2fc98fb3128bab4d09a",
+      "size": 3340
+    },
+    "888477147": {
+      "name": "METAL GEAR SURVIVE",
+      "path": "titles/888477147.079c94f55027.json",
+      "revision": 20,
+      "sha256": "079c94f550276547d5939826edc70579e5c011e5cd5b7c15f318716a313c6c13",
+      "size": 3198
+    },
+    "891310449": {
+      "name": "Cosmo Run",
+      "path": "titles/891310449.383bd39ec52d.json",
+      "revision": 2,
+      "sha256": "383bd39ec52d113e3a81fe0d12c53fa6754d1c59f826bae5500aaf161a081470",
+      "size": 3064
+    },
+    "89165390": {
+      "name": "TRON RUN/r",
+      "path": "titles/89165390.d1bbbc842aa9.json",
+      "revision": 2,
+      "sha256": "d1bbbc842aa96bf90ed5465afa486bf0d4cb101d96d3abef78d9f8746fbc3637",
+      "size": 4614
+    },
+    "892299738": {
+      "name": "Bard's Gold",
+      "path": "titles/892299738.1cdae93af2a5.json",
+      "revision": 2,
+      "sha256": "1cdae93af2a5ddaf1dff4d7e3e20335b746df420fb9c7fc632715ecc6e73758e",
+      "size": 4622
+    },
+    "895307472": {
+      "name": "ACA NEOGEO PUZZLE BOBBLE",
+      "path": "titles/895307472.020179282ca9.json",
+      "revision": 2,
+      "sha256": "020179282ca9c969e5fd4160697c7f4a5ca1cd68979713af1ddc227f4864e93c",
+      "size": 3327
+    },
+    "896928775": {
+      "name": "Minecraft for Windows",
+      "path": "titles/896928775.ce2041e3610b.json",
+      "revision": 2,
+      "sha256": "ce2041e3610b445f7c01ee2a2cf41c621d87f44d55b2a8b02c09715be0b79b41",
+      "size": 3253
+    },
+    "897067440": {
+      "name": "Age of Empires: Definitive Edition",
+      "path": "titles/897067440.1aa22ca4f0e6.json",
+      "revision": 2,
+      "sha256": "1aa22ca4f0e6e07939f8fe24355857bda10ec296bab1b696dc24fb90eab4201a",
+      "size": 9806
+    },
+    "900300132": {
+      "name": "Super Night Riders",
+      "path": "titles/900300132.de9e04f3a1d1.json",
+      "revision": 2,
+      "sha256": "de9e04f3a1d1a8c5e0c12e8234d2898c7ac4bd910ec22d9a5f93430fe6997ca5",
+      "size": 3226
+    },
+    "903716936": {
+      "name": "Dear Esther: Landmark Edition",
+      "path": "titles/903716936.6fa1d03283f4.json",
+      "revision": 2,
+      "sha256": "6fa1d03283f4991727d5c66739c127942c02a0d95374c9d6f20bd67ca228b9f3",
+      "size": 3315
+    },
+    "907086072": {
+      "name": "Prey",
+      "path": "titles/907086072.f9c61924684c.json",
+      "revision": 2,
+      "sha256": "f9c61924684c1333154eaed18ee4141219f7aba7717834458f2e0802ebc98092",
+      "size": 3277
+    },
+    "907587004": {
+      "name": "Dead Island: Riptide Definitive Edition",
+      "path": "titles/907587004.2b0725f484c3.json",
+      "revision": 2,
+      "sha256": "2b0725f484c383c02b78bf18d0b5b883322f092121e7fa98faa1501e10fdaa01",
+      "size": 3224
+    },
+    "908546367": {
+      "name": "Songbringer",
+      "path": "titles/908546367.6891911c849d.json",
+      "revision": 2,
+      "sha256": "6891911c849dbf4bc02d8bab44e5acb162cac8eed0877d6b5067b80c24fcc780",
+      "size": 3988
+    },
+    "916339986": {
+      "name": "Party Hard",
+      "path": "titles/916339986.74a60c572178.json",
+      "revision": 2,
+      "sha256": "74a60c572178782fafb8a8a91d1226fb590c37b495e0c4dcdbb289fd12cb8a7a",
+      "size": 7635
+    },
+    "922226657": {
+      "name": "Wasteland 2: Director's Cut",
+      "path": "titles/922226657.6bd9aaaeae6f.json",
+      "revision": 2,
+      "sha256": "6bd9aaaeae6f48fd4fa1fc3d7822fc11d2b615d8620a07663e5255e2bae01df6",
+      "size": 3244
+    },
+    "922642042": {
+      "name": "ACA NEOGEO SAMURAI SHODOWN II",
+      "path": "titles/922642042.3319f813e28d.json",
+      "revision": 2,
+      "sha256": "3319f813e28d4cb0a4e17f04a233f6ca23483371b9aaac6f998519bc50c7cfc9",
+      "size": 3342
+    },
+    "923363413": {
+      "name": "'n Verlore Verstand",
+      "path": "titles/923363413.71c1e5b12085.json",
+      "revision": 2,
+      "sha256": "71c1e5b120853c94e52aefe25813bfcc1c4516bf800050d55256e2d70aabb435",
+      "size": 3993
+    },
+    "927474846": {
+      "name": "Firewatch",
+      "path": "titles/927474846.726a228dc8d8.json",
+      "revision": 2,
+      "sha256": "726a228dc8d87675c5932d8fbeb89bc06f34afa8a0ee4310c8806051d6c23fc9",
+      "size": 3200
+    },
+    "928096970": {
+      "name": "Happy Dungeons",
+      "path": "titles/928096970.efe81e1d19b0.json",
+      "revision": 2,
+      "sha256": "efe81e1d19b0e45e386107de06ce821ceb7544ff8b9d7940b72430543f3b2c3f",
+      "size": 3948
+    },
+    "930893366": {
+      "name": "Late Shift",
+      "path": "titles/930893366.b406e8f3451b.json",
+      "revision": 2,
+      "sha256": "b406e8f3451bc90deb8a7b3d18a3042a6806fa0cb4fb584af8259b1ad09e4949",
+      "size": 3223
+    },
+    "931272630": {
+      "name": "ACA NEOGEO THE LAST BLADE",
+      "path": "titles/931272630.e669b6af1a06.json",
+      "revision": 2,
+      "sha256": "e669b6af1a061284cdef0ae4525b7dbce6c6f720b3b5a4b5aedfab1ecfa417e8",
+      "size": 3338
+    },
+    "934133999": {
+      "name": "ACA NEOGEO GAROU: MARK OF THE WOLVES",
+      "path": "titles/934133999.3bc20963ff7c.json",
+      "revision": 2,
+      "sha256": "3bc20963ff7cb4f94fe6d796981f5856e2e8697da61364958fd882412aacd4f8",
+      "size": 3347
+    },
+    "935319545": {
+      "name": "FIFA 19",
+      "path": "titles/935319545.50afdd302ffb.json",
+      "revision": 2,
+      "sha256": "50afdd302ffbfd631fb37e4adec3c70d4649cec2dcef2bf50f93759587b4a4c7",
+      "size": 3154
+    },
+    "939455454": {
+      "name": "resident evil 4 (2005)",
+      "path": "titles/939455454.930b780d289a.json",
+      "revision": 2,
+      "sha256": "930b780d289a0256bdea06d83551efe86bc0ead6ec432430fc5505bb84545923",
+      "size": 3254
+    },
+    "94098725": {
+      "name": "The Town of Light",
+      "path": "titles/94098725.2d5341c6e96a.json",
+      "revision": 2,
+      "sha256": "2d5341c6e96aba4b42705b7cc3cc2769f4e8235d35b246b38031851da40a438d",
+      "size": 3127
+    },
+    "943525768": {
+      "name": "Pinstripe",
+      "path": "titles/943525768.7de6a92a3d4d.json",
+      "revision": 16,
+      "sha256": "7de6a92a3d4db45f8f238d5efc05d99293c254ef90ba319debd0c8fd21c3dedf",
+      "size": 4661
+    },
+    "945174237": {
+      "name": "Geometry Wars\u2122 3: Dimensions Evolved",
+      "path": "titles/945174237.6edf49309ec2.json",
+      "revision": 2,
+      "sha256": "6edf49309ec263041cba328ebe5f0ba81031b15b018c96b4e64ca4974c79d129",
+      "size": 3174
+    },
+    "94618376": {
+      "name": "Overwatch 2",
+      "path": "titles/94618376.c1a0d9e7cf01.json",
+      "revision": 2,
+      "sha256": "c1a0d9e7cf0112b998402cfaae1013f191258180c9f99dce70c72bcd28995434",
+      "size": 3122
+    },
+    "946930585": {
+      "name": "The Walking Dead Collection - The Telltale Series",
+      "path": "titles/946930585.c7c2a54e4772.json",
+      "revision": 2,
+      "sha256": "c7c2a54e4772847dfe6b174970cfdeb18712fc93d6ed0e1fc6359e63cab6c7a8",
+      "size": 3237
+    },
+    "949699803": {
+      "name": "ABZU",
+      "path": "titles/949699803.c3b6bbafd7f8.json",
+      "revision": 2,
+      "sha256": "c3b6bbafd7f8a5cf2bc64c9a8ea081c5a8b4e66d08811a1b494d93cd7d4b8a43",
+      "size": 4128
+    },
+    "950328474": {
+      "name": "PUBG: BATTLEGROUNDS",
+      "path": "titles/950328474.060980f7dc27.json",
+      "revision": 2,
+      "sha256": "060980f7dc27b2dc2533a78c2794998203f8b94d801b2a423ce35c9ffc525521",
+      "size": 6886
+    },
+    "950358266": {
+      "name": "Ride 2",
+      "path": "titles/950358266.c14305df6fc9.json",
+      "revision": 2,
+      "sha256": "c14305df6fc950ae29860c4d82d3da4d260d4bafdabcdecdb2bf42596a34a502",
+      "size": 3238
+    },
+    "955101050": {
+      "name": "ACA NEOGEO BASEBALL STARS 2",
+      "path": "titles/955101050.2b4c6e0850c0.json",
+      "revision": 2,
+      "sha256": "2b4c6e0850c01dbd96a6f5cb4f09e11a88028b875f95744c007bbef0f503973d",
+      "size": 3340
+    },
+    "956568979": {
+      "name": "Need for Speed Rivals",
+      "path": "titles/956568979.fd1c5e7216a8.json",
+      "revision": 2,
+      "sha256": "fd1c5e7216a8acbdd2e51b4a6e25b0fa8a581c244719b213228bf695fd57108b",
+      "size": 3251
+    },
+    "958591661": {
+      "name": "ACA NEOGEO POWER SPIKES II",
+      "path": "titles/958591661.1846af6d3887.json",
+      "revision": 2,
+      "sha256": "1846af6d38874a5b9a4f8e2afe987a01eba547b97b57ef494445d0c352d6bf8b",
+      "size": 3321
+    },
+    "959969019": {
+      "name": "ACA NEOGEO THE SUPER SPY",
+      "path": "titles/959969019.7cee0c7631b7.json",
+      "revision": 2,
+      "sha256": "7cee0c7631b7aa4cddd575176f8b3e12893d0e1b3753467cdfb35949191bfd77",
+      "size": 3337
+    },
+    "964214247": {
+      "name": "Saints Row IV: Re-Elected",
+      "path": "titles/964214247.691df2e17b8a.json",
+      "revision": 2,
+      "sha256": "691df2e17b8a4ad47a6aa1e7776b54d5a68688756aaf0f6c138bf938cef7e112",
+      "size": 4145
+    },
+    "968268482": {
+      "name": "Atari Flashback Classics Vol. 3",
+      "path": "titles/968268482.d7e5bd81133d.json",
+      "revision": 10,
+      "sha256": "d7e5bd81133d02d8b7d88db2aba4b438eabcd1c7e285d7918831193c21c7785f",
+      "size": 2097
+    },
+    "968775939": {
+      "name": "EVERSPACE\u2122",
+      "path": "titles/968775939.df66bfe80eb5.json",
+      "revision": 2,
+      "sha256": "df66bfe80eb5d0b2f9275faf926d7804103e8777a054ac5ad0bd613b89c712f7",
+      "size": 7248
+    },
+    "972249091": {
+      "name": "Grand Theft Auto V (Xbox One)",
+      "path": "titles/972249091.5882e0616175.json",
+      "revision": 2,
+      "sha256": "5882e0616175da2296b963e6083af9cef023b97aca2ffca2b89c4df9a5e72c9a",
+      "size": 6931
+    },
+    "974586226": {
+      "name": "We Happy Few",
+      "path": "titles/974586226.158c4a2d1abf.json",
+      "revision": 2,
+      "sha256": "158c4a2d1abf953dab9456f584f26d931339028df9241122b492330121bc6744",
+      "size": 3221
+    },
+    "974778520": {
+      "name": "ACA NEOGEO SUPER SIDEKICKS",
+      "path": "titles/974778520.7c4df0820075.json",
+      "revision": 2,
+      "sha256": "7c4df08200750e43c756302c2a84476d618f0440c629fe78af02acdf1ebd3121",
+      "size": 3339
+    },
+    "974917521": {
+      "name": "Train Sim World\u00ae 2020",
+      "path": "titles/974917521.2963c1c21418.json",
+      "revision": 2,
+      "sha256": "2963c1c21418ed5a241665efdf52bdfba0defb38e9bed67f83cd93a165beca59",
+      "size": 4008
+    },
+    "975485641": {
+      "name": "Back to the Future: The Game - 30th Anniversary Edition",
+      "path": "titles/975485641.ce361da26985.json",
+      "revision": 2,
+      "sha256": "ce361da2698522c7fa3a73da33991d4b3a9296450f2ca8be083ac872519a0e1d",
+      "size": 3249
+    },
+    "976905576": {
+      "name": "Dragon Age: Inquisition",
+      "path": "titles/976905576.9c4561265e5f.json",
+      "revision": 7,
+      "sha256": "9c4561265e5f6dd76d8eec707333c6bdaa1a49188819687116a3ab073b21cb7f",
+      "size": 3325
+    },
+    "979032440": {
+      "name": "Supermarket Shriek",
+      "path": "titles/979032440.478c86e074aa.json",
+      "revision": 2,
+      "sha256": "478c86e074aaae8bd4b096cd5b02bd501b53965852086faeea0da0467b8d9d38",
+      "size": 3160
+    },
+    "980944365": {
+      "name": "Need for Speed",
+      "path": "titles/980944365.23d2d531b2ad.json",
+      "revision": 2,
+      "sha256": "23d2d531b2ade62e2fbe025a1c29d9161808567fa26416a4d4cf688d2135009b",
+      "size": 4109
+    },
+    "981972052": {
+      "name": "Forza Motorsport 6: Apex",
+      "path": "titles/981972052.5b2de7781b55.json",
+      "revision": 2,
+      "sha256": "5b2de7781b5589b323e64131bbd1925c8cb963f78950ffaa40cc1139ec6a4381",
+      "size": 4776
+    },
+    "983730484": {
+      "name": "ARK: Survival Evolved",
+      "path": "titles/983730484.f5e62b5f073a.json",
+      "revision": 2,
+      "sha256": "f5e62b5f073afdb63445460ef2c3c1f7e455e37cc7ac32c34e320a173b9c3f8b",
+      "size": 3224
+    },
+    "983906598": {
+      "name": "ACA NEOGEO THE KING OF FIGHTERS '99",
+      "path": "titles/983906598.3a22884d4605.json",
+      "revision": 2,
+      "sha256": "3a22884d4605d148038156d5355bf0cb3a8e8f44c43c387459928b0a59f9532b",
+      "size": 3348
+    },
+    "983914761": {
+      "name": "ACA NEOGEO METAL SLUG 3",
+      "path": "titles/983914761.2c4e60855798.json",
+      "revision": 2,
+      "sha256": "2c4e60855798dffda3a75673a43f5487204346b3a469238d08978f3396a85c04",
+      "size": 3336
+    },
+    "985429182": {
+      "name": "L.A. Noire (Japan)",
+      "path": "titles/985429182.56a690956bec.json",
+      "revision": 2,
+      "sha256": "56a690956bec624a3566d4bfd8a712ce93975ebe93d9add9d18d581de5a45099",
+      "size": 4711
+    },
+    "99185600": {
+      "name": "R.B.I. Baseball 18",
+      "path": "titles/99185600.f0d22648cb62.json",
+      "revision": 2,
+      "sha256": "f0d22648cb620a18f4961ba688ab92b2866f48a13a44a7180b2621628ae1a6f7",
+      "size": 3130
+    },
+    "996030243": {
+      "name": "BioShock 2 Remastered",
+      "path": "titles/996030243.a77fc7616804.json",
+      "revision": 20,
+      "sha256": "a77fc7616804ba284d6f6f24138bdda62d3f5310c2bb2e2279531fb2fbb25b62",
+      "size": 3269
+    }
+  },
+  "titles": {}
+}
