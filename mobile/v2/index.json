@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 22,
+ "revision": 23,
  "generatedUtc": "2026-12-13T16:37:11Z",
  "titles": {
   "2154930": {
@@ -1603,9 +1603,13 @@
   },
   "333628240": {
    "name": "Quantum Break",
-   "classification": "Partially supported",
-   "count": 0,
-   "reason": "No deterministic recipes passed the mobile payload checks."
+   "classification": "Supported",
+   "count": 15,
+   "reason": null,
+   "path": "titles/333628240.155760bbdbd7.json",
+   "sha256": "155760bbdbd74ba4e09d7c1fba096556da563e888a4e9d55b243f0b62130ae76",
+   "size": 1102497,
+   "revision": 23
   },
   "333693662": {
    "name": "",
@@ -1772,9 +1776,9 @@
    "classification": "Supported",
    "count": 66,
    "reason": null,
-   "revision": 20,
-   "path": "titles/367004125.ad61c2be948c.json",
-   "sha256": "ad61c2be948c890f30844623ea7fbd576b2e91527c1260ef161d4d3beb00ca13",
+   "revision": 23,
+   "path": "titles/367004125.59be734f7a48.json",
+   "sha256": "59be734f7a48b78813785850c9fe111d31c4f8ee98584bb64bbe37d8f8c6f3c2",
    "size": 698769
   },
   "367254866": {
@@ -4717,7 +4721,7 @@
   },
   "980944365": {
    "name": "Need for Speed",
-   "classification": "Testing",
+   "classification": "Supported",
    "count": 45,
    "reason": null,
    "revision": 2,
@@ -4780,10 +4784,10 @@
    "classification": "Supported",
    "count": 56,
    "reason": null,
-   "revision": 20,
-   "path": "titles/996030243.9c8d662d2c84.json",
-   "sha256": "9c8d662d2c84ecaf9d0cacbe019f3a64ebd838d7408a5c1bd4d647dec9ce95b4",
-   "size": 239926
+   "revision": 23,
+   "path": "titles/996030243.a7910a9759fd.json",
+   "sha256": "a7910a9759fdb69d8efbb42c365e3f90f8a7c208588dd1c53628d15873968b3a",
+   "size": 224890
   },
   "1000604311": {
    "name": "RESIDENT EVIL REVELATIONS 2 (Episode One)",
@@ -5278,10 +5282,14 @@
    "size": 201973
   },
   "1144039928": {
-   "name": "",
+   "name": "Halo: The Master Chief Collection",
    "classification": "Supported",
-   "count": 0,
-   "reason": "No deterministic recipes passed the mobile payload checks."
+   "count": 580,
+   "reason": null,
+   "path": "titles/1144039928.f559f7b3daf4.json",
+   "sha256": "f559f7b3daf4432061808de0b6e7de7243b90a1616e1c51c5292aec0ea1a8916",
+   "size": 4157026,
+   "revision": 23
   },
   "1145574011": {
    "name": "Titanfall 2",
@@ -5541,7 +5549,7 @@
   },
   "1327376519": {
    "name": "DOOM",
-   "classification": "Testing",
+   "classification": "Supported",
    "count": 54,
    "reason": null,
    "revision": 2,
@@ -5707,13 +5715,13 @@
   },
   "1482870140": {
    "name": "Warframe",
-   "classification": "Partially supported",
-   "count": 102,
+   "classification": "Supported",
+   "count": 76,
    "reason": null,
-   "revision": 2,
-   "path": "titles/1482870140.5ecc4ea15639.json",
-   "sha256": "5ecc4ea15639e31f4e4b0711c0a45f4c7443078031b80b2966ed059439e08dfa",
-   "size": 276428
+   "revision": 23,
+   "path": "titles/1482870140.cd5f80ac8774.json",
+   "sha256": "cd5f80ac8774ff187de450917fb269d581be0567d807347728e6e62b848b1c7a",
+   "size": 169174
   },
   "1484511986": {
    "name": "Battlefield 4",
@@ -6095,13 +6103,13 @@
   },
   "1694054782": {
    "name": "Forza Motorsport 6",
-   "classification": "Partially supported",
-   "count": 95,
+   "classification": "Supported",
+   "count": 88,
    "reason": null,
-   "revision": 20,
-   "path": "titles/1694054782.9f4d095b71a7.json",
-   "sha256": "9f4d095b71a76ab9cc97c74b3d3a6bff8f09bc40263414e44f453a42382c19f5",
-   "size": 1298832
+   "revision": 23,
+   "path": "titles/1694054782.79b0dc16b715.json",
+   "sha256": "79b0dc16b715e78eaa4c76b40a47f26e10f6319de9c1663246938ae90830a1d8",
+   "size": 2588869
   },
   "1696012554": {
    "name": "",
@@ -7594,6 +7602,26 @@
    "path": "titles/2147358433.e3124f6ea4a1.json",
    "sha256": "e3124f6ea4a12b407d6b67c2dd1c83649e7bd3c70d61b64aaf163d196614a7d8",
    "size": 2339
+  },
+  "1368358394": {
+   "name": "Soda Drinker Pro",
+   "classification": "Supported",
+   "count": 33,
+   "reason": null,
+   "path": "titles/1368358394.68ad39c344bb.json",
+   "sha256": "68ad39c344bbc2de3cbe34fe41f003736cd15fb11d72d7463e83fc963a8db1a8",
+   "size": 1579601,
+   "revision": 23
+  },
+  "2141690330": {
+   "name": "Merek's Market",
+   "classification": "Supported",
+   "count": 38,
+   "reason": null,
+   "path": "titles/2141690330.ca4d4b829f8a.json",
+   "sha256": "ca4d4b829f8a42666e62991e0244168e7cb3ad0b70d455d4b2210f1c98384696",
+   "size": 385897,
+   "revision": 23
   }
  }
 }
