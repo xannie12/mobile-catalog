@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 23,
- "generatedUtc": "2026-12-13T16:37:11Z",
+ "revision": 24,
+ "generatedUtc": "2026-12-16T18:55:48Z",
  "titles": {
   "2154930": {
    "name": "",
@@ -5593,6 +5593,16 @@
    "count": 0,
    "reason": "This title's event data is too large for the mobile apps."
   },
+  "1368358394": {
+   "name": "Soda Drinker Pro",
+   "classification": "Supported",
+   "count": 33,
+   "reason": null,
+   "revision": 23,
+   "path": "titles/1368358394.68ad39c344bb.json",
+   "sha256": "68ad39c344bbc2de3cbe34fe41f003736cd15fb11d72d7463e83fc963a8db1a8",
+   "size": 1579601
+  },
   "1375399089": {
    "name": "The Swindle",
    "classification": "Partially supported",
@@ -7543,6 +7553,16 @@
    "sha256": "4fea453a84d74099afdf3dfb3112b6be8dcbe222ee77981f48c674c12de43cc3",
    "size": 4349
   },
+  "2141690330": {
+   "name": "Merek's Market",
+   "classification": "Supported",
+   "count": 38,
+   "reason": null,
+   "revision": 23,
+   "path": "titles/2141690330.ca4d4b829f8a.json",
+   "sha256": "ca4d4b829f8a42666e62991e0244168e7cb3ad0b70d455d4b2210f1c98384696",
+   "size": 385897
+  },
   "2142027917": {
    "name": "Fallout Shelter",
    "classification": "Partially supported",
@@ -7602,26 +7622,6 @@
    "path": "titles/2147358433.e3124f6ea4a1.json",
    "sha256": "e3124f6ea4a12b407d6b67c2dd1c83649e7bd3c70d61b64aaf163d196614a7d8",
    "size": 2339
-  },
-  "1368358394": {
-   "name": "Soda Drinker Pro",
-   "classification": "Supported",
-   "count": 33,
-   "reason": null,
-   "path": "titles/1368358394.68ad39c344bb.json",
-   "sha256": "68ad39c344bbc2de3cbe34fe41f003736cd15fb11d72d7463e83fc963a8db1a8",
-   "size": 1579601,
-   "revision": 23
-  },
-  "2141690330": {
-   "name": "Merek's Market",
-   "classification": "Supported",
-   "count": 38,
-   "reason": null,
-   "path": "titles/2141690330.ca4d4b829f8a.json",
-   "sha256": "ca4d4b829f8a42666e62991e0244168e7cb3ad0b70d455d4b2210f1c98384696",
-   "size": 385897,
-   "revision": 23
   }
  }
 }

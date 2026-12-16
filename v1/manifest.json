@@ -1,7 +1,7 @@
 {
-  "commit": "612932fc3fcab6f3c6b4f809b1ee0480f4139ac0",
-  "generatedUtc": "2026-12-13T16:37:11Z",
-  "revision": 23,
+  "commit": "ae27ca0a112358b955bcd1ef8f5882ce450a3d81",
+  "generatedUtc": "2026-12-16T18:55:48Z",
+  "revision": 24,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -2162,9 +2162,9 @@
     },
     "367004125": {
       "name": "BioShock Remastered",
-      "path": "titles/367004125.8fa17339de62.json",
-      "revision": 20,
-      "sha256": "8fa17339de62bb0d29774cf0c2cec3b4d114941a2e8bcfc7b36736b7fcb18c8a",
+      "path": "titles/367004125.f315198915fe.json",
+      "revision": 23,
+      "sha256": "f315198915fe690b6d945acb5cdcf8d2bddda06a9aefc923dc4ec8087d444ca0",
       "size": 4850
     },
     "367254866": {
@@ -4045,9 +4045,9 @@
     },
     "996030243": {
       "name": "BioShock 2 Remastered",
-      "path": "titles/996030243.a77fc7616804.json",
-      "revision": 20,
-      "sha256": "a77fc7616804ba284d6f6f24138bdda62d3f5310c2bb2e2279531fb2fbb25b62",
+      "path": "titles/996030243.6232462e7801.json",
+      "revision": 23,
+      "sha256": "6232462e7801f2b21cfeffd0d9bcad3f88c526ecb964802d9c1344977bb4309b",
       "size": 3269
     }
   },
