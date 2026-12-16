@@ -231,8 +231,13 @@ def publish(revision=None):
     man = build_stats_manifest(json.loads((ROOT / "upstream/manifest.json").read_bytes()))
     changes = apply_edits(idx, man)
     # Our manifest always differs from upstream (trimmed stats), so every
-    # publish bumps revision past upstream unless one is given.
-    rev = revision if revision is not None else max(idx["revision"], man["revision"]) + 1
+    # publish bumps revision past upstream and past our last published
+    # revision (apps reject rollback), unless one is given.
+    current = 0
+    published = ROOT / "mobile/v2/index.json"
+    if published.exists():
+        current = json.loads(published.read_bytes()).get("revision", 0)
+    rev = revision if revision is not None else max(idx["revision"], man["revision"], current) + 1
     idx["revision"] = man["revision"] = rev
     index_bytes = (json.dumps(idx, indent=1, sort_keys=False) + "\n").encode()
     manifest_bytes = (json.dumps(man, indent=2, sort_keys=True) + "\n").encode()
