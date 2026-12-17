@@ -1,7 +1,7 @@
 {
-  "commit": "ae27ca0a112358b955bcd1ef8f5882ce450a3d81",
-  "generatedUtc": "2026-12-16T18:55:48Z",
-  "revision": 24,
+  "commit": "1f35c844d6464f4c744227349594fd3c56dbf3b1",
+  "generatedUtc": "2026-12-17T20:42:29Z",
+  "revision": 25,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -692,10 +692,10 @@
     },
     "1482870140": {
       "name": "Warframe",
-      "path": "titles/1482870140.ec7a393219f4.json",
-      "revision": 2,
-      "sha256": "ec7a393219f4af0913bf9ef32abc7b233eba34198aeef5a9061cba6b72e6c41b",
-      "size": 5309
+      "path": "titles/1482870140.cd2f74d44dae.json",
+      "revision": 24,
+      "sha256": "cd2f74d44daee33faf7aeaee53965797cfd2e385cfbd625c8da449ef70044015",
+      "size": 5310
     },
     "148376670": {
       "name": "Minecraft: Story Mode - Season Two",
@@ -930,9 +930,9 @@
     },
     "1694054782": {
       "name": "Forza Motorsport 6",
-      "path": "titles/1694054782.4c652e07f0d0.json",
-      "revision": 20,
-      "sha256": "4c652e07f0d00e234677366144ae680d574651f7563a1995c26e9cf51c63e399",
+      "path": "titles/1694054782.72128eb55aec.json",
+      "revision": 24,
+      "sha256": "72128eb55aec989205e405183669e9a6d790e5e6c2d8183c19e5c3b2ed04f74a",
       "size": 3126
     },
     "170773198": {
