@@ -1,7 +1,7 @@
 {
-  "commit": "1f35c844d6464f4c744227349594fd3c56dbf3b1",
-  "generatedUtc": "2026-12-17T20:42:29Z",
-  "revision": 25,
+  "commit": "c43ba36abe4b7193276a1b56415aa4a3bcf9697f",
+  "generatedUtc": "2026-12-17T20:54:59Z",
+  "revision": 27,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -538,10 +538,10 @@
     },
     "1327376519": {
       "name": "DOOM",
-      "path": "titles/1327376519.7ba8a659ef03.json",
-      "revision": 2,
-      "sha256": "7ba8a659ef03baf6468f2f09e9a895e89decc84883121ed21791dd4e6c0e4955",
-      "size": 4583
+      "path": "titles/1327376519.641c13d1328f.json",
+      "revision": 25,
+      "sha256": "641c13d1328f44c1e737c0032486caf443bd8b6030f79279b303e04d3878d34a",
+      "size": 2157
     },
     "1328778537": {
       "name": "SteamWorld Dig",
@@ -1686,10 +1686,10 @@
     },
     "2143725369": {
       "name": "ABZU",
-      "path": "titles/2143725369.ee5fd0fd2b5d.json",
-      "revision": 2,
-      "sha256": "ee5fd0fd2b5df222db2939bb574b07e2d022d6b1a3c7b7fce7daf14acf37a551",
-      "size": 4188
+      "path": "titles/2143725369.0573c170a34a.json",
+      "revision": 26,
+      "sha256": "0573c170a34a2eb76ca70c8eb2b95a5615e02837a242ab685c6eb1725d35ba16",
+      "size": 4189
     },
     "2146688994": {
       "name": "Fallout 4 (PC)",
@@ -3996,10 +3996,10 @@
     },
     "980944365": {
       "name": "Need for Speed",
-      "path": "titles/980944365.23d2d531b2ad.json",
-      "revision": 2,
-      "sha256": "23d2d531b2ade62e2fbe025a1c29d9161808567fa26416a4d4cf688d2135009b",
-      "size": 4109
+      "path": "titles/980944365.7de03d71fc76.json",
+      "revision": 25,
+      "sha256": "7de03d71fc769f0649fc793b168426af3b7f2f25eb40c255daea3476b1f2a37c",
+      "size": 2247
     },
     "981972052": {
       "name": "Forza Motorsport 6: Apex",

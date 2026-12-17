@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 25,
- "generatedUtc": "2026-12-17T20:42:29Z",
+ "revision": 27,
+ "generatedUtc": "2026-12-17T20:54:59Z",
  "titles": {
   "2154930": {
    "name": "",
@@ -52,6 +52,12 @@
    "path": "titles/19060482.bb621403f396.json",
    "sha256": "bb621403f3963081d1c7199b4ed9d0337c359d7b3a73a957287e48e852020918",
    "size": 74583
+  },
+  "19615130": {
+   "name": "Super Mega Baseball: Extra Innings",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
   },
   "20391045": {
    "name": "Batman: Return to Arkham - Arkham Asylum",
@@ -338,6 +344,16 @@
    "path": "titles/80579825.d415270043d0.json",
    "sha256": "d415270043d084bc5ebdd052609594e2b1e6ccc1d6052b88c4b501bb7319d259",
    "size": 56602
+  },
+  "82993458": {
+   "name": "The Little Acre",
+   "classification": "Partially supported",
+   "count": 27,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/82993458.7eab88530366.json",
+   "sha256": "7eab88530366aba4d4b62458a6c56b6d3a00ad0430df0f4acf86382815cda1c3",
+   "size": 305425
   },
   "83029588": {
    "name": "NBA LIVE 18: The One Edition",
@@ -718,6 +734,12 @@
    "path": "titles/146765133.284e4be11338.json",
    "sha256": "284e4be11338a17a4612ee8af8b90392b316cc7c600d4b9b2b0acbace1908702",
    "size": 529759
+  },
+  "147618136": {
+   "name": "White Noise 2",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
   },
   "148020354": {
    "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
@@ -1381,6 +1403,16 @@
    "sha256": "7b78e62cd79009aef3c698637b712178ca5126d0de61976bf068728c05da7504",
    "size": 214876
   },
+  "279141868": {
+   "name": "Demetrios - The BIG Cynical Adventure",
+   "classification": "Partially supported",
+   "count": 36,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/279141868.8bbb1e6f05b4.json",
+   "sha256": "8bbb1e6f05b4ca0266762f215b4ec53c14f2f1998aaf73880e1a9975cbedf011",
+   "size": 893489
+  },
   "282062756": {
    "name": "The Walking Dead: A New Frontier - Episode 1",
    "classification": "Supported",
@@ -1691,6 +1723,12 @@
    "sha256": "88863b1078270e6427a05b076588cd6c8a759d42dfb16026e0ef5cb65b7dc17c",
    "size": 10181
   },
+  "348018268": {
+   "name": "Pang Adventures",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
   "348040448": {
    "name": "Clouds & Sheep 2",
    "classification": "Supported",
@@ -1710,6 +1748,12 @@
    "path": "titles/349397095.e7cff45f648f.json",
    "sha256": "e7cff45f648fd606b07ada766fdbbab35949d0f1715697031dcd86e2de7b7841",
    "size": 11796
+  },
+  "350348742": {
+   "name": "Battle Worlds: Kronos",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
   },
   "351450132": {
    "name": "",
@@ -1750,6 +1794,12 @@
    "path": "titles/364529562.6931159d65d7.json",
    "sha256": "6931159d65d72e1ff0b62ca5d8e760cbbf69c17f7c2af31a9c1b4f0803b80b01",
    "size": 226236
+  },
+  "364910835": {
+   "name": "The Dwarves",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
   },
   "366165352": {
    "name": "Blacksad - Under the Skin (Xbox One)",
@@ -2021,6 +2071,12 @@
    "sha256": "d517c973b973847a3359920d4c5284d806505f87c15edf05b7008f94b37da1a9",
    "size": 46592
   },
+  "415671312": {
+   "name": "Mimic Arena",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
   "416307002": {
    "name": "ARCADE GAME SERIES - DIG DUG",
    "classification": "Supported",
@@ -2176,6 +2232,18 @@
    "path": "titles/436767821.77c18e1be2af.json",
    "sha256": "77c18e1be2af66a258553aedd0e8b40b195c08e330c4436197c64defdb8dda5a",
    "size": 57871
+  },
+  "437034138": {
+   "name": "Drive On Moscow",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
+  "438766205": {
+   "name": "Anarcute",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
   },
   "441478569": {
    "name": "STEINS;GATE 0",
@@ -2585,6 +2653,28 @@
    "sha256": "78a7ba67562f497192f96b573380c38caa9c494abb8c9659368ec0fa87789bb6",
    "size": 10193
   },
+  "522156478": {
+   "name": "Riddled Corpses EX",
+   "classification": "Partially supported",
+   "count": 17,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/522156478.dedfd234ad91.json",
+   "sha256": "dedfd234ad91beeb02969c77d85df2d25e1948b14a33a01c3cb646b2d067b623",
+   "size": 226807
+  },
+  "522988823": {
+   "name": "LA Cops",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
+  "524284397": {
+   "name": "Extinction",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
   "524641908": {
    "name": "Assassin's Creed Chronicles: China",
    "classification": "Supported",
@@ -2704,6 +2794,16 @@
    "path": "titles/542125675.8731c67428c6.json",
    "sha256": "8731c67428c6a4456d963bef35e2b6a078943e38fecdf0f3a96dffb27de37da6",
    "size": 14958
+  },
+  "544561028": {
+   "name": "Shadow Warrior 2",
+   "classification": "Partially supported",
+   "count": 39,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/544561028.1869597aac95.json",
+   "sha256": "1869597aac959c670b68b10d00c924ac4b545e30e6f9cc709ef996caf14e3c02",
+   "size": 1150858
   },
   "544772182": {
    "name": "Thronebreaker: The Witcher Tales",
@@ -3279,6 +3379,12 @@
    "sha256": "87a0cb8edaa554e5bda5be5fa87f8dc6eb6b0d791c9c9e3994758483c4a87e5e",
    "size": 11069
   },
+  "652901378": {
+   "name": "APB Reloaded",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
   "662536568": {
    "name": "",
    "classification": "Supported",
@@ -3575,6 +3681,12 @@
    "sha256": "71ba283f0eccf380987bb03686ad19989f7e8baa283e563746699d91f903d19d",
    "size": 8215
   },
+  "727957511": {
+   "name": "Kick & Fennick",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
   "728655825": {
    "name": "Plants vs. Zombies Garden Warfare 2",
    "classification": "Supported",
@@ -3684,6 +3796,12 @@
    "path": "titles/754791096.fd87f54101bd.json",
    "sha256": "fd87f54101bd769d2edb9abf43607a73727ca56b018180880eeeb0e134ab9b64",
    "size": 16078
+  },
+  "758556857": {
+   "name": "A Knight's Quest",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
   },
   "759471095": {
    "name": "ARCADE GAME SERIES - Ms. PAC-MAN",
@@ -4079,6 +4197,12 @@
    "sha256": "2ff42a9df4c0abc8ccb7f4874d443bac1501b75cb6b6319f19bb8a75a0e5e42d",
    "size": 14045
   },
+  "836529825": {
+   "name": "Active Soccer 2 DX",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
   "848717329": {
    "name": "Peggle 2",
    "classification": "Partially supported",
@@ -4108,6 +4232,16 @@
    "path": "titles/850034103.70b926e8ae2d.json",
    "sha256": "70b926e8ae2d1a4c10b1b52253d5cbd5e2d34cf9d182516f2ba7a1a8e77dd6d0",
    "size": 16037
+  },
+  "851304780": {
+   "name": "Tetraminos",
+   "classification": "Partially supported",
+   "count": 17,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/851304780.a6010cf7a3a6.json",
+   "sha256": "a6010cf7a3a61d6a53741a9c5de4fb69e5dd0875d97a54d461d7296cb59c3121",
+   "size": 656570
   },
   "852431422": {
    "name": "",
@@ -4208,6 +4342,16 @@
    "path": "titles/875417719.18883e6ea267.json",
    "sha256": "18883e6ea2670802999f2043c2748456c824f929ec633bd552526c79224edcd9",
    "size": 102920
+  },
+  "878282273": {
+   "name": "NBA 2K17 - The Prelude",
+   "classification": "Partially supported",
+   "count": 10,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/878282273.03010629e773.json",
+   "sha256": "03010629e77387da04977d24d3d2f9b569272b1802f24dc84962eaa9ce514aee",
+   "size": 105412
   },
   "882816773": {
    "name": "",
@@ -4724,10 +4868,10 @@
    "classification": "Supported",
    "count": 45,
    "reason": null,
-   "revision": 2,
    "path": "titles/980944365.5b0850621a10.json",
    "sha256": "5b0850621a1077b4f9a74d60db5320920d8cff19520abd16ca759dc5fddc549f",
-   "size": 504744
+   "size": 504744,
+   "revision": 2
   },
   "981972052": {
    "name": "",
@@ -4788,6 +4932,12 @@
    "path": "titles/996030243.a7910a9759fd.json",
    "sha256": "a7910a9759fdb69d8efbb42c365e3f90f8a7c208588dd1c53628d15873968b3a",
    "size": 224890
+  },
+  "999623610": {
+   "name": "Momentum",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
   },
   "1000604311": {
    "name": "RESIDENT EVIL REVELATIONS 2 (Episode One)",
@@ -5115,6 +5265,12 @@
    "sha256": "9d86ce371ca817b0e1b4b073e9acdf6150f40af2888a114bc97f2aa256775377",
    "size": 47090
   },
+  "1050100709": {
+   "name": "Yasai Ninja",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
   "1050692306": {
    "name": "Beast Quest",
    "classification": "Partially supported",
@@ -5321,6 +5477,16 @@
    "sha256": "621d8c88383c4b9bddcb29ccb5daeeb1f34fc71ba443693b7822b5dc40e66b10",
    "size": 153347
   },
+  "1150103050": {
+   "name": "Mordheim: City of the Damned",
+   "classification": "Partially supported",
+   "count": 53,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/1150103050.457a7d227684.json",
+   "sha256": "457a7d227684dc6b039610f8886ac757a734eedb0b873c038fac3d6429897768",
+   "size": 1402747
+  },
   "1159891781": {
    "name": "Wolfenstein: The Old Blood",
    "classification": "Supported",
@@ -5330,6 +5496,16 @@
    "path": "titles/1159891781.72bce46c557c.json",
    "sha256": "72bce46c557c2259a2880ce488af3db605dd2d454e7301da0eae63406203837b",
    "size": 4865
+  },
+  "1161955801": {
+   "name": "The Technomancer",
+   "classification": "Partially supported",
+   "count": 40,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/1161955801.9232e05c3b80.json",
+   "sha256": "9232e05c3b80bce64892d2c9906dc7203fdee7c6aa1bd03b7927424801a66e0f",
+   "size": 705415
   },
   "1163715031": {
    "name": "Stealth Inc. 2: A Game of Clones",
@@ -5552,10 +5728,10 @@
    "classification": "Supported",
    "count": 54,
    "reason": null,
-   "revision": 2,
-   "path": "titles/1327376519.0c75551e95d7.json",
-   "sha256": "0c75551e95d73e5ad3c5f9dac5d2d2c48d8ab4c18a2311c610ce244374c195b3",
-   "size": 128505
+   "revision": 25,
+   "path": "titles/1327376519.5785ec54e951.json",
+   "sha256": "5785ec54e9513283a16f3be2b4c39db37d72cf0fd7a2cceff69de46f6de80a0e",
+   "size": 3852678
   },
   "1328778537": {
    "name": "SteamWorld Dig",
@@ -5855,6 +6031,22 @@
    "sha256": "68ae54b2c7d6fb9500d06b4d79ccbbc1f6b60005633c22afc124ecd4bae04e3f",
    "size": 191309
   },
+  "1596231580": {
+   "name": "The Book of Unwritten Tales 2",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
+  "1607468796": {
+   "name": "Thomas Was Alone",
+   "classification": "Partially supported",
+   "count": 15,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/1607468796.d8701fad36d6.json",
+   "sha256": "d8701fad36d6ceb3e4812cde44ba0a5330f34ef2cb51f0898eca5d58166b0ae7",
+   "size": 262211
+  },
   "1616270757": {
    "name": "NBA LIVE 14",
    "classification": "Supported",
@@ -6090,6 +6282,16 @@
    "path": "titles/1689264723.f518679aedfb.json",
    "sha256": "f518679aedfb963c49e9deb4bc0409a53b0f2bbc0e9af723d0f84a6b555a9286",
    "size": 25570
+  },
+  "1692656490": {
+   "name": "SNIPER Ghost Warrior 3",
+   "classification": "Partially supported",
+   "count": 47,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/1692656490.916773285e8b.json",
+   "sha256": "916773285e8b51b45a1c185409fcca79f7d316296f9d8696bc8ab72afaac4ab0",
+   "size": 599687
   },
   "1692871917": {
    "name": "Frozen Free Fall: Snowball Fight",
@@ -6471,6 +6673,16 @@
    "sha256": "ee64f8ef5235ac082ef314eba07a8fcd774ef2e9d10d738df5292ae25406acfd",
    "size": 51636
   },
+  "1820798557": {
+   "name": "Arkheron",
+   "classification": "Supported",
+   "count": 18,
+   "reason": null,
+   "revision": 26,
+   "path": "titles/1820798557.b1ef04a87fc4.json",
+   "sha256": "b1ef04a87fc4a1a6c1bf62099d4d144fdb00225f1d98ea76007623f44e6de961",
+   "size": 11955
+  },
   "1824138520": {
    "name": "Mirror's Edge Catalyst",
    "classification": "Supported",
@@ -6681,6 +6893,16 @@
    "sha256": "f3888318684e24217c7a879ce56a296879eef985616c11667c3ce11e4ab63dbe",
    "size": 17019
   },
+  "1876811450": {
+   "name": "Penarium",
+   "classification": "Partially supported",
+   "count": 24,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/1876811450.8512c1351214.json",
+   "sha256": "8512c1351214e225d8bd2ba79e878ec10b1e909ecf8ea8744478cfc173e08187",
+   "size": 864934
+  },
   "1879115757": {
    "name": "Trackmania\u00ae",
    "classification": "Testing",
@@ -6710,6 +6932,16 @@
    "path": "titles/1882096658.6b1613506038.json",
    "sha256": "6b16135060380008b05881b108db3642a5ac9392ca322603758330f083e64daf",
    "size": 25530
+  },
+  "1882598345": {
+   "name": "Shadow Warrior",
+   "classification": "Partially supported",
+   "count": 52,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/1882598345.34dce602c165.json",
+   "sha256": "34dce602c1651de40f8a0787da226e8df76bef14947c794a972fb7fdb22c0691",
+   "size": 1873698
   },
   "1906677498": {
    "name": "PAC-MAN MUSEUM+",
@@ -7103,6 +7335,12 @@
    "sha256": "496a02faf6df85d4a6c866c9524a21c48d9e0cab3c2d2ea634cc7f5020053284",
    "size": 2358822
   },
+  "2003514545": {
+   "name": "KickBeat Special Edition",
+   "classification": "Partially supported",
+   "count": 0,
+   "reason": "This title's event data is too large for the mobile apps."
+  },
   "2004939306": {
    "name": "Crysis 3 Remastered",
    "classification": "Testing",
@@ -7272,6 +7510,16 @@
    "path": "titles/2047319603.3ac817795416.json",
    "sha256": "3ac8177954168a357ce768b9103f0f7865a7610ad81d127669a10663d59818f1",
    "size": 331770
+  },
+  "2047813877": {
+   "name": "Tetraminos - Xbox Series X|S",
+   "classification": "Partially supported",
+   "count": 17,
+   "reason": null,
+   "revision": 25,
+   "path": "titles/2047813877.7b4271a10ac0.json",
+   "sha256": "7b4271a10ac0734ff654a6b96b7e6201160785aa095e802d4a08b7d0e573298e",
+   "size": 656785
   },
   "2052426459": {
    "name": "EA SPORTS\u2122 FIFA 16",
@@ -7578,10 +7826,10 @@
    "classification": "Supported",
    "count": 12,
    "reason": null,
-   "revision": 2,
-   "path": "titles/2143725369.505738ac048a.json",
-   "sha256": "505738ac048a3bcccd55d8a2fce695a1864f0c41e1102d7511d95b43d52e78b9",
-   "size": 8326
+   "revision": 26,
+   "path": "titles/2143725369.3b5927e29ead.json",
+   "sha256": "3b5927e29ead9613bb1f1df7ffb38ebfc77c0f52f058b00636acf3c3f9036572",
+   "size": 8753
   },
   "2144211794": {
    "name": "Iron Harvest Complete Edition",
