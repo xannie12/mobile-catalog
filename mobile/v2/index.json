@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 27,
- "generatedUtc": "2026-12-17T20:54:59Z",
+ "revision": 28,
+ "generatedUtc": "2026-12-18T23:04:20Z",
  "titles": {
   "2154930": {
    "name": "",
@@ -4713,6 +4713,16 @@
    "sha256": "09b0215060cb16016c07cfa8830da0619e15c6235b03af7aa760ebc6a131fdac",
    "size": 50299
   },
+  "950753176": {
+   "name": "Syberia 3",
+   "classification": "Supported",
+   "count": 40,
+   "reason": null,
+   "revision": 27,
+   "path": "titles/950753176.fcafb3e3b5f5.json",
+   "sha256": "fcafb3e3b5f5389ec58ac07cbe8924856538d3726561d692644847a4fdda692d",
+   "size": 47164
+  },
   "955101050": {
    "name": "",
    "classification": "Supported",
@@ -6678,10 +6688,10 @@
    "classification": "Supported",
    "count": 18,
    "reason": null,
-   "revision": 26,
-   "path": "titles/1820798557.b1ef04a87fc4.json",
-   "sha256": "b1ef04a87fc4a1a6c1bf62099d4d144fdb00225f1d98ea76007623f44e6de961",
-   "size": 11955
+   "revision": 27,
+   "path": "titles/1820798557.2862b93c3ed8.json",
+   "sha256": "2862b93c3ed8b164f6e1bea961f58ffdda54ba069b87f1fccb95a263849f6c31",
+   "size": 1003070
   },
   "1824138520": {
    "name": "Mirror's Edge Catalyst",
