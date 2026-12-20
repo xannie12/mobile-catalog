@@ -1,0 +1,46 @@
+{
+ "name": "Firewatch",
+ "source": "SteamVault Firewatch 100% walkthrough play order by day (Day1 turtle/raccoon, Day2 camera, Day77 bee, Day78 Ol' Shoshone tape, Day79 end); TA Xbox list/recipe events confirm ID-name mapping (1=Day1,2=Day2,3=Day76,4=Day77,5=Day79,6=Camera,7=Raccoon,8=Bee,9=Turtle,10=OlShoshone)",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Love Turts"
+  },
+  {
+   "id": "7",
+   "name": "The Life and Times of Raccoon Carter"
+  },
+  {
+   "id": "1",
+   "name": "\"Good first day.\""
+  },
+  {
+   "id": "6",
+   "name": "Shutter Bug"
+  },
+  {
+   "id": "2",
+   "name": "\"Back to work.\""
+  },
+  {
+   "id": "3",
+   "name": "\"Someone's out here.\""
+  },
+  {
+   "id": "8",
+   "name": "Bee Plot"
+  },
+  {
+   "id": "4",
+   "name": "\"Burn the place down.\""
+  },
+  {
+   "id": "10",
+   "name": "Ol' Shoshone"
+  },
+  {
+   "id": "5",
+   "name": "Firewatch"
+  }
+ ]
+}

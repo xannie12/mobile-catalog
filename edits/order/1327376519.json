@@ -1,0 +1,222 @@
+{
+ "name": "DOOM",
+ "source": "TrueAchievements/Xbox achievement list for ID-name mapping; campaign story/boss progression (E1M1, Into the Unknown, BFG/Cyberdemon, Hell Guards, Spider Mastermind, campaign complete), then SnapMap, multiplayer and DLC packs in release order (Unto the Evil, Hell Followed, Arcade, Bloodfall, Update 6.66)",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "E1M1"
+  },
+  {
+   "id": "21",
+   "name": "Thorough Shopper"
+  },
+  {
+   "id": "22",
+   "name": "Butcher"
+  },
+  {
+   "id": "13",
+   "name": "Timing is Everything"
+  },
+  {
+   "id": "8",
+   "name": "Up Close and Personal"
+  },
+  {
+   "id": "17",
+   "name": "A Gift from Beyond"
+  },
+  {
+   "id": "25",
+   "name": "Momentum Shift"
+  },
+  {
+   "id": "19",
+   "name": "Tinkering"
+  },
+  {
+   "id": "15",
+   "name": "Argent Overload"
+  },
+  {
+   "id": "9",
+   "name": "Specialist"
+  },
+  {
+   "id": "5",
+   "name": "Into the Unknown"
+  },
+  {
+   "id": "30",
+   "name": "An Old Friend"
+  },
+  {
+   "id": "1",
+   "name": "Shoot it Until it Dies"
+  },
+  {
+   "id": "23",
+   "name": "Rip and Tear"
+  },
+  {
+   "id": "24",
+   "name": "Juicin' It Up"
+  },
+  {
+   "id": "11",
+   "name": "Hot Swapper"
+  },
+  {
+   "id": "16",
+   "name": "Argent Fiend"
+  },
+  {
+   "id": "20",
+   "name": "Overclocked"
+  },
+  {
+   "id": "18",
+   "name": "The Circle is Complete"
+  },
+  {
+   "id": "2",
+   "name": "Outnumbered? No Problem"
+  },
+  {
+   "id": "12",
+   "name": "Historian"
+  },
+  {
+   "id": "14",
+   "name": "Every Nook and Cranny"
+  },
+  {
+   "id": "26",
+   "name": "IDDQD"
+  },
+  {
+   "id": "10",
+   "name": "IDKFA"
+  },
+  {
+   "id": "27",
+   "name": "What Else Ya Got?"
+  },
+  {
+   "id": "3",
+   "name": "Who's Next?"
+  },
+  {
+   "id": "6",
+   "name": "Knee-Deep in the Dead"
+  },
+  {
+   "id": "7",
+   "name": "A Toe Into Madness"
+  },
+  {
+   "id": "33",
+   "name": "Entryway"
+  },
+  {
+   "id": "31",
+   "name": "Shareware"
+  },
+  {
+   "id": "32",
+   "name": "No Rest for the Living"
+  },
+  {
+   "id": "28",
+   "name": "IPXSETUP.EXE"
+  },
+  {
+   "id": "29",
+   "name": "Combat tested, Doomguy approved"
+  },
+  {
+   "id": "34",
+   "name": "Tenderizing the Crops"
+  },
+  {
+   "id": "35",
+   "name": "Marked for Death"
+  },
+  {
+   "id": "36",
+   "name": "Motion in the Explosion"
+  },
+  {
+   "id": "37",
+   "name": "Sitting Duck"
+  },
+  {
+   "id": "38",
+   "name": "Computing with Style"
+  },
+  {
+   "id": "39",
+   "name": "Threat Assessment"
+  },
+  {
+   "id": "40",
+   "name": "Eat your Vitamins"
+  },
+  {
+   "id": "41",
+   "name": "Reaping all the Benefits"
+  },
+  {
+   "id": "42",
+   "name": "Beauty is Pain"
+  },
+  {
+   "id": "43",
+   "name": "Like Nobody is Watching"
+  },
+  {
+   "id": "45",
+   "name": "Go for the Gold"
+  },
+  {
+   "id": "46",
+   "name": "Arcade Stockpile"
+  },
+  {
+   "id": "44",
+   "name": "Filling the Trophy Case"
+  },
+  {
+   "id": "47",
+   "name": "Bowling for Gibs"
+  },
+  {
+   "id": "48",
+   "name": "Head First"
+  },
+  {
+   "id": "49",
+   "name": "Successful Launch"
+  },
+  {
+   "id": "50",
+   "name": "Fashion Fanatic"
+  },
+  {
+   "id": "51",
+   "name": "Insult to Injury"
+  },
+  {
+   "id": "52",
+   "name": "On Track"
+  },
+  {
+   "id": "53",
+   "name": "A Memorable Performance"
+  },
+  {
+   "id": "54",
+   "name": "Slotted for Success"
+  }
+ ]
+}

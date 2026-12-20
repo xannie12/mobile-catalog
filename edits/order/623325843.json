@@ -1,0 +1,174 @@
+{
+ "name": "Cuphead",
+ "source": "SteamVault Cuphead achievement walkthrough order (Isle I-III/Hell progression with parry/misc interleaved, then DLC Isle IV and mastery/A/S-rank cleanup last), cross-checked against TA Xbox 42 list and Steam 100% guide progression (Taking Names, Walk/Day/Trip, Casino, Devil, Souls Saved, DLC); catalog recipe events confirm ID-name mapping (4=DefeatBoss/Taking Names through 46=Paladin, incl. 44=HP9/Hearty, 45=DefeatDevilPhase2/A Horrible Night To Have a Curse)",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Taking Names"
+  },
+  {
+   "id": "20",
+   "name": "Parry Persistance"
+  },
+  {
+   "id": "21",
+   "name": "Parry Performance"
+  },
+  {
+   "id": "29",
+   "name": "Cutting Corners"
+  },
+  {
+   "id": "5",
+   "name": "A Walk in the Park"
+  },
+  {
+   "id": "24",
+   "name": "Perfect Run"
+  },
+  {
+   "id": "26",
+   "name": "Ceramic Strike"
+  },
+  {
+   "id": "6",
+   "name": "A Day at the Fair"
+  },
+  {
+   "id": "25",
+   "name": "Porcelain Power"
+  },
+  {
+   "id": "16",
+   "name": "Magician Lord"
+  },
+  {
+   "id": "7",
+   "name": "A Trip Downtown"
+  },
+  {
+   "id": "30",
+   "name": "Bouncing Ball"
+  },
+  {
+   "id": "8",
+   "name": "Casino Night"
+  },
+  {
+   "id": "10",
+   "name": "Swing You Sinner"
+  },
+  {
+   "id": "32",
+   "name": "Souls Saved"
+  },
+  {
+   "id": "35",
+   "name": "Alive and Kicking"
+  },
+  {
+   "id": "18",
+   "name": "Coffers Full"
+  },
+  {
+   "id": "38",
+   "name": "The Latest Sensation"
+  },
+  {
+   "id": "31",
+   "name": "Selling Out"
+  },
+  {
+   "id": "17",
+   "name": "Butter-and-Egg Man"
+  },
+  {
+   "id": "12",
+   "name": "Sheriff"
+  },
+  {
+   "id": "15",
+   "name": "King"
+  },
+  {
+   "id": "33",
+   "name": "A Vacation in the Wilds"
+  },
+  {
+   "id": "11",
+   "name": "Put On a Show"
+  },
+  {
+   "id": "41",
+   "name": "Compliments to the Chef"
+  },
+  {
+   "id": "39",
+   "name": "Checkmate"
+  },
+  {
+   "id": "19",
+   "name": "High Roller"
+  },
+  {
+   "id": "27",
+   "name": "Rolling Sixes"
+  },
+  {
+   "id": "45",
+   "name": "A Horrible Night To Have a Curse"
+  },
+  {
+   "id": "36",
+   "name": "Decadent"
+  },
+  {
+   "id": "37",
+   "name": "The Golden Touch"
+  },
+  {
+   "id": "13",
+   "name": "Boss"
+  },
+  {
+   "id": "14",
+   "name": "Mayor"
+  },
+  {
+   "id": "23",
+   "name": "Pacifist"
+  },
+  {
+   "id": "44",
+   "name": "Hearty"
+  },
+  {
+   "id": "46",
+   "name": "Paladin"
+  },
+  {
+   "id": "28",
+   "name": "Bravo Zulu P-26"
+  },
+  {
+   "id": "22",
+   "name": "Beat The Devil At His Own Game"
+  },
+  {
+   "id": "40",
+   "name": "A King's Admiration"
+  },
+  {
+   "id": "34",
+   "name": "Ranger"
+  },
+  {
+   "id": "43",
+   "name": "The High Hat"
+  },
+  {
+   "id": "42",
+   "name": "Cooked to Perfection"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "name": "Ori and the Blind Forest: Definitive Edition",
+ "source": "SteamVault Ori Definitive Edition achievement walkthrough order (early secrets/ability point, story progression Sunken Glades to Mt Horu interleaved with combat/collection, cleanup and Hard/One Life challenge runs last), cross-checked against TA Xbox 57 list story order and Ori wiki unmissable order; catalog recipe events confirm ID-name mapping (1=CompletePrologue through 58=BeatOneLifeMode, 52=CompleteLostGrove/Out of the Darkness)",
+ "achievements": [
+  {
+   "id": "22",
+   "name": "So many secrets"
+  },
+  {
+   "id": "20",
+   "name": "Choices Choices"
+  },
+  {
+   "id": "1",
+   "name": "The Journey Begins"
+  },
+  {
+   "id": "25",
+   "name": "Marking the way"
+  },
+  {
+   "id": "2",
+   "name": "The Ancient Being"
+  },
+  {
+   "id": "19",
+   "name": "A New Path"
+  },
+  {
+   "id": "3",
+   "name": "Get back here!"
+  },
+  {
+   "id": "42",
+   "name": "Self Destruction"
+  },
+  {
+   "id": "4",
+   "name": "Lets be Friends"
+  },
+  {
+   "id": "5",
+   "name": "Rotten Inside"
+  },
+  {
+   "id": "6",
+   "name": "Run for your Life"
+  },
+  {
+   "id": "7",
+   "name": "Close call"
+  },
+  {
+   "id": "26",
+   "name": "Halfway There"
+  },
+  {
+   "id": "16",
+   "name": "Life Saver"
+  },
+  {
+   "id": "17",
+   "name": "Deadly Detonation"
+  },
+  {
+   "id": "8",
+   "name": "Obtaining Clarity"
+  },
+  {
+   "id": "40",
+   "name": "Deadly Dodge"
+  },
+  {
+   "id": "43",
+   "name": "Crushing Blow"
+  },
+  {
+   "id": "9",
+   "name": "Solid Ground"
+  },
+  {
+   "id": "10",
+   "name": "Fight to live another day"
+  },
+  {
+   "id": "11",
+   "name": "Top of the World"
+  },
+  {
+   "id": "12",
+   "name": "Into the Fire"
+  },
+  {
+   "id": "13",
+   "name": "Rekindle"
+  },
+  {
+   "id": "14",
+   "name": "Love"
+  },
+  {
+   "id": "15",
+   "name": "The Journey Ends"
+  },
+  {
+   "id": "51",
+   "name": "Raider Run"
+  },
+  {
+   "id": "31",
+   "name": "Power Player"
+  },
+  {
+   "id": "41",
+   "name": "Flying Fury"
+  },
+  {
+   "id": "46",
+   "name": "Flame Master"
+  },
+  {
+   "id": "48",
+   "name": "Airborne"
+  },
+  {
+   "id": "23",
+   "name": "Seasoned Explorer"
+  },
+  {
+   "id": "55",
+   "name": "Explosive Lobb"
+  },
+  {
+   "id": "18",
+   "name": "Deadly Deflection"
+  },
+  {
+   "id": "52",
+   "name": "Out of the Darkness"
+  },
+  {
+   "id": "32",
+   "name": "Soul Master"
+  },
+  {
+   "id": "28",
+   "name": "Good Eye"
+  },
+  {
+   "id": "33",
+   "name": "Utility Master"
+  },
+  {
+   "id": "29",
+   "name": "Safe and Sound"
+  },
+  {
+   "id": "34",
+   "name": "Combat Master"
+  },
+  {
+   "id": "37",
+   "name": "Master Guardian"
+  },
+  {
+   "id": "35",
+   "name": "Phenom"
+  },
+  {
+   "id": "36",
+   "name": "Powerhouse"
+  },
+  {
+   "id": "27",
+   "name": "World at your feet"
+  },
+  {
+   "id": "38",
+   "name": "Juggle Master"
+  },
+  {
+   "id": "44",
+   "name": "Stomp Master"
+  },
+  {
+   "id": "30",
+   "name": "Master of the Forest"
+  },
+  {
+   "id": "54",
+   "name": "Lightning Fast"
+  },
+  {
+   "id": "45",
+   "name": "Blast Master"
+  },
+  {
+   "id": "24",
+   "name": "No stone unturned"
+  },
+  {
+   "id": "21",
+   "name": "Deadly Dash"
+  },
+  {
+   "id": "57",
+   "name": "Formidable"
+  },
+  {
+   "id": "39",
+   "name": "Bash Master"
+  },
+  {
+   "id": "56",
+   "name": "Light Burst Master"
+  },
+  {
+   "id": "47",
+   "name": "Supersonic"
+  },
+  {
+   "id": "50",
+   "name": "Elite"
+  },
+  {
+   "id": "49",
+   "name": "Immortal"
+  },
+  {
+   "id": "58",
+   "name": "Unhinged"
+  }
+ ]
+}

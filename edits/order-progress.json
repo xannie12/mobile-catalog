@@ -1,0 +1,5665 @@
+{
+ "totalCatalog": 807,
+ "supported": 506,
+ "partially": 196,
+ "testing": 105,
+ "done": [
+  "2143725369",
+  "398011207",
+  "702634063",
+  "722916288",
+  "903716936",
+  "949699803"
+ ],
+ "titles": [
+  {
+   "titleId": "102287491",
+   "name": "",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "212246852",
+   "name": "",
+   "classification": "Supported",
+   "count": 34,
+   "hasPayload": true
+  },
+  {
+   "titleId": "226054795",
+   "name": "",
+   "classification": "Testing",
+   "count": 98,
+   "hasPayload": true
+  },
+  {
+   "titleId": "351450132",
+   "name": "",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "568182861",
+   "name": "",
+   "classification": "Supported",
+   "count": 57,
+   "hasPayload": true
+  },
+  {
+   "titleId": "572054432",
+   "name": "",
+   "classification": "Supported",
+   "count": 61,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1017462859",
+   "name": "",
+   "classification": "Supported",
+   "count": 32,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1663711933",
+   "name": "",
+   "classification": "Supported",
+   "count": 1,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1696012554",
+   "name": "",
+   "classification": "Supported",
+   "count": 85,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1724764656",
+   "name": "",
+   "classification": "Supported",
+   "count": 91,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1741728886",
+   "name": "",
+   "classification": "Supported",
+   "count": 54,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1955779192",
+   "name": "",
+   "classification": "Supported",
+   "count": 66,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2029804115",
+   "name": "",
+   "classification": "Supported",
+   "count": 72,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2130778777",
+   "name": "",
+   "classification": "Partially supported",
+   "count": 19,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1019936697",
+   "name": "#IDARB",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "923363413",
+   "name": "'n Verlore Verstand",
+   "classification": "Supported",
+   "count": 51,
+   "hasPayload": true
+  },
+  {
+   "titleId": "28833378",
+   "name": "10 Second Ninja X",
+   "classification": "Partially supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1798197019",
+   "name": "1001 Spikes",
+   "classification": "Partially supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "248795863",
+   "name": "2020: My Country",
+   "classification": "Supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "432277292",
+   "name": "6180 the moon",
+   "classification": "Supported",
+   "count": 16,
+   "hasPayload": true
+  },
+  {
+   "titleId": "60633334",
+   "name": "7 Days to Die",
+   "classification": "Testing",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1745806870",
+   "name": "7 Days to Die (Game Preview)",
+   "classification": "Supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1730971667",
+   "name": "7 Days to Die - Console Edition (Game Preview)",
+   "classification": "Supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "506071367",
+   "name": "8-bit Adventure Anthology: Volume I",
+   "classification": "Supported",
+   "count": 18,
+   "hasPayload": true
+  },
+  {
+   "titleId": "155427331",
+   "name": "8DAYS",
+   "classification": "Partially supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "524849647",
+   "name": "99Vidas",
+   "classification": "Partially supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "278981929",
+   "name": "[PROTOTYPE]",
+   "classification": "Partially supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "795498692",
+   "name": "A Boy and His Blob",
+   "classification": "Partially supported",
+   "count": 21,
+   "hasPayload": true
+  },
+  {
+   "titleId": "88086791",
+   "name": "A KING'S TALE: FINAL FANTASY XV",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "758556857",
+   "name": "A Knight's Quest",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1964136723",
+   "name": "A Walk in the Dark",
+   "classification": "Supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "14175839",
+   "name": "Abo Khashem",
+   "classification": "Partially supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "537908737",
+   "name": "Absolute Drift: Zen Edition",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "949699803",
+   "name": "ABZU",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2143725369",
+   "name": "ABZU",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "780447366",
+   "name": "ACA NEOGEO 2020 SUPER BASEBALL",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1029263181",
+   "name": "ACA NEOGEO 3 COUNT BOUT",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1060271764",
+   "name": "ACA NEOGEO AERO FIGHTERS 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1758359164",
+   "name": "ACA NEOGEO AERO FIGHTERS 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "159107312",
+   "name": "ACA NEOGEO AERO FIGHTERS 3",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "520926262",
+   "name": "ACA NEOGEO AGGRESSORS OF DARK KOMBAT",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "243517096",
+   "name": "ACA NEOGEO ALPHA MISSION II",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "256509266",
+   "name": "ACA NEOGEO ART OF FIGHTING",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "161766155",
+   "name": "ACA NEOGEO ART OF FIGHTING 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1052909776",
+   "name": "ACA NEOGEO ART OF FIGHTING 3",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "955101050",
+   "name": "ACA NEOGEO BASEBALL STARS 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "667599199",
+   "name": "ACA NEOGEO BASEBALL STARS PROFESSIONAL",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "732054872",
+   "name": "ACA NEOGEO BIG TOURNAMENT GOLF",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "444344386",
+   "name": "ACA NEOGEO BLAZING STAR",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "226038481",
+   "name": "ACA NEOGEO BLUE'S JOURNEY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "793248549",
+   "name": "ACA NEOGEO BURNING FIGHT",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "242573625",
+   "name": "ACA NEOGEO CROSSED SWORDS",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "413691677",
+   "name": "ACA NEOGEO CYBER-LIP",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1029347426",
+   "name": "ACA NEOGEO FATAL FURY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "205568590",
+   "name": "ACA NEOGEO FATAL FURY 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "57524562",
+   "name": "ACA NEOGEO FATAL FURY 3",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "254946653",
+   "name": "ACA NEOGEO FATAL FURY SPECIAL",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "832603893",
+   "name": "ACA NEOGEO FOOTBALL FRENZY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "328764378",
+   "name": "ACA NEOGEO GALAXY FIGHT: UNIVERSAL WARRIORS",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "934133999",
+   "name": "ACA NEOGEO GAROU: MARK OF THE WOLVES",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "641616197",
+   "name": "ACA NEOGEO GHOST PILOTS",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1032108691",
+   "name": "ACA NEOGEO Gururin",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "887831702",
+   "name": "ACA NEOGEO KARNOV'S REVENGE",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1070225934",
+   "name": "ACA NEOGEO KING OF THE MONSTERS",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "634582679",
+   "name": "ACA NEOGEO KING OF THE MONSTERS 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "213848957",
+   "name": "ACA NEOGEO KIZUNA ENCOUNTER",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "442683589",
+   "name": "ACA NEOGEO LAST RESORT",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "742489013",
+   "name": "ACA NEOGEO LEAGUE BOWLING",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "835935489",
+   "name": "ACA NEOGEO MAGICAL DROP II",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "174349332",
+   "name": "ACA NEOGEO MAGICAL DROP III",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1026198597",
+   "name": "ACA NEOGEO MAGICIAN LORD",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "390641336",
+   "name": "ACA NEOGEO METAL SLUG",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "398132983",
+   "name": "ACA NEOGEO METAL SLUG 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "983914761",
+   "name": "ACA NEOGEO METAL SLUG 3",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "304633817",
+   "name": "ACA NEOGEO METAL SLUG 4",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "70786264",
+   "name": "ACA NEOGEO METAL SLUG 5",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "731026222",
+   "name": "ACA NEOGEO METAL SLUG X",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1028912261",
+   "name": "ACA NEOGEO Money Puzzle Exchanger",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "154672501",
+   "name": "ACA NEOGEO MUTATION NATION",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "511809777",
+   "name": "ACA NEOGEO NAM-1975",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1048340327",
+   "name": "ACA NEOGEO NEO GEO CUP '98: THE ROAD TO THE VICTORY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "398726065",
+   "name": "ACA NEOGEO NINJA COMBAT",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "474481668",
+   "name": "ACA NEOGEO NINJA COMMANDO",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "417991280",
+   "name": "ACA NEOGEO NINJA MASTER'S",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "261362691",
+   "name": "ACA NEOGEO OVER TOP",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "53182103",
+   "name": "ACA NEOGEO PLEASURE GOAL\uff1a 5 ON 5 MINI SOCCER",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "958591661",
+   "name": "ACA NEOGEO POWER SPIKES II",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "118523577",
+   "name": "ACA NEOGEO PREHISTORIC ISLE 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "608710317",
+   "name": "ACA NEOGEO PULSTAR",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "895307472",
+   "name": "ACA NEOGEO PUZZLE BOBBLE",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "483384785",
+   "name": "ACA NEOGEO PUZZLE BOBBLE 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "195304463",
+   "name": "ACA NEOGEO PUZZLED",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "234402163",
+   "name": "ACA NEOGEO RAGNAGARD",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "356219446",
+   "name": "ACA NEOGEO REAL BOUT FATAL FURY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "414115213",
+   "name": "ACA NEOGEO REAL BOUT FATAL FURY 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "418426882",
+   "name": "ACA NEOGEO REAL BOUT FATAL FURY SPECIAL",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "311788161",
+   "name": "ACA NEOGEO RIDING HERO",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "297019183",
+   "name": "ACA NEOGEO ROBO ARMY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "241082371",
+   "name": "ACA NEOGEO SAMURAI SHODOWN",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "922642042",
+   "name": "ACA NEOGEO SAMURAI SHODOWN II",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "487401027",
+   "name": "ACA NEOGEO SAMURAI SHODOWN III",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "834096794",
+   "name": "ACA NEOGEO SAMURAI SHODOWN IV",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "716607571",
+   "name": "ACA NEOGEO SAMURAI SHODOWN V",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "428977306",
+   "name": "ACA NEOGEO SAMURAI SHODOWN V SPECIAL",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "716586524",
+   "name": "ACA NEOGEO SAVAGE REIGN",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "558708272",
+   "name": "ACA NEOGEO SENGOKU",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "573865743",
+   "name": "ACA NEOGEO SENGOKU 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "103559008",
+   "name": "ACA NEOGEO SENGOKU 3",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "625867999",
+   "name": "ACA NEOGEO SHOCK TROOPERS",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "53958575",
+   "name": "ACA NEOGEO SHOCK TROOPERS 2nd Squad",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "320447882",
+   "name": "ACA NEOGEO SOCCER BRAWL",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "209206780",
+   "name": "ACA NEOGEO SPIN MASTER",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "558961534",
+   "name": "ACA NEOGEO STAKES WINNER",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "729334030",
+   "name": "ACA NEOGEO STAKES WINNER 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "537999743",
+   "name": "ACA NEOGEO STREET HOOP",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "483389840",
+   "name": "ACA NEOGEO STRIKERS 1945 PLUS",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "974778520",
+   "name": "ACA NEOGEO SUPER SIDEKICKS",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "499338555",
+   "name": "ACA NEOGEO SUPER SIDEKICKS 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "347840480",
+   "name": "ACA NEOGEO SUPER SIDEKICKS 3 : THE NEXT GLORY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "300527443",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '94",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "605012161",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '95",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "426534329",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '96",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "419725624",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '97",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "552749870",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '98",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "983906598",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '99",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "420401391",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS 2000",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "442527816",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS 2001",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "71300661",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS 2002",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "678033734",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS 2003",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "931272630",
+   "name": "ACA NEOGEO THE LAST BLADE",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "650424753",
+   "name": "ACA NEOGEO THE LAST BLADE 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "959969019",
+   "name": "ACA NEOGEO THE SUPER SPY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "317593469",
+   "name": "ACA NEOGEO THE ULTIMATE 11: SNK FOOTBALL CHAMPIONSHIP",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "826772592",
+   "name": "ACA NEOGEO THRASH RALLY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "743775769",
+   "name": "ACA NEOGEO TOP HUNTER RODDY & CATHY",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "551470178",
+   "name": "ACA NEOGEO TOP PLAYERS GOLF",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "610645839",
+   "name": "ACA NEOGEO TWINKLE STAR SPRITES",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "436482050",
+   "name": "ACA NEOGEO WAKU WAKU 7",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "662536568",
+   "name": "ACA NEOGEO WORLD HEROES",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "690811594",
+   "name": "ACA NEOGEO WORLD HEROES 2",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "15605529",
+   "name": "ACA NEOGEO WORLD HEROES 2 JET",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1072246689",
+   "name": "ACA NEOGEO WORLD HEROES PERFECT",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "117254224",
+   "name": "ACA NEOGEO ZED BLADE",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "309144982",
+   "name": "ACA NEOGEO ZUPAPA!",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "517595685",
+   "name": "Action Henk",
+   "classification": "Partially supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "836529825",
+   "name": "Active Soccer 2 DX",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "711714069",
+   "name": "Agatha Christie - The ABC Murders (Xbox One)",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2088234021",
+   "name": "Agatha Christie - The ABC Murders (Xbox Series)",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "897067440",
+   "name": "Age of Empires: Definitive Edition",
+   "classification": "Supported",
+   "count": 44,
+   "hasPayload": true
+  },
+  {
+   "titleId": "614295058",
+   "name": "Age of Empires\u00ae: Castle Siege",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1835497756",
+   "name": "Agents of Mayhem",
+   "classification": "Testing",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1053016727",
+   "name": "Air Guitar Warrior for Kinect",
+   "classification": "Partially supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "863173950",
+   "name": "Air Guitar Warrior Gamepad Edition",
+   "classification": "Supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1115757811",
+   "name": "Alien: Isolation",
+   "classification": "Partially supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "173777692",
+   "name": "Alto's Adventure",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "438766205",
+   "name": "Anarcute",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "882816773",
+   "name": "Animated Puzzles Star",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2115534787",
+   "name": "Another World - 20th Anniversary Edition",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "652901378",
+   "name": "APB Reloaded",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "175227487",
+   "name": "Apex Legends",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "244952910",
+   "name": "Aragami",
+   "classification": "Supported",
+   "count": 51,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1678543324",
+   "name": "Aragami 2",
+   "classification": "Supported",
+   "count": 44,
+   "hasPayload": true
+  },
+  {
+   "titleId": "416307002",
+   "name": "ARCADE GAME SERIES - DIG DUG",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "588577476",
+   "name": "ARCADE GAME SERIES - GALAGA",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "759471095",
+   "name": "ARCADE GAME SERIES - Ms. PAC-MAN",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "274976276",
+   "name": "ARCADE GAME SERIES - PAC-MAN",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "983730484",
+   "name": "ARK: Survival Evolved",
+   "classification": "Supported",
+   "count": 33,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1820798557",
+   "name": "Arkheron",
+   "classification": "Supported",
+   "count": 18,
+   "hasPayload": true
+  },
+  {
+   "titleId": "682100179",
+   "name": "Armello",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "524641908",
+   "name": "Assassin's Creed Chronicles: China",
+   "classification": "Supported",
+   "count": 18,
+   "hasPayload": true
+  },
+  {
+   "titleId": "132590840",
+   "name": "Assassin's Creed Chronicles: India",
+   "classification": "Supported",
+   "count": 18,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1445607414",
+   "name": "Assassin's Creed Chronicles: Russia",
+   "classification": "Supported",
+   "count": 17,
+   "hasPayload": true
+  },
+  {
+   "titleId": "556718860",
+   "name": "Assassin's Creed IV Black Flag",
+   "classification": "Testing",
+   "count": 60,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1998461943",
+   "name": "Assassin's Creed Unity",
+   "classification": "Testing",
+   "count": 57,
+   "hasPayload": true
+  },
+  {
+   "titleId": "514291876",
+   "name": "Assassin's Creed\u00ae The Ezio Collection",
+   "classification": "Testing",
+   "count": 149,
+   "hasPayload": true
+  },
+  {
+   "titleId": "487844727",
+   "name": "Assault Android Cactus",
+   "classification": "Supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "686748290",
+   "name": "Atari Flashback Classics Vol. 1",
+   "classification": "Supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "547436161",
+   "name": "Atari Flashback Classics Vol. 2",
+   "classification": "Supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "968268482",
+   "name": "Atari Flashback Classics Vol. 3",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "55549300",
+   "name": "Axiom Verge",
+   "classification": "Supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1049928193",
+   "name": "Azkend 2 The World Beneath",
+   "classification": "Supported",
+   "count": 16,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1874517267",
+   "name": "Back to Belt",
+   "classification": "Supported",
+   "count": 25,
+   "hasPayload": true
+  },
+  {
+   "titleId": "975485641",
+   "name": "Back to the Future: The Game - 30th Anniversary Edition",
+   "classification": "Supported",
+   "count": 59,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1049347840",
+   "name": "Banner Saga 3",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "892299738",
+   "name": "Bard's Gold",
+   "classification": "Supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "626624492",
+   "name": "Baseball Riot",
+   "classification": "Supported",
+   "count": 16,
+   "hasPayload": true
+  },
+  {
+   "titleId": "122277778",
+   "name": "Bastion",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "23570566",
+   "name": "Batman - The Telltale Series - Episode 1: Realm of Shadows",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "20391045",
+   "name": "Batman: Return to Arkham - Arkham Asylum",
+   "classification": "Testing",
+   "count": 47,
+   "hasPayload": true
+  },
+  {
+   "titleId": "514006173",
+   "name": "Batman: Return to Arkham - Arkham City",
+   "classification": "Testing",
+   "count": 70,
+   "hasPayload": true
+  },
+  {
+   "titleId": "338995079",
+   "name": "Batman: The Enemy Within - Episode 1",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "360551610",
+   "name": "Batman: The Enemy Within - The Telltale Series",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "832828665",
+   "name": "Batman: The Telltale Series",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1479758055",
+   "name": "Batman\u2122: Arkham Knight",
+   "classification": "Supported",
+   "count": 113,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1025057816",
+   "name": "Battle Ages",
+   "classification": "Supported",
+   "count": 16,
+   "hasPayload": true
+  },
+  {
+   "titleId": "366603565",
+   "name": "BATTLE GAREGGA Rev.2016",
+   "classification": "Testing",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "972461615",
+   "name": "Battle Islands",
+   "classification": "Supported",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "233177124",
+   "name": "Battle Islands: Commanders",
+   "classification": "Supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "350348742",
+   "name": "Battle Worlds: Kronos",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1863651407",
+   "name": "Battleborn",
+   "classification": "Supported",
+   "count": 60,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1386529057",
+   "name": "Battlefield 1",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1484511986",
+   "name": "Battlefield 4",
+   "classification": "Supported",
+   "count": 67,
+   "hasPayload": true
+  },
+  {
+   "titleId": "301917535",
+   "name": "Battlefield Hardline",
+   "classification": "Supported",
+   "count": 63,
+   "hasPayload": true
+  },
+  {
+   "titleId": "256364670",
+   "name": "Battlefield V",
+   "classification": "Supported",
+   "count": 21,
+   "hasPayload": true
+  },
+  {
+   "titleId": "810050544",
+   "name": "Beach Buggy Racing",
+   "classification": "Partially supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1050692306",
+   "name": "Beast Quest",
+   "classification": "Partially supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "33016317",
+   "name": "Beatsplosion for Kinect",
+   "classification": "Supported",
+   "count": 18,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1056122017",
+   "name": "Bedlam",
+   "classification": "Supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "139697962",
+   "name": "Beholder Complete Edition",
+   "classification": "Partially supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "529578794",
+   "name": "Ben-Hur",
+   "classification": "Supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2146803891",
+   "name": "Beyond Eyes",
+   "classification": "Supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "298354887",
+   "name": "BIOHAZARD 7 resident evil \u30b0\u30ed\u30c6\u30b9\u30afVer.",
+   "classification": "Supported",
+   "count": 58,
+   "hasPayload": true
+  },
+  {
+   "titleId": "918284490",
+   "name": "BIOHAZARD RE:2 Z Version",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "996030243",
+   "name": "BioShock 2 Remastered",
+   "classification": "Supported",
+   "count": 56,
+   "hasPayload": true
+  },
+  {
+   "titleId": "699731308",
+   "name": "BioShock Infinite: The Complete Edition",
+   "classification": "Supported",
+   "count": 83,
+   "hasPayload": true
+  },
+  {
+   "titleId": "367004125",
+   "name": "BioShock Remastered",
+   "classification": "Supported",
+   "count": 66,
+   "hasPayload": true
+  },
+  {
+   "titleId": "338768437",
+   "name": "Black The Fall",
+   "classification": "Supported",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "366165352",
+   "name": "Blacksad - Under the Skin (Xbox One)",
+   "classification": "Supported",
+   "count": 39,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2039195750",
+   "name": "Blacksad - Under the Skin (Xbox Series)",
+   "classification": "Supported",
+   "count": 39,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1978100872",
+   "name": "Blind Postman",
+   "classification": "Supported",
+   "count": 134,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1749109669",
+   "name": "Blind Postman (Windows)",
+   "classification": "Supported",
+   "count": 134,
+   "hasPayload": true
+  },
+  {
+   "titleId": "598864782",
+   "name": "Blue Angels Aerobatic Flight Simulator",
+   "classification": "Supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2038811741",
+   "name": "Blue Estate",
+   "classification": "Partially supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "231858691",
+   "name": "Bomber Crew",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "412294483",
+   "name": "Boom Ball 2 for Kinect",
+   "classification": "Partially supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "548573603",
+   "name": "Boom Ball 3 for Kinect",
+   "classification": "Partially supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "480844745",
+   "name": "Boom Ball for Kinect",
+   "classification": "Partially supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1204533074",
+   "name": "Borderlands 2",
+   "classification": "Testing",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1246613109",
+   "name": "Borderlands: The Pre-Sequel",
+   "classification": "Testing",
+   "count": 63,
+   "hasPayload": true
+  },
+  {
+   "titleId": "58039508",
+   "name": "Bridge Constructor Portal",
+   "classification": "Testing",
+   "count": 26,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2030417191",
+   "name": "Bridge Constructor: The Walking Dead",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1907372052",
+   "name": "BROK the InvestiGator",
+   "classification": "Supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "232457702",
+   "name": "Broken Age",
+   "classification": "Partially supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "73782745",
+   "name": "Brothers: a Tale of Two Sons",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1945255835",
+   "name": "Bunny Factory",
+   "classification": "Supported",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1037514907",
+   "name": "Burnout Paradise Remastered",
+   "classification": "Partially supported",
+   "count": 56,
+   "hasPayload": true
+  },
+  {
+   "titleId": "171879377",
+   "name": "Call of Cthulhu",
+   "classification": "Partially supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "80579825",
+   "name": "Call of Duty: Black Ops III",
+   "classification": "Supported",
+   "count": 98,
+   "hasPayload": true
+  },
+  {
+   "titleId": "875417719",
+   "name": "Call of Duty\u00ae: Advanced Warfare",
+   "classification": "Supported",
+   "count": 90,
+   "hasPayload": true
+  },
+  {
+   "titleId": "572802557",
+   "name": "Call of Duty\u00ae: Ghosts",
+   "classification": "Supported",
+   "count": 91,
+   "hasPayload": true
+  },
+  {
+   "titleId": "754791096",
+   "name": "Call of Duty\u00ae: Infinite Warfare",
+   "classification": "Supported",
+   "count": 88,
+   "hasPayload": true
+  },
+  {
+   "titleId": "796798669",
+   "name": "Call of Duty\u00ae: Infinite Warfare",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "609700427",
+   "name": "Call of Duty\u00ae: Modern Warfare\u00ae",
+   "classification": "Supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "59903186",
+   "name": "Call of Duty\u00ae: Modern Warfare\u00ae 2 Campaign Remastered",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2154930",
+   "name": "Call of Duty\u00ae: Modern Warfare\u00ae Remastered",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "649881449",
+   "name": "Call of Duty\u00ae: Modern Warfare\u00ae Remastered",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "545844082",
+   "name": "Call of Duty\u00ae: WWII",
+   "classification": "Supported",
+   "count": 90,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2014729842",
+   "name": "Car For Sale Simulator 2023",
+   "classification": "Supported",
+   "count": 63,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2117315513",
+   "name": "Car for Sale Simulator 2023 - Desktop",
+   "classification": "Supported",
+   "count": 62,
+   "hasPayload": true
+  },
+  {
+   "titleId": "386788672",
+   "name": "Cars 3: Driven to Win",
+   "classification": "Testing",
+   "count": 21,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1501266033",
+   "name": "CastleStorm - Definitive Edition",
+   "classification": "Supported",
+   "count": 46,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1835818566",
+   "name": "CHAOS;CHILD",
+   "classification": "Partially supported",
+   "count": 34,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1936845110",
+   "name": "Cities: Skylines - Remastered",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "748474487",
+   "name": "Cities: Skylines - Windows 10 Edition",
+   "classification": "Supported",
+   "count": 122,
+   "hasPayload": true
+  },
+  {
+   "titleId": "348040448",
+   "name": "Clouds & Sheep 2",
+   "classification": "Supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "793598300",
+   "name": "CODE VEIN",
+   "classification": "Supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1936671821",
+   "name": "CODE VEIN",
+   "classification": "Supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "199746733",
+   "name": "Conan Exiles",
+   "classification": "Supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "891310449",
+   "name": "Cosmo Run",
+   "classification": "Supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "461173340",
+   "name": "Crimson Dragon",
+   "classification": "Testing",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "706918470",
+   "name": "Crimsonland",
+   "classification": "Supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2123216194",
+   "name": "Crysis 2 Remastered",
+   "classification": "Testing",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2004939306",
+   "name": "Crysis 3 Remastered",
+   "classification": "Testing",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2077764934",
+   "name": "Crysis Remastered",
+   "classification": "Testing",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "623325843",
+   "name": "Cuphead",
+   "classification": "Supported",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1033012343",
+   "name": "D4: Dark Dreams Don't Die",
+   "classification": "Testing",
+   "count": 78,
+   "hasPayload": true
+  },
+  {
+   "titleId": "694107204",
+   "name": "Dance Central Spotlight",
+   "classification": "Partially supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "69975722",
+   "name": "Dangun Feveron",
+   "classification": "Testing",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1540549950",
+   "name": "DARK SOULS II: Scholar of the First Sin",
+   "classification": "Testing",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1041486048",
+   "name": "DARK SOULS III",
+   "classification": "Supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "125226722",
+   "name": "DARK SOULS: REMASTERED",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "856892583",
+   "name": "Darksiders II Deathinitive Edition",
+   "classification": "Testing",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "777107394",
+   "name": "DayZ",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "102425831",
+   "name": "Dead by Daylight",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "502883447",
+   "name": "Dead Island Retro Revenge",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "907587004",
+   "name": "Dead Island: Riptide Definitive Edition",
+   "classification": "Testing",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "406842057",
+   "name": "Dead Rising",
+   "classification": "Testing",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "320506923",
+   "name": "Dead Rising 2",
+   "classification": "Partially supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "274219762",
+   "name": "Dead Rising 2 Off the Record",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1923160643",
+   "name": "Dead Rising 3",
+   "classification": "Partially supported",
+   "count": 79,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1270951403",
+   "name": "Dead Rising 4",
+   "classification": "Partially supported",
+   "count": 104,
+   "hasPayload": true
+  },
+  {
+   "titleId": "749916287",
+   "name": "Dead Rising 4 (PC)",
+   "classification": "Partially supported",
+   "count": 104,
+   "hasPayload": true
+  },
+  {
+   "titleId": "629798227",
+   "name": "Deadpool",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "903716936",
+   "name": "Dear Esther: Landmark Edition",
+   "classification": "Supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "539284782",
+   "name": "Decay - The Mare",
+   "classification": "Partially supported",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "279141868",
+   "name": "Demetrios - The BIG Cynical Adventure",
+   "classification": "Partially supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2073798996",
+   "name": "Demon's Tier+",
+   "classification": "Supported",
+   "count": 18,
+   "hasPayload": true
+  },
+  {
+   "titleId": "247546985",
+   "name": "Destiny",
+   "classification": "Supported",
+   "count": 60,
+   "hasPayload": true
+  },
+  {
+   "titleId": "144389848",
+   "name": "Destiny 2",
+   "classification": "Supported",
+   "count": 23,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1089570315",
+   "name": "Devil May Cry 4 Special Edition",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "528369592",
+   "name": "Devil May Cry HD Collection",
+   "classification": "Testing",
+   "count": 99,
+   "hasPayload": true
+  },
+  {
+   "titleId": "858411141",
+   "name": "Die for Valhalla!",
+   "classification": "Supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "527255540",
+   "name": "Dishonored 2",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1100121502",
+   "name": "Dishonored\u00ae Definitive Edition",
+   "classification": "Supported",
+   "count": 80,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1627819535",
+   "name": "Dishonored\u00ae Definitive Edition (PC)",
+   "classification": "Supported",
+   "count": 78,
+   "hasPayload": true
+  },
+  {
+   "titleId": "137510457",
+   "name": "Dishonored\u00ae: Death of the Outsider\u2122",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1805483741",
+   "name": "Dishonored\u00ae: Death of the Outsider\u2122 (PC)",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "836467065",
+   "name": "Disney Infinity 3.0 Edition",
+   "classification": "Supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "153292310",
+   "name": "Disney Infinity 3.0: Play Without Limits",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "268236555",
+   "name": "Disney Infinity [2.0]",
+   "classification": "Supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "146765133",
+   "name": "Distrust",
+   "classification": "Supported",
+   "count": 55,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1962697172",
+   "name": "Divekick",
+   "classification": "Partially supported",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "249733426",
+   "name": "Don't Knock Twice",
+   "classification": "Partially supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1033937373",
+   "name": "Don't Starve Together: Console Edition",
+   "classification": "Supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2061746629",
+   "name": "Don't Starve: Giant Edition",
+   "classification": "Supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1327376519",
+   "name": "DOOM",
+   "classification": "Supported",
+   "count": 54,
+   "hasPayload": true
+  },
+  {
+   "titleId": "976905576",
+   "name": "Dragon Age: Inquisition",
+   "classification": "Partially supported",
+   "count": 69,
+   "hasPayload": true
+  },
+  {
+   "titleId": "696196977",
+   "name": "DRAGON BALL XENOVERSE",
+   "classification": "Partially supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1019460860",
+   "name": "DRAGON BALL XENOVERSE 2",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1954227024",
+   "name": "DRAGON BALL: THE BREAKERS",
+   "classification": "Testing",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "215313834",
+   "name": "Draw a Stickman: EPIC",
+   "classification": "Partially supported",
+   "count": 7,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1669152064",
+   "name": "Dreamscaper",
+   "classification": "Partially supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "437034138",
+   "name": "Drive On Moscow",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "776943591",
+   "name": "DUCATI - 90th Anniversary",
+   "classification": "Supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "886999858",
+   "name": "Duke Nukem 3D: 20th Anniversary World Tour",
+   "classification": "Testing",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "429018095",
+   "name": "Dungeon of the Endless",
+   "classification": "Supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1959656817",
+   "name": "Dungeon of the ENDLESS\u2122",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "779561878",
+   "name": "Dungeons and Dragons: Sword Coast Legends",
+   "classification": "Supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2019685251",
+   "name": "Dustwind: Resistance",
+   "classification": "Supported",
+   "count": 58,
+   "hasPayload": true
+  },
+  {
+   "titleId": "830649354",
+   "name": "Dying Light",
+   "classification": "Testing",
+   "count": 68,
+   "hasPayload": true
+  },
+  {
+   "titleId": "834001943",
+   "name": "Dying Light 2: Stay Human - Reloaded Edition",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "2098741842",
+   "name": "EA SPORTS FC\u2122 24 Xbox One",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1852502655",
+   "name": "EA SPORTS FC\u2122 24 Xbox Series X|S",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1882096658",
+   "name": "EA SPORTS FC\u2122 25 Xbox One",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1653663875",
+   "name": "EA SPORTS FC\u2122 25 Xbox Series X|S",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1852068331",
+   "name": "EA SPORTS FC\u2122 26 Xbox One",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1909324253",
+   "name": "EA SPORTS FC\u2122 26 Xbox Series X|S",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1675858627",
+   "name": "EA SPORTS FC\u2122 27 Xbox One",
+   "classification": "Supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2047118660",
+   "name": "EA SPORTS FC\u2122 27 Xbox Series X|S",
+   "classification": "Supported",
+   "count": 46,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2052426459",
+   "name": "EA SPORTS\u2122 FIFA 16",
+   "classification": "Supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "69094388",
+   "name": "EA SPORTS\u2122 FIFA 17",
+   "classification": "Supported",
+   "count": 44,
+   "hasPayload": true
+  },
+  {
+   "titleId": "196631666",
+   "name": "EA SPORTS\u2122 FIFA 20",
+   "classification": "Supported",
+   "count": 31,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1994003829",
+   "name": "EA SPORTS\u2122 FIFA 23 Standard Edition Xbox One",
+   "classification": "Supported",
+   "count": 39,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2071676002",
+   "name": "EA SPORTS\u2122 FIFA 23 Standard Edition Xbox Series X|S",
+   "classification": "Supported",
+   "count": 39,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1631143456",
+   "name": "EA SPORTS\u2122 Madden NFL 26",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "419391420",
+   "name": "EA SPORTS\u2122 NBA LIVE 15",
+   "classification": "Supported",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2067761315",
+   "name": "EA SPORTS\u2122 NBA LIVE 16",
+   "classification": "Supported",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "242301355",
+   "name": "EA SPORTS\u2122 NHL\u00ae 16",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "134413498",
+   "name": "EA SPORTS\u2122 NHL\u00ae 18",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "374274123",
+   "name": "EA SPORTS\u2122 NHL\u00ae 18",
+   "classification": "Supported",
+   "count": 9,
+   "hasPayload": true
+  },
+  {
+   "titleId": "492699383",
+   "name": "EA SPORTS\u2122 NHL\u2122 17",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1234432164",
+   "name": "EA SPORTS\u2122 Rory McIlroy PGA TOUR\u00ae",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "548464799",
+   "name": "EA SPORTS\u2122 UFC\u00ae",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "552778408",
+   "name": "EA SPORTS\u2122 UFC\u00ae 2",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "722006140",
+   "name": "EA SPORTS\u2122 UFC\u00ae 3",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1629481740",
+   "name": "Endless Legend",
+   "classification": "Partially supported",
+   "count": 71,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1644006979",
+   "name": "ENDLESS Legend 2 (Game Preview)",
+   "classification": "Partially supported",
+   "count": 59,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2062953211",
+   "name": "Endless Space 2 - Deluxe Edition",
+   "classification": "Partially supported",
+   "count": 77,
+   "hasPayload": true
+  },
+  {
+   "titleId": "401515813",
+   "name": "Enter The Gungeon",
+   "classification": "Supported",
+   "count": 54,
+   "hasPayload": true
+  },
+  {
+   "titleId": "968775939",
+   "name": "EVERSPACE\u2122",
+   "classification": "Supported",
+   "count": 33,
+   "hasPayload": true
+  },
+  {
+   "titleId": "524284397",
+   "name": "Extinction",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "750338097",
+   "name": "Fable Fortune",
+   "classification": "Supported",
+   "count": 17,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1256782258",
+   "name": "Fallout 4",
+   "classification": "Supported",
+   "count": 84,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2146688994",
+   "name": "Fallout 4 (PC)",
+   "classification": "Supported",
+   "count": 84,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2142027917",
+   "name": "Fallout Shelter",
+   "classification": "Partially supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1367952835",
+   "name": "Far Cry 4",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "608369389",
+   "name": "Far Cry Primal",
+   "classification": "Testing",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "184042097",
+   "name": "Fe",
+   "classification": "Testing",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "218721783",
+   "name": "Feist",
+   "classification": "Supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1813362885",
+   "name": "FIFA 14",
+   "classification": "Supported",
+   "count": 41,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1689264723",
+   "name": "FIFA 15",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "433376346",
+   "name": "FIFA 18",
+   "classification": "Supported",
+   "count": 44,
+   "hasPayload": true
+  },
+  {
+   "titleId": "935319545",
+   "name": "FIFA 19",
+   "classification": "Supported",
+   "count": 41,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1761289795",
+   "name": "FIFA 21 Xbox One",
+   "classification": "Supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2137885631",
+   "name": "FIFA 21 Xbox Series X|S",
+   "classification": "Supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1808064759",
+   "name": "FIFA 22 Xbox One",
+   "classification": "Supported",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1847979820",
+   "name": "FIFA 22 Xbox Series X|S",
+   "classification": "Supported",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1569388578",
+   "name": "Fighter Within",
+   "classification": "Testing",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "708445180",
+   "name": "FINAL FANTASY TYPE-0 HD (Asian version) [ASIA]",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1079518187",
+   "name": "FINAL FANTASY TYPE-0 HD [US]",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "585022010",
+   "name": "FINAL FANTASY TYPE-0\u2122 HD [EU]",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1855426799",
+   "name": "FINAL FANTASY XIV Online",
+   "classification": "Testing",
+   "count": 246,
+   "hasPayload": true
+  },
+  {
+   "titleId": "136671143",
+   "name": "FINAL FANTASY XV MULTIPLAYER: COMRADES",
+   "classification": "Supported",
+   "count": 17,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2109344129",
+   "name": "FINAL FANTASY XV WINDOWS EDITION",
+   "classification": "Supported",
+   "count": 97,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1342420348",
+   "name": "FINAL FANTASY \u96f6\u5f0f HD [JP]",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "498311847",
+   "name": "Fire: Ungh's Quest",
+   "classification": "Supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "927474846",
+   "name": "Firewatch",
+   "classification": "Supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1198088771",
+   "name": "FOR HONOR",
+   "classification": "Testing",
+   "count": 60,
+   "hasPayload": true
+  },
+  {
+   "titleId": "267695549",
+   "name": "Fortnite",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "446059611",
+   "name": "Forza Horizon 2",
+   "classification": "Partially supported",
+   "count": 88,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1519874468",
+   "name": "Forza Horizon 2 Presents Fast & Furious",
+   "classification": "Partially supported",
+   "count": 25,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1289871275",
+   "name": "Forza Horizon 3",
+   "classification": "Supported",
+   "count": 134,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2067126551",
+   "name": "Forza Motorsport 5",
+   "classification": "Partially supported",
+   "count": 98,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1694054782",
+   "name": "Forza Motorsport 6",
+   "classification": "Supported",
+   "count": 88,
+   "hasPayload": true
+  },
+  {
+   "titleId": "981972052",
+   "name": "Forza Motorsport 6: Apex",
+   "classification": "Supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1999574456",
+   "name": "Forza Motorsport 7",
+   "classification": "Partially supported",
+   "count": 62,
+   "hasPayload": true
+  },
+  {
+   "titleId": "93105265",
+   "name": "Friday the 13th: The Game",
+   "classification": "Partially supported",
+   "count": 52,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1692871917",
+   "name": "Frozen Free Fall: Snowball Fight",
+   "classification": "Partially supported",
+   "count": 17,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1013213714",
+   "name": "FRU",
+   "classification": "Supported",
+   "count": 16,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2054354492",
+   "name": "Fruit Ninja Kinect 2",
+   "classification": "Partially supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1856172970",
+   "name": "Game of Thrones - Episode 1: Iron from Ice",
+   "classification": "Supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "552499398",
+   "name": "Gears of War 4",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1475571605",
+   "name": "Gears of War: Ultimate Edition",
+   "classification": "Partially supported",
+   "count": 56,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1751973977",
+   "name": "Gears of War: Ultimate Edition for Windows 10",
+   "classification": "Partially supported",
+   "count": 56,
+   "hasPayload": true
+  },
+  {
+   "titleId": "597771444",
+   "name": "Gems of War",
+   "classification": "Partially supported",
+   "count": 168,
+   "hasPayload": true
+  },
+  {
+   "titleId": "945174237",
+   "name": "Geometry Wars\u2122 3: Dimensions Evolved",
+   "classification": "Partially supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "571417442",
+   "name": "Gigantic",
+   "classification": "Supported",
+   "count": 26,
+   "hasPayload": true
+  },
+  {
+   "titleId": "456990021",
+   "name": "Gimme Five",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "791545701",
+   "name": "Goat Simulator",
+   "classification": "Supported",
+   "count": 85,
+   "hasPayload": true
+  },
+  {
+   "titleId": "886146124",
+   "name": "Goat Simulator: Mmore Goatz Edition",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1766089184",
+   "name": "GoldenEye 007",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1778348973",
+   "name": "Grand Theft Auto Online (Xbox Series X|S)",
+   "classification": "Supported",
+   "count": 77,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1050025307",
+   "name": "Grand Theft Auto V",
+   "classification": "Supported",
+   "count": 77,
+   "hasPayload": true
+  },
+  {
+   "titleId": "972249091",
+   "name": "Grand Theft Auto V (Xbox One)",
+   "classification": "Supported",
+   "count": 77,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1863069160",
+   "name": "Grindstone",
+   "classification": "Partially supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1958071699",
+   "name": "Guacamelee! Super Turbo Championship Edition",
+   "classification": "Testing",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "453673951",
+   "name": "Guitar Hero Live",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1131124715",
+   "name": "Guns, Gore and Cannoli",
+   "classification": "Supported",
+   "count": 21,
+   "hasPayload": true
+  },
+  {
+   "titleId": "606152324",
+   "name": "GWENT: The Witcher Card Game",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "542125675",
+   "name": "GyroShooter VR",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "766737132",
+   "name": "Halo 5: Forge",
+   "classification": "Supported",
+   "count": 25,
+   "hasPayload": true
+  },
+  {
+   "titleId": "219630713",
+   "name": "Halo 5: Guardians",
+   "classification": "Supported",
+   "count": 73,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1667928394",
+   "name": "Halo Wars 2",
+   "classification": "Supported",
+   "count": 123,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1030018025",
+   "name": "Halo Wars: Definitive Edition (PC)",
+   "classification": "Supported",
+   "count": 69,
+   "hasPayload": true
+  },
+  {
+   "titleId": "682562723",
+   "name": "Halo: Spartan Assault",
+   "classification": "Partially supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1144039928",
+   "name": "Halo: The Master Chief Collection",
+   "classification": "Supported",
+   "count": 580,
+   "hasPayload": true
+  },
+  {
+   "titleId": "812065290",
+   "name": "Halo: The Master Chief Collection (CN)",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "547726627",
+   "name": "Handball 16",
+   "classification": "Supported",
+   "count": 25,
+   "hasPayload": true
+  },
+  {
+   "titleId": "811328231",
+   "name": "Handball 17",
+   "classification": "Supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "928096970",
+   "name": "Happy Dungeons",
+   "classification": "Partially supported",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1761060600",
+   "name": "Happy Wars",
+   "classification": "Partially supported",
+   "count": 57,
+   "hasPayload": true
+  },
+  {
+   "titleId": "446096627",
+   "name": "Hard Reset Redux",
+   "classification": "Partially supported",
+   "count": 54,
+   "hasPayload": true
+  },
+  {
+   "titleId": "311700060",
+   "name": "Hitchhiker",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "530599647",
+   "name": "Homefront\u00ae: The Revolution",
+   "classification": "Partially supported",
+   "count": 74,
+   "hasPayload": true
+  },
+  {
+   "titleId": "90991576",
+   "name": "How To Survive 2",
+   "classification": "Partially supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1026512979",
+   "name": "How to Survive: Storm Warning Edition",
+   "classification": "Partially supported",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "722916288",
+   "name": "Hue",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "312881568",
+   "name": "Human Fall Flat",
+   "classification": "Supported",
+   "count": 120,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1829828400",
+   "name": "HUMANKIND",
+   "classification": "Supported",
+   "count": 98,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1737975190",
+   "name": "HUMANKIND (PC)",
+   "classification": "Supported",
+   "count": 99,
+   "hasPayload": true
+  },
+  {
+   "titleId": "364529562",
+   "name": "Infinite Air with Mark McMorris",
+   "classification": "Partially supported",
+   "count": 41,
+   "hasPayload": true
+  },
+  {
+   "titleId": "909182696",
+   "name": "Infinite Minigolf",
+   "classification": "Supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1665590945",
+   "name": "Infinity Blade: Saga",
+   "classification": "Supported",
+   "count": 34,
+   "hasPayload": true
+  },
+  {
+   "titleId": "45083076",
+   "name": "Injustice 2",
+   "classification": "Supported",
+   "count": 74,
+   "hasPayload": true
+  },
+  {
+   "titleId": "642353763",
+   "name": "Injustice 2 - Standard Edition",
+   "classification": "Supported",
+   "count": 74,
+   "hasPayload": true
+  },
+  {
+   "titleId": "885488152",
+   "name": "INSIDE",
+   "classification": "Supported",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1866354476",
+   "name": "Iron Harvest (Windows)",
+   "classification": "Supported",
+   "count": 32,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2144211794",
+   "name": "Iron Harvest Complete Edition",
+   "classification": "Supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "786868977",
+   "name": "Jotun: Valhalla Edition",
+   "classification": "Partially supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1175562227",
+   "name": "Just Cause 3",
+   "classification": "Supported",
+   "count": 65,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1006362568",
+   "name": "Just Dance 2014",
+   "classification": "Testing",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1117499725",
+   "name": "Just Dance 2015",
+   "classification": "Testing",
+   "count": 55,
+   "hasPayload": true
+  },
+  {
+   "titleId": "259480539",
+   "name": "Just Dance 2015 (second title ID)",
+   "classification": "Testing",
+   "count": 34,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1206122062",
+   "name": "Just Dance 2016",
+   "classification": "Testing",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1003093254",
+   "name": "Just Dance 2017",
+   "classification": "Testing",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1674561712",
+   "name": "KALIMBA",
+   "classification": "Partially supported",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "564131151",
+   "name": "Kerbal Space Program Enhanced Edition",
+   "classification": "Supported",
+   "count": 44,
+   "hasPayload": true
+  },
+  {
+   "titleId": "727957511",
+   "name": "Kick & Fennick",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1663335034",
+   "name": "Kick it, Bunny!",
+   "classification": "Partially supported",
+   "count": 68,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2003514545",
+   "name": "KickBeat Special Edition",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "58472989",
+   "name": "Killer Instinct",
+   "classification": "Partially supported",
+   "count": 464,
+   "hasPayload": true
+  },
+  {
+   "titleId": "850034103",
+   "name": "Killer Instinct 2 Classic",
+   "classification": "Testing",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "42119495",
+   "name": "Killer Instinct Classic",
+   "classification": "Testing",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "217258585",
+   "name": "Killing Floor 2",
+   "classification": "Supported",
+   "count": 65,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1840996916",
+   "name": "Kinect Sports Rivals",
+   "classification": "Partially supported",
+   "count": 60,
+   "hasPayload": true
+  },
+  {
+   "titleId": "298717939",
+   "name": "King Oddball",
+   "classification": "Supported",
+   "count": 16,
+   "hasPayload": true
+  },
+  {
+   "titleId": "703431595",
+   "name": "Knee Deep",
+   "classification": "Partially supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "128932130",
+   "name": "Kung-Fu for Kinect",
+   "classification": "Partially supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "193718807",
+   "name": "Kyub",
+   "classification": "Supported",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "504518218",
+   "name": "L.A. Noire",
+   "classification": "Testing",
+   "count": 62,
+   "hasPayload": true
+  },
+  {
+   "titleId": "985429182",
+   "name": "L.A. Noire (Japan)",
+   "classification": "Testing",
+   "count": 62,
+   "hasPayload": true
+  },
+  {
+   "titleId": "522988823",
+   "name": "LA Cops",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1857859131",
+   "name": "Lara Croft and the Temple of Osiris",
+   "classification": "Supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "930893366",
+   "name": "Late Shift",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "240478325",
+   "name": "Layers of Fear (2016)",
+   "classification": "Supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "101393300",
+   "name": "LEGO Batman 3: Beyond Gotham",
+   "classification": "Partially supported",
+   "count": 70,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2005013689",
+   "name": "LEGO Bricktales",
+   "classification": "Supported",
+   "count": 21,
+   "hasPayload": true
+  },
+  {
+   "titleId": "668438210",
+   "name": "LEGO City Undercover",
+   "classification": "Supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "389571069",
+   "name": "LEGO Dimensions",
+   "classification": "Partially supported",
+   "count": 77,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1029888556",
+   "name": "LEGO Jurassic World",
+   "classification": "Partially supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "470244957",
+   "name": "LEGO Marvel Super Heroes",
+   "classification": "Partially supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "813411968",
+   "name": "LEGO Marvel Super Heroes 2",
+   "classification": "Partially supported",
+   "count": 75,
+   "hasPayload": true
+  },
+  {
+   "titleId": "640703885",
+   "name": "LEGO Marvel's Avengers",
+   "classification": "Partially supported",
+   "count": 65,
+   "hasPayload": true
+  },
+  {
+   "titleId": "565406974",
+   "name": "LEGO STAR WARS: The Force Awakens",
+   "classification": "Partially supported",
+   "count": 64,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1764536463",
+   "name": "LEGO The Hobbit",
+   "classification": "Partially supported",
+   "count": 39,
+   "hasPayload": true
+  },
+  {
+   "titleId": "867642949",
+   "name": "LEGO Worlds",
+   "classification": "Testing",
+   "count": 71,
+   "hasPayload": true
+  },
+  {
+   "titleId": "398011207",
+   "name": "LIMBO",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "572268056",
+   "name": "Little Nightmares",
+   "classification": "Testing",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1271641024",
+   "name": "Lords of the Fallen (2014)",
+   "classification": "Testing",
+   "count": 56,
+   "hasPayload": true
+  },
+  {
+   "titleId": "28152906",
+   "name": "Lovers in a Dangerous Spacetime",
+   "classification": "Supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2029730324",
+   "name": "Mad Max",
+   "classification": "Testing",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2147358433",
+   "name": "Madden NFL 15",
+   "classification": "Testing",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1249526091",
+   "name": "Madden NFL 16",
+   "classification": "Testing",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2014880780",
+   "name": "Madden NFL 17",
+   "classification": "Testing",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "506903100",
+   "name": "Madden NFL 18",
+   "classification": "Supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "717669198",
+   "name": "Madden NFL 19",
+   "classification": "Supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "148078765",
+   "name": "Madden NFL 20",
+   "classification": "Supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1970109802",
+   "name": "Madden NFL 21 Xbox One",
+   "classification": "Supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1994181526",
+   "name": "Madden NFL 21 Xbox Series X|S",
+   "classification": "Supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1693050229",
+   "name": "Madden NFL 22 Xbox One",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1733044130",
+   "name": "Madden NFL 22 Xbox Series X|S",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2019267377",
+   "name": "Madden NFL 23 Xbox One",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2055522726",
+   "name": "Madden NFL 23 Xbox Series X|S",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1749127985",
+   "name": "Madden NFL 24 Xbox One",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1880561613",
+   "name": "Madden NFL 24 Xbox Series X|S",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "142841733",
+   "name": "Madden NFL 25",
+   "classification": "Testing",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1876694512",
+   "name": "Madden NFL 25 Xbox One",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2072546746",
+   "name": "Madden NFL 25 Xbox Series X|S",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1720075101",
+   "name": "Mafia: Definitive Edition",
+   "classification": "Testing",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "798834281",
+   "name": "Manual Samuel Last Tuesday Edition",
+   "classification": "Partially supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1921177861",
+   "name": "Marathon",
+   "classification": "Supported",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "902859951",
+   "name": "Marvel Pinball Epic Collection Vol. 1",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1041197334",
+   "name": "Marvel's Guardians of the Galaxy: The Telltale Series",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1029188769",
+   "name": "Marvel\u2019s Guardians of the Galaxy: The Telltale Series - Episode 1",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1590411380",
+   "name": "Mass Effect: Andromeda",
+   "classification": "Supported",
+   "count": 55,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1649675719",
+   "name": "Max: The Curse of Brotherhood",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1535750831",
+   "name": "Mega Man\u2122 Legacy Collection",
+   "classification": "Supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2141690330",
+   "name": "Merek's Market",
+   "classification": "Supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "650249872",
+   "name": "Metal Gear Solid V: Ground Zeroes",
+   "classification": "Supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "148020354",
+   "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+   "classification": "Supported",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "888477147",
+   "name": "METAL GEAR SURVIVE",
+   "classification": "Supported",
+   "count": 51,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1251455286",
+   "name": "Metro 2033 Redux",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1953382311",
+   "name": "Metro Redux",
+   "classification": "Supported",
+   "count": 98,
+   "hasPayload": true
+  },
+  {
+   "titleId": "511110146",
+   "name": "Metro: Last Light Redux",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1047964830",
+   "name": "Microsoft Bingo",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1653696130",
+   "name": "Microsoft Mahjong",
+   "classification": "Supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "85494077",
+   "name": "Microsoft Solitaire Collection",
+   "classification": "Partially supported",
+   "count": 73,
+   "hasPayload": true
+  },
+  {
+   "titleId": "534004979",
+   "name": "Microsoft Ultimate Word Games",
+   "classification": "Supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "415671312",
+   "name": "Mimic Arena",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1828326430",
+   "name": "Minecraft",
+   "classification": "Supported",
+   "count": 121,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1739947436",
+   "name": "Minecraft for Android",
+   "classification": "Partially supported",
+   "count": 119,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1835298427",
+   "name": "Minecraft for Apple TV",
+   "classification": "Partially supported",
+   "count": 119,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1909043648",
+   "name": "Minecraft for Gear VR",
+   "classification": "Supported",
+   "count": 92,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1810924247",
+   "name": "Minecraft for iOS",
+   "classification": "Partially supported",
+   "count": 132,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1944307183",
+   "name": "Minecraft for Kindle Fire",
+   "classification": "Partially supported",
+   "count": 119,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2047319603",
+   "name": "Minecraft for Nintendo Switch",
+   "classification": "Partially supported",
+   "count": 118,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1977135090",
+   "name": "Minecraft for Nintendo Switch 2",
+   "classification": "Supported",
+   "count": 119,
+   "hasPayload": true
+  },
+  {
+   "titleId": "896928775",
+   "name": "Minecraft for Windows",
+   "classification": "Partially supported",
+   "count": 137,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1916611344",
+   "name": "Minecraft for Windows 10 Mobile",
+   "classification": "Supported",
+   "count": 93,
+   "hasPayload": true
+  },
+  {
+   "titleId": "849609009",
+   "name": "Minecraft: Story Mode - A Telltale Games Series",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2014650813",
+   "name": "Minecraft: Story Mode - Episode 1: The Order of the Stone",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "148376670",
+   "name": "Minecraft: Story Mode - Season Two",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "14233261",
+   "name": "Minecraft: Story Mode - Season Two - Episode 1",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "345903534",
+   "name": "Minecraft: Xbox One Edition",
+   "classification": "Partially supported",
+   "count": 87,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1824138520",
+   "name": "Mirror's Edge Catalyst",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "999623610",
+   "name": "Momentum",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1869122946",
+   "name": "MONOPOLY DEAL",
+   "classification": "Supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1918441274",
+   "name": "MONOPOLY PLUS",
+   "classification": "Partially supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1150103050",
+   "name": "Mordheim: City of the Damned",
+   "classification": "Partially supported",
+   "count": 53,
+   "hasPayload": true
+  },
+  {
+   "titleId": "244792213",
+   "name": "Morphite",
+   "classification": "Supported",
+   "count": 25,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1423533994",
+   "name": "MotoGP15",
+   "classification": "Supported",
+   "count": 46,
+   "hasPayload": true
+  },
+  {
+   "titleId": "819262220",
+   "name": "MotoGP17",
+   "classification": "Supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1971845611",
+   "name": "Mount & Blade II: Bannerlord",
+   "classification": "Partially supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1070680307",
+   "name": "MudRunner",
+   "classification": "Supported",
+   "count": 62,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2124688478",
+   "name": "MudRunner",
+   "classification": "Supported",
+   "count": 62,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1548866781",
+   "name": "MXGP2",
+   "classification": "Supported",
+   "count": 41,
+   "hasPayload": true
+  },
+  {
+   "titleId": "94171386",
+   "name": "MXGP3",
+   "classification": "Supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "778400368",
+   "name": "NBA 2K14",
+   "classification": "Partially supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1343920370",
+   "name": "NBA 2K15",
+   "classification": "Partially supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "285742376",
+   "name": "NBA 2K16",
+   "classification": "Partially supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "374430704",
+   "name": "NBA 2K17",
+   "classification": "Partially supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "878282273",
+   "name": "NBA 2K17 - The Prelude",
+   "classification": "Partially supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1616270757",
+   "name": "NBA LIVE 14",
+   "classification": "Supported",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "83029588",
+   "name": "NBA LIVE 18: The One Edition",
+   "classification": "Supported",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "980944365",
+   "name": "Need for Speed",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "956568979",
+   "name": "Need for Speed Rivals",
+   "classification": "Testing",
+   "count": 25,
+   "hasPayload": true
+  },
+  {
+   "titleId": "617479290",
+   "name": "Neon Chrome",
+   "classification": "Supported",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "407534069",
+   "name": "Neverwinter",
+   "classification": "Partially supported",
+   "count": 121,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1907337607",
+   "name": "NHL\u00ae 15 Full Game",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1634565765",
+   "name": "NHL\u2122 94 REWIND",
+   "classification": "Testing",
+   "count": 2,
+   "hasPayload": true
+  },
+  {
+   "titleId": "594585699",
+   "name": "Nidhogg 2",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "125341318",
+   "name": "Night in the Woods",
+   "classification": "Supported",
+   "count": 31,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1308032364",
+   "name": "Nova-111",
+   "classification": "Partially supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "500760956",
+   "name": "OCCULTIC;NINE",
+   "classification": "Supported",
+   "count": 23,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1382263737",
+   "name": "OlliOlli",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "264259050",
+   "name": "Ori and the Blind Forest",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "559544937",
+   "name": "Ori and the Blind Forest: Definitive Edition",
+   "classification": "Supported",
+   "count": 57,
+   "hasPayload": true
+  },
+  {
+   "titleId": "340920273",
+   "name": "Overcooked",
+   "classification": "Supported",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "94618376",
+   "name": "Overwatch 2",
+   "classification": "Supported",
+   "count": 162,
+   "hasPayload": true
+  },
+  {
+   "titleId": "35717019",
+   "name": "Oxenfree",
+   "classification": "Testing",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "484684099",
+   "name": "PAC-MAN 256",
+   "classification": "Supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1906677498",
+   "name": "PAC-MAN MUSEUM+",
+   "classification": "Supported",
+   "count": 41,
+   "hasPayload": true
+  },
+  {
+   "titleId": "348018268",
+   "name": "Pang Adventures",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "916339986",
+   "name": "Party Hard",
+   "classification": "Supported",
+   "count": 26,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1479895282",
+   "name": "PAYDAY 2: CRIMEWAVE EDITION",
+   "classification": "Supported",
+   "count": 110,
+   "hasPayload": true
+  },
+  {
+   "titleId": "848717329",
+   "name": "Peggle 2",
+   "classification": "Partially supported",
+   "count": 34,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1876811450",
+   "name": "Penarium",
+   "classification": "Partially supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2030792699",
+   "name": "PGA TOUR 2K21",
+   "classification": "Partially supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "267248679",
+   "name": "Phantom Dust",
+   "classification": "Partially supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1818736509",
+   "name": "Pinball FX2 Windows 10 Edition",
+   "classification": "Testing",
+   "count": 87,
+   "hasPayload": true
+  },
+  {
+   "titleId": "819060983",
+   "name": "Pixel Piracy",
+   "classification": "Partially supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1542414577",
+   "name": "Plague Inc: Evolved",
+   "classification": "Testing",
+   "count": 187,
+   "hasPayload": true
+  },
+  {
+   "titleId": "860666361",
+   "name": "Plants vs. Zombies Garden Warfare",
+   "classification": "Supported",
+   "count": 65,
+   "hasPayload": true
+  },
+  {
+   "titleId": "728655825",
+   "name": "Plants vs. Zombies Garden Warfare 2",
+   "classification": "Supported",
+   "count": 63,
+   "hasPayload": true
+  },
+  {
+   "titleId": "907086072",
+   "name": "Prey",
+   "classification": "Testing",
+   "count": 58,
+   "hasPayload": true
+  },
+  {
+   "titleId": "153810321",
+   "name": "Pro Evolution Soccer 2015",
+   "classification": "Partially supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "104182544",
+   "name": "Pro Evolution Soccer 2016",
+   "classification": "Partially supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "116849471",
+   "name": "Pro Evolution Soccer 2017",
+   "classification": "Partially supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1907381044",
+   "name": "Project Cars",
+   "classification": "Supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "200732952",
+   "name": "Project CARS 2",
+   "classification": "Supported",
+   "count": 47,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1624350228",
+   "name": "Project Spark",
+   "classification": "Partially supported",
+   "count": 137,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1935747145",
+   "name": "PROTOTYPE 2",
+   "classification": "Partially supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "950328474",
+   "name": "PUBG: BATTLEGROUNDS",
+   "classification": "Testing",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "670498748",
+   "name": "Pumped BMX +",
+   "classification": "Partially supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "333628240",
+   "name": "Quantum Break",
+   "classification": "Supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "605857900",
+   "name": "Quiplash",
+   "classification": "Partially supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "137470980",
+   "name": "R.B.I. Baseball 14",
+   "classification": "Partially supported",
+   "count": 16,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1412270296",
+   "name": "R.B.I. Baseball 15",
+   "classification": "Partially supported",
+   "count": 19,
+   "hasPayload": true
+  },
+  {
+   "titleId": "562694050",
+   "name": "R.B.I. Baseball 16",
+   "classification": "Supported",
+   "count": 19,
+   "hasPayload": true
+  },
+  {
+   "titleId": "811152542",
+   "name": "R.B.I. Baseball 17",
+   "classification": "Supported",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "99185600",
+   "name": "R.B.I. Baseball 18",
+   "classification": "Partially supported",
+   "count": 19,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1970954956",
+   "name": "Rabbids Invasion : The Interactive TV Show",
+   "classification": "Partially supported",
+   "count": 41,
+   "hasPayload": true
+  },
+  {
+   "titleId": "515050978",
+   "name": "Rare Replay",
+   "classification": "Partially supported",
+   "count": 200,
+   "hasPayload": true
+  },
+  {
+   "titleId": "666757656",
+   "name": "Rayman Legends",
+   "classification": "Partially supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "852431422",
+   "name": "ReCore",
+   "classification": "Supported",
+   "count": 74,
+   "hasPayload": true
+  },
+  {
+   "titleId": "753024882",
+   "name": "Red Faction Guerrilla Re-Mars-tered",
+   "classification": "Supported",
+   "count": 57,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1278031123",
+   "name": "Resident Evil",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1469186547",
+   "name": "Resident Evil 0",
+   "classification": "Testing",
+   "count": 47,
+   "hasPayload": true
+  },
+  {
+   "titleId": "374621264",
+   "name": "RESIDENT EVIL 2",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "939455454",
+   "name": "resident evil 4 (2005)",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "568218779",
+   "name": "Resident Evil 5",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "828985924",
+   "name": "Resident Evil 6",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "651668093",
+   "name": "RESIDENT EVIL 7 biohazard",
+   "classification": "Supported",
+   "count": 58,
+   "hasPayload": true
+  },
+  {
+   "titleId": "802418004",
+   "name": "RESIDENT EVIL RESISTANCE",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "472512000",
+   "name": "Resident Evil Revelations",
+   "classification": "Testing",
+   "count": 54,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1000604311",
+   "name": "RESIDENT EVIL REVELATIONS 2 (Episode One)",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "522156478",
+   "name": "Riddled Corpses EX",
+   "classification": "Partially supported",
+   "count": 17,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1223839444",
+   "name": "RIDE",
+   "classification": "Testing",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "950358266",
+   "name": "Ride 2",
+   "classification": "Testing",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2133397409",
+   "name": "Riptide GP2",
+   "classification": "Supported",
+   "count": 23,
+   "hasPayload": true
+  },
+  {
+   "titleId": "695693557",
+   "name": "Riptide GP: Renegade",
+   "classification": "Supported",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "326835485",
+   "name": "Rise of Nations: Extended Edition",
+   "classification": "Supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "434412541",
+   "name": "Rise of the Tomb Raider",
+   "classification": "Supported",
+   "count": 124,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1046363979",
+   "name": "Rise of the Tomb Raider",
+   "classification": "Supported",
+   "count": 124,
+   "hasPayload": true
+  },
+  {
+   "titleId": "342226876",
+   "name": "Roblox - Xbox",
+   "classification": "Supported",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "767263759",
+   "name": "Rock Band 4",
+   "classification": "Partially supported",
+   "count": 61,
+   "hasPayload": true
+  },
+  {
+   "titleId": "558797228",
+   "name": "Rocket League\u00ae",
+   "classification": "Supported",
+   "count": 77,
+   "hasPayload": true
+  },
+  {
+   "titleId": "192928167",
+   "name": "Rocksmith 2014",
+   "classification": "Supported",
+   "count": 47,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1708767297",
+   "name": "Ryse: Son of Rome",
+   "classification": "Partially supported",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "964214247",
+   "name": "Saints Row IV: Re-Elected",
+   "classification": "Testing",
+   "count": 69,
+   "hasPayload": true
+  },
+  {
+   "titleId": "429066719",
+   "name": "Saints Row IV: Re-Elected (AUS)",
+   "classification": "Testing",
+   "count": 69,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1169551644",
+   "name": "Saints Row: Gat out of Hell",
+   "classification": "Partially supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1966276493",
+   "name": "Satisfactory",
+   "classification": "Testing",
+   "count": 44,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1847402697",
+   "name": "ScreamRide",
+   "classification": "Partially supported",
+   "count": 47,
+   "hasPayload": true
+  },
+  {
+   "titleId": "816667289",
+   "name": "Seasons after Fall",
+   "classification": "Supported",
+   "count": 21,
+   "hasPayload": true
+  },
+  {
+   "titleId": "809710057",
+   "name": "Serial Cleaner",
+   "classification": "Partially supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1882598345",
+   "name": "Shadow Warrior",
+   "classification": "Partially supported",
+   "count": 52,
+   "hasPayload": true
+  },
+  {
+   "titleId": "544561028",
+   "name": "Shadow Warrior 2",
+   "classification": "Partially supported",
+   "count": 39,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1147540192",
+   "name": "Shape Up",
+   "classification": "Partially supported",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "247124088",
+   "name": "Shovel Knight: Treasure Trove",
+   "classification": "Supported",
+   "count": 105,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1074352212",
+   "name": "Shovel Knight: Treasure Trove",
+   "classification": "Supported",
+   "count": 85,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1722225478",
+   "name": "Siegecraft Commander",
+   "classification": "Partially supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "124830601",
+   "name": "SkyKeepers",
+   "classification": "Partially supported",
+   "count": 7,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1147123126",
+   "name": "Skylanders Trap Team",
+   "classification": "Testing",
+   "count": 46,
+   "hasPayload": true
+  },
+  {
+   "titleId": "367254866",
+   "name": "Sleeping Dogs\u2122 Definitive Edition",
+   "classification": "Testing",
+   "count": 59,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1166935255",
+   "name": "Slender: The Arrival (2015)",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "625948041",
+   "name": "Slime Rancher",
+   "classification": "Supported",
+   "count": 57,
+   "hasPayload": true
+  },
+  {
+   "titleId": "595091631",
+   "name": "Snake Pass",
+   "classification": "Supported",
+   "count": 34,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1692656490",
+   "name": "SNIPER Ghost Warrior 3",
+   "classification": "Partially supported",
+   "count": 47,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1368358394",
+   "name": "Soda Drinker Pro",
+   "classification": "Supported",
+   "count": 33,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1757469201",
+   "name": "SokoBunny",
+   "classification": "Partially supported",
+   "count": 100,
+   "hasPayload": true
+  },
+  {
+   "titleId": "908546367",
+   "name": "Songbringer",
+   "classification": "Supported",
+   "count": 32,
+   "hasPayload": true
+  },
+  {
+   "titleId": "129325438",
+   "name": "Sonic Forces",
+   "classification": "Partially supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "714004152",
+   "name": "Soul Axiom",
+   "classification": "Partially supported",
+   "count": 51,
+   "hasPayload": true
+  },
+  {
+   "titleId": "450682088",
+   "name": "Sparkle 2",
+   "classification": "Supported",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1507365602",
+   "name": "Sparkle Unleashed",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "817914702",
+   "name": "Spellspire",
+   "classification": "Supported",
+   "count": 22,
+   "hasPayload": true
+  },
+  {
+   "titleId": "256748826",
+   "name": "Spheroids",
+   "classification": "Supported",
+   "count": 16,
+   "hasPayload": true
+  },
+  {
+   "titleId": "86184092",
+   "name": "Squid Hero for Kinect",
+   "classification": "Partially supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1681220621",
+   "name": "STAR WARS Battlefront",
+   "classification": "Supported",
+   "count": 63,
+   "hasPayload": true
+  },
+  {
+   "titleId": "833960563",
+   "name": "STAR WARS Battlefront II",
+   "classification": "Supported",
+   "count": 43,
+   "hasPayload": true
+  },
+  {
+   "titleId": "306230746",
+   "name": "Stardew Valley",
+   "classification": "Supported",
+   "count": 49,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1938834516",
+   "name": "State of Decay 2: Juggernaut Edition",
+   "classification": "Partially supported",
+   "count": 152,
+   "hasPayload": true
+  },
+  {
+   "titleId": "436767821",
+   "name": "State of Mind",
+   "classification": "Partially supported",
+   "count": 34,
+   "hasPayload": true
+  },
+  {
+   "titleId": "131294754",
+   "name": "Stealth Inc 2: A Game of Clones",
+   "classification": "Supported",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1163715031",
+   "name": "Stealth Inc. 2: A Game of Clones",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1328778537",
+   "name": "SteamWorld Dig",
+   "classification": "Partially supported",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "265691378",
+   "name": "STEEP",
+   "classification": "Testing",
+   "count": 47,
+   "hasPayload": true
+  },
+  {
+   "titleId": "441478569",
+   "name": "STEINS;GATE 0",
+   "classification": "Testing",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1048629103",
+   "name": "Stikbold! A Dodgeball Adventure",
+   "classification": "Partially supported",
+   "count": 26,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2023806716",
+   "name": "Styx: Master of Shadows",
+   "classification": "Supported",
+   "count": 33,
+   "hasPayload": true
+  },
+  {
+   "titleId": "300578609",
+   "name": "Styx: Shards of Darkness",
+   "classification": "Partially supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "208741763",
+   "name": "SUBJECT 13",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1579532320",
+   "name": "Sunset Overdrive",
+   "classification": "Testing",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "19615130",
+   "name": "Super Mega Baseball: Extra Innings",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "900300132",
+   "name": "Super Night Riders",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "240091546",
+   "name": "SUPERHOT",
+   "classification": "Testing",
+   "count": 24,
+   "hasPayload": true
+  },
+  {
+   "titleId": "979032440",
+   "name": "Supermarket Shriek",
+   "classification": "Supported",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "405775731",
+   "name": "Surviving Mars",
+   "classification": "Supported",
+   "count": 80,
+   "hasPayload": true
+  },
+  {
+   "titleId": "950753176",
+   "name": "Syberia 3",
+   "classification": "Supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1532956420",
+   "name": "S\u00e9bastien Loeb Rally EVO",
+   "classification": "Supported",
+   "count": 25,
+   "hasPayload": true
+  },
+  {
+   "titleId": "869284932",
+   "name": "T-Kara Puzzles",
+   "classification": "Supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1415041744",
+   "name": "Tachyon Project",
+   "classification": "Partially supported",
+   "count": 26,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2141647881",
+   "name": "Tales from the Borderlands - Episode 1: Zer0 Sum",
+   "classification": "Supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "875079140",
+   "name": "Tapping Skill Test",
+   "classification": "Partially supported",
+   "count": 9,
+   "hasPayload": true
+  },
+  {
+   "titleId": "29770197",
+   "name": "Teenage Mutant Ninja Turtles: Mutants in Manhattan",
+   "classification": "Partially supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "582757602",
+   "name": "Tennis in the Face",
+   "classification": "Supported",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "389597738",
+   "name": "Terraria",
+   "classification": "Partially supported",
+   "count": 38,
+   "hasPayload": true
+  },
+  {
+   "titleId": "851304780",
+   "name": "Tetraminos",
+   "classification": "Partially supported",
+   "count": 17,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2047813877",
+   "name": "Tetraminos - Xbox Series X|S",
+   "classification": "Partially supported",
+   "count": 17,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1999803984",
+   "name": "The Amazing Spider-Man 2\u2122",
+   "classification": "Partially supported",
+   "count": 46,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1854327039",
+   "name": "The Banner Saga",
+   "classification": "Supported",
+   "count": 39,
+   "hasPayload": true
+  },
+  {
+   "titleId": "720980405",
+   "name": "The Banner Saga 2",
+   "classification": "Supported",
+   "count": 54,
+   "hasPayload": true
+  },
+  {
+   "titleId": "794552001",
+   "name": "The Binding of Isaac: Rebirth",
+   "classification": "Testing",
+   "count": 79,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1596231580",
+   "name": "The Book of Unwritten Tales 2",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "181110324",
+   "name": "The Bunker",
+   "classification": "Supported",
+   "count": 28,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1979014977",
+   "name": "The Crew",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "364910835",
+   "name": "The Dwarves",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1285166951",
+   "name": "The Elder Scrolls Online",
+   "classification": "Partially supported",
+   "count": 178,
+   "hasPayload": true
+  },
+  {
+   "titleId": "252034287",
+   "name": "The Elder Scrolls V: Skyrim Special Edition",
+   "classification": "Supported",
+   "count": 75,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1688839217",
+   "name": "The Elder Scrolls V: Skyrim Special Edition (PC)",
+   "classification": "Supported",
+   "count": 75,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1128640842",
+   "name": "The Escapists",
+   "classification": "Partially supported",
+   "count": 19,
+   "hasPayload": true
+  },
+  {
+   "titleId": "759485819",
+   "name": "The Escapists 2",
+   "classification": "Partially supported",
+   "count": 56,
+   "hasPayload": true
+  },
+  {
+   "titleId": "125965001",
+   "name": "The Escapists: The Walking Dead",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "199875921",
+   "name": "The Escapists: The Walking Dead",
+   "classification": "Partially supported",
+   "count": 19,
+   "hasPayload": true
+  },
+  {
+   "titleId": "144439061",
+   "name": "The Evil Within",
+   "classification": "Supported",
+   "count": 71,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2095867988",
+   "name": "The Evil Within (PC)",
+   "classification": "Supported",
+   "count": 71,
+   "hasPayload": true
+  },
+  {
+   "titleId": "170773198",
+   "name": "The Evil Within\u00ae 2",
+   "classification": "Testing",
+   "count": 51,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1790921256",
+   "name": "The Evil Within\u00ae 2 (PC)",
+   "classification": "Supported",
+   "count": 51,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1966508044",
+   "name": "The Golf Club",
+   "classification": "Partially supported",
+   "count": 23,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1005415207",
+   "name": "The Golf Club 2019 featuring PGA TOUR",
+   "classification": "Partially supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "575803834",
+   "name": "The Golf Club 2\u2122",
+   "classification": "Partially supported",
+   "count": 26,
+   "hasPayload": true
+  },
+  {
+   "titleId": "610345881",
+   "name": "The Jackbox Party Pack",
+   "classification": "Partially supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "39069682",
+   "name": "The Jackbox Party Pack 2",
+   "classification": "Partially supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "119262432",
+   "name": "The Jackbox Party Pack 3",
+   "classification": "Partially supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "449890085",
+   "name": "The Jackbox Party Pack 4",
+   "classification": "Partially supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "886895461",
+   "name": "The Jackbox Party Pack 5",
+   "classification": "Partially supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "460271635",
+   "name": "The Legend of Korra\u2122",
+   "classification": "Partially supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1755825192",
+   "name": "The LEGO Movie Videogame",
+   "classification": "Partially supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "82993458",
+   "name": "The Little Acre",
+   "classification": "Partially supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "690285705",
+   "name": "The Long Dark",
+   "classification": "Supported",
+   "count": 75,
+   "hasPayload": true
+  },
+  {
+   "titleId": "702634063",
+   "name": "The Swapper",
+   "classification": "Supported",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1375399089",
+   "name": "The Swindle",
+   "classification": "Partially supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1161955801",
+   "name": "The Technomancer",
+   "classification": "Partially supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "24728415",
+   "name": "The Town of Light",
+   "classification": "Testing",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "94098725",
+   "name": "The Town of Light",
+   "classification": "Testing",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "307442698",
+   "name": "The Turing Test",
+   "classification": "Supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "946930585",
+   "name": "The Walking Dead Collection - The Telltale Series",
+   "classification": "Supported",
+   "count": 139,
+   "hasPayload": true
+  },
+  {
+   "titleId": "333693662",
+   "name": "The Walking Dead: A New Frontier",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "282062756",
+   "name": "The Walking Dead: A New Frontier - Episode 1",
+   "classification": "Supported",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "572033429",
+   "name": "The Walking Dead: Michonne",
+   "classification": "Supported",
+   "count": 21,
+   "hasPayload": true
+  },
+  {
+   "titleId": "635298240",
+   "name": "The Walking Dead: Michonne - Ep. 1, In Too Deep",
+   "classification": "Supported",
+   "count": 21,
+   "hasPayload": true
+  },
+  {
+   "titleId": "831464817",
+   "name": "The Walking Dead: Season 1",
+   "classification": "Supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1015066519",
+   "name": "The Walking Dead: Season 2",
+   "classification": "Supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "231674300",
+   "name": "The Walking Dead: Season Two",
+   "classification": "Supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1795379754",
+   "name": "The Walking Dead: The Complete First Season",
+   "classification": "Supported",
+   "count": 48,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1799887933",
+   "name": "The Witcher 3: Wild Hunt",
+   "classification": "Supported",
+   "count": 78,
+   "hasPayload": true
+  },
+  {
+   "titleId": "530462567",
+   "name": "The Witcher 3: Wild Hunt \u2013 Complete Edition",
+   "classification": "Supported",
+   "count": 78,
+   "hasPayload": true
+  },
+  {
+   "titleId": "62572131",
+   "name": "The Wolf Among Us",
+   "classification": "Supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "513025136",
+   "name": "The Wolf Among Us - A Telltale Games Series",
+   "classification": "Supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "387999760",
+   "name": "The\u00a0Golf\u00a0Club 2019 Featuring the PGA\u00a0TOUR.",
+   "classification": "Partially supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1181281124",
+   "name": "Thief",
+   "classification": "Testing",
+   "count": 37,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1015340672",
+   "name": "Thimbleweed Park",
+   "classification": "Supported",
+   "count": 33,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2058227981",
+   "name": "Thomas & Friends: Wonders of Sodor",
+   "classification": "Partially supported",
+   "count": 19,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1607468796",
+   "name": "Thomas Was Alone",
+   "classification": "Partially supported",
+   "count": 15,
+   "hasPayload": true
+  },
+  {
+   "titleId": "544772182",
+   "name": "Thronebreaker: The Witcher Tales",
+   "classification": "Supported",
+   "count": 40,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1807962365",
+   "name": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+   "classification": "Testing",
+   "count": 11,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1292135256",
+   "name": "Titanfall",
+   "classification": "Supported",
+   "count": 88,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1145574011",
+   "name": "Titanfall 2",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1005167472",
+   "name": "Todd Howard",
+   "classification": "Supported",
+   "count": 1,
+   "hasPayload": true
+  },
+  {
+   "titleId": "346683864",
+   "name": "Tom Clancy's Ghost Recon Wildlands",
+   "classification": "Testing",
+   "count": 44,
+   "hasPayload": true
+  },
+  {
+   "titleId": "422246343",
+   "name": "Tom Clancy's Rainbow Six Extraction",
+   "classification": "Testing",
+   "count": 42,
+   "hasPayload": true
+  },
+  {
+   "titleId": "74304278",
+   "name": "Tom Clancy's The Division",
+   "classification": "Supported",
+   "count": 65,
+   "hasPayload": true
+  },
+  {
+   "titleId": "826545257",
+   "name": "Tomb Raider: Definitive Edition",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "32122245",
+   "name": "Tony Hawk's Pro Skater 5",
+   "classification": "Partially supported",
+   "count": 45,
+   "hasPayload": true
+  },
+  {
+   "titleId": "519443170",
+   "name": "Torment: Tides of Numenera",
+   "classification": "Supported",
+   "count": 52,
+   "hasPayload": true
+  },
+  {
+   "titleId": "770334303",
+   "name": "TorqueL -Physics Modified Edition-",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1879115757",
+   "name": "Trackmania\u00ae",
+   "classification": "Testing",
+   "count": 34,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1763742865",
+   "name": "Train Sim World\u00ae 2",
+   "classification": "Partially supported",
+   "count": 431,
+   "hasPayload": true
+  },
+  {
+   "titleId": "974917521",
+   "name": "Train Sim World\u00ae 2020",
+   "classification": "Partially supported",
+   "count": 187,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2076385443",
+   "name": "Train Sim World\u00ae 2020",
+   "classification": "Partially supported",
+   "count": 142,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1669996905",
+   "name": "Train Sim World\u00ae 3",
+   "classification": "Partially supported",
+   "count": 212,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1686524250",
+   "name": "Train Sim World\u00ae 4",
+   "classification": "Supported",
+   "count": 260,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1935604508",
+   "name": "Train Sim World\u00ae 5: Free Starter Pack",
+   "classification": "Partially supported",
+   "count": 84,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2063484815",
+   "name": "Train Sim World\u00ae 6: Free Starter Pack",
+   "classification": "Partially supported",
+   "count": 19,
+   "hasPayload": true
+  },
+  {
+   "titleId": "349397095",
+   "name": "Train Simulator World",
+   "classification": "Partially supported",
+   "count": 17,
+   "hasPayload": true
+  },
+  {
+   "titleId": "383880849",
+   "name": "Transference\u2122",
+   "classification": "Testing",
+   "count": 14,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2125289543",
+   "name": "TRANSFORMERS: Devastation",
+   "classification": "Testing",
+   "count": 30,
+   "hasPayload": true
+  },
+  {
+   "titleId": "286890904",
+   "name": "TRANSFORMERS: Fall of Cybertron",
+   "classification": "Testing",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1529724759",
+   "name": "Transformers: Rise of the Dark Spark",
+   "classification": "Partially supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "19060482",
+   "name": "Trials Rising",
+   "classification": "Testing",
+   "count": 53,
+   "hasPayload": true
+  },
+  {
+   "titleId": "89165390",
+   "name": "TRON RUN/r",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "465979625",
+   "name": "UFC\u00ae 4",
+   "classification": "Supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "453395486",
+   "name": "Ultimate Chicken Horse",
+   "classification": "Supported",
+   "count": 31,
+   "hasPayload": true
+  },
+  {
+   "titleId": "321779813",
+   "name": "Ultratron",
+   "classification": "Supported",
+   "count": 32,
+   "hasPayload": true
+  },
+  {
+   "titleId": "183968596",
+   "name": "UNO",
+   "classification": "Testing",
+   "count": 12,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1479999542",
+   "name": "Unravel",
+   "classification": "Partially supported",
+   "count": 26,
+   "hasPayload": true
+  },
+  {
+   "titleId": "131540426",
+   "name": "Valentino Rossi The Game",
+   "classification": "Supported",
+   "count": 35,
+   "hasPayload": true
+  },
+  {
+   "titleId": "699549304",
+   "name": "Valhalla Hills - Definitive Edition",
+   "classification": "Supported",
+   "count": 25,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1211542442",
+   "name": "Valiant Hearts - The Great War",
+   "classification": "Supported",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "133113455",
+   "name": "Voodoo Vince: Remastered",
+   "classification": "Supported",
+   "count": 41,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1482870140",
+   "name": "Warframe",
+   "classification": "Supported",
+   "count": 76,
+   "hasPayload": true
+  },
+  {
+   "titleId": "401781184",
+   "name": "Warhammer Quest",
+   "classification": "Supported",
+   "count": 56,
+   "hasPayload": true
+  },
+  {
+   "titleId": "922226657",
+   "name": "Wasteland 2: Director's Cut",
+   "classification": "Supported",
+   "count": 46,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2019181131",
+   "name": "Wasteland 2: Director's Cut",
+   "classification": "Supported",
+   "count": 46,
+   "hasPayload": true
+  },
+  {
+   "titleId": "415619002",
+   "name": "Watch Dogs 2",
+   "classification": "Supported",
+   "count": 55,
+   "hasPayload": true
+  },
+  {
+   "titleId": "974586226",
+   "name": "We Happy Few",
+   "classification": "Supported",
+   "count": 70,
+   "hasPayload": true
+  },
+  {
+   "titleId": "861949148",
+   "name": "What Remains of Edith Finch",
+   "classification": "Testing",
+   "count": 10,
+   "hasPayload": true
+  },
+  {
+   "titleId": "147618136",
+   "name": "White Noise 2",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "1960103311",
+   "name": "Windjammers 2",
+   "classification": "Supported",
+   "count": 27,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1981403899",
+   "name": "Wolfenstein: The New Order",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1677025209",
+   "name": "Wolfenstein: The New Order (PC)",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1159891781",
+   "name": "Wolfenstein: The Old Blood",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1909396590",
+   "name": "Wolfenstein: The Old Blood (PC)",
+   "classification": "Supported",
+   "count": 50,
+   "hasPayload": true
+  },
+  {
+   "titleId": "409741425",
+   "name": "Worms W.M.D",
+   "classification": "Partially supported",
+   "count": 29,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1067887228",
+   "name": "Xenon Valkyrie+",
+   "classification": "Supported",
+   "count": 18,
+   "hasPayload": true
+  },
+  {
+   "titleId": "696943051",
+   "name": "Xenoraid",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1050100709",
+   "name": "Yasai Ninja",
+   "classification": "Partially supported",
+   "count": 0,
+   "hasPayload": false
+  },
+  {
+   "titleId": "601877820",
+   "name": "Yesterday Origins",
+   "classification": "Supported",
+   "count": 36,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1717071867",
+   "name": "ZOMBI",
+   "classification": "Testing",
+   "count": 20,
+   "hasPayload": true
+  },
+  {
+   "titleId": "386160977",
+   "name": "Zombie Vikings",
+   "classification": "Supported",
+   "count": 33,
+   "hasPayload": true
+  },
+  {
+   "titleId": "711381438",
+   "name": "Zoo Tycoon",
+   "classification": "Partially supported",
+   "count": 47,
+   "hasPayload": true
+  },
+  {
+   "titleId": "33936946",
+   "name": "Zoo Tycoon: Ultimate Animal Collection",
+   "classification": "Supported",
+   "count": 58,
+   "hasPayload": true
+  },
+  {
+   "titleId": "2112431452",
+   "name": "\u30b5\u30a4\u30b3\u30d6\u30ec\u30a4\u30af (The Evil Within JP)",
+   "classification": "Supported",
+   "count": 71,
+   "hasPayload": true
+  },
+  {
+   "titleId": "452142470",
+   "name": "\u30b5\u30a4\u30b3\u30d6\u30ec\u30a4\u30af2 (The Evil Within 2 JP)",
+   "classification": "Testing",
+   "count": 51,
+   "hasPayload": true
+  },
+  {
+   "titleId": "1787967632",
+   "name": "\u30d6\u30ea\u30c3\u30b8\u30b3\u30f3\u30b9\u30c8\u30e9\u30af\u30bf\u30fc\uff1a\u30a6\u30a9\u30fc\u30ad\u30f3\u30b0\u30fb\u30c7\u30c3\u30c9",
+   "classification": "Supported",
+   "count": 13,
+   "hasPayload": true
+  },
+  {
+   "titleId": "513359237",
+   "name": "\u821e\u529b\u5168\u5f002017 (Just Dance 2017 China)",
+   "classification": "Partially supported",
+   "count": 31,
+   "hasPayload": true
+  }
+ ]
+}

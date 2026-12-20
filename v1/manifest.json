@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 29,
+  "revision": 30,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -3702,10 +3702,10 @@
     },
     "892299738": {
       "name": "Bard's Gold",
-      "path": "titles/892299738.1cdae93af2a5.json",
+      "path": "titles/892299738.8b1838234eac.json",
       "revision": 2,
-      "sha256": "1cdae93af2a5ddaf1dff4d7e3e20335b746df420fb9c7fc632715ecc6e73758e",
-      "size": 4622
+      "sha256": "8b1838234eace941b4741ff36b8c0af7a5de784c3edb8cc4c426efec862a549a",
+      "size": 5158
     },
     "895307472": {
       "name": "ACA NEOGEO PUZZLE BOBBLE",

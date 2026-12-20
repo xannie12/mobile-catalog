@@ -1,0 +1,158 @@
+{
+ "name": "Merek's Market",
+ "source": "TrueAchievements Merek's Market list by campaign level/environment (levels 1-50, Beat the Devs on levels 9/19/29/39/49, environment finale challenges and unique crafts per environment, gold-coin thresholds); cumulative and speed-craft achievements as post-campaign cleanup",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Opening Time"
+  },
+  {
+   "id": "37",
+   "name": "No Mistakes"
+  },
+  {
+   "id": "38",
+   "name": "Questionable Customer Service"
+  },
+  {
+   "id": "35",
+   "name": "Leaning Tower Of...Merek"
+  },
+  {
+   "id": "15",
+   "name": "On A Roll"
+  },
+  {
+   "id": "27",
+   "name": "Beat the Devs - Outside"
+  },
+  {
+   "id": "10",
+   "name": "Not Standing Around"
+  },
+  {
+   "id": "2",
+   "name": "Arts and Crafts"
+  },
+  {
+   "id": "7",
+   "name": "Novice Shopkeeper"
+  },
+  {
+   "id": "16",
+   "name": "Weight Here"
+  },
+  {
+   "id": "28",
+   "name": "Beat the Devs - Candlelight"
+  },
+  {
+   "id": "11",
+   "name": "Fast Cart"
+  },
+  {
+   "id": "3",
+   "name": "A Wheely Good Time"
+  },
+  {
+   "id": "17",
+   "name": "A Bit Of A Dummy"
+  },
+  {
+   "id": "29",
+   "name": "Beat the Devs - Stained Glass"
+  },
+  {
+   "id": "12",
+   "name": "Party Hard"
+  },
+  {
+   "id": "4",
+   "name": "The Knight Club"
+  },
+  {
+   "id": "8",
+   "name": "Professional Shopkeeper"
+  },
+  {
+   "id": "18",
+   "name": "Fantasy Football"
+  },
+  {
+   "id": "30",
+   "name": "Beat the Devs - Half In Half Out"
+  },
+  {
+   "id": "13",
+   "name": "Ring of Fire"
+  },
+  {
+   "id": "5",
+   "name": "A Fiery Customer"
+  },
+  {
+   "id": "19",
+   "name": "Throw Away"
+  },
+  {
+   "id": "36",
+   "name": "Was That Really Necessary?"
+  },
+  {
+   "id": "31",
+   "name": "Beat the Devs - Super Merek Mart"
+  },
+  {
+   "id": "14",
+   "name": "Undisputed Champion"
+  },
+  {
+   "id": "6",
+   "name": "The Duel"
+  },
+  {
+   "id": "9",
+   "name": "Expert Shopkeeper"
+  },
+  {
+   "id": "32",
+   "name": "A Good Time"
+  },
+  {
+   "id": "26",
+   "name": "Top Tips"
+  },
+  {
+   "id": "22",
+   "name": "Make Or Break"
+  },
+  {
+   "id": "20",
+   "name": "Counter Arguments"
+  },
+  {
+   "id": "24",
+   "name": "Fat Cat"
+  },
+  {
+   "id": "25",
+   "name": "Good Chemistry"
+  },
+  {
+   "id": "33",
+   "name": "Test Your Metal"
+  },
+  {
+   "id": "23",
+   "name": "Craft Master"
+  },
+  {
+   "id": "21",
+   "name": "Talk Of TheTown"
+  },
+  {
+   "id": "34",
+   "name": "Stop The Clock"
+  }
+ ]
+}

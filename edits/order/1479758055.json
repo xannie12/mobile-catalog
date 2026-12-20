@@ -1,0 +1,458 @@
+{
+ "name": "Batman: Arkham Knight",
+ "source": "Xbox achievement list for ID-name mapping; main story progression with Most Wanted cases as they open (Riddler trials 1-10 in order, Penguin caches 1-4, militia sweeps, Master of Fear), base AR/misc cleanup, Riddle Me That/Knightfall, New Story+, then DLC Arkham Episodes, Season of Infamy, character/Batmobile AR stars and Community Challenge Pack",
+ "achievements": [
+  {
+   "id": "34",
+   "name": "Journey into Knight"
+  },
+  {
+   "id": "56",
+   "name": "The Frequency of Fear"
+  },
+  {
+   "id": "27",
+   "name": "Fear of Faith"
+  },
+  {
+   "id": "5",
+   "name": "As the Crow Flies"
+  },
+  {
+   "id": "66",
+   "name": "Trail of Fear"
+  },
+  {
+   "id": "42",
+   "name": "No Man's Land"
+  },
+  {
+   "id": "38",
+   "name": "Living Hell"
+  },
+  {
+   "id": "63",
+   "name": "The Road to Hell"
+  },
+  {
+   "id": "15",
+   "name": "Cold World"
+  },
+  {
+   "id": "22",
+   "name": "Death and Glory"
+  },
+  {
+   "id": "17",
+   "name": "Cycle of Violence"
+  },
+  {
+   "id": "26",
+   "name": "Savage Metal"
+  },
+  {
+   "id": "69",
+   "name": "Choice of Weapons"
+  },
+  {
+   "id": "12",
+   "name": "Brotherhood of the Fist"
+  },
+  {
+   "id": "49",
+   "name": "Scar of the Bat"
+  },
+  {
+   "id": "1",
+   "name": "A Battle Within"
+  },
+  {
+   "id": "19",
+   "name": "Dark Wings Fly Away in Fear"
+  },
+  {
+   "id": "43",
+   "name": "Pieces of the Puzzle"
+  },
+  {
+   "id": "47",
+   "name": "The Cat and the Bat"
+  },
+  {
+   "id": "46",
+   "name": "Riddler on the Rampage"
+  },
+  {
+   "id": "7",
+   "name": "Beautiful Boy"
+  },
+  {
+   "id": "9",
+   "name": "Blind Love"
+  },
+  {
+   "id": "44",
+   "name": "Practice Run"
+  },
+  {
+   "id": "65",
+   "name": "Touch of Death"
+  },
+  {
+   "id": "39",
+   "name": "The Monster Machine"
+  },
+  {
+   "id": "55",
+   "name": "The Cult"
+  },
+  {
+   "id": "4",
+   "name": "Angel in the Dark"
+  },
+  {
+   "id": "16",
+   "name": "Creature of the Night"
+  },
+  {
+   "id": "67",
+   "name": "Two Faces of Fear!"
+  },
+  {
+   "id": "68",
+   "name": "Two Sides of the Same Coin!"
+  },
+  {
+   "id": "33",
+   "name": "Jekyll & Hyde"
+  },
+  {
+   "id": "54",
+   "name": "The Burning Question"
+  },
+  {
+   "id": "58",
+   "name": "The Primal Riddle"
+  },
+  {
+   "id": "23",
+   "name": "Death by Design"
+  },
+  {
+   "id": "60",
+   "name": "The Riddle Factory"
+  },
+  {
+   "id": "37",
+   "name": "Lethal Pursuits"
+  },
+  {
+   "id": "41",
+   "name": "Nine Lives"
+  },
+  {
+   "id": "30",
+   "name": "Gates of Gotham"
+  },
+  {
+   "id": "32",
+   "name": "Gotham Underground"
+  },
+  {
+   "id": "53",
+   "name": "Streets of Gotham"
+  },
+  {
+   "id": "62",
+   "name": "The Road Home"
+  },
+  {
+   "id": "71",
+   "name": "With a Vengeance!"
+  },
+  {
+   "id": "20",
+   "name": "Days of Fire"
+  },
+  {
+   "id": "24",
+   "name": "Death of Innocents"
+  },
+  {
+   "id": "18",
+   "name": "Dark Allegiances"
+  },
+  {
+   "id": "2",
+   "name": "A Heart Broken in Two"
+  },
+  {
+   "id": "14",
+   "name": "City of Fear"
+  },
+  {
+   "id": "25",
+   "name": "Double Jeopardy"
+  },
+  {
+   "id": "28",
+   "name": "Fear of Success"
+  },
+  {
+   "id": "52",
+   "name": "Strange Deadfellows"
+  },
+  {
+   "id": "35",
+   "name": "Judgment Day"
+  },
+  {
+   "id": "70",
+   "name": "Who Rules The Night"
+  },
+  {
+   "id": "6",
+   "name": "Be Not Afraid"
+  },
+  {
+   "id": "40",
+   "name": "Master of Fear"
+  },
+  {
+   "id": "50",
+   "name": "Seduction of the Gun"
+  },
+  {
+   "id": "31",
+   "name": "Gotham After Midnight"
+  },
+  {
+   "id": "8",
+   "name": "A Leap of Faith"
+  },
+  {
+   "id": "64",
+   "name": "Run Through the Jungle"
+  },
+  {
+   "id": "48",
+   "name": "Dirty Tricks"
+  },
+  {
+   "id": "59",
+   "name": "The Real Deal"
+  },
+  {
+   "id": "61",
+   "name": "Point of Impact"
+  },
+  {
+   "id": "11",
+   "name": "Blunt Trauma"
+  },
+  {
+   "id": "21",
+   "name": "Brutality 101"
+  },
+  {
+   "id": "51",
+   "name": "Sins of Youth"
+  },
+  {
+   "id": "29",
+   "name": "Fortunate Son"
+  },
+  {
+   "id": "3",
+   "name": "Absolution"
+  },
+  {
+   "id": "45",
+   "name": "Riddle Me That"
+  },
+  {
+   "id": "36",
+   "name": "Knightfall"
+  },
+  {
+   "id": "57",
+   "name": "The Long Halloween"
+  },
+  {
+   "id": "72",
+   "name": "A Fire in the Heavens"
+  },
+  {
+   "id": "73",
+   "name": "A House Made of Spun Glass"
+  },
+  {
+   "id": "74",
+   "name": "The Laughing Fish!"
+  },
+  {
+   "id": "76",
+   "name": "All Snug in Their Beds"
+  },
+  {
+   "id": "75",
+   "name": "A Courtship of Razors"
+  },
+  {
+   "id": "77",
+   "name": "Ambush"
+  },
+  {
+   "id": "78",
+   "name": "Weird War Tales"
+  },
+  {
+   "id": "79",
+   "name": "A Blade of Memory"
+  },
+  {
+   "id": "80",
+   "name": "Cuckoo for Incarceration"
+  },
+  {
+   "id": "81",
+   "name": "Under The Red Hood"
+  },
+  {
+   "id": "85",
+   "name": "Rough Justice"
+  },
+  {
+   "id": "88",
+   "name": "The Cat Came Back"
+  },
+  {
+   "id": "89",
+   "name": "Succession Plans"
+  },
+  {
+   "id": "98",
+   "name": "The Demon Lives Again!"
+  },
+  {
+   "id": "99",
+   "name": "Daughter Of The Demon!"
+  },
+  {
+   "id": "100",
+   "name": "Ashes to Ashes"
+  },
+  {
+   "id": "101",
+   "name": "The Scene of the Crime"
+  },
+  {
+   "id": "102",
+   "name": "Head Games"
+  },
+  {
+   "id": "103",
+   "name": "In Storybook Endings"
+  },
+  {
+   "id": "104",
+   "name": "Cold Case"
+  },
+  {
+   "id": "105",
+   "name": "Out in the Cold"
+  },
+  {
+   "id": "106",
+   "name": "The Resurrection and the Life"
+  },
+  {
+   "id": "107",
+   "name": "The Beast Beneath"
+  },
+  {
+   "id": "108",
+   "name": "Breaking the Skin"
+  },
+  {
+   "id": "109",
+   "name": "Evolution"
+  },
+  {
+   "id": "97",
+   "name": "Vengeance Unlimited"
+  },
+  {
+   "id": "96",
+   "name": "Higher Learning"
+  },
+  {
+   "id": "95",
+   "name": "Motherlode"
+  },
+  {
+   "id": "94",
+   "name": "Shock and Awe"
+  },
+  {
+   "id": "93",
+   "name": "Relentless"
+  },
+  {
+   "id": "92",
+   "name": "Acts of Violence"
+  },
+  {
+   "id": "91",
+   "name": "The Big Leagues"
+  },
+  {
+   "id": "82",
+   "name": "Street Demonz"
+  },
+  {
+   "id": "86",
+   "name": "Gangland Express"
+  },
+  {
+   "id": "87",
+   "name": "Joy Ride"
+  },
+  {
+   "id": "90",
+   "name": "The World's Finest"
+  },
+  {
+   "id": "110",
+   "name": "Life After Death"
+  },
+  {
+   "id": "111",
+   "name": "What the Butler Saw"
+  },
+  {
+   "id": "112",
+   "name": "Secrets of the Batcave"
+  },
+  {
+   "id": "113",
+   "name": "Silent Night, Deadly Night"
+  },
+  {
+   "id": "114",
+   "name": "Eternal"
+  },
+  {
+   "id": "115",
+   "name": "The Chill in the Air"
+  },
+  {
+   "id": "116",
+   "name": "The Curtain Falls"
+  },
+  {
+   "id": "117",
+   "name": "Requiem for a Killer"
+  }
+ ]
+}

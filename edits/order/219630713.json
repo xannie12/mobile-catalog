@@ -1,0 +1,298 @@
+{
+ "name": "Halo 5: Guardians",
+ "source": "TrueAchievements walkthrough (co-op Heroic then solo Legendary) and Xbox achievement list for ID-name mapping; Spartan Hub first, then Missions 1-15 in story order with each mission's specific/intel/skull achievements, difficulty/co-op completions, multiplayer, then Score Attack and Warzone Firefight DLC",
+ "achievements": [
+  {
+   "id": "6",
+   "name": "Your Style"
+  },
+  {
+   "id": "7",
+   "name": "Raise Your Banner"
+  },
+  {
+   "id": "8",
+   "name": "Make Your Mark"
+  },
+  {
+   "id": "32",
+   "name": "Conspiracy Theory"
+  },
+  {
+   "id": "5",
+   "name": "Your Team is Your Weapon"
+  },
+  {
+   "id": "23",
+   "name": "Gravedigger"
+  },
+  {
+   "id": "37",
+   "name": "Enemy of my Enemy"
+  },
+  {
+   "id": "21",
+   "name": "Into the Fire"
+  },
+  {
+   "id": "60",
+   "name": "One for All"
+  },
+  {
+   "id": "38",
+   "name": "I Thought I'd Lost You"
+  },
+  {
+   "id": "39",
+   "name": "On My Mark"
+  },
+  {
+   "id": "22",
+   "name": "Argent Moon"
+  },
+  {
+   "id": "40",
+   "name": "Going the Distance"
+  },
+  {
+   "id": "41",
+   "name": "Shoot from the Hip"
+  },
+  {
+   "id": "65",
+   "name": "Glasslands"
+  },
+  {
+   "id": "66",
+   "name": "Roots of the Earth"
+  },
+  {
+   "id": "42",
+   "name": "Waiting on You"
+  },
+  {
+   "id": "43",
+   "name": "Maverick"
+  },
+  {
+   "id": "67",
+   "name": "Stolen Gauntlet"
+  },
+  {
+   "id": "44",
+   "name": "Savior"
+  },
+  {
+   "id": "35",
+   "name": "Fire Drill"
+  },
+  {
+   "id": "24",
+   "name": "Escape"
+  },
+  {
+   "id": "45",
+   "name": "Take a Hike"
+  },
+  {
+   "id": "46",
+   "name": "No Witnesses"
+  },
+  {
+   "id": "25",
+   "name": "Together Again"
+  },
+  {
+   "id": "47",
+   "name": "No Knock Raid"
+  },
+  {
+   "id": "48",
+   "name": "Preying Mantis"
+  },
+  {
+   "id": "68",
+   "name": "Swords"
+  },
+  {
+   "id": "69",
+   "name": "Old Bones"
+  },
+  {
+   "id": "49",
+   "name": "Kraken Lackin'"
+  },
+  {
+   "id": "50",
+   "name": "Emergency Boarding Procedures"
+  },
+  {
+   "id": "70",
+   "name": "Breakthrough"
+  },
+  {
+   "id": "71",
+   "name": "Stormbound"
+  },
+  {
+   "id": "51",
+   "name": "Death from Above"
+  },
+  {
+   "id": "52",
+   "name": "Worms Don't Surf"
+  },
+  {
+   "id": "62",
+   "name": "Civil War"
+  },
+  {
+   "id": "54",
+   "name": "Rolling Thunder"
+  },
+  {
+   "id": "53",
+   "name": "Tank Still Beats Everything"
+  },
+  {
+   "id": "26",
+   "name": "Reclamation"
+  },
+  {
+   "id": "56",
+   "name": "Prison Break"
+  },
+  {
+   "id": "55",
+   "name": "Harbinger"
+  },
+  {
+   "id": "27",
+   "name": "A New Dawn"
+  },
+  {
+   "id": "57",
+   "name": "Icy Cool"
+  },
+  {
+   "id": "58",
+   "name": "Double Stuff"
+  },
+  {
+   "id": "72",
+   "name": "Sentinels"
+  },
+  {
+   "id": "34",
+   "name": "Hunt the Truth"
+  },
+  {
+   "id": "36",
+   "name": "Gravelord"
+  },
+  {
+   "id": "28",
+   "name": "Legacy"
+  },
+  {
+   "id": "30",
+   "name": "Heroes Rise"
+  },
+  {
+   "id": "61",
+   "name": "All for One"
+  },
+  {
+   "id": "63",
+   "name": "My Rules"
+  },
+  {
+   "id": "31",
+   "name": "Forging a Legend"
+  },
+  {
+   "id": "59",
+   "name": "Lone Wolf"
+  },
+  {
+   "id": "9",
+   "name": "Gamemaster"
+  },
+  {
+   "id": "10",
+   "name": "Benchwarmer"
+  },
+  {
+   "id": "13",
+   "name": "Cry Havoc"
+  },
+  {
+   "id": "14",
+   "name": "Bringing in the Big Guns"
+  },
+  {
+   "id": "15",
+   "name": "Go for the Gold"
+  },
+  {
+   "id": "33",
+   "name": "Top of the Food Chain"
+  },
+  {
+   "id": "16",
+   "name": "Warlord"
+  },
+  {
+   "id": "17",
+   "name": "Castle Crasher"
+  },
+  {
+   "id": "18",
+   "name": "Off to the Races"
+  },
+  {
+   "id": "19",
+   "name": "Flag Monger"
+  },
+  {
+   "id": "20",
+   "name": "Spartan Decimation"
+  },
+  {
+   "id": "64",
+   "name": "Valor Recognized"
+  },
+  {
+   "id": "73",
+   "name": "Drop A Quarter"
+  },
+  {
+   "id": "76",
+   "name": "The Hare"
+  },
+  {
+   "id": "74",
+   "name": "Up For A Challenge"
+  },
+  {
+   "id": "75",
+   "name": "Party Hearty"
+  },
+  {
+   "id": "77",
+   "name": "The Tortoise"
+  },
+  {
+   "id": "78",
+   "name": "Not Your First Rodeo"
+  },
+  {
+   "id": "80",
+   "name": "Dangerous Game"
+  },
+  {
+   "id": "79",
+   "name": "Tour of Duty"
+  }
+ ]
+}

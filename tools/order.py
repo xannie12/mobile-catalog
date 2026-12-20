@@ -25,8 +25,10 @@ def apply():
         tid = f.stem
         src = json.loads(f.read_text())
         entry = idx["titles"].get(tid)
-        if not entry or entry.get("classification") != "Supported":
-            raise SystemExit(f"{tid}: not a Supported catalog title")
+        if not entry:
+            raise SystemExit(f"{tid}: not a catalog title")
+        if not entry.get("path"):
+            raise SystemExit(f"{tid}: no catalog payload (count {entry.get('count')}); order needs achievement IDs from Xbox list")
         payload = json.loads((ROOT / "mobile/v2" / entry["path"]).read_text())
         recipe_ids = set(payload["recipes"]["recipes"].keys())
         order = [str(a["id"]) for a in src["achievements"]]
@@ -45,8 +47,10 @@ def apply():
         out.write_text(json.dumps(override, indent=1) + "\n")
         done.append(f"{tid} {src.get('name','')} ({len(order)})")
     print("order applied:", "; ".join(done) or "none")
-    supported = sum(1 for e in idx["titles"].values() if e.get("classification") == "Supported")
-    print(f"coverage: {len(done)}/{supported} Supported titles have true unlock order")
+    import collections
+    by=collections.Counter(e.get("classification") for e in idx["titles"].values())
+    done_by=collections.Counter(idx["titles"][d.split()[0]].get("classification") for d in done)
+    print("coverage by classification:", {k:f"{done_by.get(k,0)}/{v}" for k,v in by.items()}, f"total {len(done)}/{len(idx['titles'])}")
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "apply":
