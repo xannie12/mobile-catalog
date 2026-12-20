@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 42,
+  "revision": 43,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -405,10 +405,10 @@
     },
     "122277778": {
       "name": "Bastion",
-      "path": "titles/122277778.68fe599629e7.json",
+      "path": "titles/122277778.3b9f6d6f131a.json",
       "revision": 20,
-      "sha256": "68fe599629e7dc3b345b4beb2f20468d2eea8776deb01515a07a032c7ed0258f",
-      "size": 3965
+      "sha256": "3b9f6d6f131abef0b4b1b89d86dad73831bce8c09fe76711676a885e3fef9698",
+      "size": 4269
     },
     "1223839444": {
       "name": "RIDE",
@@ -909,10 +909,10 @@
     },
     "1686524250": {
       "name": "Train Sim World\u00ae 4",
-      "path": "titles/1686524250.b46cdef4c742.json",
+      "path": "titles/1686524250.279784c45bd3.json",
       "revision": 2,
-      "sha256": "b46cdef4c74223f4f466a32abed75466484a5d8801df88e828a48e8136be6b0f",
-      "size": 2534
+      "sha256": "279784c45bd3597c420c931f04e59de37330acffab3d63cb2eaba810584df8e1",
+      "size": 2977
     },
     "1688839217": {
       "name": "The Elder Scrolls V: Skyrim Special Edition (PC)",
@@ -1112,10 +1112,10 @@
     },
     "181110324": {
       "name": "The Bunker",
-      "path": "titles/181110324.b8525c49e7b9.json",
+      "path": "titles/181110324.319bc0f1c972.json",
       "revision": 2,
-      "sha256": "b8525c49e7b94286816e86929fe23102beed03143740d76e656a4eb11e2205be",
-      "size": 4642
+      "sha256": "319bc0f1c972431b37b300ead7debf09b808e95373a23c6290f2f0e8879d72eb",
+      "size": 5615
     },
     "1813362885": {
       "name": "FIFA 14",
@@ -1854,10 +1854,10 @@
     },
     "256748826": {
       "name": "Spheroids",
-      "path": "titles/256748826.4e6d00d576ef.json",
+      "path": "titles/256748826.a563c1440bc8.json",
       "revision": 14,
-      "sha256": "4e6d00d576efabfbb2e7aadaaf275ac31b69e4f7b1ba75b2cc77b0bca953aeff",
-      "size": 9787
+      "sha256": "a563c1440bc8fc6c7212ebbaaff4c34972e07aaf792e48fa8e2050baf7d82f0e",
+      "size": 10553
     },
     "259480539": {
       "name": "Just Dance 2015 (second title ID)",
@@ -2183,10 +2183,10 @@
     },
     "386788672": {
       "name": "Cars 3: Driven to Win",
-      "path": "titles/386788672.cd89485e95fe.json",
+      "path": "titles/386788672.3c678882165c.json",
       "revision": 2,
-      "sha256": "cd89485e95fe2adb907e98f25d05f26c301afb5c4b5ee1d85ea6b49602ceae31",
-      "size": 7613
+      "sha256": "3c678882165c4a431975f31faaee6837a46726582670c07ecc1a8995be491b45",
+      "size": 9427
     },
     "389571069": {
       "name": "LEGO Dimensions",
@@ -2883,10 +2883,10 @@
     },
     "58039508": {
       "name": "Bridge Constructor Portal",
-      "path": "titles/58039508.8a1af34f4aee.json",
+      "path": "titles/58039508.716e448bca2d.json",
       "revision": 2,
-      "sha256": "8a1af34f4aee67302a10ece0591d86876c51be974b2a508ed2d8587bc84190da",
-      "size": 3269
+      "sha256": "716e448bca2de67c6d67142c28a7d4cc99d814284e4632ac4abeaba2e42f2095",
+      "size": 3712
     },
     "58472989": {
       "name": "Killer Instinct",
@@ -3009,10 +3009,10 @@
     },
     "625948041": {
       "name": "Slime Rancher",
-      "path": "titles/625948041.04a4c0a5daab.json",
+      "path": "titles/625948041.f2e5349a6099.json",
       "revision": 2,
-      "sha256": "04a4c0a5daab7aca3f6f30f5592d62359f1a8d56ca73665550b903e122222c40",
-      "size": 3249
+      "sha256": "f2e5349a6099073382d6c6febbff54ab0dd71ea3549db5d9bc6373f724d6df8d",
+      "size": 3554
     },
     "629798227": {
       "name": "Deadpool",
@@ -3331,10 +3331,10 @@
     },
     "750338097": {
       "name": "Fable Fortune",
-      "path": "titles/750338097.8c71c621aeb8.json",
+      "path": "titles/750338097.71d4c655feec.json",
       "revision": 2,
-      "sha256": "8c71c621aeb8a36448c1e1c1a64409067d09bfc742f58a420cd85d630c5ebd44",
-      "size": 5545
+      "sha256": "71d4c655feec369a4b47ce925af932934657f0a9415c917a5f0889a77eb63397",
+      "size": 6904
     },
     "753024882": {
       "name": "Red Faction Guerrilla Re-Mars-tered",
@@ -3387,10 +3387,10 @@
     },
     "791545701": {
       "name": "Goat Simulator",
-      "path": "titles/791545701.e62cfcf852d9.json",
+      "path": "titles/791545701.4b6f33ca476c.json",
       "revision": 2,
-      "sha256": "e62cfcf852d952a5ed410e5158b1b2fac6f5999472912ec55090fd890483b6f9",
-      "size": 3216
+      "sha256": "4b6f33ca476cbcd92a43572d1f34effc30b42d8d924228cf7325d6fab52a9cdd",
+      "size": 3521
     },
     "793248549": {
       "name": "ACA NEOGEO BURNING FIGHT",
@@ -3849,10 +3849,10 @@
     },
     "943525768": {
       "name": "Pinstripe",
-      "path": "titles/943525768.7de6a92a3d4d.json",
+      "path": "titles/943525768.6aea72ffbc55.json",
       "revision": 16,
-      "sha256": "7de6a92a3d4db45f8f238d5efc05d99293c254ef90ba319debd0c8fd21c3dedf",
-      "size": 4661
+      "sha256": "6aea72ffbc553662b40ac23195c1de341efe6a3ca30b3f21e0c7446354fa120c",
+      "size": 4965
     },
     "945174237": {
       "name": "Geometry Wars\u2122 3: Dimensions Evolved",
