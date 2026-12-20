@@ -32,9 +32,9 @@
    },
    "Kills": {
     "Type": "Integer",
-    "PayloadField": "EndllessKill",
+    "PayloadField": "EndllessKills",
     "SuggestedValue": "",
-    "DisplayName": "Total Endless Kills [EndllessKill]",
+    "DisplayName": "Total Endless Kills [EndllessKills]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
@@ -44,12 +44,12 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"EndllessKill\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"EndllessKills\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeated\",\"serviceConfigId\":\"f2220100-f81b-411c-8d12-4e7c0e4f819a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":240091546,\"userId\":\"REPLACEXUID\",\"ver\":1,\"measurements\":{\"EndllessKill\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeated\",\"serviceConfigId\":\"f2220100-f81b-411c-8d12-4e7c0e4f819a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":240091546,\"userId\":\"REPLACEXUID\",\"ver\":1,\"measurements\":{\"EndllessKills\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "Source": "Events.man"

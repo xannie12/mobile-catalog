@@ -101,6 +101,20 @@ def mirror():
     print(f"upstream revision {idx['revision']}: {len(jobs)} files referenced, {got} downloaded, {len(jobs)-needed} already verified")
     return idx, man
 
+def repair_template(template):
+    """Some upstream templates carry a bare REPLACEMETADATA placeholder
+    with no "metadata": key or commas (Spheroids, Atari Flashback,
+    Subnautica, Voodoo Vince), so substituting the metadata object
+    yields invalid JSON and every stat write fails to parse. Normalize
+    to the usual "metadata":REPLACEMETADATA, shape."""
+    import re
+    if not template or "REPLACEMETADATA" not in template:
+        return template
+    if re.search(r'"metadata"\s*:\s*REPLACEMETADATA', template):
+        return template
+    return re.sub(r'REPLACEMETADATA(\s*)(?=")',
+                  r'"metadata":REPLACEMETADATA,\1', template, count=1)
+
 def apply_edits(idx, man):
     """Apply edits/ on top of upstream structures. Returns list of changes."""
     changes = []
@@ -118,14 +132,56 @@ def apply_edits(idx, man):
         idx["titles"].setdefault(tid, {}).update(json.loads(f.read_text()))
         changes.append(f"v2 index entry {tid} overridden")
     for f in sorted((ROOT / "edits/v1-stats").glob("*.json")) if (ROOT / "edits/v1-stats").exists() else []:
-        tid, data = f.stem, f.read_bytes()
-        json.loads(data)
+        tid = f.stem
+        bundle = json.loads(f.read_bytes())
+        # Repair bare-metadata templates and metadata replacements that
+        # carry their own "metadata": prefix, so substitution always
+        # produces valid JSON.
+        template = bundle.get("template") or (bundle.get("stats") or {}).get("StatTemplate")
+        repaired = repair_template(template)
+        if repaired != template:
+            if bundle.get("template"): bundle["template"] = repaired
+            else: bundle["stats"]["StatTemplate"] = repaired
+            changes.append(f"v1 stats bundle {tid} template repaired")
+        for stat in ((bundle.get("stats") or {}).get("Stats") or {}).values():
+            for request in stat.values():
+                if isinstance(request, dict):
+                    metadata = request.get("Metadata")
+                    if isinstance(metadata, dict) and isinstance(metadata.get("Replacement"), str) \
+                            and metadata["Replacement"].startswith('"metadata":'):
+                        metadata["Replacement"] = metadata["Replacement"][len('"metadata":'):]
+        data = (json.dumps(bundle, separators=(",", ":")) + "\n").encode()
         digest = sha(data)
         path = f"titles/{tid}.{digest[:12]}.json"
         (ROOT / "v1" / path).write_bytes(data)
         entry = man["statsTitles"].setdefault(tid, {"name": ""})
         entry.update({"path": path, "sha256": digest, "size": len(data)})
         changes.append(f"v1 stats bundle {tid} overridden ({len(data)} bytes)")
+    # Upstream leaves 228 index names blank, which makes those games
+    # unfindable by name search. Fill from the stats manifest (all 578
+    # named), then edits/names.json (verified names for titles with no
+    # stats entry), then unlock-order sources.
+    known = {}
+    names_file = ROOT / "edits/names.json"
+    if names_file.exists():
+        known.update(json.loads(names_file.read_text()))
+    for tid, entry in (man.get("statsTitles") or {}).items():
+        if (entry.get("name") or "").strip():
+            known[tid] = entry["name"]
+    filled = 0
+    for tid, entry in idx["titles"].items():
+        if (entry.get("name") or "").strip():
+            continue
+        name = (known.get(tid) or "").strip()
+        if not name:
+            order_file = ROOT / f"edits/order/{tid}.json"
+            if order_file.exists():
+                name = (json.loads(order_file.read_text()).get("name") or "").strip()
+        if name:
+            entry["name"] = name
+            filled += 1
+    if filled:
+        changes.append(f"filled {filled} blank index names")
     return changes
 
 # --- stats trimming -------------------------------------------------------
