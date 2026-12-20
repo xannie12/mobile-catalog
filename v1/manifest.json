@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 41,
+  "revision": 42,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -1763,10 +1763,10 @@
     },
     "240091546": {
       "name": "SUPERHOT",
-      "path": "titles/240091546.c03f9365dd9a.json",
+      "path": "titles/240091546.7c0471be0abe.json",
       "revision": 2,
-      "sha256": "c03f9365dd9a996bc0aa1f53f212d831bec1aa51140863dfb1d4ef3da8ae625c",
-      "size": 3201
+      "sha256": "7c0471be0abe503a4df6b0816bb471de068f112adb94c469016430c30b69e828",
+      "size": 4067
     },
     "241082371": {
       "name": "ACA NEOGEO SAMURAI SHODOWN",
@@ -2806,10 +2806,10 @@
     },
     "559544937": {
       "name": "Ori and the Blind Forest: Definitive Edition",
-      "path": "titles/559544937.1a28c3379394.json",
+      "path": "titles/559544937.869770c95de9.json",
       "revision": 2,
-      "sha256": "1a28c33793942f8445d88ca777d0b5229bbda5f870b44c4dd3c6f3cd0c4a08cb",
-      "size": 3331
+      "sha256": "869770c95de963c36d06280553acc145046a15a8593fcd7cb7f40d31081c1d7f",
+      "size": 3969
     },
     "562694050": {
       "name": "R.B.I. Baseball 16",
