@@ -1,0 +1,78 @@
+{
+ "name": "Arkheron",
+ "source": "XboxDB 18-achievement list in ID order 1-18, cross-checked against recipe events (floor ascension, wins, tutorial, resurrections, eliminations, ascensions, rift, damage, empowered, eternal set, first blood, healing, revenge); tutorial first, first-blood/revenge/eternal-set/rift early, floor ascensions 2nd/3rd/top, first win, single-match damage/healing/empowered, elimination tiers 10/50/100 and revives, 100 ascensions, 50 wins last",
+ "achievements": [
+  {
+   "id": "6",
+   "name": "So Much Ahead of Us"
+  },
+  {
+   "id": "16",
+   "name": "It's My Nature"
+  },
+  {
+   "id": "18",
+   "name": "I'm Still Here"
+  },
+  {
+   "id": "15",
+   "name": "I am Unending"
+  },
+  {
+   "id": "12",
+   "name": "Good King Guide Us"
+  },
+  {
+   "id": "3",
+   "name": "This is an Echo"
+  },
+  {
+   "id": "2",
+   "name": "The Beacons Call"
+  },
+  {
+   "id": "1",
+   "name": "Unfinished Business"
+  },
+  {
+   "id": "5",
+   "name": "Welcome to the Tower"
+  },
+  {
+   "id": "13",
+   "name": "I am Wrath! I am Rage!"
+  },
+  {
+   "id": "17",
+   "name": "You Will Not Break Me"
+  },
+  {
+   "id": "14",
+   "name": "Supercharged"
+  },
+  {
+   "id": "10",
+   "name": "Fall Like Rain"
+  },
+  {
+   "id": "9",
+   "name": "Writing Them Out"
+  },
+  {
+   "id": "8",
+   "name": "The Face Of Death"
+  },
+  {
+   "id": "7",
+   "name": "A Soul on Fire"
+  },
+  {
+   "id": "11",
+   "name": "I Like It Here"
+  },
+  {
+   "id": "4",
+   "name": "Watch Me Bloom"
+  }
+ ]
+}

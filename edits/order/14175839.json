@@ -1,0 +1,158 @@
+{
+ "name": "Abo Khashem",
+ "source": "TrueAchievements default 38-achievement list mapped onto catalog recipe IDs 21-58 in list order. Ordered by natural route: early misc feats and first purchases/boss, combat/race/cat-world feats, business-simulator and collection cleanup, Shukman mini-game and side-quest completion, property/vehicle/heirloom ownership, full legendary gear and level 60, Monopoly, then difficulty completions ascending with Nightmare last.",
+ "achievements": [
+  {
+   "id": "27",
+   "name": "Bad Pedestrian"
+  },
+  {
+   "id": "54",
+   "name": "Psychopath"
+  },
+  {
+   "id": "56",
+   "name": "Every Bit Counts"
+  },
+  {
+   "id": "52",
+   "name": "Overly Attached"
+  },
+  {
+   "id": "53",
+   "name": "Ignored"
+  },
+  {
+   "id": "37",
+   "name": "Lucky Find"
+  },
+  {
+   "id": "31",
+   "name": "Racer"
+  },
+  {
+   "id": "40",
+   "name": "Boss Beater"
+  },
+  {
+   "id": "42",
+   "name": "Speed Run"
+  },
+  {
+   "id": "57",
+   "name": "Shukman, The Savior"
+  },
+  {
+   "id": "45",
+   "name": "Over 999"
+  },
+  {
+   "id": "48",
+   "name": "Legen- Wait For It"
+  },
+  {
+   "id": "46",
+   "name": "Well Trained"
+  },
+  {
+   "id": "44",
+   "name": "Nascar Ready"
+  },
+  {
+   "id": "50",
+   "name": "Hot Streak"
+  },
+  {
+   "id": "41",
+   "name": "Justified"
+  },
+  {
+   "id": "43",
+   "name": "Cat Savior"
+  },
+  {
+   "id": "26",
+   "name": "Alpha Defender"
+  },
+  {
+   "id": "33",
+   "name": "Respected Landlord"
+  },
+  {
+   "id": "34",
+   "name": "Not-so-respected Landlord"
+  },
+  {
+   "id": "32",
+   "name": "Dream Team"
+  },
+  {
+   "id": "55",
+   "name": "Decorator"
+  },
+  {
+   "id": "29",
+   "name": "Influencial"
+  },
+  {
+   "id": "30",
+   "name": "Box Opener"
+  },
+  {
+   "id": "36",
+   "name": "Scavenger"
+  },
+  {
+   "id": "28",
+   "name": "Shukman, The Hero"
+  },
+  {
+   "id": "51",
+   "name": "Side Quest King"
+  },
+  {
+   "id": "39",
+   "name": "Car Dealer"
+  },
+  {
+   "id": "35",
+   "name": "Investor"
+  },
+  {
+   "id": "38",
+   "name": "Son of Osiris"
+  },
+  {
+   "id": "49",
+   "name": "dary"
+  },
+  {
+   "id": "47",
+   "name": "Now What?"
+  },
+  {
+   "id": "58",
+   "name": "Overthrow"
+  },
+  {
+   "id": "25",
+   "name": "Monopoly"
+  },
+  {
+   "id": "21",
+   "name": "Taking It Easy"
+  },
+  {
+   "id": "22",
+   "name": "Nothing Special"
+  },
+  {
+   "id": "23",
+   "name": "I Go Hard"
+  },
+  {
+   "id": "24",
+   "name": "I Am The One Who Knocks"
+  }
+ ]
+}

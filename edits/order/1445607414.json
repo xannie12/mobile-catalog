@@ -1,0 +1,74 @@
+{
+ "name": "Assassin's Creed Chronicles: Russia",
+ "source": "XboxDB 17-achievement list zipped to sorted catalog recipe IDs 1-14,19,20,21, cross-checked against recipe events (Sequences 1/3/6/8, gold ratings, Mercy Shooter, My Brothers, headshots, electrocutions, Helix Blade, Ghost Train, completion, combo, Plus Hard no-alert); Sequences 1 and 3, Ghost Train Sequence 4, Sequence 6, electrocution/Helix/headshot counts, Mercy Shooter Sequence 7, Sequence 8 and no-kill Sequences 8-9, game completion, combo master, gold style ratings, Plus Hard no-alert last",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "One Last Time"
+  },
+  {
+   "id": "2",
+   "name": "The Girl Lives"
+  },
+  {
+   "id": "14",
+   "name": "Ghost Train"
+  },
+  {
+   "id": "3",
+   "name": "On Her Own"
+  },
+  {
+   "id": "12",
+   "name": "Resourceful"
+  },
+  {
+   "id": "11",
+   "name": "Shocking"
+  },
+  {
+   "id": "13",
+   "name": "Gone In A Flash"
+  },
+  {
+   "id": "8",
+   "name": "Mercy Shooter"
+  },
+  {
+   "id": "4",
+   "name": "The Choice"
+  },
+  {
+   "id": "9",
+   "name": "My Brothers"
+  },
+  {
+   "id": "10",
+   "name": "Between The Eyes"
+  },
+  {
+   "id": "19",
+   "name": "Different Paths"
+  },
+  {
+   "id": "20",
+   "name": "Combo Master"
+  },
+  {
+   "id": "5",
+   "name": "Like A Shadow"
+  },
+  {
+   "id": "6",
+   "name": "Like An Assassin"
+  },
+  {
+   "id": "7",
+   "name": "Like A Silencer"
+  },
+  {
+   "id": "21",
+   "name": "A True Assassin"
+  }
+ ]
+}

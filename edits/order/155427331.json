@@ -1,0 +1,114 @@
+{
+ "name": "8DAYS",
+ "source": "TrueAchievements default 27-achievement list in ID order (IDs 25/26 also confirmed by catalog win-game recipe variants for Lola/Mike). Ordered by story progression through the missions and minibosses/bosses, with Diplomacy Wins and the character-ending achievements near the end, Winner after them, and Takezo Doraku last.",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Act of Piety"
+  },
+  {
+   "id": "4",
+   "name": "First Miniboss defeated"
+  },
+  {
+   "id": "5",
+   "name": "Waterfalls always hide treasures"
+  },
+  {
+   "id": "6",
+   "name": "Caves are dangerous"
+  },
+  {
+   "id": "7",
+   "name": "A game by Joakim Mogren"
+  },
+  {
+   "id": "8",
+   "name": "Snezhok-70 down"
+  },
+  {
+   "id": "9",
+   "name": "Better Call Homer"
+  },
+  {
+   "id": "10",
+   "name": "Future is Nucular!"
+  },
+  {
+   "id": "11",
+   "name": "I <3 Hearts"
+  },
+  {
+   "id": "12",
+   "name": "Takezo's Revenge"
+  },
+  {
+   "id": "13",
+   "name": "The Tomb of Yoshiaki"
+  },
+  {
+   "id": "14",
+   "name": "Mazes are fun"
+  },
+  {
+   "id": "15",
+   "name": "Preacher is wrong"
+  },
+  {
+   "id": "16",
+   "name": "Who let the dogs out?"
+  },
+  {
+   "id": "17",
+   "name": "Sniper Range"
+  },
+  {
+   "id": "18",
+   "name": "Don't dead, open inside"
+  },
+  {
+   "id": "19",
+   "name": "You don't stand a chance"
+  },
+  {
+   "id": "20",
+   "name": "Now you stand a chance"
+  },
+  {
+   "id": "21",
+   "name": "Through the looking glass"
+  },
+  {
+   "id": "22",
+   "name": "One shot..."
+  },
+  {
+   "id": "23",
+   "name": "Arigato"
+  },
+  {
+   "id": "24",
+   "name": "The News"
+  },
+  {
+   "id": "2",
+   "name": "Diplomacy Wins"
+  },
+  {
+   "id": "25",
+   "name": "Lola 'Wasp' Cruz"
+  },
+  {
+   "id": "26",
+   "name": "Mike 'Ghost' Doe"
+  },
+  {
+   "id": "1",
+   "name": "Winner"
+  },
+  {
+   "id": "27",
+   "name": "Takezo Doraku"
+  }
+ ]
+}

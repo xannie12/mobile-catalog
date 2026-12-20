@@ -1,0 +1,46 @@
+{
+ "name": "1001 Spikes",
+ "source": "XboxDB/TrueAchievements 10-achievement list; catalog recipe events (CompletedMode, CollectedGoldenSkull, CharacterUnlocked, AcquiredItem, CoinsUpdated) confirm ID mapping. Ordered by natural route: main worlds in progression order with Serpentine during the run, then Lost Levels and Tower of Nannar, golden skulls, shop buyout, full character/costume collection, Space Marine Aban, and the sub-30-minute cumulative speed run last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Golden Boy"
+  },
+  {
+   "id": "2",
+   "name": "Stone Cold"
+  },
+  {
+   "id": "8",
+   "name": "Serpentine"
+  },
+  {
+   "id": "3",
+   "name": "Lost and Found"
+  },
+  {
+   "id": "4",
+   "name": "Towerful"
+  },
+  {
+   "id": "5",
+   "name": "Headhunter"
+  },
+  {
+   "id": "9",
+   "name": "Sold Out!"
+  },
+  {
+   "id": "6",
+   "name": "Collector"
+  },
+  {
+   "id": "10",
+   "name": "Finish The Fight"
+  },
+  {
+   "id": "7",
+   "name": "Speed Runner"
+  }
+ ]
+}

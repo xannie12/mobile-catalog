@@ -1,0 +1,78 @@
+{
+ "name": "Assassin's Creed Chronicles: China",
+ "source": "XboxDB 18-achievement list zipped to sorted catalog recipe IDs 4-16,18-21,23, cross-checked against recipe events (Gao Feng, game/Plus completion, combat/assassination/slide/patrol/alert counts, burning port, Sequence 8 ambush, Sequence 9 concubines, Sequence 11 unseen, bodies, friendly fire, Helix kills, chests, shards, levels bested); Gao Feng first, burning-port escape, stealth/alert/body counts during campaign, Sequence 8/9/11 special objectives in sequence order, collectibles, game completion, Plus/Plus Hard completion, highest score+fastest time in each memory last",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Vengeance Begins"
+  },
+  {
+   "id": "12",
+   "name": "Faster Than The Flame"
+  },
+  {
+   "id": "9",
+   "name": "Low Blow"
+  },
+  {
+   "id": "11",
+   "name": "Now You See Me\u2026"
+  },
+  {
+   "id": "10",
+   "name": "The Invisible Woman"
+  },
+  {
+   "id": "8",
+   "name": "No Witnesses"
+  },
+  {
+   "id": "16",
+   "name": "Clean Mind"
+  },
+  {
+   "id": "13",
+   "name": "Not A Scratch"
+  },
+  {
+   "id": "14",
+   "name": "Concubine Savior"
+  },
+  {
+   "id": "18",
+   "name": "Enemy Of My Enemy"
+  },
+  {
+   "id": "7",
+   "name": "Smash And Stab"
+  },
+  {
+   "id": "19",
+   "name": "I Fear No One"
+  },
+  {
+   "id": "20",
+   "name": "Tell Me A Story"
+  },
+  {
+   "id": "21",
+   "name": "Shiny"
+  },
+  {
+   "id": "15",
+   "name": "Master Of Stealth"
+  },
+  {
+   "id": "5",
+   "name": "The Assassin's Return"
+  },
+  {
+   "id": "6",
+   "name": "The Way It's Meant To Be"
+  },
+  {
+   "id": "23",
+   "name": "The Completionist"
+  }
+ ]
+}

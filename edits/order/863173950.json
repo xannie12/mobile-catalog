@@ -1,0 +1,94 @@
+{
+ "name": "Air Guitar Warrior Gamepad Edition",
+ "source": "XboxDB/TrueAchievements 22-achievement list zipped to sorted catalog recipe IDs 1-9,11-23, cross-checked against recipe events (9=PlayerRank, 19=LegendEarned, 20=HeavyMetalZeusDefeated, 21=kill percentage, 22=first-hit time, 23=ammo); Albums 1-8 in order with no-ammo/flawless/100% track achievements during the campaign, weapon kill grinds after albums, earn The Legend in the Live Album then 1000 kills with it, defeat Heavy Metal Zeus, player rank 30 last",
+ "achievements": [
+  {
+   "id": "23",
+   "name": "Improvisation Genius"
+  },
+  {
+   "id": "11",
+   "name": "Road to Devastation"
+  },
+  {
+   "id": "12",
+   "name": "Vikings on the Storm"
+  },
+  {
+   "id": "13",
+   "name": "Born to Bike"
+  },
+  {
+   "id": "14",
+   "name": "Christmas Album"
+  },
+  {
+   "id": "15",
+   "name": "Wilderness Years"
+  },
+  {
+   "id": "16",
+   "name": "The Demon Inside"
+  },
+  {
+   "id": "17",
+   "name": "Ancients Awaken"
+  },
+  {
+   "id": "18",
+   "name": "Electric Candyland"
+  },
+  {
+   "id": "22",
+   "name": "Flawless Solo"
+  },
+  {
+   "id": "21",
+   "name": "Hit Every Note"
+  },
+  {
+   "id": "3",
+   "name": "Spectral Warrior"
+  },
+  {
+   "id": "5",
+   "name": "Ice Warrior"
+  },
+  {
+   "id": "6",
+   "name": "Sludge Warrior"
+  },
+  {
+   "id": "7",
+   "name": "Thunder Warrior"
+  },
+  {
+   "id": "8",
+   "name": "Grinning Warrior"
+  },
+  {
+   "id": "2",
+   "name": "GTR Warrior"
+  },
+  {
+   "id": "1",
+   "name": "Flaming Warrior"
+  },
+  {
+   "id": "19",
+   "name": "Passing of the Mantle"
+  },
+  {
+   "id": "4",
+   "name": "Legendary Warrior"
+  },
+  {
+   "id": "20",
+   "name": "Hall of Fame"
+  },
+  {
+   "id": "9",
+   "name": "Air Guitarist"
+  }
+ ]
+}

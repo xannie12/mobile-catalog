@@ -1,0 +1,114 @@
+{
+ "name": "A Walk in the Dark",
+ "source": "TrueAchievements default 27-achievement list in ID order; catalog recipe events/properties confirm mapping (CatDied tiers, ShinyCount, UnderParCount, FlipperNoDeathCount, world level counts, misc feats). Ordered by natural route: first Shiny and misc feats early, world completions Cave/Forest/House/Spirit/Strange in progression order with Shiny/par-time/death tiers interleaved, Hero Cat, full Shiny/par/no-death completion, challenge levels, 1000 deaths, and the Ninja Cat speed run last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Uh... It's shiny!"
+  },
+  {
+   "id": "23",
+   "name": "Impatient Girl"
+  },
+  {
+   "id": "24",
+   "name": "Smoked"
+  },
+  {
+   "id": "25",
+   "name": "Natural Born Killer"
+  },
+  {
+   "id": "26",
+   "name": "Leave me alone!"
+  },
+  {
+   "id": "1",
+   "name": "Tougher than your average cat"
+  },
+  {
+   "id": "9",
+   "name": "Agile Kitty"
+  },
+  {
+   "id": "13",
+   "name": "One time only"
+  },
+  {
+   "id": "18",
+   "name": "Through the Cave"
+  },
+  {
+   "id": "19",
+   "name": "A Walk Outside"
+  },
+  {
+   "id": "5",
+   "name": "Apprentice Catcher"
+  },
+  {
+   "id": "10",
+   "name": "Fast Kitty"
+  },
+  {
+   "id": "2",
+   "name": "Cat killer"
+  },
+  {
+   "id": "20",
+   "name": "Getting out of the House"
+  },
+  {
+   "id": "6",
+   "name": "Professional Catcher"
+  },
+  {
+   "id": "11",
+   "name": "Supersonic Kitty"
+  },
+  {
+   "id": "21",
+   "name": "Spirits Within"
+  },
+  {
+   "id": "7",
+   "name": "Master Catcher"
+  },
+  {
+   "id": "22",
+   "name": "A Strange World"
+  },
+  {
+   "id": "16",
+   "name": "Hero Cat"
+  },
+  {
+   "id": "8",
+   "name": "Got them all!"
+  },
+  {
+   "id": "12",
+   "name": "Bolt Kitty"
+  },
+  {
+   "id": "14",
+   "name": "Death Cheater"
+  },
+  {
+   "id": "15",
+   "name": "Completionist Cat"
+  },
+  {
+   "id": "27",
+   "name": "Challenge accepted"
+  },
+  {
+   "id": "3",
+   "name": "You monster!"
+  },
+  {
+   "id": "17",
+   "name": "Ninja Cat"
+  }
+ ]
+}

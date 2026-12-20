@@ -1,0 +1,210 @@
+{
+ "name": "Aragami",
+ "source": "XboxDB/TrueAchievements 51-achievement list (Shadow Edition) zipped to sorted catalog recipe IDs 55-87,89-106, cross-checked against recipe events (Chapter1-13, Yurei/Kami/Oni medals, Scroll, DLC chapters, daggers); skip-cinematic and first scroll/skill early, Chapters 1-13 in order with first-medal and combat/stealth misc achievements interleaved, all scrolls/skills and all-medal style runs after story, Nightfall DLC chapters I-IV with its misc and all-medal achievements last",
+ "achievements": [
+  {
+   "id": "89",
+   "name": "I don't care!"
+  },
+  {
+   "id": "74",
+   "name": "Apprentice"
+  },
+  {
+   "id": "91",
+   "name": "The first step"
+  },
+  {
+   "id": "55",
+   "name": "Aragami"
+  },
+  {
+   "id": "68",
+   "name": "Just the wind"
+  },
+  {
+   "id": "72",
+   "name": "No witnesses"
+  },
+  {
+   "id": "79",
+   "name": "Wombo Combo"
+  },
+  {
+   "id": "81",
+   "name": "Jumper"
+  },
+  {
+   "id": "56",
+   "name": "The Call of Shadows"
+  },
+  {
+   "id": "90",
+   "name": "Lights out"
+  },
+  {
+   "id": "94",
+   "name": "Troll"
+  },
+  {
+   "id": "57",
+   "name": "Chimes of the Past"
+  },
+  {
+   "id": "84",
+   "name": "Aggressive Climbing"
+  },
+  {
+   "id": "58",
+   "name": "The Shaded Woods"
+  },
+  {
+   "id": "80",
+   "name": "The Darkness"
+  },
+  {
+   "id": "59",
+   "name": "The Great Lake"
+  },
+  {
+   "id": "82",
+   "name": "Paint It Black"
+  },
+  {
+   "id": "60",
+   "name": "Mausoleum of the Fallen"
+  },
+  {
+   "id": "85",
+   "name": "Up and Down"
+  },
+  {
+   "id": "61",
+   "name": "Ky\u00fbryu"
+  },
+  {
+   "id": "78",
+   "name": "Gravity Rush"
+  },
+  {
+   "id": "62",
+   "name": "The Old Sage"
+  },
+  {
+   "id": "93",
+   "name": "Their own medicine"
+  },
+  {
+   "id": "63",
+   "name": "The Last Captain"
+  },
+  {
+   "id": "76",
+   "name": "God Eater"
+  },
+  {
+   "id": "77",
+   "name": "Face Off"
+  },
+  {
+   "id": "86",
+   "name": "Dishonored"
+  },
+  {
+   "id": "64",
+   "name": "Military District"
+  },
+  {
+   "id": "87",
+   "name": "Aragami!? Aragami!!"
+  },
+  {
+   "id": "65",
+   "name": "The Sixth Talisman"
+  },
+  {
+   "id": "83",
+   "name": "Fear the Aragami"
+  },
+  {
+   "id": "66",
+   "name": "Ascension"
+  },
+  {
+   "id": "70",
+   "name": "There's always a choice"
+  },
+  {
+   "id": "67",
+   "name": "Twin Souls"
+  },
+  {
+   "id": "75",
+   "name": "Shadow Master"
+  },
+  {
+   "id": "92",
+   "name": "Almighty"
+  },
+  {
+   "id": "69",
+   "name": "Ghost"
+  },
+  {
+   "id": "71",
+   "name": "Pacifist"
+  },
+  {
+   "id": "73",
+   "name": "God of Death"
+  },
+  {
+   "id": "95",
+   "name": "Fading Shadows"
+  },
+  {
+   "id": "100",
+   "name": "Synchrony"
+  },
+  {
+   "id": "101",
+   "name": "Explosive Death"
+  },
+  {
+   "id": "106",
+   "name": "I bring you darkness"
+  },
+  {
+   "id": "96",
+   "name": "The Soul Alchemist"
+  },
+  {
+   "id": "105",
+   "name": "What was I thinking?"
+  },
+  {
+   "id": "97",
+   "name": "Hunting for Answers"
+  },
+  {
+   "id": "98",
+   "name": "The Black Panther"
+  },
+  {
+   "id": "99",
+   "name": "The Shadows Remember"
+  },
+  {
+   "id": "102",
+   "name": "Benevolent"
+  },
+  {
+   "id": "103",
+   "name": "Executor"
+  },
+  {
+   "id": "104",
+   "name": "Invisible"
+  }
+ ]
+}

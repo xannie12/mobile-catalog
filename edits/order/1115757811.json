@@ -1,0 +1,206 @@
+{
+ "name": "Alien: Isolation",
+ "source": "TrueAchievements 50-achievement list zipped to sorted catalog recipe IDs 1-36,38-41,43-52, cross-checked against recipe events (mission completions, weapon uses, collectibles, craft/hack/rewire); missions 1-18 in story order with first-use/collectible/craft/hack achievements interleaved where their tools and encounters appear, late collectible completion (ID tags, archive/Nostromo logs, all craftables), game completion with Mercy or Prudence, hardest-difficulty Survivor and no-death One Shot runs, 100 Alien deaths grind last",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Awake"
+  },
+  {
+   "id": "2",
+   "name": "Welcome to Sevastopol"
+  },
+  {
+   "id": "38",
+   "name": "A Record of Disaster"
+  },
+  {
+   "id": "15",
+   "name": "The Missing"
+  },
+  {
+   "id": "30",
+   "name": "Build to Survive"
+  },
+  {
+   "id": "3",
+   "name": "A Hunt Begins"
+  },
+  {
+   "id": "25",
+   "name": "A Perfect Organism"
+  },
+  {
+   "id": "21",
+   "name": "Every Bullet Counts"
+  },
+  {
+   "id": "29",
+   "name": "Stunned"
+  },
+  {
+   "id": "33",
+   "name": "Seegson Security Bypass"
+  },
+  {
+   "id": "34",
+   "name": "Seegson Systems Expert"
+  },
+  {
+   "id": "35",
+   "name": "Power Games"
+  },
+  {
+   "id": "4",
+   "name": "You Shouldn't Be There."
+  },
+  {
+   "id": "26",
+   "name": "She's in the Vents..."
+  },
+  {
+   "id": "27",
+   "name": "I Admire its Purity"
+  },
+  {
+   "id": "5",
+   "name": "How Do You Feel?"
+  },
+  {
+   "id": "51",
+   "name": "Hide. Run. Survive."
+  },
+  {
+   "id": "24",
+   "name": "Retreat From Fire"
+  },
+  {
+   "id": "6",
+   "name": "Caught in the Trap"
+  },
+  {
+   "id": "7",
+   "name": "An Outpost of Progress"
+  },
+  {
+   "id": "8",
+   "name": "Shock to the System"
+  },
+  {
+   "id": "19",
+   "name": "Just out of Reach"
+  },
+  {
+   "id": "23",
+   "name": "Not a Scratch"
+  },
+  {
+   "id": "40",
+   "name": "Fault Detected"
+  },
+  {
+   "id": "49",
+   "name": "My Turn Now"
+  },
+  {
+   "id": "9",
+   "name": "Bait"
+  },
+  {
+   "id": "18",
+   "name": "Light 'em Up"
+  },
+  {
+   "id": "28",
+   "name": "Back Off"
+  },
+  {
+   "id": "10",
+   "name": "Hazard Containment"
+  },
+  {
+   "id": "20",
+   "name": "Use With Caution\u2026"
+  },
+  {
+   "id": "11",
+   "name": "A Synthetic Solution"
+  },
+  {
+   "id": "12",
+   "name": "Consultation"
+  },
+  {
+   "id": "43",
+   "name": "Throwing the Switch"
+  },
+  {
+   "id": "44",
+   "name": "The Message"
+  },
+  {
+   "id": "45",
+   "name": "Transmission"
+  },
+  {
+   "id": "50",
+   "name": "Not the First"
+  },
+  {
+   "id": "46",
+   "name": "Free the Torrens"
+  },
+  {
+   "id": "32",
+   "name": "Mind Your Step"
+  },
+  {
+   "id": "47",
+   "name": "End of the Hunt"
+  },
+  {
+   "id": "48",
+   "name": "This Should Work"
+  },
+  {
+   "id": "17",
+   "name": "Archivist"
+  },
+  {
+   "id": "36",
+   "name": "A True Engineer"
+  },
+  {
+   "id": "16",
+   "name": "The Taken"
+  },
+  {
+   "id": "39",
+   "name": "Voices of Sevastopol"
+  },
+  {
+   "id": "14",
+   "name": "Ripley, Signing Off"
+  },
+  {
+   "id": "22",
+   "name": "Self Defense"
+  },
+  {
+   "id": "31",
+   "name": "Mercy or Prudence?"
+  },
+  {
+   "id": "13",
+   "name": "Survivor"
+  },
+  {
+   "id": "52",
+   "name": "One Shot"
+  },
+  {
+   "id": "41",
+   "name": "100 Times Too Many"
+  }
+ ]
+}

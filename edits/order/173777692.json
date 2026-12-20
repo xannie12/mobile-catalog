@@ -1,0 +1,86 @@
+{
+ "name": "Alto's Adventure",
+ "source": "XCT/TrueAchievements 20-achievement list zipped to catalog recipe IDs 37-56 in list order (42=GameProgress/Mountain Mastery); tutorial and first run first, cumulative distance/llama/day milestones ascending interleaved with character unlocks by goal level (Maya, Paz, Felipe, Izel, Tupa), all 180 goals, then the long cumulative grinds (365 days, 100,000 llamas, 10,000,000m, five in-game years last)",
+ "achievements": [
+  {
+   "id": "41",
+   "name": "Your Snow Legs"
+  },
+  {
+   "id": "51",
+   "name": "Name of the Game"
+  },
+  {
+   "id": "46",
+   "name": "I Meant To Do That"
+  },
+  {
+   "id": "47",
+   "name": "Scout"
+  },
+  {
+   "id": "39",
+   "name": "A Wonderful Week"
+  },
+  {
+   "id": "52",
+   "name": "Marvellous Maya"
+  },
+  {
+   "id": "48",
+   "name": "Traveler"
+  },
+  {
+   "id": "43",
+   "name": "Get Back Here!"
+  },
+  {
+   "id": "38",
+   "name": "A Magnificent Month"
+  },
+  {
+   "id": "53",
+   "name": "Your Pal Paz"
+  },
+  {
+   "id": "49",
+   "name": "Explorer"
+  },
+  {
+   "id": "44",
+   "name": "Headstrong Herding"
+  },
+  {
+   "id": "54",
+   "name": "Furry Felipe"
+  },
+  {
+   "id": "56",
+   "name": "Ingenious Izel"
+  },
+  {
+   "id": "55",
+   "name": "Tranquil Tupa"
+  },
+  {
+   "id": "42",
+   "name": "Mountain Mastery"
+  },
+  {
+   "id": "40",
+   "name": "A Year In The Life"
+  },
+  {
+   "id": "45",
+   "name": "Llama Whisperer"
+  },
+  {
+   "id": "50",
+   "name": "Adventurer"
+  },
+  {
+   "id": "37",
+   "name": "Silver Surfer"
+  }
+ ]
+}

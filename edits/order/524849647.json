@@ -1,0 +1,158 @@
+{
+ "name": "99Vidas",
+ "source": "TrueAchievements list (39 with the all-achievements unlocker, which is absent from the 38-recipe catalog); catalog recipe events confirm ID mapping (bosses, bonus stages, character finishes/upgrades, difficulty and co-op/Versus feats). Ordered by natural route: opening achievement and food grab, bosses and bonus stages in story sequence through the final boss forms, then character/difficulty/co-op/Versus/no-magic/cumulative finishes, full upgrades, and Show me the money! last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "The name is a lie..."
+  },
+  {
+   "id": "25",
+   "name": "5-second rule"
+  },
+  {
+   "id": "29",
+   "name": "8-bit"
+  },
+  {
+   "id": "37",
+   "name": "Spoiler Alert!"
+  },
+  {
+   "id": "30",
+   "name": "Bad Hair Day"
+  },
+  {
+   "id": "31",
+   "name": "It's fun to stay..."
+  },
+  {
+   "id": "38",
+   "name": "I am Error"
+  },
+  {
+   "id": "32",
+   "name": "A dragon who can't fly"
+  },
+  {
+   "id": "33",
+   "name": "No Place for Jujus"
+  },
+  {
+   "id": "34",
+   "name": "In a Top 10, maybe # 9..."
+  },
+  {
+   "id": "35",
+   "name": "You've got mail"
+  },
+  {
+   "id": "36",
+   "name": "Are we there yet?"
+  },
+  {
+   "id": "21",
+   "name": "This is so Izzy!"
+  },
+  {
+   "id": "22",
+   "name": "Just normal..."
+  },
+  {
+   "id": "23",
+   "name": "Not so Hard..."
+  },
+  {
+   "id": "24",
+   "name": "Elite Player"
+  },
+  {
+   "id": "16",
+   "name": "The Originals"
+  },
+  {
+   "id": "17",
+   "name": "The Warriors"
+  },
+  {
+   "id": "20",
+   "name": "Power of Love"
+  },
+  {
+   "id": "18",
+   "name": "A quick message from our sponsors..."
+  },
+  {
+   "id": "19",
+   "name": "TR8R!"
+  },
+  {
+   "id": "26",
+   "name": "You've got a Friend"
+  },
+  {
+   "id": "4",
+   "name": "A Winner is You..."
+  },
+  {
+   "id": "2",
+   "name": "I don't believe in Magic"
+  },
+  {
+   "id": "3",
+   "name": "Haven't I seen you before?"
+  },
+  {
+   "id": "27",
+   "name": "99lives... And counting..."
+  },
+  {
+   "id": "5",
+   "name": "Just chillin'"
+  },
+  {
+   "id": "6",
+   "name": "Faster than Bolt!"
+  },
+  {
+   "id": "7",
+   "name": "Can't stop the Rock!"
+  },
+  {
+   "id": "8",
+   "name": "I'm on fire!"
+  },
+  {
+   "id": "9",
+   "name": "Girl Power"
+  },
+  {
+   "id": "10",
+   "name": "It's Trish time!"
+  },
+  {
+   "id": "11",
+   "name": "Record after record"
+  },
+  {
+   "id": "12",
+   "name": "Gamer Girl"
+  },
+  {
+   "id": "13",
+   "name": "Sayonara"
+  },
+  {
+   "id": "14",
+   "name": "The Power of Sand?!?!?"
+  },
+  {
+   "id": "15",
+   "name": "Master Race"
+  },
+  {
+   "id": "28",
+   "name": "Show me the money!"
+  }
+ ]
+}

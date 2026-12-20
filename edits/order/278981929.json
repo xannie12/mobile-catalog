@@ -1,0 +1,166 @@
+{
+ "name": "[PROTOTYPE]",
+ "source": "TrueAchievements 40-achievement list; catalog recipe events/stats confirm ID mapping (boss completions, consume/kill/vehicle/water-tower stats, collectibles, Web of Intrigue nodes, strike-team/vehicle feats, upgrades, event medals). Ordered by natural route: Web of Intrigue opening and first upgrade, story bosses and Web revelations in progression order with stealth/combat feats interleaved, collectible and consume-event cleanup, final boss with Nice Guy/Hard to Kill, hard-mode completion, Gold then Platinum event medals, and the 53,596-kill grind last.",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "THE FIRST THREAD"
+  },
+  {
+   "id": "32",
+   "name": "EVOLUTIONARY STEP"
+  },
+  {
+   "id": "1",
+   "name": "CROSSING THE T"
+  },
+  {
+   "id": "14",
+   "name": "HALF-TRUTHS"
+  },
+  {
+   "id": "15",
+   "name": "MANKIND IS YOUR MASK"
+  },
+  {
+   "id": "25",
+   "name": "IT'S HIM!"
+  },
+  {
+   "id": "26",
+   "name": "IN PLAIN SIGHT"
+  },
+  {
+   "id": "27",
+   "name": "INFILTRATOR"
+  },
+  {
+   "id": "2",
+   "name": "ERRAND BOY"
+  },
+  {
+   "id": "35",
+   "name": "IN THE WEB"
+  },
+  {
+   "id": "21",
+   "name": "SELF-DECEPTION"
+  },
+  {
+   "id": "22",
+   "name": "HOPE"
+  },
+  {
+   "id": "23",
+   "name": "ORIGIN"
+  },
+  {
+   "id": "3",
+   "name": "CHILDREN OF BLACKLIGHT"
+  },
+  {
+   "id": "17",
+   "name": "RETURN FIRE"
+  },
+  {
+   "id": "19",
+   "name": "CLEANUP"
+  },
+  {
+   "id": "16",
+   "name": "THE BUTCHER"
+  },
+  {
+   "id": "39",
+   "name": "SPEED BUMPS"
+  },
+  {
+   "id": "4",
+   "name": "ON INSTINCT"
+  },
+  {
+   "id": "10",
+   "name": "MISCONCEPTION"
+  },
+  {
+   "id": "34",
+   "name": "THE CLEANER"
+  },
+  {
+   "id": "28",
+   "name": "THREAT ELEVATED"
+  },
+  {
+   "id": "29",
+   "name": "REPOSSESSION"
+  },
+  {
+   "id": "30",
+   "name": "SME"
+  },
+  {
+   "id": "18",
+   "name": "GUNNING"
+  },
+  {
+   "id": "31",
+   "name": "SURFACE-TO-AIR"
+  },
+  {
+   "id": "7",
+   "name": "ENDLESS HUNGER"
+  },
+  {
+   "id": "9",
+   "name": "WRECKING YARD"
+  },
+  {
+   "id": "11",
+   "name": "BRAIN TRUST"
+  },
+  {
+   "id": "24",
+   "name": "WEB OF KNOWLEDGE"
+  },
+  {
+   "id": "12",
+   "name": "STREETWISE"
+  },
+  {
+   "id": "13",
+   "name": "POLYMATH"
+  },
+  {
+   "id": "33",
+   "name": "UNNATURAL SELECTION"
+  },
+  {
+   "id": "5",
+   "name": "ONE THOUSAND SUNS"
+  },
+  {
+   "id": "37",
+   "name": "NICE GUY"
+  },
+  {
+   "id": "38",
+   "name": "HARD TO KILL"
+  },
+  {
+   "id": "6",
+   "name": "REVENGE REVISITED"
+  },
+  {
+   "id": "36",
+   "name": "AU"
+  },
+  {
+   "id": "40",
+   "name": "PT"
+  },
+  {
+   "id": "8",
+   "name": "TRAIL OF CORPSES"
+  }
+ ]
+}

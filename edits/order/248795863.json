@@ -1,0 +1,46 @@
+{
+ "name": "2020: My Country",
+ "source": "TrueAchievements 10-achievement list; catalog recipe thresholds confirm ID mapping (20000 clouds, 500 moves, 1000 roads, 1000 clears, 1000000 dollars, 200 mishaps, 500 jobs, 1000 swiped cars, 500 crashed cars, 30 cars). Ordered by likely grind completion: first million and car purchases early, 200-500 count tasks next, 1000-count tasks after, and 20,000 clouds last.",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "First Million"
+  },
+  {
+   "id": "25",
+   "name": "Car Collector"
+  },
+  {
+   "id": "21",
+   "name": "Rescue Ranger"
+  },
+  {
+   "id": "17",
+   "name": "General Replanning"
+  },
+  {
+   "id": "22",
+   "name": "Micromanager"
+  },
+  {
+   "id": "24",
+   "name": "Road Rage"
+  },
+  {
+   "id": "18",
+   "name": "Road Builder"
+  },
+  {
+   "id": "19",
+   "name": "Spring Cleaning"
+  },
+  {
+   "id": "23",
+   "name": "Racing Driver"
+  },
+  {
+   "id": "16",
+   "name": "Clear Skies"
+  }
+ ]
+}

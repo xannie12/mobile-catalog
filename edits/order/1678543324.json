@@ -1,0 +1,182 @@
+{
+ "name": "Aragami 2",
+ "source": "XboxDB 44-achievement list in ID order 1-44, secret slots identified from TrueAchievements list sequence (13-16 Hot Potato/Get Over Here/Anger Management/Look Behind You, 30 Signature Move, 31 Legacy, 32 I don't Care!, 34-44 area collectibles); skip cinematic, prologue and first mission, early unlocks (shadow power, ability, support item, craft, collectible), Chapters 1-9 in order with combat-count and enemy-specific misc achievements interleaved, area collectible completion, S-Rank x10, level 30 and Legacy armor last",
+ "achievements": [
+  {
+   "id": "32",
+   "name": "I don't Care!"
+  },
+  {
+   "id": "1",
+   "name": "Awakening"
+  },
+  {
+   "id": "11",
+   "name": "First Steps"
+  },
+  {
+   "id": "28",
+   "name": "Control the Shadows"
+  },
+  {
+   "id": "27",
+   "name": "Apprentice"
+  },
+  {
+   "id": "25",
+   "name": "Tools of the Trade"
+  },
+  {
+   "id": "23",
+   "name": "Forge of Assassins"
+  },
+  {
+   "id": "33",
+   "name": "Secret Seeker"
+  },
+  {
+   "id": "2",
+   "name": "Revenant"
+  },
+  {
+   "id": "22",
+   "name": "Apex Predator"
+  },
+  {
+   "id": "19",
+   "name": "Bird of Prey"
+  },
+  {
+   "id": "3",
+   "name": "Lady"
+  },
+  {
+   "id": "24",
+   "name": "Engraved with Power"
+  },
+  {
+   "id": "26",
+   "name": "Fashionable Assassin"
+  },
+  {
+   "id": "4",
+   "name": "Embers"
+  },
+  {
+   "id": "21",
+   "name": "Wall Lizard"
+  },
+  {
+   "id": "20",
+   "name": "Clinging to Life"
+  },
+  {
+   "id": "5",
+   "name": "Burning"
+  },
+  {
+   "id": "13",
+   "name": "Hot Potato"
+  },
+  {
+   "id": "6",
+   "name": "Family"
+  },
+  {
+   "id": "14",
+   "name": "Get Over Here"
+  },
+  {
+   "id": "15",
+   "name": "Anger Management"
+  },
+  {
+   "id": "7",
+   "name": "Ruse"
+  },
+  {
+   "id": "30",
+   "name": "Signature Move"
+  },
+  {
+   "id": "8",
+   "name": "Hatching"
+  },
+  {
+   "id": "16",
+   "name": "Look Behind You"
+  },
+  {
+   "id": "9",
+   "name": "Bonds"
+  },
+  {
+   "id": "18",
+   "name": "Sleeping on the Job"
+  },
+  {
+   "id": "17",
+   "name": "Soul Reaver"
+  },
+  {
+   "id": "34",
+   "name": "The Hidden Village"
+  },
+  {
+   "id": "35",
+   "name": "Pilgrimage"
+  },
+  {
+   "id": "36",
+   "name": "A Pleasant Stay"
+  },
+  {
+   "id": "37",
+   "name": "Hollow"
+  },
+  {
+   "id": "38",
+   "name": "Forest Spirits"
+  },
+  {
+   "id": "39",
+   "name": "War Engines"
+  },
+  {
+   "id": "40",
+   "name": "Left Behind"
+  },
+  {
+   "id": "41",
+   "name": "Secrets of the Earth"
+  },
+  {
+   "id": "42",
+   "name": "The Lookout"
+  },
+  {
+   "id": "43",
+   "name": "The Lion's Den"
+  },
+  {
+   "id": "44",
+   "name": "Heart of Fire"
+  },
+  {
+   "id": "10",
+   "name": "Denouement"
+  },
+  {
+   "id": "12",
+   "name": "Master Ninja"
+  },
+  {
+   "id": "29",
+   "name": "The Spirit of Vengeance"
+  },
+  {
+   "id": "31",
+   "name": "Legacy"
+  }
+ ]
+}

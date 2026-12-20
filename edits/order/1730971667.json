@@ -1,0 +1,178 @@
+{
+ "name": "7 Days to Die - Console Edition (Game Preview)",
+ "source": "TrueAchievements 43-achievement list for the current 7 Days to Die set; catalog recipe events and thresholds confirm ID mapping (firsts, craft/zombie/player-kill/travel/death/fortitude/level tiers, hidden feats, single-life tiers). Ordered by natural survival route: first axe/bed/frame/claim and bleed-out early, then crafting, zombie-kill, travel, death, fortitude, level and single-life tiers interleaved as thresholds rise, hidden feats mid-to-late, with top fortitude, player-kill, 1680-minute life and level 300 grinds last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Cause he's the Ax Man"
+  },
+  {
+   "id": "2",
+   "name": "Good in the sack"
+  },
+  {
+   "id": "4",
+   "name": "Handy Man"
+  },
+  {
+   "id": "5",
+   "name": "The Homestead Act"
+  },
+  {
+   "id": "3",
+   "name": "Playing Doctor"
+  },
+  {
+   "id": "6",
+   "name": "Alexander Bell"
+  },
+  {
+   "id": "10",
+   "name": "The Grave Digger"
+  },
+  {
+   "id": "18",
+   "name": "Christopher Columbus"
+  },
+  {
+   "id": "22",
+   "name": "Bite the dust"
+  },
+  {
+   "id": "30",
+   "name": "Scavenger"
+  },
+  {
+   "id": "40",
+   "name": "Brush with Death"
+  },
+  {
+   "id": "7",
+   "name": "Benjamin Franklin"
+  },
+  {
+   "id": "11",
+   "name": "The Embalmer"
+  },
+  {
+   "id": "19",
+   "name": "Ferdinand Magellan"
+  },
+  {
+   "id": "26",
+   "name": "Alive and Kicking"
+  },
+  {
+   "id": "31",
+   "name": "Adventurer"
+  },
+  {
+   "id": "23",
+   "name": "Knock em Dead"
+  },
+  {
+   "id": "41",
+   "name": "Near Death Experience"
+  },
+  {
+   "id": "8",
+   "name": "Henry Ford"
+  },
+  {
+   "id": "12",
+   "name": "The Mortician"
+  },
+  {
+   "id": "14",
+   "name": "Napoleon"
+  },
+  {
+   "id": "20",
+   "name": "Marco Polo"
+  },
+  {
+   "id": "27",
+   "name": "Fit as a Fiddle"
+  },
+  {
+   "id": "32",
+   "name": "Nomad"
+  },
+  {
+   "id": "24",
+   "name": "Your Number's Up"
+  },
+  {
+   "id": "42",
+   "name": "Cheated Death"
+  },
+  {
+   "id": "9",
+   "name": "Thomas Edison"
+  },
+  {
+   "id": "13",
+   "name": "The Funeral Director"
+  },
+  {
+   "id": "15",
+   "name": "Julius Caesar"
+  },
+  {
+   "id": "21",
+   "name": "Neil Armstrong"
+  },
+  {
+   "id": "28",
+   "name": "Healthy as a Horse"
+  },
+  {
+   "id": "33",
+   "name": "Warrior"
+  },
+  {
+   "id": "35",
+   "name": "On top of the world"
+  },
+  {
+   "id": "36",
+   "name": "Dig Deep"
+  },
+  {
+   "id": "37",
+   "name": "The polar bare club"
+  },
+  {
+   "id": "39",
+   "name": "Evil Knievel"
+  },
+  {
+   "id": "38",
+   "name": "Dirty Larry"
+  },
+  {
+   "id": "25",
+   "name": "Meet Your Maker"
+  },
+  {
+   "id": "29",
+   "name": "The Picture of Good Health"
+  },
+  {
+   "id": "16",
+   "name": "Genghis Khan"
+  },
+  {
+   "id": "17",
+   "name": "Alexander the great"
+  },
+  {
+   "id": "43",
+   "name": "Nearly Immortal"
+  },
+  {
+   "id": "34",
+   "name": "Survivalist"
+  }
+ ]
+}

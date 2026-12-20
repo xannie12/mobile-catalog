@@ -1,0 +1,54 @@
+{
+ "name": "10 Second Ninja X",
+ "source": "TrueAchievements default list order cross-checked against XboxDB numbered list (IDs 4,5,7,9-12 match; remaining secret achievements fill IDs 1,2,3,6,8 in TA order). Ordered by natural route: Benji joins and early star tiers first, ship/skin/misc feats during progression, Greatbeard & Benji and 150 stars mid-game, TOTC achievements, Marathon Mode in every zone, then 300 stars with X-rank marathons last.",
+ "achievements": [
+  {
+   "id": "8",
+   "name": "... & BENJI"
+  },
+  {
+   "id": "9",
+   "name": "Just getting started"
+  },
+  {
+   "id": "3",
+   "name": "AHHHHHHHHHHHHHHH"
+  },
+  {
+   "id": "4",
+   "name": "Yay - I'm a llama again!"
+  },
+  {
+   "id": "7",
+   "name": "SO CLOSE"
+  },
+  {
+   "id": "10",
+   "name": "Smashing"
+  },
+  {
+   "id": "6",
+   "name": "Greatbeard & Benji"
+  },
+  {
+   "id": "11",
+   "name": "Woooooooah - half way there…"
+  },
+  {
+   "id": "1",
+   "name": "Think of the children"
+  },
+  {
+   "id": "2",
+   "name": "STOP - HE'S ALREADY DEAD!"
+  },
+  {
+   "id": "5",
+   "name": "No one else can do the things you do"
+  },
+  {
+   "id": "12",
+   "name": "Woooooooooah - livin' on a prayer"
+  }
+ ]
+}

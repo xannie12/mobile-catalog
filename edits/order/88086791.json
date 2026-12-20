@@ -1,0 +1,58 @@
+{
+ "name": "A KING'S TALE: FINAL FANTASY XV",
+ "source": "TrueAchievements default 13-achievement list in ID order; catalog AKTAchievement recipe values cover all 13 achievements. Ordered by natural route: story combat feats (Bonds of Battle, spell/bomb/Armiger kills, deflects, full combo string, deaths) during Story Mode, The End then the alternate ending, 1000-enemy grind, Dream Battle time/no-damage feats, and Sweet Dreams (all Dream Battle Special Challenges) last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Bonded"
+  },
+  {
+   "id": "8",
+   "name": "Group Discount"
+  },
+  {
+   "id": "10",
+   "name": "Big Bang"
+  },
+  {
+   "id": "5",
+   "name": "Lights Out"
+  },
+  {
+   "id": "13",
+   "name": "Return to Sender"
+  },
+  {
+   "id": "4",
+   "name": "Combo King"
+  },
+  {
+   "id": "11",
+   "name": "Still Awake?"
+  },
+  {
+   "id": "2",
+   "name": "The End"
+  },
+  {
+   "id": "12",
+   "name": "Bedtime Blunder"
+  },
+  {
+   "id": "3",
+   "name": "Fallen Army"
+  },
+  {
+   "id": "6",
+   "name": "Light Sleeper"
+  },
+  {
+   "id": "7",
+   "name": "I Dream of Awesome"
+  },
+  {
+   "id": "1",
+   "name": "Sweet Dreams"
+  }
+ ]
+}

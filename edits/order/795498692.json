@@ -1,0 +1,90 @@
+{
+ "name": "A Boy and His Blob",
+ "source": "TrueAchievements 21-achievement list; catalog recipe events confirm ID mapping (world/challenge completions, treasure tiers, jelly-bean/mech/hug feats, Citadel rescues). Ordered by world progression forest, cave, Blobolonia, citadel with each world's challenges and treasure tiers interleaved, Citadel rescues in level order, then breakfast/mech cleanup, Master Treasure Hunter, and Finished the game last.",
+ "achievements": [
+  {
+   "id": "16",
+   "name": "Show some love"
+  },
+  {
+   "id": "5",
+   "name": "Passed the forest"
+  },
+  {
+   "id": "1",
+   "name": "Ended the forest challenges"
+  },
+  {
+   "id": "10",
+   "name": "Novice Treasure Hunter"
+  },
+  {
+   "id": "6",
+   "name": "Passed the cave"
+  },
+  {
+   "id": "2",
+   "name": "Ended the cave challenges"
+  },
+  {
+   "id": "11",
+   "name": "Experienced Treasure Hunter"
+  },
+  {
+   "id": "7",
+   "name": "Passed Blobolonia"
+  },
+  {
+   "id": "3",
+   "name": "Ended the Blobolonia challenges"
+  },
+  {
+   "id": "12",
+   "name": "Expert Treasure Hunter"
+  },
+  {
+   "id": "8",
+   "name": "Passed the citadel"
+  },
+  {
+   "id": "17",
+   "name": "Savior of Blobolonia (Citadel 2)"
+  },
+  {
+   "id": "18",
+   "name": "Savior of Blobolonia (Citadel 3)"
+  },
+  {
+   "id": "19",
+   "name": "Savior of Blobolonia (Citadel 5)"
+  },
+  {
+   "id": "20",
+   "name": "Savior of Blobolonia (Citadel 6)"
+  },
+  {
+   "id": "21",
+   "name": "Savior of Blobolonia (Citadel 7)"
+  },
+  {
+   "id": "4",
+   "name": "Ended the citadel challenges"
+  },
+  {
+   "id": "14",
+   "name": "Had a light breakfast"
+  },
+  {
+   "id": "15",
+   "name": "Lock and load"
+  },
+  {
+   "id": "13",
+   "name": "Master Treasure Hunter"
+  },
+  {
+   "id": "9",
+   "name": "Finished the game"
+  }
+ ]
+}

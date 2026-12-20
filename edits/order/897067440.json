@@ -1,0 +1,182 @@
+{
+ "name": "Age of Empires: Definitive Edition",
+ "source": "XboxDB/TrueAchievements 44-achievement list for names, with catalog recipe events/values fixing ID mapping where list position diverges (94=Wood 50,000/WoodStock, 95=Gold/Coinage, 96=Stone/Quarry, 97=Food/Pepperoni Pizza, 98=Medusa/Perseus, 99=Wonder, 100=Artifacts, 101=Ruins, 102=AllTech/Archimedes, 103=AllAges/Pegasus, 104=ranked Elo; campaign recipes 43=Ascent of Egypt, 45=Glory of Greece, 44=Voices of Babylon, 46=Yamato, 42=Hittites, 37-40=Rise of Rome campaigns, 41=all-campaigns/Punic last). Ordered learning/original campaigns first with early kill/resource milestones interleaved, Rise of Rome campaigns, build/train/convert grinds, random-map win conditions, hero/Medusa cheat-unit cleanup, Punic/all-campaigns, ranked win last",
+ "achievements": [
+  {
+   "id": "43",
+   "name": "Pharaoh"
+  },
+  {
+   "id": "53",
+   "name": "Heracles"
+  },
+  {
+   "id": "44",
+   "name": "Smoking Ziggurats"
+  },
+  {
+   "id": "45",
+   "name": "Epic"
+  },
+  {
+   "id": "46",
+   "name": "Big In Japan"
+  },
+  {
+   "id": "42",
+   "name": "Hittite Baby One More Time"
+  },
+  {
+   "id": "62",
+   "name": "21st Century"
+  },
+  {
+   "id": "50",
+   "name": "Not that I'm keeping count\u2026"
+  },
+  {
+   "id": "97",
+   "name": "Pepperoni Pizza"
+  },
+  {
+   "id": "94",
+   "name": "WoodStock"
+  },
+  {
+   "id": "37",
+   "name": "Roma Victrix"
+  },
+  {
+   "id": "38",
+   "name": "Veni, Vidi, Vici"
+  },
+  {
+   "id": "39",
+   "name": "Imperial Peace"
+  },
+  {
+   "id": "40",
+   "name": "The Elephant In The Rome"
+  },
+  {
+   "id": "71",
+   "name": "Eye of Horus"
+  },
+  {
+   "id": "72",
+   "name": "Losing Your Religion"
+  },
+  {
+   "id": "55",
+   "name": "Artemis"
+  },
+  {
+   "id": "47",
+   "name": "Homes?"
+  },
+  {
+   "id": "95",
+   "name": "Coinage"
+  },
+  {
+   "id": "96",
+   "name": "Quarry"
+  },
+  {
+   "id": "48",
+   "name": "Towers of Babel"
+  },
+  {
+   "id": "49",
+   "name": "Rise And Wall"
+  },
+  {
+   "id": "51",
+   "name": "Hun, is that you?"
+  },
+  {
+   "id": "63",
+   "name": "Axe To Grind"
+  },
+  {
+   "id": "67",
+   "name": "Minoan Compies"
+  },
+  {
+   "id": "68",
+   "name": "Scytheseeing"
+  },
+  {
+   "id": "61",
+   "name": "Parthian Shot"
+  },
+  {
+   "id": "66",
+   "name": "Dancing Chariots"
+  },
+  {
+   "id": "64",
+   "name": "Cute Cats"
+  },
+  {
+   "id": "65",
+   "name": "The Choson Ones"
+  },
+  {
+   "id": "69",
+   "name": "Syntagma"
+  },
+  {
+   "id": "70",
+   "name": "Wololo"
+  },
+  {
+   "id": "76",
+   "name": "Atlas"
+  },
+  {
+   "id": "79",
+   "name": "Feet on the ground"
+  },
+  {
+   "id": "80",
+   "name": "Eye in the sky"
+  },
+  {
+   "id": "103",
+   "name": "Pegasus"
+  },
+  {
+   "id": "102",
+   "name": "Archimedes"
+  },
+  {
+   "id": "99",
+   "name": "Marvelous"
+  },
+  {
+   "id": "100",
+   "name": "State Of The Artifact"
+  },
+  {
+   "id": "101",
+   "name": "Ruin Them All"
+  },
+  {
+   "id": "93",
+   "name": "Assassin"
+  },
+  {
+   "id": "98",
+   "name": "Perseus"
+  },
+  {
+   "id": "41",
+   "name": "Punic Attack"
+  },
+  {
+   "id": "104",
+   "name": "Res Publica"
+  }
+ ]
+}

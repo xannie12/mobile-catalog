@@ -1,0 +1,54 @@
+{
+ "name": "ACA NEOGEO STAKES WINNER",
+ "source": "TrueAchievements/XboxDB 12-achievement list verified for this title; catalog recipe IDs map 1=Record score, 2=Mark high score, 3-5=ORIGINAL MODE thresholds, 6=HI SCORE Player, 7-9=HI SCORE MODE thresholds, 10-12=CARAVAN MODE thresholds. Ordered by natural ACA unlock route: ORIGINAL mode first (Mark high score when the high score first updates, thresholds ascending as crossed in-run, Record score when that run posts to online rankings), then HI SCORE MODE thresholds ascending with HI SCORE Player after the posting run, then timed CARAVAN MODE thresholds ascending last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Mark high score"
+  },
+  {
+   "id": "3",
+   "name": "Score 20,000 points"
+  },
+  {
+   "id": "4",
+   "name": "Score 40,000 points"
+  },
+  {
+   "id": "5",
+   "name": "Score 60,000 points"
+  },
+  {
+   "id": "1",
+   "name": "Record score"
+  },
+  {
+   "id": "7",
+   "name": "HI SCORE MODE 10,000 points"
+  },
+  {
+   "id": "8",
+   "name": "HI SCORE MODE 20,000 points"
+  },
+  {
+   "id": "9",
+   "name": "HI SCORE MODE 30,000 points"
+  },
+  {
+   "id": "6",
+   "name": "HI SCORE Player"
+  },
+  {
+   "id": "10",
+   "name": "CARAVAN MODE 3,000 points"
+  },
+  {
+   "id": "11",
+   "name": "CARAVAN MODE 8,000 points"
+  },
+  {
+   "id": "12",
+   "name": "CARAVAN MODE 18,000 points"
+  }
+ ]
+}

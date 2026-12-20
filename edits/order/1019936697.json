@@ -1,0 +1,54 @@
+{
+ "name": "#IDARB",
+ "source": "TrueAchievements 12-achievement list; catalog recipe events confirm ID mapping (Goal 15pts, AlleyOop, DeepThought, HeadStomp online, ContentCreate/ContentQR by content type, UnlockAchievementBot). Ordered by natural route: in-match feats first, then character/logo/song creation and QR imports, Team Spirit last as it needs customized teams with logos and songs.",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Alley Oop!"
+  },
+  {
+   "id": "2",
+   "name": "Boom Goes the Dynamite"
+  },
+  {
+   "id": "5",
+   "name": "Dizzy Dealer"
+  },
+  {
+   "id": "4",
+   "name": "Deep Thought"
+  },
+  {
+   "id": "13",
+   "name": "Over \"The Air\" Achiever"
+  },
+  {
+   "id": "7",
+   "name": "Just Like Having a Baby"
+  },
+  {
+   "id": "10",
+   "name": "Represent"
+  },
+  {
+   "id": "12",
+   "name": "A Regular Mozart"
+  },
+  {
+   "id": "8",
+   "name": "Identity Theft"
+  },
+  {
+   "id": "11",
+   "name": "Corporate Art Collector"
+  },
+  {
+   "id": "9",
+   "name": "Sharing is Caring"
+  },
+  {
+   "id": "6",
+   "name": "Team Spirit"
+  }
+ ]
+}

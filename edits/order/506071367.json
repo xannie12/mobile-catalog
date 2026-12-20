@@ -1,0 +1,78 @@
+{
+ "name": "8-bit Adventure Anthology: Volume I",
+ "source": "TrueAchievements default 18-achievement list in ID order; catalog recipe AchvID values 1-18 confirm the mapping. Ordered as the three included adventures are played in sequence, taking each game's death achievements in list/story order, ending with Welcome Home.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Street Violence"
+  },
+  {
+   "id": "2",
+   "name": "Urban Legend"
+  },
+  {
+   "id": "3",
+   "name": "Desperate"
+  },
+  {
+   "id": "4",
+   "name": "100% Noir"
+  },
+  {
+   "id": "5",
+   "name": "Oldest Trick"
+  },
+  {
+   "id": "6",
+   "name": "Brain Damage"
+  },
+  {
+   "id": "7",
+   "name": "A Danger to Yourself"
+  },
+  {
+   "id": "8",
+   "name": "Melting Point"
+  },
+  {
+   "id": "9",
+   "name": "And beyond"
+  },
+  {
+   "id": "10",
+   "name": "Trolled"
+  },
+  {
+   "id": "11",
+   "name": "Damsel in Distress"
+  },
+  {
+   "id": "12",
+   "name": "Almost There"
+  },
+  {
+   "id": "13",
+   "name": "Not a Racing Game After All"
+  },
+  {
+   "id": "14",
+   "name": "Hello Beautiful"
+  },
+  {
+   "id": "15",
+   "name": "Consumed"
+  },
+  {
+   "id": "16",
+   "name": "Persistence"
+  },
+  {
+   "id": "17",
+   "name": "Cloggage"
+  },
+  {
+   "id": "18",
+   "name": "Welcome Home"
+  }
+ ]
+}

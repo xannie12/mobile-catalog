@@ -1,0 +1,86 @@
+{
+ "name": "Age of Empires\u00ae: Castle Siege",
+ "source": "TrueAchievements 20-achievement list for ID-name mapping (IDs 1-20 in list order); natural base-building progression: historical campaign and Second Age first, early unlocks (Raiders, Stable, Catapult), loot and multiplayer win/crown/defense/emplacement/wall milestones as battles accumulate, tower/heroes/unique-troop unlocks mid-game, 100 Keep destructions, Eighth Age, then 2000 Crowns and fully upgrading every civilization's unique troop last",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "March Through History"
+  },
+  {
+   "id": "1",
+   "name": "The Dark Ages"
+  },
+  {
+   "id": "7",
+   "name": "Raiding Force"
+  },
+  {
+   "id": "15",
+   "name": "Heavy Cavalry"
+  },
+  {
+   "id": "8",
+   "name": "Over the Walls"
+  },
+  {
+   "id": "3",
+   "name": "Master Forager"
+  },
+  {
+   "id": "4",
+   "name": "Founding the Empire"
+  },
+  {
+   "id": "9",
+   "name": "Lord Commander"
+  },
+  {
+   "id": "5",
+   "name": "Castellan"
+  },
+  {
+   "id": "6",
+   "name": "Dismantler"
+  },
+  {
+   "id": "17",
+   "name": "Under the King's Command"
+  },
+  {
+   "id": "11",
+   "name": "Pillager"
+  },
+  {
+   "id": "12",
+   "name": "Ravager"
+  },
+  {
+   "id": "10",
+   "name": "Flanking Tower"
+  },
+  {
+   "id": "14",
+   "name": "Icons of History"
+  },
+  {
+   "id": "16",
+   "name": "Appropriation"
+  },
+  {
+   "id": "13",
+   "name": "Siege Master"
+  },
+  {
+   "id": "18",
+   "name": "The Renaissance"
+  },
+  {
+   "id": "19",
+   "name": "Warlord"
+  },
+  {
+   "id": "20",
+   "name": "Multi Cultural"
+  }
+ ]
+}

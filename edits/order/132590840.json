@@ -1,0 +1,78 @@
+{
+ "name": "Assassin's Creed Chronicles: India",
+ "source": "XboxDB 18-achievement list in ID order 1-18, cross-checked against recipe events (Sequence 1, completion, no-kill, Plus Hard unseen, pickpocket/smoke/multi-kill/takedown/Helix counts, gold style ratings, combo, Sequence 3/4/8/9 objectives); Sequence 1 and combo first, Sequence 3 rescue and Sequence 4 speed objectives, takedown/pickpocket counts and Shadow Gold during campaign, Sequence 8 mortars and Sequence 9 elephant in order, remaining style/count grinds, game completion, no-kill completion, Plus Hard unseen last",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Infiltrator"
+  },
+  {
+   "id": "14",
+   "name": "Consistent Combo"
+  },
+  {
+   "id": "15",
+   "name": "A Speedy Rescue"
+  },
+  {
+   "id": "16",
+   "name": "Faster Than Light"
+  },
+  {
+   "id": "8",
+   "name": "Take Me Down"
+  },
+  {
+   "id": "5",
+   "name": "Thief"
+  },
+  {
+   "id": "11",
+   "name": "Like A Shadow"
+  },
+  {
+   "id": "17",
+   "name": "Sharp Shooter"
+  },
+  {
+   "id": "18",
+   "name": "Faster Than An Elephant"
+  },
+  {
+   "id": "6",
+   "name": "Smoke Gets In Their Eyes"
+  },
+  {
+   "id": "12",
+   "name": "Like An Assassin"
+  },
+  {
+   "id": "13",
+   "name": "Like A Silencer"
+  },
+  {
+   "id": "2",
+   "name": "The End?"
+  },
+  {
+   "id": "7",
+   "name": "Two For One"
+  },
+  {
+   "id": "9",
+   "name": "Gone In A Flash"
+  },
+  {
+   "id": "10",
+   "name": "Leave No Trace"
+  },
+  {
+   "id": "3",
+   "name": "Not Your Usual Assassin"
+  },
+  {
+   "id": "4",
+   "name": "Invisible Master"
+  }
+ ]
+}

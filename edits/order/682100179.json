@@ -1,0 +1,206 @@
+{
+ "name": "Armello",
+ "source": "XboxDB 50-achievement list in ID order 1-50 (recipe events ACH100001-ACH100050); prologue first, quest-choice event achievements and dungeon gold/portals during early games, hero wins rotating through the eight base heroes, victory types (Prestige, late Prestige, Kingslayer, Spirit Stone, Rot) with no-death/no-hero-kill wins, hero-power and item/treasure misc achievements, harder single-game feats (perils, rot swing, guards, crown steal), become King/Queen 50 times last",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Once Upon a Time..."
+  },
+  {
+   "id": "46",
+   "name": "Circle of Power"
+  },
+  {
+   "id": "47",
+   "name": "Dungeon Deals"
+  },
+  {
+   "id": "48",
+   "name": "Dark Temptation"
+  },
+  {
+   "id": "49",
+   "name": "An Apple a Day"
+  },
+  {
+   "id": "40",
+   "name": "Gold Digger"
+  },
+  {
+   "id": "35",
+   "name": "Down the Rabbit Hole"
+  },
+  {
+   "id": "39",
+   "name": "Bear Necessities"
+  },
+  {
+   "id": "2",
+   "name": "The Winter Wolf"
+  },
+  {
+   "id": "11",
+   "name": "Royal Steward"
+  },
+  {
+   "id": "16",
+   "name": "War of Attrition"
+  },
+  {
+   "id": "17",
+   "name": "Hyena in the Pack"
+  },
+  {
+   "id": "6",
+   "name": "Howling Arrow"
+  },
+  {
+   "id": "10",
+   "name": "Kingslayer"
+  },
+  {
+   "id": "14",
+   "name": "Fortified Regicide"
+  },
+  {
+   "id": "3",
+   "name": "Forest Sister"
+  },
+  {
+   "id": "13",
+   "name": "Spirit Walker"
+  },
+  {
+   "id": "15",
+   "name": "Art of War"
+  },
+  {
+   "id": "4",
+   "name": "The Far Seeker"
+  },
+  {
+   "id": "18",
+   "name": "Diplomat"
+  },
+  {
+   "id": "5",
+   "name": "The Grinning Blade"
+  },
+  {
+   "id": "22",
+   "name": "Loose Change"
+  },
+  {
+   "id": "8",
+   "name": "Screwloose"
+  },
+  {
+   "id": "25",
+   "name": "Armed & Dangerous"
+  },
+  {
+   "id": "7",
+   "name": "Oakbreaker"
+  },
+  {
+   "id": "28",
+   "name": "Unbreakable"
+  },
+  {
+   "id": "27",
+   "name": "All-Seeing Eye"
+  },
+  {
+   "id": "9",
+   "name": "The Whisper"
+  },
+  {
+   "id": "26",
+   "name": "Missing Shadow"
+  },
+  {
+   "id": "19",
+   "name": "Alpha"
+  },
+  {
+   "id": "20",
+   "name": "Force of Nature"
+  },
+  {
+   "id": "23",
+   "name": "Ancients' Wrath"
+  },
+  {
+   "id": "24",
+   "name": "Cry us a River"
+  },
+  {
+   "id": "21",
+   "name": "Entourage"
+  },
+  {
+   "id": "30",
+   "name": "Iguana Jones"
+  },
+  {
+   "id": "31",
+   "name": "Baned-Aid"
+  },
+  {
+   "id": "44",
+   "name": "Mistrial"
+  },
+  {
+   "id": "45",
+   "name": "I am the Law"
+  },
+  {
+   "id": "34",
+   "name": "Bully Mammoth"
+  },
+  {
+   "id": "36",
+   "name": "Machiavellian"
+  },
+  {
+   "id": "33",
+   "name": "Thunder Dome"
+  },
+  {
+   "id": "32",
+   "name": "The Fresh Prince"
+  },
+  {
+   "id": "41",
+   "name": "Siege Specialist"
+  },
+  {
+   "id": "42",
+   "name": "Dark Side of the Worm"
+  },
+  {
+   "id": "38",
+   "name": "Drop It Like It's Rot"
+  },
+  {
+   "id": "43",
+   "name": "Lemur Neeson"
+  },
+  {
+   "id": "29",
+   "name": "Diplomatic Immunity"
+  },
+  {
+   "id": "37",
+   "name": "Folk Hero"
+  },
+  {
+   "id": "12",
+   "name": "Blackheart"
+  },
+  {
+   "id": "50",
+   "name": "...Happily Ever After"
+  }
+ ]
+}

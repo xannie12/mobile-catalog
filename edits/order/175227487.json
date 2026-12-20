@@ -1,0 +1,54 @@
+{
+ "name": "Apex Legends",
+ "source": "XboxDB 12-achievement list zipped to sorted catalog recipe IDs 1,2,3,11-19; early-match achievements first (Jumpmaster x5, respawn teammate, Fully Kitted weapon, Kill Leader, 2 legendary items), class wins (Assault, Recon, Support, Controller by rarity), level 50, 5,000 damage with 8 Legends, win with 8 different Legends last",
+ "achievements": [
+  {
+   "id": "12",
+   "name": "Jumpmaster"
+  },
+  {
+   "id": "3",
+   "name": "Team Player"
+  },
+  {
+   "id": "11",
+   "name": "Fully Kitted"
+  },
+  {
+   "id": "14",
+   "name": "Kill Leader"
+  },
+  {
+   "id": "2",
+   "name": "Decked Out"
+  },
+  {
+   "id": "15",
+   "name": "Apex Assault"
+  },
+  {
+   "id": "18",
+   "name": "Apex Recon"
+  },
+  {
+   "id": "17",
+   "name": "Apex Support"
+  },
+  {
+   "id": "16",
+   "name": "Apex Controller"
+  },
+  {
+   "id": "1",
+   "name": "The Player"
+  },
+  {
+   "id": "13",
+   "name": "Well-Rounded"
+  },
+  {
+   "id": "19",
+   "name": "Apex Legend"
+  }
+ ]
+}

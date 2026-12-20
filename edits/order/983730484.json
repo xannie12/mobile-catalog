@@ -1,0 +1,138 @@
+{
+ "name": "ARK: Survival Evolved",
+ "source": "XboxDB 33-achievement list zipped to sorted catalog recipe IDs 2-34; survival progression: first day, first tame/ride, Rex ride, explorer-note percentages ascending interleaved with map/peak/depth, max survivor and dinosaur levels, Giga ride, artifacts and dossiers, Guardians 1-3 (Survivor Evolved after third), Gamma/Beta/Alpha Ascension, swamp fever cure, The Center guardians, tame-all Master Zoologist, Apex Predator (unlock all) last",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Your first day..."
+  },
+  {
+   "id": "4",
+   "name": "Your first dino..."
+  },
+  {
+   "id": "5",
+   "name": "Your first ride..."
+  },
+  {
+   "id": "8",
+   "name": "Rex Rider"
+  },
+  {
+   "id": "23",
+   "name": "Beginner Explorer"
+  },
+  {
+   "id": "24",
+   "name": "Experienced Explorer"
+  },
+  {
+   "id": "17",
+   "name": "Highest Peak"
+  },
+  {
+   "id": "18",
+   "name": "Lowest Depth"
+  },
+  {
+   "id": "25",
+   "name": "Adventurous Explorer"
+  },
+  {
+   "id": "26",
+   "name": "Studious Explorer"
+  },
+  {
+   "id": "6",
+   "name": "Maximum Survivor"
+  },
+  {
+   "id": "7",
+   "name": "Maximum Dinosaur"
+  },
+  {
+   "id": "9",
+   "name": "Giga Rider"
+  },
+  {
+   "id": "16",
+   "name": "Map Maker"
+  },
+  {
+   "id": "27",
+   "name": "Veteran Explorer"
+  },
+  {
+   "id": "28",
+   "name": "Adept Explorer"
+  },
+  {
+   "id": "29",
+   "name": "Professional Explorer"
+  },
+  {
+   "id": "30",
+   "name": "Expert Explorer"
+  },
+  {
+   "id": "31",
+   "name": "Master Explorer"
+  },
+  {
+   "id": "10",
+   "name": "Artifact Archaeologist"
+  },
+  {
+   "id": "11",
+   "name": "Veteran Paleontologist"
+  },
+  {
+   "id": "12",
+   "name": "Veteran Survivor"
+  },
+  {
+   "id": "13",
+   "name": "Expert Survivor"
+  },
+  {
+   "id": "32",
+   "name": "Perfect Explorer"
+  },
+  {
+   "id": "14",
+   "name": "Survivor Evolved"
+  },
+  {
+   "id": "15",
+   "name": "Master Survivor"
+  },
+  {
+   "id": "20",
+   "name": "Gamma Ascension"
+  },
+  {
+   "id": "21",
+   "name": "Beta Ascension"
+  },
+  {
+   "id": "22",
+   "name": "Alpha Ascension"
+  },
+  {
+   "id": "19",
+   "name": "Cure-All"
+  },
+  {
+   "id": "34",
+   "name": "Survivor of The Center"
+  },
+  {
+   "id": "33",
+   "name": "Master Zoologist"
+  },
+  {
+   "id": "3",
+   "name": "Apex Predator"
+  }
+ ]
+}

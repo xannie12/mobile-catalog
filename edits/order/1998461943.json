@@ -1,0 +1,234 @@
+{
+ "name": "Assassin's Creed Unity",
+ "source": "XboxDB 57-achievement list in ID order 1-57, secret slots identified from TrueAchievements (2 A Long Time Ago prologue, 20 An Old Internet Meme, 22 From the Past, 49 Must've Left it Open, 50 I Got Skills, 51 Peace of Eden), cross-checked against recipe events (prologue, Sequences 1-12, rifts, co-op, collectibles, Dead Kings DLC); prologue and Sequences 1-12 in story order with Versailles completion, crowd events, bells, social club/caf\u00e9 unlocks, assassination counts, murder mystery, enigma, co-op introduction, lockpicking, viewpoints and weapon misc achievements interleaved, rift missions and trapped assassins, social club completion, caf\u00e9 renovations, co-op/heist completion, chests, cockades, medieval armor, training, all skills, all single-player mission challenges, Dead Kings DLC last ending with 100% synchronization",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "A Long Time Ago"
+  },
+  {
+   "id": "1",
+   "name": "Youth In Versailles"
+  },
+  {
+   "id": "33",
+   "name": "Ransacking Versailles"
+  },
+  {
+   "id": "3",
+   "name": "Rebirth"
+  },
+  {
+   "id": "4",
+   "name": "First Blood"
+  },
+  {
+   "id": "31",
+   "name": "Help Me!"
+  },
+  {
+   "id": "48",
+   "name": "The Bells! The Bells!"
+  },
+  {
+   "id": "5",
+   "name": "La Cour des Miracles"
+  },
+  {
+   "id": "19",
+   "name": "Networking"
+  },
+  {
+   "id": "40",
+   "name": "Room With A View"
+  },
+  {
+   "id": "37",
+   "name": "Patron of the Arts"
+  },
+  {
+   "id": "6",
+   "name": "The Root Of Evil"
+  },
+  {
+   "id": "21",
+   "name": "Falling From The Sky"
+  },
+  {
+   "id": "17",
+   "name": "Blade In The Crowd"
+  },
+  {
+   "id": "7",
+   "name": "Secret Meeting"
+  },
+  {
+   "id": "32",
+   "name": "Hand of Justice"
+  },
+  {
+   "id": "34",
+   "name": "Accurate Prediction"
+  },
+  {
+   "id": "8",
+   "name": "Mystery Solved"
+  },
+  {
+   "id": "23",
+   "name": "The Baguette Boyband"
+  },
+  {
+   "id": "45",
+   "name": "Never Say Die"
+  },
+  {
+   "id": "47",
+   "name": "Choreography"
+  },
+  {
+   "id": "38",
+   "name": "Share the Wealth"
+  },
+  {
+   "id": "9",
+   "name": "Bloody Trail"
+  },
+  {
+   "id": "49",
+   "name": "Must've Left it Open"
+  },
+  {
+   "id": "25",
+   "name": "Gentleman Cambrioleur"
+  },
+  {
+   "id": "10",
+   "name": "Road To Starvation"
+  },
+  {
+   "id": "30",
+   "name": "Panoramic View"
+  },
+  {
+   "id": "11",
+   "name": "Love And Duty"
+  },
+  {
+   "id": "41",
+   "name": "Poked!"
+  },
+  {
+   "id": "42",
+   "name": "Chopped!"
+  },
+  {
+   "id": "44",
+   "name": "Guillotined"
+  },
+  {
+   "id": "29",
+   "name": "And Stay Down!"
+  },
+  {
+   "id": "36",
+   "name": "Don't Need It"
+  },
+  {
+   "id": "12",
+   "name": "Down But Not Out"
+  },
+  {
+   "id": "13",
+   "name": "Curtain Call"
+  },
+  {
+   "id": "15",
+   "name": "Needs More Data"
+  },
+  {
+   "id": "16",
+   "name": "Thawed"
+  },
+  {
+   "id": "14",
+   "name": "No Man's Land"
+  },
+  {
+   "id": "39",
+   "name": "Safe and Secure"
+  },
+  {
+   "id": "20",
+   "name": "An Old Internet Meme"
+  },
+  {
+   "id": "43",
+   "name": "Master Architect"
+  },
+  {
+   "id": "28",
+   "name": "Business and Pleasure"
+  },
+  {
+   "id": "46",
+   "name": "Merciful Killer"
+  },
+  {
+   "id": "27",
+   "name": "Visited Once"
+  },
+  {
+   "id": "26",
+   "name": "Curiosity"
+  },
+  {
+   "id": "35",
+   "name": "Tricolore"
+  },
+  {
+   "id": "22",
+   "name": "From the Past"
+  },
+  {
+   "id": "24",
+   "name": "Know-It-All"
+  },
+  {
+   "id": "50",
+   "name": "I Got Skills"
+  },
+  {
+   "id": "18",
+   "name": "I Want It All"
+  },
+  {
+   "id": "54",
+   "name": "Reign of Terror"
+  },
+  {
+   "id": "55",
+   "name": "Freedom Fighter"
+  },
+  {
+   "id": "53",
+   "name": "Liberator"
+  },
+  {
+   "id": "52",
+   "name": "Defender of Franciade"
+  },
+  {
+   "id": "51",
+   "name": "Peace of Eden"
+  },
+  {
+   "id": "57",
+   "name": "Fraternit\u00e9!"
+  },
+  {
+   "id": "56",
+   "name": "Hydrogen Bonded"
+  }
+ ]
+}

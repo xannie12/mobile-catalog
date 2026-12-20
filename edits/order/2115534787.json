@@ -1,0 +1,54 @@
+{
+ "name": "Another World - 20th Anniversary Edition",
+ "source": "XboxDB 12-achievement list in ID order (secret slots identified by Gamerscore/rarity: 2=Secret UFO 100G, 5=Explorer 50G, 10=Free fall 75G; recipe 3=shield, 4=mega shoot confirm zip); list order is game progression: cage escape and UFO easter egg, gun shield/mega shoot, jail window, recharged gun, water escape, city Cowboy, 100 deaths Determination, Free fall gap, arena Gladiator, Last battle",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Survivor"
+  },
+  {
+   "id": "2",
+   "name": "Secret UFO"
+  },
+  {
+   "id": "3",
+   "name": "First shield"
+  },
+  {
+   "id": "4",
+   "name": "Mega shoot"
+  },
+  {
+   "id": "5",
+   "name": "Explorer"
+  },
+  {
+   "id": "6",
+   "name": "Warrior"
+  },
+  {
+   "id": "7",
+   "name": "Escape water"
+  },
+  {
+   "id": "8",
+   "name": "Cowboy"
+  },
+  {
+   "id": "9",
+   "name": "Determination"
+  },
+  {
+   "id": "10",
+   "name": "Free fall"
+  },
+  {
+   "id": "11",
+   "name": "Gladiator"
+  },
+  {
+   "id": "12",
+   "name": "Last battle"
+  }
+ ]
+}

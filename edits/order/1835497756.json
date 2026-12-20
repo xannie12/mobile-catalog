@@ -1,0 +1,202 @@
+{
+ "name": "Agents of Mayhem",
+ "source": "XboxDB/TrueAchievements 49-achievement list zipped to sorted catalog recipe IDs 2-18,20-51, cross-checked against recipe event names (SmellsLikeHome through FieldOfficeAcquired/Warp Points); story Operations in order (Spin-off, Heaven Sent, Star Power, Machine Man, Broken Hearts, Madhouse, Fall of Babylon) with early ARK/gadget/vehicle unlocks and open-world emplacement/outpost/lair achievements interleaved, contracts and vehicle/outfit collection mid-to-late, ARK upgrades, VR training, shards, Moscow Global Offensive, all agents level 20/personal missions, level 40, then all Operations on difficulty 7+ last",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Smells Like Home"
+  },
+  {
+   "id": "27",
+   "name": "Designated Driver"
+  },
+  {
+   "id": "36",
+   "name": "Go-Go-Gadget!"
+  },
+  {
+   "id": "37",
+   "name": "Crystalized"
+  },
+  {
+   "id": "35",
+   "name": "Accessories Sold Separately"
+  },
+  {
+   "id": "38",
+   "name": "Bling Bling"
+  },
+  {
+   "id": "3",
+   "name": "That Went Poorly"
+  },
+  {
+   "id": "4",
+   "name": "Space Laser: OFFLINE"
+  },
+  {
+   "id": "31",
+   "name": "Spreading MAYHEM"
+  },
+  {
+   "id": "51",
+   "name": "Warp Points Acquired"
+  },
+  {
+   "id": "20",
+   "name": "District Control"
+  },
+  {
+   "id": "13",
+   "name": "Stop the Drop"
+  },
+  {
+   "id": "14",
+   "name": "Hate this Thing"
+  },
+  {
+   "id": "15",
+   "name": "Chill Out"
+  },
+  {
+   "id": "16",
+   "name": "Dominator Dominated"
+  },
+  {
+   "id": "17",
+   "name": "Not this Fracking Thing"
+  },
+  {
+   "id": "18",
+   "name": "Not Technically a Golem..."
+  },
+  {
+   "id": "11",
+   "name": "Contested Location"
+  },
+  {
+   "id": "12",
+   "name": "Alert Level Wipe"
+  },
+  {
+   "id": "5",
+   "name": "You Got Gaunt!"
+  },
+  {
+   "id": "6",
+   "name": "Wedding Crasher"
+  },
+  {
+   "id": "41",
+   "name": "More Like FUNgeon, Amirite?"
+  },
+  {
+   "id": "21",
+   "name": "What's the Password?"
+  },
+  {
+   "id": "22",
+   "name": "Secrets Within Secrets"
+  },
+  {
+   "id": "34",
+   "name": "X Marks the Spot"
+  },
+  {
+   "id": "29",
+   "name": "LEGION Roadkill"
+  },
+  {
+   "id": "42",
+   "name": "Jump Around"
+  },
+  {
+   "id": "39",
+   "name": "Long Jump"
+  },
+  {
+   "id": "30",
+   "name": "A Full Circle"
+  },
+  {
+   "id": "7",
+   "name": "Broken Hearts Club"
+  },
+  {
+   "id": "8",
+   "name": "Through the Looking Glass"
+  },
+  {
+   "id": "9",
+   "name": "Fall of Babylon"
+  },
+  {
+   "id": "10",
+   "name": "Fire Up the Wayback Machine"
+  },
+  {
+   "id": "32",
+   "name": "Contract Thriller"
+  },
+  {
+   "id": "33",
+   "name": "Contract Killer"
+  },
+  {
+   "id": "43",
+   "name": "Status #1337"
+  },
+  {
+   "id": "28",
+   "name": "Pimp Your Ride"
+  },
+  {
+   "id": "46",
+   "name": "Hello, Ladies"
+  },
+  {
+   "id": "23",
+   "name": "Three's Company"
+  },
+  {
+   "id": "24",
+   "name": "Next Up: Action Figures!"
+  },
+  {
+   "id": "25",
+   "name": "Bombshells"
+  },
+  {
+   "id": "26",
+   "name": "#SquadGoals"
+  },
+  {
+   "id": "45",
+   "name": "All the Bells and Whistles"
+  },
+  {
+   "id": "40",
+   "name": "Hack the Planet"
+  },
+  {
+   "id": "44",
+   "name": "Shard Shark"
+  },
+  {
+   "id": "48",
+   "name": "Globally Offensive"
+  },
+  {
+   "id": "50",
+   "name": "Get Personal"
+  },
+  {
+   "id": "49",
+   "name": "Super Agent"
+  },
+  {
+   "id": "47",
+   "name": "Hardcore Gamer"
+  }
+ ]
+}

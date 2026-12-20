@@ -1,0 +1,246 @@
+{
+ "name": "Assassin's Creed IV Black Flag",
+ "source": "XboxDB 60-achievement list zipped to sorted catalog recipe IDs 1-50,55,62-70, secret slots identified from TrueAchievements (14-17 present-day missions 2-5, 19 Hungover), cross-checked against recipe events (sequences, present day, constraints, forts, naval contracts, legendary ships, multiplayer, Freedom Cry); Sequences 1-13 in order with present-day missions interleaved where they unlock and early misc/side achievements (haystack, bell guard, buried treasure, location completion, swimming, boarding, Templar Hunt, Abstergo challenges, harpooning, plundering, crew recruiting, forts, taverns) during the campaign, late side completion (Tulum vault, shipwrecks, hunter outfit, hideout, computers, naval contracts, every location, full Jackdaw upgrade, legendary ships), 100% main mission constraints, multiplayer achievements, Blackbeard's Wrath multiplayer DLC, Freedom Cry DLC last ending with 100% synchronization",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Heroes Aren't Born"
+  },
+  {
+   "id": "19",
+   "name": "Hungover"
+  },
+  {
+   "id": "20",
+   "name": "Silence, Fool!"
+  },
+  {
+   "id": "45",
+   "name": "Excavator"
+  },
+  {
+   "id": "2",
+   "name": "Good While It Lasted"
+  },
+  {
+   "id": "21",
+   "name": "Owned"
+  },
+  {
+   "id": "29",
+   "name": "Mer-man"
+  },
+  {
+   "id": "3",
+   "name": "A Pirate's Life For Me"
+  },
+  {
+   "id": "14",
+   "name": "Routine Hacking"
+  },
+  {
+   "id": "42",
+   "name": "All Aboard!"
+  },
+  {
+   "id": "41",
+   "name": "Sharing Is Caring"
+  },
+  {
+   "id": "4",
+   "name": "No Apologies"
+  },
+  {
+   "id": "24",
+   "name": "Help A Brother Out"
+  },
+  {
+   "id": "27",
+   "name": "Employee Of The Month"
+  },
+  {
+   "id": "5",
+   "name": "Death Of A Salesman"
+  },
+  {
+   "id": "43",
+   "name": "Siren Song"
+  },
+  {
+   "id": "44",
+   "name": "Wild West Indies"
+  },
+  {
+   "id": "40",
+   "name": "Roped In"
+  },
+  {
+   "id": "6",
+   "name": "Mixing Up The Medicines"
+  },
+  {
+   "id": "15",
+   "name": "Getting Weird Around Here"
+  },
+  {
+   "id": "23",
+   "name": "Killer Killer"
+  },
+  {
+   "id": "31",
+   "name": "Thug Life"
+  },
+  {
+   "id": "36",
+   "name": "Cannon Fodder"
+  },
+  {
+   "id": "7",
+   "name": "The Hammer Falls"
+  },
+  {
+   "id": "26",
+   "name": "King Of The Castle"
+  },
+  {
+   "id": "35",
+   "name": "Barfly"
+  },
+  {
+   "id": "8",
+   "name": "Adrift"
+  },
+  {
+   "id": "28",
+   "name": "Business And Pleasure"
+  },
+  {
+   "id": "9",
+   "name": "A New Hope"
+  },
+  {
+   "id": "16",
+   "name": "Bunker Buddies"
+  },
+  {
+   "id": "22",
+   "name": "Vault Raider"
+  },
+  {
+   "id": "34",
+   "name": "Seven Deadly Seas"
+  },
+  {
+   "id": "10",
+   "name": "My Elusive Fortune"
+  },
+  {
+   "id": "30",
+   "name": "Redingote Up!"
+  },
+  {
+   "id": "11",
+   "name": "Been Down So Long\u2026"
+  },
+  {
+   "id": "37",
+   "name": "FTFY"
+  },
+  {
+   "id": "12",
+   "name": "Just Like Starting Over"
+  },
+  {
+   "id": "17",
+   "name": "It's All Good"
+  },
+  {
+   "id": "39",
+   "name": "Ghost In The Machine"
+  },
+  {
+   "id": "13",
+   "name": "Saw That One Coming\u2026"
+  },
+  {
+   "id": "25",
+   "name": "Sea Legs"
+  },
+  {
+   "id": "38",
+   "name": "Cartographer"
+  },
+  {
+   "id": "33",
+   "name": "Destroyer"
+  },
+  {
+   "id": "32",
+   "name": "Devil Of The Caribbean"
+  },
+  {
+   "id": "18",
+   "name": "By The Book"
+  },
+  {
+   "id": "47",
+   "name": "Personal bag of tricks"
+  },
+  {
+   "id": "49",
+   "name": "Lab Technician"
+  },
+  {
+   "id": "48",
+   "name": "Master of the Caribbean"
+  },
+  {
+   "id": "55",
+   "name": "Sacred Land"
+  },
+  {
+   "id": "62",
+   "name": "From Queen Anne's Revenge"
+  },
+  {
+   "id": "63",
+   "name": "Preemptive Strike"
+  },
+  {
+   "id": "64",
+   "name": "Elevator to the Gallows"
+  },
+  {
+   "id": "50",
+   "name": "All rounder"
+  },
+  {
+   "id": "46",
+   "name": "Committed to the Cause"
+  },
+  {
+   "id": "65",
+   "name": "Liberation Day"
+  },
+  {
+   "id": "67",
+   "name": "Firepower"
+  },
+  {
+   "id": "68",
+   "name": "His Own Medicine"
+  },
+  {
+   "id": "69",
+   "name": "His Word Was \u201cPerhaps\u201d"
+  },
+  {
+   "id": "66",
+   "name": "Seeds of independence"
+  },
+  {
+   "id": "70",
+   "name": "His Full Attention"
+  }
+ ]
+}

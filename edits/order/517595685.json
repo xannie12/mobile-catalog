@@ -1,0 +1,66 @@
+{
+ "name": "Action Henk",
+ "source": "XboxDB/TrueAchievements 15-achievement list for ID-name mapping (IDs 1-15 in list order); chapter progression Betsy (Back in Action), Neil (The Fever), Kentony (Hold on Tight), Cedar (Feet in the Sand), Kentinator (Night Crisis), Action Henk in the City (Back to the City), with lava/barrier misc early, leaderboard 1% during campaign, then all-levels medal tiers Bronze/Silver/Gold ascending, all bonus levels (gold-gated per chapter), 100 deaths during mastery attempts, Rainbow medals last",
+ "achievements": [
+  {
+   "id": "8",
+   "name": "The floor is lava!"
+  },
+  {
+   "id": "10",
+   "name": "Don't tell me what to do!"
+  },
+  {
+   "id": "1",
+   "name": "I didn't lose, I let you win!"
+  },
+  {
+   "id": "2",
+   "name": "Too funky for myself!"
+  },
+  {
+   "id": "3",
+   "name": "I'll be back!"
+  },
+  {
+   "id": "4",
+   "name": "Gnarly dude!"
+  },
+  {
+   "id": "5",
+   "name": "Enjoy it while it lasts"
+  },
+  {
+   "id": "6",
+   "name": "90s Henk Redemption"
+  },
+  {
+   "id": "9",
+   "name": "The 1%"
+  },
+  {
+   "id": "11",
+   "name": "Bronze Beast"
+  },
+  {
+   "id": "12",
+   "name": "Silver Slider"
+  },
+  {
+   "id": "13",
+   "name": "Go gold, go gold!"
+  },
+  {
+   "id": "7",
+   "name": "Coin Collector"
+  },
+  {
+   "id": "15",
+   "name": "SUPERHOT"
+  },
+  {
+   "id": "14",
+   "name": "Rainbow Legend"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "name": "Absolute Drift: Zen Edition",
+ "source": "TrueAchievements default 20-achievement list in ID order; catalog recipe events confirm mapping (TowerBuzz, Score tiers, CompleteGame, free-roam/Driftkhana counters, drift-line/multiplier/midnight feats). Ordered by natural route: World 1 tower buzz and free-roam feats first, Driftkhana spin-zone/donut/block feats and drift-line feats interleaved with score tiers, midnight event unlock, game completion, midnight mastery, top score tier, and The Completionist last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Maverick"
+  },
+  {
+   "id": "6",
+   "name": "Sake Bombs"
+  },
+  {
+   "id": "7",
+   "name": "Hoon Airlines"
+  },
+  {
+   "id": "8",
+   "name": "Double Rainbow"
+  },
+  {
+   "id": "9",
+   "name": "Bring the Cubic Ruckus"
+  },
+  {
+   "id": "10",
+   "name": "Spin Doctor"
+  },
+  {
+   "id": "12",
+   "name": "Jelly Donuts"
+  },
+  {
+   "id": "14",
+   "name": "The Long Drift"
+  },
+  {
+   "id": "15",
+   "name": "Drift Line Apprentice"
+  },
+  {
+   "id": "2",
+   "name": "Good Skills"
+  },
+  {
+   "id": "18",
+   "name": "Midnight Drifter"
+  },
+  {
+   "id": "11",
+   "name": "Washing Machine"
+  },
+  {
+   "id": "13",
+   "name": "Bacon Donuts"
+  },
+  {
+   "id": "16",
+   "name": "Drift Line Master"
+  },
+  {
+   "id": "17",
+   "name": "Multiplier Master"
+  },
+  {
+   "id": "3",
+   "name": "Mad Skills"
+  },
+  {
+   "id": "5",
+   "name": "Master Drifter"
+  },
+  {
+   "id": "19",
+   "name": "Midnight Master"
+  },
+  {
+   "id": "4",
+   "name": "Insane Skills"
+  },
+  {
+   "id": "20",
+   "name": "The Completionist"
+  }
+ ]
+}
