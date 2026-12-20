@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 39,
+  "revision": 41,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -34,10 +34,10 @@
     },
     "1013213714": {
       "name": "FRU",
-      "path": "titles/1013213714.47791a38154c.json",
+      "path": "titles/1013213714.98f381e0ee24.json",
       "revision": 2,
-      "sha256": "47791a38154cdc32d5c19a42a2e6e32bc99f00864ed0e43ce713a2c3fb5a53b1",
-      "size": 3158
+      "sha256": "98f381e0ee244825fe50029764389bb83c5a7f78c33ecbdc0391a102d3ae7b0c",
+      "size": 3925
     },
     "101393300": {
       "name": "LEGO Batman 3: Beyond Gotham",
@@ -342,10 +342,10 @@
     },
     "1166935255": {
       "name": "Slender: The Arrival (2015)",
-      "path": "titles/1166935255.1998bb89ac52.json",
+      "path": "titles/1166935255.e150dc8d0fa6.json",
       "revision": 2,
-      "sha256": "1998bb89ac5266e155488f874fd5f4f640b1c2758cc66aeac8affe2ad026c1c1",
-      "size": 3187
+      "sha256": "e150dc8d0fa663a2c77e82d2f9a97130d555835f59180f055fba98582ca80eba",
+      "size": 4082
     },
     "117254224": {
       "name": "ACA NEOGEO ZED BLADE",
@@ -2344,10 +2344,10 @@
     },
     "429018095": {
       "name": "Dungeon of the Endless",
-      "path": "titles/429018095.b2aa995ea917.json",
+      "path": "titles/429018095.471070a13a2a.json",
       "revision": 2,
-      "sha256": "b2aa995ea917f9bf5f776709e49bda084f2b63de03467db7978392c10404e637",
-      "size": 3107
+      "sha256": "471070a13a2a8e28c9d3bc371c555160c76b4f34acdbffdf0f9fa2722bc74219",
+      "size": 3900
     },
     "429066719": {
       "name": "Saints Row IV: Re-Elected (AUS)",
@@ -2946,10 +2946,10 @@
     },
     "60633334": {
       "name": "7 Days to Die",
-      "path": "titles/60633334.592cce53724e.json",
+      "path": "titles/60633334.1f4f0187a051.json",
       "revision": 2,
-      "sha256": "592cce53724e5539f5789c1533af462af22aa7a0c325fec0074ddca0c0cc8b9d",
-      "size": 3212
+      "sha256": "1f4f0187a0513bcb264ee22af7216b75303bb2b930778f96d42e9c41add0ecdf",
+      "size": 4004
     },
     "608369389": {
       "name": "Far Cry Primal",
@@ -3457,10 +3457,10 @@
     },
     "819060983": {
       "name": "Pixel Piracy",
-      "path": "titles/819060983.53f681433610.json",
+      "path": "titles/819060983.6b6f58aa6423.json",
       "revision": 2,
-      "sha256": "53f681433610687ae4fb11d04f0bcc1a47e1079efa8caf7451f437b6a5ad7af3",
-      "size": 3884
+      "sha256": "6b6f58aa642399eba3a65504f9b4c5edc6b52b7de2a9d0ac45c4604f63d1da24",
+      "size": 4912
     },
     "826545257": {
       "name": "Tomb Raider: Definitive Edition",
