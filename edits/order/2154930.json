@@ -1,0 +1,206 @@
+{
+ "name": "Call of Duty®: Modern Warfare® Remastered",
+ "source": "XboxDB 50-achievement list zipped to sorted catalog recipe IDs 1-51 (43 absent), secret slot identified from TrueAchievements (list position 38 Time Paradox). Ordered as a single Veteran campaign run: F.N.G. records first, story/Veteran mission achievements and mission feats in mission order (Crew Expendable Desert Eagle, Blackout rescues, Charlie TVs, Bog tanks, AC-130 Straight Flush, All Ghillied Up stealth/helicopter/Time Paradox, Heat helicopters/cache), generic combat feats where they first fit, intel 15 then 30, campaign completion, Mile High Club epilogue, then knife-dog/weapon-master/no-reload/knife-only cleanup last.",
+ "achievements": [
+  {
+   "id": "13",
+   "name": "New Squadron Record"
+  },
+  {
+   "id": "47",
+   "name": "Best of the Best"
+  },
+  {
+   "id": "1",
+   "name": "Earn a Winged Dagger"
+  },
+  {
+   "id": "33",
+   "name": "Daredevil"
+  },
+  {
+   "id": "34",
+   "name": "Roadkill"
+  },
+  {
+   "id": "36",
+   "name": "Four of a Kind"
+  },
+  {
+   "id": "41",
+   "name": "Desert Storm"
+  },
+  {
+   "id": "2",
+   "name": "Make the Jump"
+  },
+  {
+   "id": "22",
+   "name": "The Package"
+  },
+  {
+   "id": "14",
+   "name": "Rescue Roycewicz"
+  },
+  {
+   "id": "16",
+   "name": "Man of the People"
+  },
+  {
+   "id": "3",
+   "name": "Dancing in the Dark"
+  },
+  {
+   "id": "23",
+   "name": "The Rescue"
+  },
+  {
+   "id": "15",
+   "name": "Your Show Sucks"
+  },
+  {
+   "id": "24",
+   "name": "The Search"
+  },
+  {
+   "id": "45",
+   "name": "Feel the Heat"
+  },
+  {
+   "id": "4",
+   "name": "Save the Bacon"
+  },
+  {
+   "id": "25",
+   "name": "The Bog"
+  },
+  {
+   "id": "12",
+   "name": "Down Boy Down"
+  },
+  {
+   "id": "20",
+   "name": "No Rest for the Weary"
+  },
+  {
+   "id": "17",
+   "name": "Straight Flush"
+  },
+  {
+   "id": "5",
+   "name": "Death From Above"
+  },
+  {
+   "id": "26",
+   "name": "The Escape"
+  },
+  {
+   "id": "27",
+   "name": "The First Horseman"
+  },
+  {
+   "id": "6",
+   "name": "Wrong Number"
+  },
+  {
+   "id": "28",
+   "name": "The Second Horseman"
+  },
+  {
+   "id": "18",
+   "name": "Ghillies In The Mist"
+  },
+  {
+   "id": "48",
+   "name": "Man versus Machine"
+  },
+  {
+   "id": "38",
+   "name": "Time Paradox"
+  },
+  {
+   "id": "7",
+   "name": "Piggyback Ride"
+  },
+  {
+   "id": "29",
+   "name": "The Shot"
+  },
+  {
+   "id": "40",
+   "name": "Flyswatter"
+  },
+  {
+   "id": "44",
+   "name": "The Man in the High Tower"
+  },
+  {
+   "id": "30",
+   "name": "The Third Horseman"
+  },
+  {
+   "id": "8",
+   "name": "Desperate Measures"
+  },
+  {
+   "id": "31",
+   "name": "The Ultimatum"
+  },
+  {
+   "id": "32",
+   "name": "The Fourth Horseman"
+  },
+  {
+   "id": "9",
+   "name": "Win the War"
+  },
+  {
+   "id": "21",
+   "name": "Deep and Hard"
+  },
+  {
+   "id": "10",
+   "name": "Look Sharp"
+  },
+  {
+   "id": "19",
+   "name": "Mile High Club"
+  },
+  {
+   "id": "37",
+   "name": "Three of a Kind"
+  },
+  {
+   "id": "49",
+   "name": "Reinforcement Denied"
+  },
+  {
+   "id": "50",
+   "name": "Explosion Man"
+  },
+  {
+   "id": "35",
+   "name": "Bird on the Ground"
+  },
+  {
+   "id": "51",
+   "name": "Dogs. I Hate Dogs."
+  },
+  {
+   "id": "11",
+   "name": "Eyes and Ears"
+  },
+  {
+   "id": "39",
+   "name": "Weapon Master"
+  },
+  {
+   "id": "46",
+   "name": "Retro Shooter"
+  },
+  {
+   "id": "42",
+   "name": "Master Ninja"
+  }
+ ]
+}

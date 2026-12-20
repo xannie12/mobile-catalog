@@ -1,0 +1,62 @@
+{
+ "name": "Battle Islands",
+ "source": "XboxDB 14 list in ID order; tutorial/base expansion first, grind thresholds by rarity, dog tags last",
+ "achievements": [
+  {
+   "id": "10",
+   "name": "Greenhorn III"
+  },
+  {
+   "id": "9",
+   "name": "No Man's Land II"
+  },
+  {
+   "id": "11",
+   "name": "Cannon Fodder II"
+  },
+  {
+   "id": "3",
+   "name": "Skipper II"
+  },
+  {
+   "id": "6",
+   "name": "Terra Firma II"
+  },
+  {
+   "id": "7",
+   "name": "Aviator II"
+  },
+  {
+   "id": "5",
+   "name": "TrailBlazer II"
+  },
+  {
+   "id": "2",
+   "name": "Bandit II"
+  },
+  {
+   "id": "14",
+   "name": "Strategist III"
+  },
+  {
+   "id": "1",
+   "name": "Warmonger II"
+  },
+  {
+   "id": "12",
+   "name": "Architect III"
+  },
+  {
+   "id": "4",
+   "name": "Treasurer III"
+  },
+  {
+   "id": "8",
+   "name": "Home Guard II"
+  },
+  {
+   "id": "13",
+   "name": "Tag Collector III"
+  }
+ ]
+}

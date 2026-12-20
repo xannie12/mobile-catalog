@@ -1,0 +1,62 @@
+{
+ "name": "Black The Fall",
+ "source": "XboxDB 14-achievement list verified for this title; catalog recipe events Achievement_WorkingClassHero through Achievement_DeadManWalking confirm IDs 11-24 map in list order. Ordered by story progression from the factory escape to Dead Man Walking at the end.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "Working Class Hero"
+  },
+  {
+   "id": "12",
+   "name": "Outlaw"
+  },
+  {
+   "id": "13",
+   "name": "Obscure Dissident"
+  },
+  {
+   "id": "14",
+   "name": "VCR vs Communism"
+  },
+  {
+   "id": "15",
+   "name": "Garage Days"
+  },
+  {
+   "id": "16",
+   "name": "High Hopes"
+  },
+  {
+   "id": "17",
+   "name": "Step into the Light"
+  },
+  {
+   "id": "18",
+   "name": "Fez"
+  },
+  {
+   "id": "19",
+   "name": "Unexpected Journey"
+  },
+  {
+   "id": "20",
+   "name": "Remember, Remember"
+  },
+  {
+   "id": "21",
+   "name": "At The Gates"
+  },
+  {
+   "id": "22",
+   "name": "In God We Trust"
+  },
+  {
+   "id": "23",
+   "name": "Who's There?"
+  },
+  {
+   "id": "24",
+   "name": "Dead Man Walking"
+  }
+ ]
+}

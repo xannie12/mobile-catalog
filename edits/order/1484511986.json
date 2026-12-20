@@ -1,0 +1,274 @@
+{
+ "name": "Battlefield 4",
+ "source": "XboxDB 67 shown list zipped in list order to sorted catalog recipe IDs; secret slot 65 = Cold Blooded (Final Stand, guide-verified). Campaign missions in order, collectibles ascending, endings, multiplayer, DLC packs in release order",
+ "achievements": [
+  {
+   "id": "43",
+   "name": "Stumbled over it"
+  },
+  {
+   "id": "20",
+   "name": "Fishing in Baku"
+  },
+  {
+   "id": "19",
+   "name": "Dunn's pride"
+  },
+  {
+   "id": "25",
+   "name": "Well placed"
+  },
+  {
+   "id": "16",
+   "name": "Wolves in sheep's clothing"
+  },
+  {
+   "id": "22",
+   "name": "A one-man riot"
+  },
+  {
+   "id": "27",
+   "name": "Wrecker"
+  },
+  {
+   "id": "8",
+   "name": "It was on the way..."
+  },
+  {
+   "id": "17",
+   "name": "The fall of a Titan"
+  },
+  {
+   "id": "14",
+   "name": "Terror of the deep"
+  },
+  {
+   "id": "28",
+   "name": "Blood wake"
+  },
+  {
+   "id": "12",
+   "name": "Took a casual look around"
+  },
+  {
+   "id": "15",
+   "name": "Braving the storm"
+  },
+  {
+   "id": "4",
+   "name": "Storm bringer"
+  },
+  {
+   "id": "2",
+   "name": "War turtle"
+  },
+  {
+   "id": "29",
+   "name": "Done some searching"
+  },
+  {
+   "id": "18",
+   "name": "Dead by dawn"
+  },
+  {
+   "id": "5",
+   "name": "Gladiator"
+  },
+  {
+   "id": "45",
+   "name": "Shawshank"
+  },
+  {
+   "id": "23",
+   "name": "Methodical search"
+  },
+  {
+   "id": "11",
+   "name": "Antediluvian"
+  },
+  {
+   "id": "3",
+   "name": "Demolition man"
+  },
+  {
+   "id": "44",
+   "name": "Infiltrator"
+  },
+  {
+   "id": "24",
+   "name": "No stone left unturned"
+  },
+  {
+   "id": "21",
+   "name": "Guns at dawn"
+  },
+  {
+   "id": "7",
+   "name": "Guardian of the fleet"
+  },
+  {
+   "id": "26",
+   "name": "Every nook and cranny"
+  },
+  {
+   "id": "6",
+   "name": "Fish"
+  },
+  {
+   "id": "9",
+   "name": "Wolf"
+  },
+  {
+   "id": "46",
+   "name": "For the people"
+  },
+  {
+   "id": "47",
+   "name": "For the cause"
+  },
+  {
+   "id": "1",
+   "name": "For tombstone"
+  },
+  {
+   "id": "48",
+   "name": "Patience is a virtue"
+  },
+  {
+   "id": "42",
+   "name": "Recon"
+  },
+  {
+   "id": "30",
+   "name": "Above and beyond the call"
+  },
+  {
+   "id": "31",
+   "name": "Full arsenal"
+  },
+  {
+   "id": "49",
+   "name": "Turn around..."
+  },
+  {
+   "id": "36",
+   "name": "Call me \"Sir\""
+  },
+  {
+   "id": "34",
+   "name": ".45 old school"
+  },
+  {
+   "id": "35",
+   "name": "Bomb squad"
+  },
+  {
+   "id": "50",
+   "name": "Won them all"
+  },
+  {
+   "id": "10",
+   "name": "Tombstone"
+  },
+  {
+   "id": "67",
+   "name": "Fledgling"
+  },
+  {
+   "id": "68",
+   "name": "2 Wheels"
+  },
+  {
+   "id": "69",
+   "name": "Mini Kamikaze"
+  },
+  {
+   "id": "70",
+   "name": "Death From Above"
+  },
+  {
+   "id": "71",
+   "name": "New Superpower"
+  },
+  {
+   "id": "63",
+   "name": "Dirty Job"
+  },
+  {
+   "id": "62",
+   "name": "Falling Down"
+  },
+  {
+   "id": "64",
+   "name": "Torched"
+  },
+  {
+   "id": "66",
+   "name": "Blind Bomber"
+  },
+  {
+   "id": "65",
+   "name": "Risky Business"
+  },
+  {
+   "id": "72",
+   "name": "The Big Leagues"
+  },
+  {
+   "id": "73",
+   "name": "Killing Me Softly"
+  },
+  {
+   "id": "74",
+   "name": "Spotted"
+  },
+  {
+   "id": "75",
+   "name": "Fly Swatter"
+  },
+  {
+   "id": "76",
+   "name": "No Parley"
+  },
+  {
+   "id": "79",
+   "name": "The Metropolitan"
+  },
+  {
+   "id": "77",
+   "name": "Link Repeater"
+  },
+  {
+   "id": "78",
+   "name": "Bulletproof. Sort Of..."
+  },
+  {
+   "id": "80",
+   "name": "RC Assassin"
+  },
+  {
+   "id": "81",
+   "name": "Street Fighter"
+  },
+  {
+   "id": "82",
+   "name": "Snowbound"
+  },
+  {
+   "id": "83",
+   "name": "Your Titan is Ready"
+  },
+  {
+   "id": "84",
+   "name": "Cold Blooded"
+  },
+  {
+   "id": "85",
+   "name": "Has science gone too far?"
+  },
+  {
+   "id": "86",
+   "name": "King in the North"
+  }
+ ]
+}

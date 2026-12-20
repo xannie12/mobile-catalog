@@ -1,0 +1,198 @@
+{
+ "name": "Beholder Complete Edition",
+ "source": "TrueAchievements 48-achievement default list zipped to catalog IDs 1-48 (recipe events Achievement000-Achievement048). Ordered: tenant/family story events and Blissful Sleep side events first, then Carl and Hector ending achievements last (mutually exclusive endings require replays).",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Die Like You Mean It"
+  },
+  {
+   "id": "2",
+   "name": "I Did Nothing!"
+  },
+  {
+   "id": "3",
+   "name": "Parental Control"
+  },
+  {
+   "id": "4",
+   "name": "Billing Them Softly"
+  },
+  {
+   "id": "5",
+   "name": "Not a Big Dealer"
+  },
+  {
+   "id": "6",
+   "name": "Family Guy"
+  },
+  {
+   "id": "7",
+   "name": "White Papers, Black Mails"
+  },
+  {
+   "id": "8",
+   "name": "Bahama Mama"
+  },
+  {
+   "id": "9",
+   "name": "My Heart Will Go On"
+  },
+  {
+   "id": "10",
+   "name": "I Choose Violence"
+  },
+  {
+   "id": "11",
+   "name": "Pimp My Bride"
+  },
+  {
+   "id": "12",
+   "name": "Brainless Braveheart"
+  },
+  {
+   "id": "13",
+   "name": "Bad Time Stories"
+  },
+  {
+   "id": "14",
+   "name": "Dirty Hands"
+  },
+  {
+   "id": "15",
+   "name": "Not So Dumb"
+  },
+  {
+   "id": "16",
+   "name": "Easy Virtue"
+  },
+  {
+   "id": "35",
+   "name": "Merry Drakaris"
+  },
+  {
+   "id": "36",
+   "name": "Leg Grower"
+  },
+  {
+   "id": "37",
+   "name": "Awesome Descartres"
+  },
+  {
+   "id": "38",
+   "name": "Look into the monsters' eyes"
+  },
+  {
+   "id": "39",
+   "name": "Blast from the past"
+  },
+  {
+   "id": "40",
+   "name": "Law and Order"
+  },
+  {
+   "id": "41",
+   "name": "Love Potion No. 9"
+  },
+  {
+   "id": "42",
+   "name": "Iron Fist"
+  },
+  {
+   "id": "43",
+   "name": "Dance, dance!"
+  },
+  {
+   "id": "44",
+   "name": "It's not my business"
+  },
+  {
+   "id": "45",
+   "name": "Whiskered idler"
+  },
+  {
+   "id": "46",
+   "name": "Yo-ho-ho"
+  },
+  {
+   "id": "47",
+   "name": "At both fronts"
+  },
+  {
+   "id": "48",
+   "name": "Live like a boss"
+  },
+  {
+   "id": "17",
+   "name": "Brave New World"
+  },
+  {
+   "id": "18",
+   "name": "Freedom is Slavery"
+  },
+  {
+   "id": "19",
+   "name": "What Is It Good For?"
+  },
+  {
+   "id": "20",
+   "name": "War Never Changes"
+  },
+  {
+   "id": "21",
+   "name": "Their Grass is Greener"
+  },
+  {
+   "id": "22",
+   "name": "Iron Curtain"
+  },
+  {
+   "id": "23",
+   "name": "Beholden To No One"
+  },
+  {
+   "id": "24",
+   "name": "Most Important Thing"
+  },
+  {
+   "id": "25",
+   "name": "Citizen Shteyn"
+  },
+  {
+   "id": "26",
+   "name": "No Man's Spy"
+  },
+  {
+   "id": "27",
+   "name": "Wetback Wall"
+  },
+  {
+   "id": "28",
+   "name": "Heart attack or Validation?"
+  },
+  {
+   "id": "29",
+   "name": "I'm Too Old For This"
+  },
+  {
+   "id": "30",
+   "name": "Sleep Tight"
+  },
+  {
+   "id": "31",
+   "name": "District 9"
+  },
+  {
+   "id": "32",
+   "name": "Without a Severance Pay"
+  },
+  {
+   "id": "33",
+   "name": "Dolce Vita"
+  },
+  {
+   "id": "34",
+   "name": "111 kilometers"
+  }
+ ]
+}

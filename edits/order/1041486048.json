@@ -1,0 +1,178 @@
+{
+ "name": "DARK SOULS III",
+ "source": "XboxDB 43-achievement list zipped to sorted catalog IDs 13-54,56 (recipe TrophyNo matches list position), secret slots identified from TrueAchievements full list. Ordered by natural route: Enkindle/Iudex/Embrace first, bosses and covenant discoveries in area order (Vordt, Greatwood, Sage, Deacons, Abyss Watchers, Wolnir, Old Demon King, Pontiff, Aldritch, Yhorm, Dancer, Oceiros, Untended Graves/Champion Gundyr, Dragonslayer Armour, Lothric, Archdragon Peak/Wyvern/Nameless King), remaining covenants, Estus/bonfire/weapon/infusion/gesture/spell/ring mastery across NG cycles, the three endings, then The Dark Soul last.",
+ "achievements": [
+  {
+   "id": "54",
+   "name": "Enkindle"
+  },
+  {
+   "id": "40",
+   "name": "Iudex Gundyr"
+  },
+  {
+   "id": "56",
+   "name": "Embrace the Flame"
+  },
+  {
+   "id": "31",
+   "name": "Covenant: Way of Blue"
+  },
+  {
+   "id": "41",
+   "name": "Vordt of the Boreal Valley"
+  },
+  {
+   "id": "35",
+   "name": "Covenant: Mound-makers"
+  },
+  {
+   "id": "42",
+   "name": "Curse-rotted Greatwood"
+  },
+  {
+   "id": "43",
+   "name": "Crystal Sage"
+  },
+  {
+   "id": "36",
+   "name": "Covenant: Watchdogs of Farron"
+  },
+  {
+   "id": "44",
+   "name": "Deacons of the Deep"
+  },
+  {
+   "id": "17",
+   "name": "Lords of Cinder: Abyss Watchers"
+  },
+  {
+   "id": "45",
+   "name": "High Lord Wolnir"
+  },
+  {
+   "id": "49",
+   "name": "Old Demon King"
+  },
+  {
+   "id": "34",
+   "name": "Covenant: Rosaria's Fingers"
+  },
+  {
+   "id": "46",
+   "name": "Pontiff Sulyvahn"
+  },
+  {
+   "id": "37",
+   "name": "Covenant: Aldritch Faithful"
+  },
+  {
+   "id": "19",
+   "name": "Lord of Cinder: Aldritch, Devourer of Gods"
+  },
+  {
+   "id": "18",
+   "name": "Lord of Cinder: Yhorm the Giant"
+  },
+  {
+   "id": "47",
+   "name": "Dancer of the Boreal Valley"
+  },
+  {
+   "id": "50",
+   "name": "Oceiros, the Consumed King"
+  },
+  {
+   "id": "38",
+   "name": "Untended Graves"
+  },
+  {
+   "id": "51",
+   "name": "Champion Gundyr"
+  },
+  {
+   "id": "48",
+   "name": "Dragonslayer Armour"
+  },
+  {
+   "id": "20",
+   "name": "Lord of Cinder: Lothric, Younger Prince"
+  },
+  {
+   "id": "39",
+   "name": "Archdragon Peak"
+  },
+  {
+   "id": "52",
+   "name": "Ancient Wyvern"
+  },
+  {
+   "id": "53",
+   "name": "The Nameless King"
+  },
+  {
+   "id": "30",
+   "name": "Covenant: Warrior of Sunlight"
+  },
+  {
+   "id": "32",
+   "name": "Covenant: Blue Sentinels"
+  },
+  {
+   "id": "33",
+   "name": "Covenant: Blade of the Darkmoon"
+  },
+  {
+   "id": "29",
+   "name": "Ultimate Estus"
+  },
+  {
+   "id": "28",
+   "name": "Ultimate Bonfire"
+  },
+  {
+   "id": "21",
+   "name": "Supreme Weapon Reinforcement"
+  },
+  {
+   "id": "22",
+   "name": "Master of Infusion"
+  },
+  {
+   "id": "27",
+   "name": "Master of Expression"
+  },
+  {
+   "id": "23",
+   "name": "Master of Sorceries"
+  },
+  {
+   "id": "24",
+   "name": "Master of Pyromancies"
+  },
+  {
+   "id": "25",
+   "name": "Master of Miracles"
+  },
+  {
+   "id": "26",
+   "name": "Master of Rings"
+  },
+  {
+   "id": "14",
+   "name": "To Link the First Flame"
+  },
+  {
+   "id": "15",
+   "name": "The End of Fire"
+  },
+  {
+   "id": "16",
+   "name": "The Usurpation of Fire"
+  },
+  {
+   "id": "13",
+   "name": "The Dark Soul"
+  }
+ ]
+}

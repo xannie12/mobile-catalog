@@ -1,0 +1,254 @@
+{
+ "name": "Car for Sale Simulator 2023 - Desktop",
+ "source": "XboxDB 62-achievement list in ID order 1-62. Ordered by natural dealership route: first purchase/bargain and first repair, paint, wash, fuel, tune, decoration, employee and sale, drift ranks, plate and office upgrades, then 10-count tiers across buying, bargaining, servicing and selling with first drag race/win/car won, auction listing, stolen car, busted, metal sales and house purchase, then 50-count and 100-count tiers, drag/auction/stolen 100s and 100 metal last.",
+ "achievements": [
+  {
+   "id": "59",
+   "name": "First Purchase!"
+  },
+  {
+   "id": "1",
+   "name": "First Bargain!"
+  },
+  {
+   "id": "15",
+   "name": "Suspicious Deal"
+  },
+  {
+   "id": "28",
+   "name": "First Repair!"
+  },
+  {
+   "id": "24",
+   "name": "First Paint!"
+  },
+  {
+   "id": "5",
+   "name": "Squeaky Clean"
+  },
+  {
+   "id": "16",
+   "name": "Fuel Up!"
+  },
+  {
+   "id": "38",
+   "name": "First Tune!"
+  },
+  {
+   "id": "9",
+   "name": "First Decoration!"
+  },
+  {
+   "id": "42",
+   "name": "Team Builder"
+  },
+  {
+   "id": "32",
+   "name": "First Sale!"
+  },
+  {
+   "id": "13",
+   "name": "First Drift!"
+  },
+  {
+   "id": "14",
+   "name": "Drift King"
+  },
+  {
+   "id": "21",
+   "name": "License Plate Trophy"
+  },
+  {
+   "id": "22",
+   "name": "New Office!"
+  },
+  {
+   "id": "60",
+   "name": "Shopping Spree"
+  },
+  {
+   "id": "2",
+   "name": "Deal Maker"
+  },
+  {
+   "id": "29",
+   "name": "Repair Specialist"
+  },
+  {
+   "id": "25",
+   "name": "Paint Pro"
+  },
+  {
+   "id": "6",
+   "name": "Wash Enthusiast"
+  },
+  {
+   "id": "17",
+   "name": "Gas Station Regular"
+  },
+  {
+   "id": "39",
+   "name": "Tuning Fanatic"
+  },
+  {
+   "id": "10",
+   "name": "Interior Designer"
+  },
+  {
+   "id": "33",
+   "name": "Car Dealer"
+  },
+  {
+   "id": "23",
+   "name": "Luxury Office!"
+  },
+  {
+   "id": "44",
+   "name": "First Drag Race!"
+  },
+  {
+   "id": "47",
+   "name": "First Win!"
+  },
+  {
+   "id": "50",
+   "name": "Take a Car!"
+  },
+  {
+   "id": "53",
+   "name": "First Auction!"
+  },
+  {
+   "id": "56",
+   "name": "First Theft!"
+  },
+  {
+   "id": "43",
+   "name": "Caught!"
+  },
+  {
+   "id": "36",
+   "name": "Scrap Dealer"
+  },
+  {
+   "id": "20",
+   "name": "New Homeowner!"
+  },
+  {
+   "id": "61",
+   "name": "Big Spender"
+  },
+  {
+   "id": "3",
+   "name": "Bargain Hunter"
+  },
+  {
+   "id": "30",
+   "name": "Repair Expert"
+  },
+  {
+   "id": "26",
+   "name": "Color Master"
+  },
+  {
+   "id": "7",
+   "name": "Carwash Veteran"
+  },
+  {
+   "id": "18",
+   "name": "Gas Station Pro"
+  },
+  {
+   "id": "40",
+   "name": "Tuning Expert"
+  },
+  {
+   "id": "11",
+   "name": "Style Guru"
+  },
+  {
+   "id": "34",
+   "name": "Trusted Seller"
+  },
+  {
+   "id": "45",
+   "name": "Drag Racer"
+  },
+  {
+   "id": "48",
+   "name": "Winning Streak"
+  },
+  {
+   "id": "51",
+   "name": "Car Collector"
+  },
+  {
+   "id": "54",
+   "name": "Auction Seller"
+  },
+  {
+   "id": "57",
+   "name": "Car Thief"
+  },
+  {
+   "id": "62",
+   "name": "Shopping Addict"
+  },
+  {
+   "id": "4",
+   "name": "Master Negotiator"
+  },
+  {
+   "id": "31",
+   "name": "Repair Master"
+  },
+  {
+   "id": "27",
+   "name": "Paint Legend"
+  },
+  {
+   "id": "8",
+   "name": "Carwash King"
+  },
+  {
+   "id": "19",
+   "name": "Fuel Tycoon"
+  },
+  {
+   "id": "41",
+   "name": "Tuning Master"
+  },
+  {
+   "id": "12",
+   "name": "Master Decorator"
+  },
+  {
+   "id": "35",
+   "name": "Top Seller"
+  },
+  {
+   "id": "46",
+   "name": "Drag Legend"
+  },
+  {
+   "id": "49",
+   "name": "Drag King"
+  },
+  {
+   "id": "52",
+   "name": "Car Hoarder"
+  },
+  {
+   "id": "55",
+   "name": "Auction Master"
+  },
+  {
+   "id": "58",
+   "name": "Car Heist Boss"
+  },
+  {
+   "id": "37",
+   "name": "Metal Tycoon"
+  }
+ ]
+}

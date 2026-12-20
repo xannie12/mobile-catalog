@@ -1,0 +1,102 @@
+{
+ "name": "Boom Ball for Kinect",
+ "source": "XboxDB 24-achievement list verified; catalog recipe events SilverMedalOnly x3, GoldMedalEarned x4, NoBallsLost, LevelCompleted areas, SecretLevelScore, GardenUnlocked, CubeHit thresholds, ExplosiveCubeHit, Multitasker, LeftRightLeftRight, Multiballistic, Juggernaut confirm zipped IDs 3-26. Ordered Garden unlock and in-level feats first, areas in sequence, cube/medal thresholds ascending, secret level, all-silver/all-gold, Ball Conservationist last.",
+ "achievements": [
+  {
+   "id": "18",
+   "name": "Unlocking 101"
+  },
+  {
+   "id": "26",
+   "name": "Juggernaut"
+  },
+  {
+   "id": "25",
+   "name": "Multiballistic"
+  },
+  {
+   "id": "23",
+   "name": "Multitasker"
+  },
+  {
+   "id": "11",
+   "name": "Leaf Blower"
+  },
+  {
+   "id": "19",
+   "name": "Cube Hitter"
+  },
+  {
+   "id": "3",
+   "name": "Silver Medalist"
+  },
+  {
+   "id": "6",
+   "name": "Gold Medalist"
+  },
+  {
+   "id": "12",
+   "name": "Zen Exploder"
+  },
+  {
+   "id": "22",
+   "name": "Pyrotechnician"
+  },
+  {
+   "id": "13",
+   "name": "Sand Blaster"
+  },
+  {
+   "id": "20",
+   "name": "Cube Champion"
+  },
+  {
+   "id": "4",
+   "name": "Silver Collector"
+  },
+  {
+   "id": "7",
+   "name": "Gold Collector"
+  },
+  {
+   "id": "14",
+   "name": "Dive Bomber"
+  },
+  {
+   "id": "24",
+   "name": "Left, Right, Left, Right"
+  },
+  {
+   "id": "15",
+   "name": "Space Destroyer"
+  },
+  {
+   "id": "8",
+   "name": "Gold Hoarder"
+  },
+  {
+   "id": "16",
+   "name": "Knower of the Secret"
+  },
+  {
+   "id": "17",
+   "name": "Black Belt Cube Slicer"
+  },
+  {
+   "id": "21",
+   "name": "Cubonator"
+  },
+  {
+   "id": "5",
+   "name": "Silver Champion"
+  },
+  {
+   "id": "9",
+   "name": "Swimming in Gold"
+  },
+  {
+   "id": "10",
+   "name": "Ball Conservationist"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "name": "Battle Islands: Commanders",
+ "source": "XboxDB 15 list zipped in list order to sorted catalog recipe IDs (1-6,8-16); theaters in progression order, alliance feats early, 1000 ranked wins last",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Operation MI"
+  },
+  {
+   "id": "13",
+   "name": "New Recruit"
+  },
+  {
+   "id": "1",
+   "name": "Private"
+  },
+  {
+   "id": "12",
+   "name": "Allied Reinforcements"
+  },
+  {
+   "id": "14",
+   "name": "Intelligence Debriefing"
+  },
+  {
+   "id": "5",
+   "name": "Operation Torch"
+  },
+  {
+   "id": "10",
+   "name": "Field Promotion"
+  },
+  {
+   "id": "6",
+   "name": "Operation Husky"
+  },
+  {
+   "id": "2",
+   "name": "Lieutenant"
+  },
+  {
+   "id": "8",
+   "name": "Operation Barbarossa"
+  },
+  {
+   "id": "11",
+   "name": "War Veteran"
+  },
+  {
+   "id": "15",
+   "name": "Operation Meridian"
+  },
+  {
+   "id": "9",
+   "name": "Operation Neptune"
+  },
+  {
+   "id": "16",
+   "name": "Operation Plunder"
+  },
+  {
+   "id": "3",
+   "name": "Commander"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "name": "DARK SOULS II: Scholar of the First Sin",
+ "source": "XboxDB/TrueAchievements 38-achievement list in ID order 1-38 (recipe TrophyNo matches ID for 2-38), secret slots identified from TrueAchievements. Ordered by natural route: first death and Self Recollection, Majula covenants, Last Giant, primal bonfires in route order (Sinner, Iron Keep, Gulch, Brightstone) with covenant discoveries and NPC inheritances along the way, Looking Glass Knight, King's Ring, Ashen Mist Heart, Vendrick, Dark Chasm/Dragon covenants, Majula map, weapon/gesture/spell mastery and covenant devotion across NG cycles, ending then The Dark Soul last.",
+ "achievements": [
+  {
+   "id": "38",
+   "name": "This is Dark Souls"
+  },
+  {
+   "id": "2",
+   "name": "Self Recollection"
+  },
+  {
+   "id": "22",
+   "name": "Covenant of the Meek"
+  },
+  {
+   "id": "26",
+   "name": "Covenant of the Fittest"
+  },
+  {
+   "id": "6",
+   "name": "Last Giant"
+  },
+  {
+   "id": "19",
+   "name": "Brilliant Covenant"
+  },
+  {
+   "id": "21",
+   "name": "Sanguinary Covenant"
+  },
+  {
+   "id": "24",
+   "name": "Clangorous Covenant"
+  },
+  {
+   "id": "7",
+   "name": "Sinner's Bonfire"
+  },
+  {
+   "id": "35",
+   "name": "Smith for Life"
+  },
+  {
+   "id": "30",
+   "name": "Change of Clothes"
+  },
+  {
+   "id": "20",
+   "name": "Protector Covenant"
+  },
+  {
+   "id": "8",
+   "name": "Iron Keep Bonfire"
+  },
+  {
+   "id": "23",
+   "name": "Gnawing Covenant"
+  },
+  {
+   "id": "9",
+   "name": "Gulch Bonfire"
+  },
+  {
+   "id": "37",
+   "name": "Reflections on Disembodiment"
+  },
+  {
+   "id": "10",
+   "name": "Brightstone Bonfire"
+  },
+  {
+   "id": "11",
+   "name": "Looking Glass Knight"
+  },
+  {
+   "id": "36",
+   "name": "Garrulous Miser"
+  },
+  {
+   "id": "31",
+   "name": "Gathering of Exiles"
+  },
+  {
+   "id": "34",
+   "name": "Lucatiel"
+  },
+  {
+   "id": "32",
+   "name": "Moonlight Greatsword"
+  },
+  {
+   "id": "3",
+   "name": "King's Ring"
+  },
+  {
+   "id": "4",
+   "name": "Ancient Dragon"
+  },
+  {
+   "id": "33",
+   "name": "Holder of the Fort"
+  },
+  {
+   "id": "12",
+   "name": "Vendrick"
+  },
+  {
+   "id": "27",
+   "name": "Abysmal Covenant"
+  },
+  {
+   "id": "25",
+   "name": "Covenant of Ancients"
+  },
+  {
+   "id": "29",
+   "name": "Curious Map"
+  },
+  {
+   "id": "13",
+   "name": "Supreme Weapon"
+  },
+  {
+   "id": "14",
+   "name": "Gesture Maestro"
+  },
+  {
+   "id": "15",
+   "name": "Master of Sorcery"
+  },
+  {
+   "id": "16",
+   "name": "Master of Miracles"
+  },
+  {
+   "id": "17",
+   "name": "Master of Pyromancy"
+  },
+  {
+   "id": "18",
+   "name": "Master of Hexes"
+  },
+  {
+   "id": "28",
+   "name": "Selfless Giver"
+  },
+  {
+   "id": "5",
+   "name": "The Heir"
+  },
+  {
+   "id": "1",
+   "name": "The Dark Soul"
+  }
+ ]
+}

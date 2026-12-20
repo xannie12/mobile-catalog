@@ -1,0 +1,122 @@
+{
+ "name": "BROK the InvestiGator",
+ "source": "XboxDB 29-achievement list verified; catalog recipe events CHAPTER1-6, ADS, MAINENDINGS, LOCKERENDING, SUMMARYFULL and misc events through INTRO confirm IDs 1-29 in list order. Ordered Introduction first, early one-off feats, chapters in sequence interleaved with cumulative/everywhere feats, then ads/summary/locker, Pacifist and Pushy replay feats, Main Endings last.",
+ "achievements": [
+  {
+   "id": "29",
+   "name": "Introduction completed"
+  },
+  {
+   "id": "23",
+   "name": "It's In My Nature"
+  },
+  {
+   "id": "25",
+   "name": "Your Days Are Numbered"
+  },
+  {
+   "id": "15",
+   "name": "Bear Cop"
+  },
+  {
+   "id": "18",
+   "name": "Paw Music"
+  },
+  {
+   "id": "22",
+   "name": "Chipmunk"
+  },
+  {
+   "id": "1",
+   "name": "Chapter 1 completed"
+  },
+  {
+   "id": "19",
+   "name": "Highway Survival"
+  },
+  {
+   "id": "13",
+   "name": "Food Thief"
+  },
+  {
+   "id": "14",
+   "name": "Worst. Investigator. Ever."
+  },
+  {
+   "id": "11",
+   "name": "Master of Mattresses"
+  },
+  {
+   "id": "12",
+   "name": "The World Is My Doormat"
+  },
+  {
+   "id": "16",
+   "name": "Toilets Tormentor"
+  },
+  {
+   "id": "17",
+   "name": "Sugar Pills Lover"
+  },
+  {
+   "id": "24",
+   "name": "All Materials"
+  },
+  {
+   "id": "2",
+   "name": "Chapter 2 completed"
+  },
+  {
+   "id": "3",
+   "name": "Chapter 3 completed"
+  },
+  {
+   "id": "4",
+   "name": "Chapter 4 completed"
+  },
+  {
+   "id": "5",
+   "name": "Chapter 5 completed"
+  },
+  {
+   "id": "28",
+   "name": "Best Student"
+  },
+  {
+   "id": "26",
+   "name": "Hard To Wake Up"
+  },
+  {
+   "id": "27",
+   "name": "Tramp Saver"
+  },
+  {
+   "id": "6",
+   "name": "Chapter 6 completed"
+  },
+  {
+   "id": "7",
+   "name": "Ads Fan"
+  },
+  {
+   "id": "10",
+   "name": "Summary Filled"
+  },
+  {
+   "id": "9",
+   "name": "Secret Locker"
+  },
+  {
+   "id": "20",
+   "name": "Pacifist"
+  },
+  {
+   "id": "21",
+   "name": "Pushy, pushy"
+  },
+  {
+   "id": "8",
+   "name": "Main Endings"
+  }
+ ]
+}

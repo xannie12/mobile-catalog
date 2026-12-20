@@ -1,0 +1,258 @@
+{
+ "name": "Car For Sale Simulator 2023",
+ "source": "XboxDB 63-achievement list in ID order 1-63. Ordered by natural dealership route: first buy/bargain and first repair, paint, wash, fuel, tune, decoration, employee and sale, drift ranks, plate and office upgrades, then 10-count tiers across buying, bargaining, servicing and selling with first drag race/win/car won, auction listing, stolen car, busted, metal sales and house purchase, then 50-count and 100-count tiers, drag/auction/stolen 100s, 100 metal and New Year last.",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "buy-1"
+  },
+  {
+   "id": "1",
+   "name": "bargain-1"
+  },
+  {
+   "id": "19",
+   "name": "fraud-1"
+  },
+  {
+   "id": "32",
+   "name": "repair-1"
+  },
+  {
+   "id": "28",
+   "name": "paint-1"
+  },
+  {
+   "id": "9",
+   "name": "carwash-1"
+  },
+  {
+   "id": "20",
+   "name": "gascar-1"
+  },
+  {
+   "id": "42",
+   "name": "tuning-1"
+  },
+  {
+   "id": "13",
+   "name": "decoration-1"
+  },
+  {
+   "id": "46",
+   "name": "hireEmployee"
+  },
+  {
+   "id": "36",
+   "name": "sell-1"
+  },
+  {
+   "id": "17",
+   "name": "drift-1"
+  },
+  {
+   "id": "18",
+   "name": "drift-2"
+  },
+  {
+   "id": "25",
+   "name": "license-plate"
+  },
+  {
+   "id": "26",
+   "name": "officeUG-2"
+  },
+  {
+   "id": "6",
+   "name": "buy-2"
+  },
+  {
+   "id": "2",
+   "name": "bargain-2"
+  },
+  {
+   "id": "33",
+   "name": "repair-2"
+  },
+  {
+   "id": "29",
+   "name": "paint-2"
+  },
+  {
+   "id": "10",
+   "name": "carwash-2"
+  },
+  {
+   "id": "21",
+   "name": "gascar-2"
+  },
+  {
+   "id": "43",
+   "name": "tuning-2"
+  },
+  {
+   "id": "14",
+   "name": "decoration-2"
+  },
+  {
+   "id": "37",
+   "name": "sell-2"
+  },
+  {
+   "id": "27",
+   "name": "officeUG-3"
+  },
+  {
+   "id": "49",
+   "name": "dragRace_1Race"
+  },
+  {
+   "id": "52",
+   "name": "dragRace_1Win"
+  },
+  {
+   "id": "55",
+   "name": "dragRace_1WinCar"
+  },
+  {
+   "id": "58",
+   "name": "auction_1PutCar"
+  },
+  {
+   "id": "61",
+   "name": "stole_1car"
+  },
+  {
+   "id": "48",
+   "name": "busted"
+  },
+  {
+   "id": "40",
+   "name": "sellmetal-10"
+  },
+  {
+   "id": "24",
+   "name": "buyahouse"
+  },
+  {
+   "id": "7",
+   "name": "buy-3"
+  },
+  {
+   "id": "3",
+   "name": "bargain-3"
+  },
+  {
+   "id": "34",
+   "name": "repair-3"
+  },
+  {
+   "id": "30",
+   "name": "paint-3"
+  },
+  {
+   "id": "11",
+   "name": "carwash-3"
+  },
+  {
+   "id": "22",
+   "name": "gascar-3"
+  },
+  {
+   "id": "44",
+   "name": "tuning-3"
+  },
+  {
+   "id": "15",
+   "name": "decoration-3"
+  },
+  {
+   "id": "38",
+   "name": "sell-3"
+  },
+  {
+   "id": "50",
+   "name": "dragRace_10Race"
+  },
+  {
+   "id": "53",
+   "name": "dragRace_10Win"
+  },
+  {
+   "id": "56",
+   "name": "dragRace_10WinCar"
+  },
+  {
+   "id": "59",
+   "name": "auction_10PutCar"
+  },
+  {
+   "id": "62",
+   "name": "stole_10car"
+  },
+  {
+   "id": "8",
+   "name": "buy-4"
+  },
+  {
+   "id": "4",
+   "name": "bargain-4"
+  },
+  {
+   "id": "35",
+   "name": "repair-4"
+  },
+  {
+   "id": "31",
+   "name": "paint-4"
+  },
+  {
+   "id": "12",
+   "name": "carwash-4"
+  },
+  {
+   "id": "23",
+   "name": "gascar-4"
+  },
+  {
+   "id": "45",
+   "name": "tuning-4"
+  },
+  {
+   "id": "16",
+   "name": "decoration-4"
+  },
+  {
+   "id": "39",
+   "name": "sell-4"
+  },
+  {
+   "id": "51",
+   "name": "dragRace_100Race"
+  },
+  {
+   "id": "54",
+   "name": "dragRace_100Win"
+  },
+  {
+   "id": "57",
+   "name": "dragRace_100WinCar"
+  },
+  {
+   "id": "60",
+   "name": "auction_100PutCar"
+  },
+  {
+   "id": "63",
+   "name": "stole_100car"
+  },
+  {
+   "id": "41",
+   "name": "sellmetal-100"
+  },
+  {
+   "id": "47",
+   "name": "newYear"
+  }
+ ]
+}

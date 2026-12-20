@@ -1,0 +1,122 @@
+{
+ "name": "Assault Android Cactus",
+ "source": "XboxDB/TrueAchievements 29-achievement list in ID order 1-29; campaign progression (chain-100 and weapon feats early, bosses Embryo/Vespula/Justice with Prison Break/Venom, Genki Star rescue, 15,000 robots and S+ any level in cleanup, Infinity Drive layers 15 then 25, Boss Rush, chain 1000, gallery/codex/EX unlocks, S+ all campaign levels last)",
+ "achievements": [
+  {
+   "id": "10",
+   "name": "Weak Link"
+  },
+  {
+   "id": "19",
+   "name": "Centre of Mass"
+  },
+  {
+   "id": "17",
+   "name": "Chain Reaction"
+  },
+  {
+   "id": "15",
+   "name": "Seven At One Blow"
+  },
+  {
+   "id": "1",
+   "name": "No Hold Will Hold Me"
+  },
+  {
+   "id": "2",
+   "name": "Garden Pruning"
+  },
+  {
+   "id": "18",
+   "name": "Collateral Damage"
+  },
+  {
+   "id": "29",
+   "name": "Credits To Burn"
+  },
+  {
+   "id": "25",
+   "name": "Androids Assemble"
+  },
+  {
+   "id": "3",
+   "name": "Security Breach"
+  },
+  {
+   "id": "8",
+   "name": "Prison Break"
+  },
+  {
+   "id": "24",
+   "name": "Blast Processing"
+  },
+  {
+   "id": "4",
+   "name": "Poor Atmosphere"
+  },
+  {
+   "id": "5",
+   "name": "To Cross The Void"
+  },
+  {
+   "id": "6",
+   "name": "Everything's Cactus"
+  },
+  {
+   "id": "21",
+   "name": "Perfection"
+  },
+  {
+   "id": "16",
+   "name": "Untouchable"
+  },
+  {
+   "id": "23",
+   "name": "Nothing But Net"
+  },
+  {
+   "id": "7",
+   "name": "Scrambled Eggs"
+  },
+  {
+   "id": "9",
+   "name": "Maximum Overdrive"
+  },
+  {
+   "id": "20",
+   "name": "Stop Shooting Yourself"
+  },
+  {
+   "id": "12",
+   "name": "We Have To Go Deeper"
+  },
+  {
+   "id": "13",
+   "name": "Out Of Your Depth"
+  },
+  {
+   "id": "14",
+   "name": "I Am Become Death"
+  },
+  {
+   "id": "11",
+   "name": "Chain Gang"
+  },
+  {
+   "id": "26",
+   "name": "Art Connoisseur"
+  },
+  {
+   "id": "27",
+   "name": "Well Read"
+  },
+  {
+   "id": "28",
+   "name": "Opportunity Cost"
+  },
+  {
+   "id": "22",
+   "name": "Assault Android Awesome"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "name": "Dance Central Spotlight",
+ "source": "TrueAchievements/GameFAQs 35-achievement list mapped to catalog IDs via recipe events (RoutineUnlocked alternate/standard/deluxe/pro and unlock counts, MoveCollected 1/100/600/900 and Bromance/Crazy Hair moves, GoldStarPlay, Talk Dirty strength, Counting Stars beginner/cardio/strength, character routines for Mo/Taye/Glitch/Aubrey, IntroComplete, Played7Days, two-player freestyle/dance, BiometricID, ChangedDancer, CollectAllMoves, 32x multiplier, same character/song streaks). Ordered by natural route: introduction and biometric ID, first move, switch dancer, character routines, same song/character streaks, two-player dance and freestyle, unlock Standard and play every Beginner routine, 100 moves and the Bromance/Crazy Hair moves, unlock Deluxe and Alternate routines, all Standard routines, unlock Pro, Talk Dirty strength stars, Gold stars and 32x multiplier, every move in one song, 10 Cardio with Emilia and 10 Strength with Bodie, all Deluxe and all Pro routines, Gold stars with every character, a week of daily play, 100 routines, 600 then 900 moves, every move in every routine last.",
+ "achievements": [
+  {
+   "id": "39",
+   "name": "Now Introducing…"
+  },
+  {
+   "id": "42",
+   "name": "The Future Is Now"
+  },
+  {
+   "id": "8",
+   "name": "Collector's Item"
+  },
+  {
+   "id": "43",
+   "name": "Character Assassin"
+  },
+  {
+   "id": "35",
+   "name": "Be Mo Serious"
+  },
+  {
+   "id": "36",
+   "name": "Perfectly Polished"
+  },
+  {
+   "id": "37",
+   "name": "Goofball"
+  },
+  {
+   "id": "38",
+   "name": "Classic Aubrey"
+  },
+  {
+   "id": "51",
+   "name": "The Favorite"
+  },
+  {
+   "id": "50",
+   "name": "Besties"
+  },
+  {
+   "id": "44",
+   "name": "Do It, Duet Now!"
+  },
+  {
+   "id": "41",
+   "name": "Friendz"
+  },
+  {
+   "id": "53",
+   "name": "Standardized Testing"
+  },
+  {
+   "id": "27",
+   "name": "Beginner's Luck"
+  },
+  {
+   "id": "9",
+   "name": "Collector"
+  },
+  {
+   "id": "11",
+   "name": "True Bromantic"
+  },
+  {
+   "id": "12",
+   "name": "Crazy for This One"
+  },
+  {
+   "id": "30",
+   "name": "Lap of DeLuxury"
+  },
+  {
+   "id": "7",
+   "name": "Viva Variety"
+  },
+  {
+   "id": "31",
+   "name": "Set a Standard"
+  },
+  {
+   "id": "32",
+   "name": "Semi-Professional"
+  },
+  {
+   "id": "24",
+   "name": "Talk Nerdy to Me"
+  },
+  {
+   "id": "15",
+   "name": "Gold News"
+  },
+  {
+   "id": "46",
+   "name": "Multiplication Tables"
+  },
+  {
+   "id": "45",
+   "name": "Start a Movement"
+  },
+  {
+   "id": "33",
+   "name": "Breathless"
+  },
+  {
+   "id": "34",
+   "name": "Ripped Tide"
+  },
+  {
+   "id": "29",
+   "name": "Deluxe Model"
+  },
+  {
+   "id": "22",
+   "name": "Total Pro"
+  },
+  {
+   "id": "13",
+   "name": "Devotee"
+  },
+  {
+   "id": "40",
+   "name": "Getting Committed"
+  },
+  {
+   "id": "49",
+   "name": "Routine Maintenance"
+  },
+  {
+   "id": "48",
+   "name": "Über Düper"
+  },
+  {
+   "id": "10",
+   "name": "Aficionado"
+  },
+  {
+   "id": "47",
+   "name": "The Complete Package"
+  }
+ ]
+}

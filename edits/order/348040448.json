@@ -1,0 +1,102 @@
+{
+ "name": "Clouds & Sheep 2",
+ "source": "XboxDB 24-achievement list zipped to sorted catalog IDs 1-17,19,20,22-26, confirmed by recipe achievement slugs (skyscraper, shearleader, sheepcounter, woolyjumper/looping, idontgivealamb, sheepimpact, iloveewe, sheephappens, cloudburst, rainmaker, sheephitthefan, lawnmower, baadhatter, paintingbynumbers, captainblackbaa, billythesheep, godofthunder, artcollector, thegoodshepherd, snowmansquad, minisnowman, conifers, adventurer). Ordered by natural sandbox route: first couple/rain/death/trampoline, cloud and sheep counters, hats/lightning/shearing/painting, snow and island-specific sheep, then 100 conifers, 100 quests and Fountain of Youth last.",
+ "achievements": [
+  {
+   "id": "8",
+   "name": "I Love Ewe!"
+  },
+  {
+   "id": "11",
+   "name": "Rain Maker"
+  },
+  {
+   "id": "9",
+   "name": "Sheep Happens!"
+  },
+  {
+   "id": "4",
+   "name": "Wooly Jumper"
+  },
+  {
+   "id": "13",
+   "name": "Lawn Mower"
+  },
+  {
+   "id": "1",
+   "name": "Sky Scraper"
+  },
+  {
+   "id": "10",
+   "name": "Cloud Burst"
+  },
+  {
+   "id": "7",
+   "name": "Sheep Impact"
+  },
+  {
+   "id": "12",
+   "name": "Sheep Hit The Fan!"
+  },
+  {
+   "id": "5",
+   "name": "Wooly Looping"
+  },
+  {
+   "id": "3",
+   "name": "Sheep Counter"
+  },
+  {
+   "id": "14",
+   "name": "Baad Hatter"
+  },
+  {
+   "id": "6",
+   "name": "I Don't Give A Lamb"
+  },
+  {
+   "id": "19",
+   "name": "God Of Thunder"
+  },
+  {
+   "id": "2",
+   "name": "Shear Leader"
+  },
+  {
+   "id": "15",
+   "name": "Painting By Numbers"
+  },
+  {
+   "id": "20",
+   "name": "Art Collector"
+  },
+  {
+   "id": "24",
+   "name": "Snow Lamb"
+  },
+  {
+   "id": "23",
+   "name": "Snowman Squad"
+  },
+  {
+   "id": "16",
+   "name": "Captain Blackbaa"
+  },
+  {
+   "id": "17",
+   "name": "Billy The Sheep"
+  },
+  {
+   "id": "25",
+   "name": "Conifer Forest"
+  },
+  {
+   "id": "22",
+   "name": "The Good Shepherd"
+  },
+  {
+   "id": "26",
+   "name": "Adventurer"
+  }
+ ]
+}

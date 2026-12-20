@@ -1,0 +1,78 @@
+{
+ "name": "Beatsplosion for Kinect",
+ "source": "XboxDB 18 list zipped in list order to sorted catalog recipe IDs; belts ascending, Expert belts, challenges, Perfect Score last",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Green Belt"
+  },
+  {
+   "id": "14",
+   "name": "Got That Down"
+  },
+  {
+   "id": "5",
+   "name": "Purple Belt"
+  },
+  {
+   "id": "6",
+   "name": "Red Belt"
+  },
+  {
+   "id": "22",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "17",
+   "name": "Boulder Basher"
+  },
+  {
+   "id": "7",
+   "name": "Unified Field Theory"
+  },
+  {
+   "id": "20",
+   "name": "Ironman"
+  },
+  {
+   "id": "10",
+   "name": "Green Belt Expert"
+  },
+  {
+   "id": "11",
+   "name": "Purple Belt Expert"
+  },
+  {
+   "id": "16",
+   "name": "Lightning Reflexes"
+  },
+  {
+   "id": "15",
+   "name": "Pogo Stick"
+  },
+  {
+   "id": "18",
+   "name": "Single-Handed"
+  },
+  {
+   "id": "12",
+   "name": "Red Belt Expert"
+  },
+  {
+   "id": "19",
+   "name": "Top Floor"
+  },
+  {
+   "id": "13",
+   "name": "One with the Universe"
+  },
+  {
+   "id": "23",
+   "name": "Insane Expert"
+  },
+  {
+   "id": "21",
+   "name": "Perfect Score"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "name": "Darksiders II Deathinitive Edition",
+ "source": "XboxDB 50-achievement list zipped to catalog IDs 52-101, confirmed by recipe event names (BFA, CROW_CARRION, DUST_TO_DUST, quest/boss/item event names through FULL_POTENTIAL) and TrueAchievements for secret names. Ordered by natural route: Crowfather, fast travel/Reaper/respec/possessed weapon early, Forge Lands and Kingdom of the Dead quests in order with ability unlocks (Deathgrip, Soul Splitter, Phasewalker, Interdiction Stone, Redemption), Lostlight/Shadow's Edge quests and Archon/Samael/Wailing Host/Absalom, then collectibles (gnomes, relics, Death Tombs), secondary quests, Crucible/Wicked K, Sticks and Stones, difficulty completions, Full Potential and BFA last.",
+ "achievements": [
+  {
+   "id": "53",
+   "name": "Crow Carrion"
+  },
+  {
+   "id": "62",
+   "name": "Pathfinder"
+  },
+  {
+   "id": "89",
+   "name": "Grim Reaping"
+  },
+  {
+   "id": "91",
+   "name": "Respec Yourself"
+  },
+  {
+   "id": "98",
+   "name": "Feeding Time"
+  },
+  {
+   "id": "70",
+   "name": "Fire of the Mountain"
+  },
+  {
+   "id": "63",
+   "name": "The Spectral Touch"
+  },
+  {
+   "id": "71",
+   "name": "Tears of the Mountain"
+  },
+  {
+   "id": "73",
+   "name": "To Move a Mountain"
+  },
+  {
+   "id": "74",
+   "name": "Heart of the Mountain"
+  },
+  {
+   "id": "69",
+   "name": "The Triple Lindy"
+  },
+  {
+   "id": "54",
+   "name": "Dust to Dust"
+  },
+  {
+   "id": "75",
+   "name": "Tree of Life"
+  },
+  {
+   "id": "76",
+   "name": "The Lord of Bones"
+  },
+  {
+   "id": "77",
+   "name": "The Toll of Kings"
+  },
+  {
+   "id": "78",
+   "name": "The Court of Bones"
+  },
+  {
+   "id": "79",
+   "name": "The Book of the Dead"
+  },
+  {
+   "id": "80",
+   "name": "City of the Dead"
+  },
+  {
+   "id": "67",
+   "name": "Death Will Tear Us Apart"
+  },
+  {
+   "id": "65",
+   "name": "Tearing Time A New One"
+  },
+  {
+   "id": "81",
+   "name": "The Root Of Corruption"
+  },
+  {
+   "id": "64",
+   "name": "I Can Has Cake"
+  },
+  {
+   "id": "82",
+   "name": "The Rod of Arafel"
+  },
+  {
+   "id": "85",
+   "name": "Stains of Heresy"
+  },
+  {
+   "id": "86",
+   "name": "The Mad Queen"
+  },
+  {
+   "id": "55",
+   "name": "Clipped Wings"
+  },
+  {
+   "id": "87",
+   "name": "Lord of the Black Stone"
+  },
+  {
+   "id": "66",
+   "name": "Looks Familiar"
+  },
+  {
+   "id": "68",
+   "name": "By Your Command"
+  },
+  {
+   "id": "56",
+   "name": "It's Not Over"
+  },
+  {
+   "id": "57",
+   "name": "Soul Crushing"
+  },
+  {
+   "id": "58",
+   "name": "The Big Boss"
+  },
+  {
+   "id": "96",
+   "name": "I've Brought You a Gift"
+  },
+  {
+   "id": "84",
+   "name": "Mass Ruckus"
+  },
+  {
+   "id": "83",
+   "name": "Diamond Geezertron"
+  },
+  {
+   "id": "97",
+   "name": "Epic!"
+  },
+  {
+   "id": "72",
+   "name": "Gnomad"
+  },
+  {
+   "id": "95",
+   "name": "Antiquing"
+  },
+  {
+   "id": "94",
+   "name": "Abracadabra"
+  },
+  {
+   "id": "88",
+   "name": "The Secondary Adventure"
+  },
+  {
+   "id": "90",
+   "name": "Bravo Old Chap"
+  },
+  {
+   "id": "92",
+   "name": "Is There Anyone Else?"
+  },
+  {
+   "id": "93",
+   "name": "Like a Noss"
+  },
+  {
+   "id": "100",
+   "name": "All You Can Eat Buffet"
+  },
+  {
+   "id": "59",
+   "name": "A Stroll In The Demonic Park"
+  },
+  {
+   "id": "60",
+   "name": "Four My Brother"
+  },
+  {
+   "id": "61",
+   "name": "A True Horseman"
+  },
+  {
+   "id": "99",
+   "name": "It's Definitive"
+  },
+  {
+   "id": "101",
+   "name": "Full Potential"
+  },
+  {
+   "id": "52",
+   "name": "BFA"
+  }
+ ]
+}

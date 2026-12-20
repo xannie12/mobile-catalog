@@ -1,0 +1,154 @@
+{
+ "name": "Bunny Factory",
+ "source": "XboxDB 37-achievement list verified, secret slots 12/13/15/16/17/18 identified from TrueAchievements (I know another way / Teleport me! threshold tiers); catalog recipe level1/5/10...100, kickblocks, teleport and collectables events confirm IDs 1-37 in list order. Ordered levels ascending, kick/teleport thresholds interleaved early as they are first available, all collectibles after level 49, then levels 50-100.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "1st scheme"
+  },
+  {
+   "id": "12",
+   "name": "I know another way"
+  },
+  {
+   "id": "13",
+   "name": "Teleport me!"
+  },
+  {
+   "id": "2",
+   "name": "5th scheme"
+  },
+  {
+   "id": "3",
+   "name": "10th scheme"
+  },
+  {
+   "id": "17",
+   "name": "I know another way 2"
+  },
+  {
+   "id": "15",
+   "name": "Teleport me! 2"
+  },
+  {
+   "id": "4",
+   "name": "15th scheme"
+  },
+  {
+   "id": "5",
+   "name": "20th scheme"
+  },
+  {
+   "id": "18",
+   "name": "I know another way 3"
+  },
+  {
+   "id": "16",
+   "name": "Teleport me! 3"
+  },
+  {
+   "id": "6",
+   "name": "25th scheme"
+  },
+  {
+   "id": "7",
+   "name": "30th scheme"
+  },
+  {
+   "id": "8",
+   "name": "35th scheme"
+  },
+  {
+   "id": "9",
+   "name": "40th scheme"
+  },
+  {
+   "id": "10",
+   "name": "45th scheme"
+  },
+  {
+   "id": "11",
+   "name": "It's working!"
+  },
+  {
+   "id": "14",
+   "name": "My collection"
+  },
+  {
+   "id": "19",
+   "name": "50th scheme"
+  },
+  {
+   "id": "20",
+   "name": "55th scheme"
+  },
+  {
+   "id": "21",
+   "name": "60th scheme"
+  },
+  {
+   "id": "22",
+   "name": "65th scheme"
+  },
+  {
+   "id": "23",
+   "name": "70th scheme"
+  },
+  {
+   "id": "24",
+   "name": "75th scheme"
+  },
+  {
+   "id": "25",
+   "name": "80th scheme"
+  },
+  {
+   "id": "26",
+   "name": "85th scheme"
+  },
+  {
+   "id": "27",
+   "name": "90th scheme"
+  },
+  {
+   "id": "28",
+   "name": "91st scheme"
+  },
+  {
+   "id": "29",
+   "name": "92nd scheme"
+  },
+  {
+   "id": "30",
+   "name": "93rd scheme"
+  },
+  {
+   "id": "31",
+   "name": "94th scheme"
+  },
+  {
+   "id": "32",
+   "name": "95th scheme"
+  },
+  {
+   "id": "33",
+   "name": "96th scheme"
+  },
+  {
+   "id": "34",
+   "name": "97th scheme"
+  },
+  {
+   "id": "35",
+   "name": "98th scheme"
+  },
+  {
+   "id": "36",
+   "name": "99th scheme"
+  },
+  {
+   "id": "37",
+   "name": "A Dish well served"
+  }
+ ]
+}

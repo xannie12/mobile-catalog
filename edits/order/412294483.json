@@ -1,0 +1,94 @@
+{
+ "name": "Boom Ball 2 for Kinect",
+ "source": "XboxDB 22-achievement list verified; catalog recipe events NoBallsLost, cube-counter batches, LevelCompleted areas/secret, Gold/Silver medal events, LeftRightLeftRight, Multiballistic, Multitasker, ExplosiveCubeHit confirm zipped IDs 1,3-22,24. Ordered in-level feats and areas first, cube/medal thresholds ascending, secret level, all-silver/all-gold, Ball Conservationist last.",
+ "achievements": [
+  {
+   "id": "10",
+   "name": "Juggernaut"
+  },
+  {
+   "id": "14",
+   "name": "Multiballistic"
+  },
+  {
+   "id": "15",
+   "name": "Multitasker"
+  },
+  {
+   "id": "12",
+   "name": "Coconut Cracker"
+  },
+  {
+   "id": "4",
+   "name": "Cube Hitter"
+  },
+  {
+   "id": "20",
+   "name": "Silver Medalist"
+  },
+  {
+   "id": "9",
+   "name": "Gold Medalist"
+  },
+  {
+   "id": "24",
+   "name": "Snow Plower"
+  },
+  {
+   "id": "16",
+   "name": "Pyrotechnician"
+  },
+  {
+   "id": "17",
+   "name": "Crystal Crusher"
+  },
+  {
+   "id": "3",
+   "name": "Cube Champion"
+  },
+  {
+   "id": "19",
+   "name": "Silver Collector"
+  },
+  {
+   "id": "7",
+   "name": "Gold Collector"
+  },
+  {
+   "id": "6",
+   "name": "Zen Exploder"
+  },
+  {
+   "id": "13",
+   "name": "Left, Right, Left, Right"
+  },
+  {
+   "id": "21",
+   "name": "Space Destroyer"
+  },
+  {
+   "id": "8",
+   "name": "Gold Hoarder"
+  },
+  {
+   "id": "11",
+   "name": "Knower of the Secret"
+  },
+  {
+   "id": "5",
+   "name": "Cubonator"
+  },
+  {
+   "id": "18",
+   "name": "Silver Champion"
+  },
+  {
+   "id": "22",
+   "name": "Swimming in Gold"
+  },
+  {
+   "id": "1",
+   "name": "Ball Conservationist"
+  }
+ ]
+}

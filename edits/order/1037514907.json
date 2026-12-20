@@ -1,0 +1,230 @@
+{
+ "name": "Burnout Paradise Remastered",
+ "source": "XboxDB 56-achievement list verified; catalog recipe events (license grades D/C/B/A/Burnout/Elite, collectibles, online race/challenge, party, Cops and Robbers and Big Surf Island events) confirm names zip to sorted catalog IDs 1-41,45-49,51-60. Ordered early feats and license progression D through Burnout, stunt/burning-route/takedown feats, all-collectible and road-rule completion, Elite license, online races/challenges/rivals, party and Cops and Robbers, Big Surf Island, Criterion Elite last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Lookin' Good"
+  },
+  {
+   "id": "4",
+   "name": "Great Start"
+  },
+  {
+   "id": "5",
+   "name": "Misdemeanor"
+  },
+  {
+   "id": "6",
+   "name": "Off the Beaten Path"
+  },
+  {
+   "id": "7",
+   "name": "Bottom of the Class"
+  },
+  {
+   "id": "8",
+   "name": "Perfect Rage"
+  },
+  {
+   "id": "9",
+   "name": "Rising From the Ashes"
+  },
+  {
+   "id": "13",
+   "name": "Duckin' and Weavin'"
+  },
+  {
+   "id": "15",
+   "name": "Rampage!"
+  },
+  {
+   "id": "11",
+   "name": "Underachiever"
+  },
+  {
+   "id": "12",
+   "name": "Learning to Fly"
+  },
+  {
+   "id": "2",
+   "name": "Watt?"
+  },
+  {
+   "id": "3",
+   "name": "It's Showtime"
+  },
+  {
+   "id": "10",
+   "name": "Spinnin' Around"
+  },
+  {
+   "id": "14",
+   "name": "The Show Must Go On"
+  },
+  {
+   "id": "16",
+   "name": "Must Try Harder"
+  },
+  {
+   "id": "17",
+   "name": "Parallel Park"
+  },
+  {
+   "id": "18",
+   "name": "Daredevil"
+  },
+  {
+   "id": "19",
+   "name": "Boosting Around the World"
+  },
+  {
+   "id": "20",
+   "name": "Flying Colors"
+  },
+  {
+   "id": "21",
+   "name": "Millionaire's Club"
+  },
+  {
+   "id": "22",
+   "name": "Supercharged"
+  },
+  {
+   "id": "23",
+   "name": "Car in a China Shop"
+  },
+  {
+   "id": "24",
+   "name": "Paradise Won"
+  },
+  {
+   "id": "25",
+   "name": "All Pimped Out"
+  },
+  {
+   "id": "26",
+   "name": "Explorer"
+  },
+  {
+   "id": "27",
+   "name": "Paid and Displayed"
+  },
+  {
+   "id": "33",
+   "name": "Shopaholic"
+  },
+  {
+   "id": "28",
+   "name": "Bustin' Out"
+  },
+  {
+   "id": "29",
+   "name": "Totally Smashed"
+  },
+  {
+   "id": "30",
+   "name": "Flying High"
+  },
+  {
+   "id": "31",
+   "name": "Speed King"
+  },
+  {
+   "id": "32",
+   "name": "Crashin' All Over The World"
+  },
+  {
+   "id": "34",
+   "name": "Elite"
+  },
+  {
+   "id": "41",
+   "name": "Just for Pics"
+  },
+  {
+   "id": "36",
+   "name": "Online Racer"
+  },
+  {
+   "id": "45",
+   "name": "Join the Party"
+  },
+  {
+   "id": "37",
+   "name": "First Win"
+  },
+  {
+   "id": "38",
+   "name": "Online Champion"
+  },
+  {
+   "id": "39",
+   "name": "Online and Kicking"
+  },
+  {
+   "id": "46",
+   "name": "Party Crasher"
+  },
+  {
+   "id": "40",
+   "name": "Firestarter"
+  },
+  {
+   "id": "47",
+   "name": "Party Animal"
+  },
+  {
+   "id": "48",
+   "name": "Block Party"
+  },
+  {
+   "id": "49",
+   "name": "Burnout Skills"
+  },
+  {
+   "id": "51",
+   "name": "Perfect Party Game"
+  },
+  {
+   "id": "52",
+   "name": "Massive Party Game"
+  },
+  {
+   "id": "53",
+   "name": "The Right Side of the Law"
+  },
+  {
+   "id": "54",
+   "name": "The Gang Is Back In Town"
+  },
+  {
+   "id": "55",
+   "name": "Golden"
+  },
+  {
+   "id": "58",
+   "name": "Island Explorer"
+  },
+  {
+   "id": "56",
+   "name": "Smash n' Grab"
+  },
+  {
+   "id": "57",
+   "name": "Surf Boards"
+  },
+  {
+   "id": "59",
+   "name": "Crash TV Air Time"
+  },
+  {
+   "id": "60",
+   "name": "People Person"
+  },
+  {
+   "id": "35",
+   "name": "Criterion Elite"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Azkend 2 The World Beneath",
+ "source": "XboxDB/TrueAchievements 16-achievement list in ID order 1-16; natural match progression (Match Ten/16, Compass, Expert Matcher 24, bug/flower/fire feats, Time and Medal challenge feats, Medal Master last)",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Match Ten"
+  },
+  {
+   "id": "5",
+   "name": "Match 16"
+  },
+  {
+   "id": "4",
+   "name": "Compass Master"
+  },
+  {
+   "id": "7",
+   "name": "Expert Matcher"
+  },
+  {
+   "id": "10",
+   "name": "Bug Shooter"
+  },
+  {
+   "id": "9",
+   "name": "Snappy Collector"
+  },
+  {
+   "id": "14",
+   "name": "Extinguisher"
+  },
+  {
+   "id": "2",
+   "name": "Humble Highscore"
+  },
+  {
+   "id": "12",
+   "name": "God of Thunder"
+  },
+  {
+   "id": "6",
+   "name": "Bug Stomper"
+  },
+  {
+   "id": "8",
+   "name": "Medal Apprentice"
+  },
+  {
+   "id": "15",
+   "name": "Challenge Champion"
+  },
+  {
+   "id": "3",
+   "name": "Exact-o-Matcher"
+  },
+  {
+   "id": "11",
+   "name": "Carpenter"
+  },
+  {
+   "id": "13",
+   "name": "Timely Tile Turner"
+  },
+  {
+   "id": "16",
+   "name": "Medal Master"
+  }
+ ]
+}

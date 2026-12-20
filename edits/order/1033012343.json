@@ -1,0 +1,318 @@
+{
+ "name": "D4: Dark Dreams Don't Die",
+ "source": "XboxDB 78-achievement list zipped to sorted catalog IDs 93-108,112-173. Ordered by natural route: start, prologue tutorial and first letter/article/outfit/record/shop interactions, prologue stunt scene with no-miss and synchro ratings, prologue clear, first Extra Cases and episode completion percentages in Ep 1, Ep 1 stunt scene and clear, Amanda/Olivia/Derek extra cases, Ep 2 stunt scenes and Season One clear with Olivia cargo-container feat, no-retry and synchro completions, collectible tiers for letters, articles, food, clothing and records with alcohol tiers along the way, animal pushing, Clover Touch score tiers, CREDITS tiers, remaining Extra Case completions, Vision uses, all-episode completion percentages, objects pushed, Golden CREDITS, Peggy memories, fortune cookies, 100k CREDITS and 10-hour play time last.",
+ "achievements": [
+  {
+   "id": "93",
+   "name": "White Lake"
+  },
+  {
+   "id": "94",
+   "name": "First Step"
+  },
+  {
+   "id": "144",
+   "name": "Letters from the Past"
+  },
+  {
+   "id": "148",
+   "name": "Eye-Catching Header"
+  },
+  {
+   "id": "155",
+   "name": "Getting Changed"
+  },
+  {
+   "id": "156",
+   "name": "Mass Outfit Overhaul"
+  },
+  {
+   "id": "160",
+   "name": "Change of Pace"
+  },
+  {
+   "id": "166",
+   "name": "Cat Whispers"
+  },
+  {
+   "id": "95",
+   "name": "The Lodger"
+  },
+  {
+   "id": "96",
+   "name": "Business As Usual"
+  },
+  {
+   "id": "97",
+   "name": "Perfect Discipline"
+  },
+  {
+   "id": "98",
+   "name": "Just Another P.I."
+  },
+  {
+   "id": "115",
+   "name": "Meal of the Day"
+  },
+  {
+   "id": "121",
+   "name": "Double-Checking"
+  },
+  {
+   "id": "123",
+   "name": "Suspicious Guy"
+  },
+  {
+   "id": "125",
+   "name": "Sleuth Prowess"
+  },
+  {
+   "id": "127",
+   "name": "Memories and Clovers"
+  },
+  {
+   "id": "137",
+   "name": "Knowing Where to Look"
+  },
+  {
+   "id": "139",
+   "name": "Good Listener"
+  },
+  {
+   "id": "141",
+   "name": "Observant"
+  },
+  {
+   "id": "99",
+   "name": "Cracking Down"
+  },
+  {
+   "id": "100",
+   "name": "The Tracker"
+  },
+  {
+   "id": "101",
+   "name": "The Hunter"
+  },
+  {
+   "id": "102",
+   "name": "Mystery Solved"
+  },
+  {
+   "id": "117",
+   "name": "A Present For You"
+  },
+  {
+   "id": "119",
+   "name": "Piece of Cake"
+  },
+  {
+   "id": "113",
+   "name": "Getting Rid of the Nuisance"
+  },
+  {
+   "id": "103",
+   "name": "Ball Possession"
+  },
+  {
+   "id": "104",
+   "name": "Easy Win"
+  },
+  {
+   "id": "105",
+   "name": "Flawless Victory"
+  },
+  {
+   "id": "106",
+   "name": "Shaky Cabin"
+  },
+  {
+   "id": "107",
+   "name": "Fit Investigator"
+  },
+  {
+   "id": "108",
+   "name": "Total Body Fitness"
+  },
+  {
+   "id": "167",
+   "name": "Cut It Out"
+  },
+  {
+   "id": "112",
+   "name": "The Deeper Dive"
+  },
+  {
+   "id": "135",
+   "name": "Flawless"
+  },
+  {
+   "id": "143",
+   "name": "Two of a Kind"
+  },
+  {
+   "id": "145",
+   "name": "Letters She Left Behind"
+  },
+  {
+   "id": "149",
+   "name": "Novice Tabloid Collector"
+  },
+  {
+   "id": "152",
+   "name": "Local Epicure"
+  },
+  {
+   "id": "157",
+   "name": "Fashion Savvy"
+  },
+  {
+   "id": "161",
+   "name": "Novice Record Collector"
+  },
+  {
+   "id": "171",
+   "name": "Tipsy"
+  },
+  {
+   "id": "146",
+   "name": "Stash of Letters"
+  },
+  {
+   "id": "150",
+   "name": "Trained Tabloid Collector"
+  },
+  {
+   "id": "153",
+   "name": "Biggest Eater of the East Coast"
+  },
+  {
+   "id": "158",
+   "name": "Fashion Leader"
+  },
+  {
+   "id": "162",
+   "name": "Trained Record Collector"
+  },
+  {
+   "id": "172",
+   "name": "Drunk"
+  },
+  {
+   "id": "147",
+   "name": "All the Things She Said"
+  },
+  {
+   "id": "151",
+   "name": "Master Tabloid Collector"
+  },
+  {
+   "id": "154",
+   "name": "World-Class Eater"
+  },
+  {
+   "id": "159",
+   "name": "World-Class Fashion Model"
+  },
+  {
+   "id": "163",
+   "name": "Master Record Collector"
+  },
+  {
+   "id": "173",
+   "name": "Knocked Out"
+  },
+  {
+   "id": "168",
+   "name": "Zoologist"
+  },
+  {
+   "id": "131",
+   "name": "Score Hunter"
+  },
+  {
+   "id": "132",
+   "name": "High Score Hunter"
+  },
+  {
+   "id": "133",
+   "name": "MVP Score Hunter"
+  },
+  {
+   "id": "129",
+   "name": "Studious"
+  },
+  {
+   "id": "116",
+   "name": "Delicious Meal"
+  },
+  {
+   "id": "122",
+   "name": "Status Green"
+  },
+  {
+   "id": "124",
+   "name": "Mister Cutting Edge"
+  },
+  {
+   "id": "126",
+   "name": "Flying Trivia Master"
+  },
+  {
+   "id": "128",
+   "name": "Precious Clovers"
+  },
+  {
+   "id": "120",
+   "name": "Patching It Up"
+  },
+  {
+   "id": "118",
+   "name": "Part of the Family"
+  },
+  {
+   "id": "114",
+   "name": "Fed Up"
+  },
+  {
+   "id": "136",
+   "name": "Nothing Escapes My Gaze"
+  },
+  {
+   "id": "138",
+   "name": "Masterwork Sleuthing"
+  },
+  {
+   "id": "140",
+   "name": "Master Interrogator"
+  },
+  {
+   "id": "142",
+   "name": "Master Observer"
+  },
+  {
+   "id": "169",
+   "name": "Push for Push's Sake"
+  },
+  {
+   "id": "170",
+   "name": "Stingy"
+  },
+  {
+   "id": "164",
+   "name": "Memories of Her"
+  },
+  {
+   "id": "165",
+   "name": "Crunchy Fortunes"
+  },
+  {
+   "id": "130",
+   "name": "Hard Worker"
+  },
+  {
+   "id": "134",
+   "name": "Thanks for Playing"
+  }
+ ]
+}

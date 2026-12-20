@@ -1,0 +1,122 @@
+{
+ "name": "Axiom Verge",
+ "source": "XboxDB/TrueAchievements 29-achievement list in ID order 1-29, secret slots identified from TrueAchievements and catalog recipe events (5 Hallucination, 6 Clone, 23 Secret World, 24 Pacifist, 28 Mercy); boss progression Xedur/Telal/Uruku/Gir-Tab/Ukhu/Sentinel/Athetos with Hack/Secret World/Cryptologist/Mercy interleaved, 100% collection cleanup, Hacker, then Hard/Speedrunner/Overclocked/Low %/Mostly Invincible challenge runs last",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Xedur"
+  },
+  {
+   "id": "20",
+   "name": "Hack"
+  },
+  {
+   "id": "2",
+   "name": "Telal"
+  },
+  {
+   "id": "3",
+   "name": "Uruku"
+  },
+  {
+   "id": "4",
+   "name": "Gir-Tab"
+  },
+  {
+   "id": "5",
+   "name": "Hallucination"
+  },
+  {
+   "id": "23",
+   "name": "Secret World"
+  },
+  {
+   "id": "27",
+   "name": "Cryptologist"
+  },
+  {
+   "id": "7",
+   "name": "Ukhu"
+  },
+  {
+   "id": "8",
+   "name": "Sentinel"
+  },
+  {
+   "id": "28",
+   "name": "Mercy"
+  },
+  {
+   "id": "6",
+   "name": "Clone"
+  },
+  {
+   "id": "24",
+   "name": "Pacifist"
+  },
+  {
+   "id": "9",
+   "name": "Athetos"
+  },
+  {
+   "id": "25",
+   "name": "Bubble Breaker"
+  },
+  {
+   "id": "26",
+   "name": "Brick Breaker"
+  },
+  {
+   "id": "13",
+   "name": "100% Weapons"
+  },
+  {
+   "id": "14",
+   "name": "100% Tools"
+  },
+  {
+   "id": "15",
+   "name": "100% Health"
+  },
+  {
+   "id": "16",
+   "name": "100% Notes"
+  },
+  {
+   "id": "21",
+   "name": "100% Power"
+  },
+  {
+   "id": "11",
+   "name": "100% Map"
+  },
+  {
+   "id": "10",
+   "name": "100% Items"
+  },
+  {
+   "id": "29",
+   "name": "Hacker"
+  },
+  {
+   "id": "19",
+   "name": "Hard"
+  },
+  {
+   "id": "18",
+   "name": "Speedrunner"
+  },
+  {
+   "id": "12",
+   "name": "Overclocked"
+  },
+  {
+   "id": "22",
+   "name": "Low %"
+  },
+  {
+   "id": "17",
+   "name": "Mostly Invincible"
+  }
+ ]
+}

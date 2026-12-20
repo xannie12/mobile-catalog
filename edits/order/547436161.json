@@ -1,0 +1,102 @@
+{
+ "name": "Atari Flashback Classics Vol. 2",
+ "source": "XboxDB/TrueAchievements 24-achievement list in ID order 1-24; collection sweep order by commonality (Garbage Day first, scoreboard tops and Wanderer try-every-game during the sweep, Adventure/Asteroids/Missile Command feats next, hard feats last: Missile Command level 19, Asteroids Deluxe 50k no-death, Admiral rank)",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "Garbage Day"
+  },
+  {
+   "id": "3",
+   "name": "Bentley’s Best"
+  },
+  {
+   "id": "7",
+   "name": "Flying High"
+  },
+  {
+   "id": "24",
+   "name": "Wanderer"
+  },
+  {
+   "id": "1",
+   "name": "Square Dancing"
+  },
+  {
+   "id": "6",
+   "name": "Missile Commander"
+  },
+  {
+   "id": "12",
+   "name": "The Major Gets a Promotion"
+  },
+  {
+   "id": "2",
+   "name": "Music Lessons"
+  },
+  {
+   "id": "11",
+   "name": "I Ain’t Afraid of No House"
+  },
+  {
+   "id": "14",
+   "name": "We Can Rebuild"
+  },
+  {
+   "id": "4",
+   "name": "Ranger"
+  },
+  {
+   "id": "10",
+   "name": "Escape Velocity"
+  },
+  {
+   "id": "18",
+   "name": "Home for Dinner"
+  },
+  {
+   "id": "8",
+   "name": "Stealthy"
+  },
+  {
+   "id": "9",
+   "name": "UFO Hunter"
+  },
+  {
+   "id": "15",
+   "name": "Dot Swatter"
+  },
+  {
+   "id": "17",
+   "name": "Patience"
+  },
+  {
+   "id": "16",
+   "name": "Brick Slayer"
+  },
+  {
+   "id": "19",
+   "name": "Pacifist"
+  },
+  {
+   "id": "21",
+   "name": "Eyes on the Road"
+  },
+  {
+   "id": "22",
+   "name": "Hello, Beta Pegasi!"
+  },
+  {
+   "id": "13",
+   "name": "Red Sunset"
+  },
+  {
+   "id": "20",
+   "name": "Unrocking your World"
+  },
+  {
+   "id": "23",
+   "name": "I Own the Quadrant"
+  }
+ ]
+}

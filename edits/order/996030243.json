@@ -1,0 +1,230 @@
+{
+ "name": "BioShock 2 Remastered",
+ "source": "Recipe event IDs map to the 56-achievement TrueSteamAchievements list (story events CompletedPrelude..FinishedGame, Gather600=Master Gatherer, trials Earn6/18/36Stars, Minerva DLC events, drill/archaeologist/safe-and-sound events 64-66). Ordered by campaign progression with feats interleaved, collectible/research/upgrade completion, Protector Trials ascending, Minervas Den in story order, then full-playthrough conditions (collectibles, safe gathers, drill-only, no Vita-Chambers, hardest difficulty last).",
+ "achievements": [
+  {
+   "id": "32",
+   "name": "Daddy's Home"
+  },
+  {
+   "id": "33",
+   "name": "Protector"
+  },
+  {
+   "id": "42",
+   "name": "9-Irony"
+  },
+  {
+   "id": "43",
+   "name": "Distance Hacker"
+  },
+  {
+   "id": "46",
+   "name": "Adopted a Little Sister"
+  },
+  {
+   "id": "26",
+   "name": "Master Protector"
+  },
+  {
+   "id": "34",
+   "name": "Sinclair's Solution"
+  },
+  {
+   "id": "11",
+   "name": "Bought a Slot"
+  },
+  {
+   "id": "13",
+   "name": "Upgraded a Weapon"
+  },
+  {
+   "id": "18",
+   "name": "First Research"
+  },
+  {
+   "id": "35",
+   "name": "Confronted Grace"
+  },
+  {
+   "id": "36",
+   "name": "Defeated the Preacher"
+  },
+  {
+   "id": "44",
+   "name": "Unbreakable"
+  },
+  {
+   "id": "16",
+   "name": "Prolific Hacker"
+  },
+  {
+   "id": "48",
+   "name": "Counterattack"
+  },
+  {
+   "id": "37",
+   "name": "Nose for News"
+  },
+  {
+   "id": "38",
+   "name": "Found Lamb's Hideout"
+  },
+  {
+   "id": "39",
+   "name": "Reunion"
+  },
+  {
+   "id": "40",
+   "name": "Heading to the Surface"
+  },
+  {
+   "id": "41",
+   "name": "Escape"
+  },
+  {
+   "id": "22",
+   "name": "Master Gatherer"
+  },
+  {
+   "id": "27",
+   "name": "Big Spender"
+  },
+  {
+   "id": "25",
+   "name": "Trap Master"
+  },
+  {
+   "id": "45",
+   "name": "Look at You, Hacker"
+  },
+  {
+   "id": "21",
+   "name": "Grand Daddy"
+  },
+  {
+   "id": "14",
+   "name": "Fully Upgraded a Weapon"
+  },
+  {
+   "id": "23",
+   "name": "Fully Upgraded a Plasmid"
+  },
+  {
+   "id": "19",
+   "name": "One Research Track"
+  },
+  {
+   "id": "12",
+   "name": "Max Plasmid Slots"
+  },
+  {
+   "id": "24",
+   "name": "All Plasmids"
+  },
+  {
+   "id": "17",
+   "name": "Master Hacker"
+  },
+  {
+   "id": "20",
+   "name": "Research Master"
+  },
+  {
+   "id": "15",
+   "name": "All Weapon Upgrades"
+  },
+  {
+   "id": "31",
+   "name": "Rapture Historian"
+  },
+  {
+   "id": "28",
+   "name": "Dealt with Every Little Sister"
+  },
+  {
+   "id": "47",
+   "name": "Savior"
+  },
+  {
+   "id": "49",
+   "name": "Litmus Test"
+  },
+  {
+   "id": "50",
+   "name": "Acid Test"
+  },
+  {
+   "id": "51",
+   "name": "Trial By Fire"
+  },
+  {
+   "id": "53",
+   "name": "Perfect Protector"
+  },
+  {
+   "id": "54",
+   "name": "Get a Bigger Bucket"
+  },
+  {
+   "id": "52",
+   "name": "Enemy of the Family"
+  },
+  {
+   "id": "55",
+   "name": "Guardian Angel"
+  },
+  {
+   "id": "59",
+   "name": "Login"
+  },
+  {
+   "id": "57",
+   "name": "Lancer Killer"
+  },
+  {
+   "id": "63",
+   "name": "High Score"
+  },
+  {
+   "id": "60",
+   "name": "Root Access Granted"
+  },
+  {
+   "id": "56",
+   "name": "Garbage Collection"
+  },
+  {
+   "id": "58",
+   "name": "ADAM Addict"
+  },
+  {
+   "id": "62",
+   "name": "SUDO"
+  },
+  {
+   "id": "61",
+   "name": "Logout"
+  },
+  {
+   "id": "65",
+   "name": "Archaeologist"
+  },
+  {
+   "id": "66",
+   "name": "Safe and Sound"
+  },
+  {
+   "id": "64",
+   "name": "Brought a Drill to a Gun Fight"
+  },
+  {
+   "id": "30",
+   "name": "Big Brass Balls"
+  },
+  {
+   "id": "29",
+   "name": "Against All Odds"
+  }
+ ]
+}

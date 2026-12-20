@@ -1,0 +1,114 @@
+{
+ "name": "Boom Ball 3 for Kinect",
+ "source": "XboxDB 27-achievement list verified; catalog recipe events NoBallsLost, cube counters, Gold/Silver medal events, Multiballistic, Multitasker (Power of Two), ExplosiveCubeHit, LevelCompleted areas, First/LastPaddleUnlocked, CompletedLevelOnHard/Expert and custom-paddle confirm zipped IDs 1-8,10-16,18-29. Ordered first paddle/photo and in-level feats, areas in sequence, thresholds ascending, difficulty feats, all paddles, all-silver/all-gold, Ball Conservationist last.",
+ "achievements": [
+  {
+   "id": "23",
+   "name": "Swag"
+  },
+  {
+   "id": "29",
+   "name": "Photo Op"
+  },
+  {
+   "id": "10",
+   "name": "Multiballistic"
+  },
+  {
+   "id": "8",
+   "name": "Juggernaut"
+  },
+  {
+   "id": "18",
+   "name": "Ol' McDonald"
+  },
+  {
+   "id": "3",
+   "name": "Cube Hitter"
+  },
+  {
+   "id": "15",
+   "name": "Silver Medalist"
+  },
+  {
+   "id": "7",
+   "name": "Gold Medalist"
+  },
+  {
+   "id": "19",
+   "name": "Thirsty Traveller"
+  },
+  {
+   "id": "25",
+   "name": "Demolitionist"
+  },
+  {
+   "id": "11",
+   "name": "Power of Two"
+  },
+  {
+   "id": "12",
+   "name": "Pyrotechnician"
+  },
+  {
+   "id": "20",
+   "name": "Unda da Sea"
+  },
+  {
+   "id": "2",
+   "name": "Cube Champion"
+  },
+  {
+   "id": "14",
+   "name": "Silver Collector"
+  },
+  {
+   "id": "5",
+   "name": "Gold Collector"
+  },
+  {
+   "id": "21",
+   "name": "Rumble in the Jungle"
+  },
+  {
+   "id": "26",
+   "name": "Hard Mode"
+  },
+  {
+   "id": "27",
+   "name": "Expertly Played"
+  },
+  {
+   "id": "22",
+   "name": "Invader"
+  },
+  {
+   "id": "6",
+   "name": "Gold Hoarder"
+  },
+  {
+   "id": "28",
+   "name": "The Professional"
+  },
+  {
+   "id": "4",
+   "name": "Cubonator"
+  },
+  {
+   "id": "24",
+   "name": "Bling-Bling"
+  },
+  {
+   "id": "13",
+   "name": "Silver Champion"
+  },
+  {
+   "id": "16",
+   "name": "Swimming in Gold"
+  },
+  {
+   "id": "1",
+   "name": "Ball Conservationist"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "name": "Broken Age",
+ "source": "XboxDB 45-achievement list verified; catalog recipe AchievementId/AchievementIndex 0-44 confirms zipped IDs 3-47 in list order. Ordered Act 1 story/misc in list sequence, Act 2 story/misc, Unbroken, under-an-hour completion, 3.3 (unlock all) last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Is Something Wrong?"
+  },
+  {
+   "id": "5",
+   "name": "Picky Eater"
+  },
+  {
+   "id": "6",
+   "name": "Whoops!"
+  },
+  {
+   "id": "7",
+   "name": "Flawless Execution"
+  },
+  {
+   "id": "8",
+   "name": "Inhibited"
+  },
+  {
+   "id": "9",
+   "name": "Gary Has His Reasons"
+  },
+  {
+   "id": "10",
+   "name": "Armed"
+  },
+  {
+   "id": "11",
+   "name": "Doomed"
+  },
+  {
+   "id": "12",
+   "name": "Question Your Elders"
+  },
+  {
+   "id": "13",
+   "name": "She's Doomed Us All"
+  },
+  {
+   "id": "14",
+   "name": "Make Up for Some Hygiene Demerits"
+  },
+  {
+   "id": "15",
+   "name": "Mother and Child Reunion"
+  },
+  {
+   "id": "16",
+   "name": "Something Not Light About Her"
+  },
+  {
+   "id": "17",
+   "name": "Produce Distributor"
+  },
+  {
+   "id": "18",
+   "name": "Not Good with Directions"
+  },
+  {
+   "id": "19",
+   "name": "Small Things Can Surprise You"
+  },
+  {
+   "id": "20",
+   "name": "Please Don't Tell Anyone"
+  },
+  {
+   "id": "21",
+   "name": "Are You Trying to Get Rid of Me?"
+  },
+  {
+   "id": "22",
+   "name": "Get Hyper"
+  },
+  {
+   "id": "23",
+   "name": "Knot Too Difficult"
+  },
+  {
+   "id": "24",
+   "name": "My Lightness!"
+  },
+  {
+   "id": "25",
+   "name": "Sick of Fish"
+  },
+  {
+   "id": "26",
+   "name": "What's up with all the feathers?"
+  },
+  {
+   "id": "27",
+   "name": "The undercarriage on this baby is shot."
+  },
+  {
+   "id": "28",
+   "name": "Make Like a Tree and Laugh"
+  },
+  {
+   "id": "29",
+   "name": "How'd I Do?"
+  },
+  {
+   "id": "30",
+   "name": "And, they do windows!"
+  },
+  {
+   "id": "31",
+   "name": "What can I say? I know boots."
+  },
+  {
+   "id": "32",
+   "name": "There Is Hope"
+  },
+  {
+   "id": "33",
+   "name": "No Retreat"
+  },
+  {
+   "id": "34",
+   "name": "That kind of thing can be pretty convincing."
+  },
+  {
+   "id": "35",
+   "name": "Not everyone has the stomach for perfection."
+  },
+  {
+   "id": "36",
+   "name": "We Talked That Fight Right Out of You"
+  },
+  {
+   "id": "37",
+   "name": "Turn That Frown Upside Down"
+  },
+  {
+   "id": "38",
+   "name": "Greetings from Obvious Town"
+  },
+  {
+   "id": "39",
+   "name": "Holy Smokes"
+  },
+  {
+   "id": "40",
+   "name": "Go With Your Instincts"
+  },
+  {
+   "id": "41",
+   "name": "Dammed"
+  },
+  {
+   "id": "42",
+   "name": "Eh, eh-eh. Eh eh, eh-eh!"
+  },
+  {
+   "id": "43",
+   "name": "He Must have a Reason"
+  },
+  {
+   "id": "44",
+   "name": "The Next Most Logical Course of Action"
+  },
+  {
+   "id": "45",
+   "name": "She Must have a Reason"
+  },
+  {
+   "id": "46",
+   "name": "Unbroken"
+  },
+  {
+   "id": "47",
+   "name": "Let's Get this Good Time Over With"
+  },
+  {
+   "id": "3",
+   "name": "3.3"
+  }
+ ]
+}

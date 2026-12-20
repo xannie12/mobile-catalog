@@ -1,0 +1,206 @@
+{
+ "name": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+ "source": "XboxDB 50-achievement list in ID order 1-50, secret slots identified from TrueAchievements (43 Precognitive Paranoia, 49 Clown in Training; gamerscore/rarity match). Ordered as a single Veteran campaign run: S.S.D.D. Pit/BX first, story and mission-specific feats in mission order (Cliffhanger ghost, Hornet's Nest chickens, Wolverines!/Exodus Predator and Honey Badger, Gulag breach, Contingency drone, Loose Ends claymores), generic combat feats slotted where their weapons first appear, intel 22 then 45, campaign/Veteran completion at Endgame, museum clown/bell after the campaign, then no-reload and Immortal last.",
+ "achievements": [
+  {
+   "id": "22",
+   "name": "Pit Boss"
+  },
+  {
+   "id": "41",
+   "name": "The Student Surpasses the Master"
+  },
+  {
+   "id": "1",
+   "name": "Back in the Saddle"
+  },
+  {
+   "id": "29",
+   "name": "Two Birds with One Stone"
+  },
+  {
+   "id": "37",
+   "name": "Three-some"
+  },
+  {
+   "id": "2",
+   "name": "Danger Close"
+  },
+  {
+   "id": "13",
+   "name": "First Day of School"
+  },
+  {
+   "id": "23",
+   "name": "Ghost"
+  },
+  {
+   "id": "36",
+   "name": "No Rest For the Wary"
+  },
+  {
+   "id": "3",
+   "name": "Cold Shoulder"
+  },
+  {
+   "id": "14",
+   "name": "Black Diamond"
+  },
+  {
+   "id": "32",
+   "name": "Drive By"
+  },
+  {
+   "id": "4",
+   "name": "Tag 'em and bag 'em"
+  },
+  {
+   "id": "26",
+   "name": "Unnecessary Roughness"
+  },
+  {
+   "id": "24",
+   "name": "Colonel Sanderson"
+  },
+  {
+   "id": "15",
+   "name": "Turistas"
+  },
+  {
+   "id": "45",
+   "name": "Silent Skies"
+  },
+  {
+   "id": "25",
+   "name": "Ten plus foot-mobiles"
+  },
+  {
+   "id": "5",
+   "name": "Royale with Cheese"
+  },
+  {
+   "id": "38",
+   "name": "Target Confirmed"
+  },
+  {
+   "id": "16",
+   "name": "Red Dawn"
+  },
+  {
+   "id": "48",
+   "name": "Hot Potato"
+  },
+  {
+   "id": "28",
+   "name": "Some Like it Hot"
+  },
+  {
+   "id": "34",
+   "name": "Desperado"
+  },
+  {
+   "id": "35",
+   "name": "Look Ma Two Hands"
+  },
+  {
+   "id": "50",
+   "name": "Headbanger"
+  },
+  {
+   "id": "6",
+   "name": "Soap on a Rope"
+  },
+  {
+   "id": "33",
+   "name": "The Harder They Fall"
+  },
+  {
+   "id": "27",
+   "name": "Knock-knock"
+  },
+  {
+   "id": "17",
+   "name": "Prisoner 627"
+  },
+  {
+   "id": "39",
+   "name": "Angel Savior"
+  },
+  {
+   "id": "7",
+   "name": "Desperate Times"
+  },
+  {
+   "id": "18",
+   "name": "Ends Justify the Means"
+  },
+  {
+   "id": "47",
+   "name": "Bird Hunter"
+  },
+  {
+   "id": "8",
+   "name": "Whiskey Hotel"
+  },
+  {
+   "id": "19",
+   "name": "Homecoming"
+  },
+  {
+   "id": "46",
+   "name": "Clay-more"
+  },
+  {
+   "id": "9",
+   "name": "The Pawn"
+  },
+  {
+   "id": "30",
+   "name": "The Road Less Traveled"
+  },
+  {
+   "id": "10",
+   "name": "Out of the Frying Pan..."
+  },
+  {
+   "id": "20",
+   "name": "Queen takes Rook"
+  },
+  {
+   "id": "21",
+   "name": "Off the Grid"
+  },
+  {
+   "id": "43",
+   "name": "Precognitive Paranoia"
+  },
+  {
+   "id": "11",
+   "name": "For the Record"
+  },
+  {
+   "id": "12",
+   "name": "The Price of War"
+  },
+  {
+   "id": "31",
+   "name": "Leave No Stone Unturned"
+  },
+  {
+   "id": "49",
+   "name": "Clown in Training"
+  },
+  {
+   "id": "40",
+   "name": "Do NOT push this button"
+  },
+  {
+   "id": "42",
+   "name": "The Real Gun Game"
+  },
+  {
+   "id": "44",
+   "name": "Immortal"
+  }
+ ]
+}

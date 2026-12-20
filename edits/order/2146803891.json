@@ -1,0 +1,46 @@
+{
+ "name": "Beyond Eyes",
+ "source": "TrueAchievements 10-achievement list; catalog recipe events map FeedCow=Courage, ChickenChaser=Persistence, SitOnSwing=Lonely, DogInspection=Bravery, FeedDucks=Thoughtful, FlowerFollower=Adventure, MorphingObjectSeen=Imagination, ButterflyCatched x5=Attraction, CatVisionSeen=Truth, GameCompleted=Closure. Ordered by journey progression with collectible completions before Closure last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Courage"
+  },
+  {
+   "id": "5",
+   "name": "Persistence"
+  },
+  {
+   "id": "9",
+   "name": "Lonely"
+  },
+  {
+   "id": "6",
+   "name": "Bravery"
+  },
+  {
+   "id": "8",
+   "name": "Thoughtful"
+  },
+  {
+   "id": "10",
+   "name": "Adventure"
+  },
+  {
+   "id": "4",
+   "name": "Imagination"
+  },
+  {
+   "id": "7",
+   "name": "Attraction"
+  },
+  {
+   "id": "3",
+   "name": "Truth"
+  },
+  {
+   "id": "2",
+   "name": "Closure"
+  }
+ ]
+}

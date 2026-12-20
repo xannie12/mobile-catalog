@@ -1,0 +1,106 @@
+{
+ "name": "Back to Belt",
+ "source": "XboxDB/TrueAchievements 25-achievement list in ID order 1-25, secret slots identified from TrueAchievements (2-9 Sector 2-8 and Stars, 17-25 Memory Match levels); Sector 1-8 progression with mini-game introductions, Memory Match levels 4-18 and Super Master ascending, mini-game masters, Sector X Stars last",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Sector 1"
+  },
+  {
+   "id": "2",
+   "name": "Sector 2"
+  },
+  {
+   "id": "3",
+   "name": "Sector 3"
+  },
+  {
+   "id": "4",
+   "name": "Sector 4"
+  },
+  {
+   "id": "5",
+   "name": "Sector 5"
+  },
+  {
+   "id": "6",
+   "name": "Sector 6"
+  },
+  {
+   "id": "7",
+   "name": "Sector 7"
+  },
+  {
+   "id": "8",
+   "name": "Sector 8"
+  },
+  {
+   "id": "10",
+   "name": "Spinning"
+  },
+  {
+   "id": "11",
+   "name": "The flying saucer is lurking..."
+  },
+  {
+   "id": "12",
+   "name": "Pick Twice"
+  },
+  {
+   "id": "13",
+   "name": "Good old times"
+  },
+  {
+   "id": "17",
+   "name": "Memory Match - Level 4"
+  },
+  {
+   "id": "18",
+   "name": "Memory Match - Level 6"
+  },
+  {
+   "id": "19",
+   "name": "Memory Match - Level 8"
+  },
+  {
+   "id": "20",
+   "name": "Memory Match - Level 10"
+  },
+  {
+   "id": "21",
+   "name": "Memory Match - Level 12"
+  },
+  {
+   "id": "22",
+   "name": "Memory Match - Level 14"
+  },
+  {
+   "id": "23",
+   "name": "Memory Match - Level 16"
+  },
+  {
+   "id": "24",
+   "name": "Memory Match - Level 18"
+  },
+  {
+   "id": "25",
+   "name": "Memory Match - Super Master Level"
+  },
+  {
+   "id": "14",
+   "name": "The new kid on the block"
+  },
+  {
+   "id": "15",
+   "name": "Snake is afraid"
+  },
+  {
+   "id": "16",
+   "name": "Eye of the Tasmanian"
+  },
+  {
+   "id": "9",
+   "name": "Stars"
+  }
+ ]
+}

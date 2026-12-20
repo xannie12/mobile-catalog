@@ -1,0 +1,70 @@
+{
+ "name": "Baseball Riot",
+ "source": "XboxDB 16 list in ID order; two achievements per region, ordered region 1 through 8",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Extra Balls"
+  },
+  {
+   "id": "2",
+   "name": "Sparing Bounces"
+  },
+  {
+   "id": "3",
+   "name": "Two Stars"
+  },
+  {
+   "id": "4",
+   "name": "Home Run"
+  },
+  {
+   "id": "5",
+   "name": "Baseball In the Face"
+  },
+  {
+   "id": "6",
+   "name": "100 Bounces"
+  },
+  {
+   "id": "7",
+   "name": "Explodz Junkie"
+  },
+  {
+   "id": "8",
+   "name": "Glass Destroyer"
+  },
+  {
+   "id": "9",
+   "name": "Foursome"
+  },
+  {
+   "id": "10",
+   "name": "Vending Champion"
+  },
+  {
+   "id": "11",
+   "name": "Star Batter"
+  },
+  {
+   "id": "12",
+   "name": "All Star"
+  },
+  {
+   "id": "13",
+   "name": "Cash Cow"
+  },
+  {
+   "id": "14",
+   "name": "Unforeseen Consequences"
+  },
+  {
+   "id": "15",
+   "name": "Mad Batter"
+  },
+  {
+   "id": "16",
+   "name": "Perfect Batter"
+  }
+ ]
+}

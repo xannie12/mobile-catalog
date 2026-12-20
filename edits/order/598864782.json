@@ -1,0 +1,94 @@
+{
+ "name": "Blue Angels Aerobatic Flight Simulator",
+ "source": "XboxDB 22-achievement list verified; catalog recipe events Soloist/Squadron/FatAlbert/Official/AirShow, Perfect, Multiplier, then per-location Simulator/3Starts/complete events confirm zipped IDs 2-6,8-24. Ordered Multiplier (3 stars in any event) first, complete all events per location, then 3 stars in all events per location, medal collections, Simulation-mode stars, Perfect last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Multiplier"
+  },
+  {
+   "id": "20",
+   "name": "Naf El Centro"
+  },
+  {
+   "id": "21",
+   "name": "Nas Key West"
+  },
+  {
+   "id": "22",
+   "name": "Elmendorf Afb"
+  },
+  {
+   "id": "23",
+   "name": "Reno"
+  },
+  {
+   "id": "24",
+   "name": "Baltimore"
+  },
+  {
+   "id": "15",
+   "name": "Naf El Centro 3 Stars"
+  },
+  {
+   "id": "16",
+   "name": "Nas Key West 3 Stars"
+  },
+  {
+   "id": "17",
+   "name": "Elmendorf Afb 3 Stars"
+  },
+  {
+   "id": "18",
+   "name": "Reno 3 Stars"
+  },
+  {
+   "id": "19",
+   "name": "Baltimore 3 Stars"
+  },
+  {
+   "id": "2",
+   "name": "Soloist"
+  },
+  {
+   "id": "3",
+   "name": "Squadron"
+  },
+  {
+   "id": "4",
+   "name": "Fat Albert"
+  },
+  {
+   "id": "5",
+   "name": "Official"
+  },
+  {
+   "id": "6",
+   "name": "Air Show"
+  },
+  {
+   "id": "10",
+   "name": "Naf El Centro Simulator"
+  },
+  {
+   "id": "11",
+   "name": "Nas Key West Simulator"
+  },
+  {
+   "id": "12",
+   "name": "Elmendorf Afb Simulator"
+  },
+  {
+   "id": "13",
+   "name": "Reno Simulator"
+  },
+  {
+   "id": "14",
+   "name": "Baltimore Simulator"
+  },
+  {
+   "id": "8",
+   "name": "Perfect!"
+  }
+ ]
+}

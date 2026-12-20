@@ -1,0 +1,86 @@
+{
+ "name": "Atari Flashback Classics Vol. 3",
+ "source": "XboxDB/TrueAchievements 20-achievement list in ID order 1-20; collection sweep order by commonality (Frog Pond first, Imp/Shark/Maze scoreboard feats and Unearthed try-every-game during the sweep, extended-play and clear feats next, hard score/rating feats last: Saboteur 20k, Xari Arena 32 levels, Commander, Yars' Return 300k)",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "A Full Belly"
+  },
+  {
+   "id": "17",
+   "name": "Imp-ressive"
+  },
+  {
+   "id": "15",
+   "name": "Shark Attack"
+  },
+  {
+   "id": "10",
+   "name": "Maze Evader"
+  },
+  {
+   "id": "1",
+   "name": "Unearthed"
+  },
+  {
+   "id": "4",
+   "name": "Victory Lap"
+  },
+  {
+   "id": "12",
+   "name": "Skywriting"
+  },
+  {
+   "id": "8",
+   "name": "Salvage Master"
+  },
+  {
+   "id": "13",
+   "name": "Clean Sweep"
+  },
+  {
+   "id": "7",
+   "name": "I Have a Headache"
+  },
+  {
+   "id": "14",
+   "name": "Undefeated"
+  },
+  {
+   "id": "19",
+   "name": "8-Bit Slugger"
+  },
+  {
+   "id": "9",
+   "name": "Excavation"
+  },
+  {
+   "id": "3",
+   "name": "3-Alarmer"
+  },
+  {
+   "id": "5",
+   "name": "Sabotage Savant"
+  },
+  {
+   "id": "6",
+   "name": "We Don't Actually Need a Photograph"
+  },
+  {
+   "id": "11",
+   "name": "Safety Patrol"
+  },
+  {
+   "id": "16",
+   "name": "Triple Ace"
+  },
+  {
+   "id": "18",
+   "name": "Commander"
+  },
+  {
+   "id": "20",
+   "name": "Yars Strike Back"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "name": "Blacksad - Under the Skin (Xbox One)",
+ "source": "XboxDB 39-achievement list verified for both Xbox One and Xbox Series versions (identical names/count/secrets); secret slots 14/24/26/30/39 identified from TrueAchievements/Microids (Case solved, The Quiet Lynx, Refusal of the call, When angels fall..., Morley's); catalog recipe events EVT_Achievement1-39 confirm IDs 1-39 in list order. Ordered Refusal of the call (early false ending) first, then the story beatings/case sequence through Case solved, then Hall of Fame/collectible and character feats, silence/death/endings feats, Smart aleck, Nine lives, Immortal last.",
+ "achievements": [
+  {
+   "id": "26",
+   "name": "Refusal of the call"
+  },
+  {
+   "id": "1",
+   "name": "Hitting a brick wall"
+  },
+  {
+   "id": "2",
+   "name": "Heavily armed"
+  },
+  {
+   "id": "3",
+   "name": "Wrong answer"
+  },
+  {
+   "id": "4",
+   "name": "Civil disobedience"
+  },
+  {
+   "id": "5",
+   "name": "One Mississippi"
+  },
+  {
+   "id": "6",
+   "name": "Extra time"
+  },
+  {
+   "id": "7",
+   "name": "Shadow play"
+  },
+  {
+   "id": "8",
+   "name": "Bluffing"
+  },
+  {
+   "id": "9",
+   "name": "Vertigo"
+  },
+  {
+   "id": "10",
+   "name": "Strike one"
+  },
+  {
+   "id": "11",
+   "name": "Shield"
+  },
+  {
+   "id": "12",
+   "name": "Back to normal"
+  },
+  {
+   "id": "13",
+   "name": "Congrats!"
+  },
+  {
+   "id": "14",
+   "name": "Case solved"
+  },
+  {
+   "id": "18",
+   "name": "Good samaritan"
+  },
+  {
+   "id": "19",
+   "name": "Slap Shot"
+  },
+  {
+   "id": "20",
+   "name": "Any Given Sunday"
+  },
+  {
+   "id": "21",
+   "name": "Raging Cat"
+  },
+  {
+   "id": "22",
+   "name": "The Natural"
+  },
+  {
+   "id": "23",
+   "name": "Sports Illustrated"
+  },
+  {
+   "id": "24",
+   "name": "The Quiet Lynx"
+  },
+  {
+   "id": "25",
+   "name": "Billy Sorrows' Reading Club"
+  },
+  {
+   "id": "31",
+   "name": "The 400 Blows"
+  },
+  {
+   "id": "32",
+   "name": "America's Pussycat"
+  },
+  {
+   "id": "33",
+   "name": "Say no to bullying"
+  },
+  {
+   "id": "34",
+   "name": "Zero tolerance"
+  },
+  {
+   "id": "35",
+   "name": "Good cop"
+  },
+  {
+   "id": "36",
+   "name": "Bad cop"
+  },
+  {
+   "id": "37",
+   "name": "Niagara Falls"
+  },
+  {
+   "id": "38",
+   "name": "The sweetest story in the whole wide world"
+  },
+  {
+   "id": "39",
+   "name": "Morley's"
+  },
+  {
+   "id": "30",
+   "name": "When angels fall..."
+  },
+  {
+   "id": "29",
+   "name": "The Reaper"
+  },
+  {
+   "id": "27",
+   "name": "Not a detective"
+  },
+  {
+   "id": "28",
+   "name": "The End(s)"
+  },
+  {
+   "id": "17",
+   "name": "Smart aleck"
+  },
+  {
+   "id": "16",
+   "name": "Nine lives"
+  },
+  {
+   "id": "15",
+   "name": "Immortal"
+  }
+ ]
+}

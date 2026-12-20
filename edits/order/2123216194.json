@@ -1,0 +1,146 @@
+{
+ "name": "Crysis 2 Remastered",
+ "source": "XboxDB 35-achievement list in ID order 1-35. Ordered as a Supersoldier campaign run: headshot/combat feats and the Lower Manhattan donut early, story achievements in mission order with stealth/grab/throw/slide counters, Dark Heart sinkhole, Semper Fi or Die marines, library books, Eye of the Storm stealth, Veteran/Supersoldier level tiers as they close, souvenirs and speed cameras collected through the run, campaign completion achievements last.",
+ "achievements": [
+  {
+   "id": "28",
+   "name": "Headhunter"
+  },
+  {
+   "id": "1",
+   "name": "Can it run Crysis?"
+  },
+  {
+   "id": "2",
+   "name": "Foreign Contaminant"
+  },
+  {
+   "id": "30",
+   "name": "Food for thought"
+  },
+  {
+   "id": "27",
+   "name": "Blast Radius"
+  },
+  {
+   "id": "26",
+   "name": "Two Heads Are Better Than One"
+  },
+  {
+   "id": "3",
+   "name": "More than Human"
+  },
+  {
+   "id": "21",
+   "name": "Close Encounters"
+  },
+  {
+   "id": "24",
+   "name": "Death Grip"
+  },
+  {
+   "id": "23",
+   "name": "Fastball"
+  },
+  {
+   "id": "29",
+   "name": "Death Slide"
+  },
+  {
+   "id": "4",
+   "name": "False Prophet"
+  },
+  {
+   "id": "5",
+   "name": "Internal Affairs"
+  },
+  {
+   "id": "15",
+   "name": "City That Never Sleeps"
+  },
+  {
+   "id": "17",
+   "name": "Heart of Darkness"
+  },
+  {
+   "id": "6",
+   "name": "Into the Abyss"
+  },
+  {
+   "id": "31",
+   "name": "Hole in One"
+  },
+  {
+   "id": "7",
+   "name": "Once a Marine, Always a Marine"
+  },
+  {
+   "id": "32",
+   "name": "Band of Brothers"
+  },
+  {
+   "id": "8",
+   "name": "Hung Out to Dry"
+  },
+  {
+   "id": "9",
+   "name": "Fire Walker"
+  },
+  {
+   "id": "10",
+   "name": "Dark Night of the Soul"
+  },
+  {
+   "id": "33",
+   "name": "Literary Agent"
+  },
+  {
+   "id": "11",
+   "name": "Crossroads of the World"
+  },
+  {
+   "id": "34",
+   "name": "Stealth Assassin"
+  },
+  {
+   "id": "12",
+   "name": "Theseus at Last"
+  },
+  {
+   "id": "16",
+   "name": "Evolution"
+  },
+  {
+   "id": "18",
+   "name": "Medal of Honor"
+  },
+  {
+   "id": "13",
+   "name": "Home Stretch"
+  },
+  {
+   "id": "25",
+   "name": "Popcorn"
+  },
+  {
+   "id": "22",
+   "name": "The Tourist"
+  },
+  {
+   "id": "35",
+   "name": "Speeding Ticket"
+  },
+  {
+   "id": "14",
+   "name": "Start Spreading the News"
+  },
+  {
+   "id": "19",
+   "name": "Men of Destiny"
+  },
+  {
+   "id": "20",
+   "name": "Supersoldier"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "name": "CODE VEIN",
+ "source": "XboxDB 43-achievement list in ID order 1-43, secret slots identified from TrueAchievements full list (bosses, memories and endings). Ordered by natural route: Drink Deep/Communal Gift early, bosses in area order (Oliver, Butterfly, Despot, Executioner, Queen's Knight memory, four Successors with Gilded Hunter, Blade Bearer and Cannoneer, Juzo Mido, Queen's Knight Reborn, Skull King), memory echoes and all Vestiges, trading/presents, weapon and Blood Veil types, Gift learning/inheritance tiers, every blood code, max upgrades, all mistles and Depths, partner conversations and companion rank, the three endings and Determiner of Fate, then Revenant Preeminent last.",
+ "achievements": [
+  {
+   "id": "37",
+   "name": "Drink Deep"
+  },
+  {
+   "id": "41",
+   "name": "Resonant Power"
+  },
+  {
+   "id": "19",
+   "name": "Oliver Collins"
+  },
+  {
+   "id": "21",
+   "name": "Butterfly of Delirium"
+  },
+  {
+   "id": "20",
+   "name": "Insatiable Despot"
+  },
+  {
+   "id": "22",
+   "name": "Invading Executioner"
+  },
+  {
+   "id": "17",
+   "name": "Queen's Knight"
+  },
+  {
+   "id": "23",
+   "name": "Successor of the Ribcage"
+  },
+  {
+   "id": "24",
+   "name": "Successor of the Breath"
+  },
+  {
+   "id": "25",
+   "name": "Gilded Hunter"
+  },
+  {
+   "id": "26",
+   "name": "Successor of the Claw"
+  },
+  {
+   "id": "27",
+   "name": "Successor of the Throat"
+  },
+  {
+   "id": "28",
+   "name": "Blade Bearer and Cannoneer"
+  },
+  {
+   "id": "43",
+   "name": "Juzo Mido"
+  },
+  {
+   "id": "18",
+   "name": "Queen's Knight Reborn"
+  },
+  {
+   "id": "29",
+   "name": "Skull King"
+  },
+  {
+   "id": "30",
+   "name": "Louis's Memories"
+  },
+  {
+   "id": "31",
+   "name": "Yakumo's Memories"
+  },
+  {
+   "id": "32",
+   "name": "Murasame's Memories"
+  },
+  {
+   "id": "33",
+   "name": "Coco's Memories"
+  },
+  {
+   "id": "34",
+   "name": "Davis's Memories"
+  },
+  {
+   "id": "35",
+   "name": "Mia's Memories"
+  },
+  {
+   "id": "36",
+   "name": "Io's Memories"
+  },
+  {
+   "id": "42",
+   "name": "Mender of Minds"
+  },
+  {
+   "id": "16",
+   "name": "Building Trust"
+  },
+  {
+   "id": "7",
+   "name": "Proven Devotion"
+  },
+  {
+   "id": "10",
+   "name": "A Weapon for Every Season"
+  },
+  {
+   "id": "11",
+   "name": "Revenant Requisites"
+  },
+  {
+   "id": "13",
+   "name": "Gifted"
+  },
+  {
+   "id": "9",
+   "name": "Burning Spirit"
+  },
+  {
+   "id": "2",
+   "name": "Gift Gatherer"
+  },
+  {
+   "id": "12",
+   "name": "Weaver of Wills"
+  },
+  {
+   "id": "14",
+   "name": "Ultimate Armament"
+  },
+  {
+   "id": "15",
+   "name": "Unbreakable Veil"
+  },
+  {
+   "id": "5",
+   "name": "Miasma Manager"
+  },
+  {
+   "id": "4",
+   "name": "Deep Trailblazer"
+  },
+  {
+   "id": "6",
+   "name": "Together Until Oblivion"
+  },
+  {
+   "id": "8",
+   "name": "Exalted Reputation"
+  },
+  {
+   "id": "38",
+   "name": "Heirs"
+  },
+  {
+   "id": "39",
+   "name": "To Eternity"
+  },
+  {
+   "id": "40",
+   "name": "Dweller in the Dark"
+  },
+  {
+   "id": "3",
+   "name": "Determiner of Fate"
+  },
+  {
+   "id": "1",
+   "name": "Revenant Preeminent"
+  }
+ ]
+}

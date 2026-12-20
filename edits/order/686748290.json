@@ -1,0 +1,102 @@
+{
+ "name": "Atari Flashback Classics Vol. 1",
+ "source": "XboxDB/TrueAchievements 24-achievement list zipped to sorted catalog recipe IDs 3-26; collection sweep order by commonality (Pong Corner Pocket first, scoreboard tops and 2-player feats during the try-every-game sweep, Wanderer once every game sampled, hard score/level feats last: Tempest level 81 and Yars' Revenge 300k)",
+ "achievements": [
+  {
+   "id": "17",
+   "name": "Corner Pocket"
+  },
+  {
+   "id": "5",
+   "name": "I Hear Them Marching in my Sleep"
+  },
+  {
+   "id": "9",
+   "name": "Fear the Claw"
+  },
+  {
+   "id": "8",
+   "name": "Dizzying Heights"
+  },
+  {
+   "id": "15",
+   "name": "Exterminator"
+  },
+  {
+   "id": "7",
+   "name": "Dead Weight"
+  },
+  {
+   "id": "10",
+   "name": "Betrayal"
+  },
+  {
+   "id": "3",
+   "name": "Wanderer"
+  },
+  {
+   "id": "20",
+   "name": "Sniper"
+  },
+  {
+   "id": "12",
+   "name": "Top of the Food Chain"
+  },
+  {
+   "id": "23",
+   "name": "Bank Shot"
+  },
+  {
+   "id": "14",
+   "name": "They Named a Crater after Me"
+  },
+  {
+   "id": "4",
+   "name": "Payoff"
+  },
+  {
+   "id": "16",
+   "name": "Legs! Legs Everywhere!"
+  },
+  {
+   "id": "6",
+   "name": "Dawn of a New Era"
+  },
+  {
+   "id": "18",
+   "name": "Lockout"
+  },
+  {
+   "id": "13",
+   "name": "Sharp Shooter"
+  },
+  {
+   "id": "22",
+   "name": "Neat Freak"
+  },
+  {
+   "id": "11",
+   "name": "Hare Razing"
+  },
+  {
+   "id": "21",
+   "name": "Surgical Strike"
+  },
+  {
+   "id": "24",
+   "name": "Space Jockey"
+  },
+  {
+   "id": "26",
+   "name": "We Don’t Need No Fortification"
+  },
+  {
+   "id": "25",
+   "name": "Digging Deep"
+  },
+  {
+   "id": "19",
+   "name": "For All Insectkind!"
+  }
+ ]
+}

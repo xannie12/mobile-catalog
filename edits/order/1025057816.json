@@ -1,0 +1,70 @@
+{
+ "name": "Battle Ages",
+ "source": "XboxDB 16 list in ID order; age advancement in sequence with build/battle feats interleaved, trophy/defense grind last",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Ancient Age"
+  },
+  {
+   "id": "14",
+   "name": "Win Streak"
+  },
+  {
+   "id": "12",
+   "name": "Field of Dreams"
+  },
+  {
+   "id": "13",
+   "name": "Grow Your Empire"
+  },
+  {
+   "id": "2",
+   "name": "Classical Age"
+  },
+  {
+   "id": "6",
+   "name": "Run the Gauntlet"
+  },
+  {
+   "id": "7",
+   "name": "City of Science"
+  },
+  {
+   "id": "3",
+   "name": "Medieval Age"
+  },
+  {
+   "id": "9",
+   "name": "Sticky Fingers"
+  },
+  {
+   "id": "4",
+   "name": "Renaissance Age"
+  },
+  {
+   "id": "11",
+   "name": "For the Win"
+  },
+  {
+   "id": "5",
+   "name": "Industrial Age"
+  },
+  {
+   "id": "15",
+   "name": "Modern Age"
+  },
+  {
+   "id": "16",
+   "name": "Atomic Age"
+  },
+  {
+   "id": "8",
+   "name": "Moving on Up"
+  },
+  {
+   "id": "10",
+   "name": "Hold the Line"
+  }
+ ]
+}

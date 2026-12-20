@@ -1,0 +1,194 @@
+{
+ "name": "Batman: Return to Arkham - Arkham Asylum",
+ "source": "XboxDB 47 list zipped in list order to sorted catalog recipe IDs; story progression, Riddler tiers ascending, challenge medals, Hard, Perfect Knight last",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Shocking Rescue"
+  },
+  {
+   "id": "1",
+   "name": "Freeflow Combo 5"
+  },
+  {
+   "id": "28",
+   "name": "Freeflow Combo 10"
+  },
+  {
+   "id": "4",
+   "name": "Leave No Man Behind"
+  },
+  {
+   "id": "5",
+   "name": "Malpractice Needs More Practice"
+  },
+  {
+   "id": "6",
+   "name": "Born Free"
+  },
+  {
+   "id": "40",
+   "name": "Arkham Analyst"
+  },
+  {
+   "id": "7",
+   "name": "Just What The Doctors Ordered"
+  },
+  {
+   "id": "8",
+   "name": "Daydreamer"
+  },
+  {
+   "id": "9",
+   "name": "Baneful Payback"
+  },
+  {
+   "id": "41",
+   "name": "Cryptic Investigator"
+  },
+  {
+   "id": "10",
+   "name": "Breaking And Entering"
+  },
+  {
+   "id": "11",
+   "name": "Recurring Nightmare"
+  },
+  {
+   "id": "12",
+   "name": "Zsasz Cut Down To Size"
+  },
+  {
+   "id": "13",
+   "name": "Solitary Confinement"
+  },
+  {
+   "id": "14",
+   "name": "Double Trouble"
+  },
+  {
+   "id": "30",
+   "name": "Freakshow Rodeo"
+  },
+  {
+   "id": "15",
+   "name": "Resist The Fear"
+  },
+  {
+   "id": "16",
+   "name": "Crocodile Tears"
+  },
+  {
+   "id": "17",
+   "name": "Poisoned Ivy"
+  },
+  {
+   "id": "21",
+   "name": "Party Pooper"
+  },
+  {
+   "id": "18",
+   "name": "Big Bang"
+  },
+  {
+   "id": "19",
+   "name": "Bigger Bang"
+  },
+  {
+   "id": "22",
+   "name": "Freeflow Combo 20"
+  },
+  {
+   "id": "25",
+   "name": "Rope-A-Dope-A-Dope"
+  },
+  {
+   "id": "27",
+   "name": "Catch!"
+  },
+  {
+   "id": "24",
+   "name": "Night Glider"
+  },
+  {
+   "id": "42",
+   "name": "Lateral Thinker"
+  },
+  {
+   "id": "43",
+   "name": "Mystery Solver"
+  },
+  {
+   "id": "44",
+   "name": "Conundrum Cracker"
+  },
+  {
+   "id": "45",
+   "name": "Mental Athlete"
+  },
+  {
+   "id": "46",
+   "name": "Riddle Resolver"
+  },
+  {
+   "id": "39",
+   "name": "Crack The E Nigma"
+  },
+  {
+   "id": "47",
+   "name": "World's Greatest Detective"
+  },
+  {
+   "id": "26",
+   "name": "Mano-A-Mano"
+  },
+  {
+   "id": "23",
+   "name": "Freeflow Combo 40"
+  },
+  {
+   "id": "38",
+   "name": "Flawless Freeflow Fighter"
+  },
+  {
+   "id": "37",
+   "name": "Invisible Predator"
+  },
+  {
+   "id": "31",
+   "name": "Freeflow Bronze"
+  },
+  {
+   "id": "34",
+   "name": "Predator Bronze"
+  },
+  {
+   "id": "32",
+   "name": "Freeflow Silver"
+  },
+  {
+   "id": "35",
+   "name": "Predator Silver"
+  },
+  {
+   "id": "33",
+   "name": "Freeflow Gold"
+  },
+  {
+   "id": "36",
+   "name": "Predator Gold"
+  },
+  {
+   "id": "29",
+   "name": "Freeflow Perfection"
+  },
+  {
+   "id": "20",
+   "name": "Biggest Bang"
+  },
+  {
+   "id": "48",
+   "name": "Perfect Knight"
+  }
+ ]
+}

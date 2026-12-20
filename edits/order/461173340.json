@@ -1,0 +1,178 @@
+{
+ "name": "Crimson Dragon",
+ "source": "XboxDB 45-achievement list minus the two kill tiers absent from the catalog (Crimson Skies 2000 kills and Crimsonscale Erradicator 10000 kills), zipped to sorted catalog IDs; recipe event names confirm the sequence (EnemyDefeated, PDBossDefeated, PDItemConsumed, PDWeaponFired, PDRankAbove, beacon MissionEnd, item pack/acquired, MissionStart, PDWorldProgress, PDQuestProgress, voice commands, medals, ampoules, skill/evolve/antibodies/dragon acquired, player levels 5/10/20/40/50, barrel roll, multiplayer round ends, credits). Ordered by natural route: first mission, barrel roll and voice commands, 50 kills and C rank, ampoule/regenerator use, skill feeding, first item pack and loot, mission medal, first multiplayer mission, 500 kills and main/secondary-skill 200s, level 5, tracking missiles and 500 beacons, Coral/Underground Lake worlds, antibodies, evolve, 3 dragons, level 10, 5 multiplayer missions, 3 bosses, A rank in Classic, Forest/Ruins/Lava worlds, all story missions, level 20, 25 multiplayer clears, all multiplayer missions, White Phantom x3, multiplayer S ranks, 10 ampoules, all story on Classic, level 40, 25 regenerators, 100 ampoules, 2M credits, boss S ranks x10, level 50 and all story medals last.",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "Act of Courage"
+  },
+  {
+   "id": "48",
+   "name": "Do a Barrel Roll!"
+  },
+  {
+   "id": "25",
+   "name": "Roger That!"
+  },
+  {
+   "id": "26",
+   "name": "The Navigator"
+  },
+  {
+   "id": "2",
+   "name": "Easy Pickings"
+  },
+  {
+   "id": "13",
+   "name": "Piece of Cake"
+  },
+  {
+   "id": "30",
+   "name": "Equipped for Battle"
+  },
+  {
+   "id": "9",
+   "name": "Close Call!"
+  },
+  {
+   "id": "34",
+   "name": "Skill Awakening"
+  },
+  {
+   "id": "17",
+   "name": "First Time Buyer"
+  },
+  {
+   "id": "18",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "28",
+   "name": "Not Bad, Rookie"
+  },
+  {
+   "id": "85",
+   "name": "Seekers Unite"
+  },
+  {
+   "id": "4",
+   "name": "Vermin Exterminator"
+  },
+  {
+   "id": "5",
+   "name": "Primary Plus"
+  },
+  {
+   "id": "6",
+   "name": "Focused Willpower"
+  },
+  {
+   "id": "42",
+   "name": "Seeker Lieutenant"
+  },
+  {
+   "id": "11",
+   "name": "Magic Missiles"
+  },
+  {
+   "id": "15",
+   "name": "Data Harvester"
+  },
+  {
+   "id": "22",
+   "name": "Act of Honor"
+  },
+  {
+   "id": "36",
+   "name": "Antibody Archivist"
+  },
+  {
+   "id": "35",
+   "name": "Survival of the Fittest"
+  },
+  {
+   "id": "38",
+   "name": "Dragon Master"
+  },
+  {
+   "id": "43",
+   "name": "Seeker Captain"
+  },
+  {
+   "id": "86",
+   "name": "Seeker Squadron"
+  },
+  {
+   "id": "7",
+   "name": "Death from Above"
+  },
+  {
+   "id": "14",
+   "name": "Skilled Seeker"
+  },
+  {
+   "id": "32",
+   "name": "Act of Valor"
+  },
+  {
+   "id": "33",
+   "name": "Act of Truth"
+  },
+  {
+   "id": "44",
+   "name": "Seeker Colonel"
+  },
+  {
+   "id": "82",
+   "name": "Go-along!"
+  },
+  {
+   "id": "88",
+   "name": "Strike from the Skies"
+  },
+  {
+   "id": "87",
+   "name": "Trying to Rewrite the Past"
+  },
+  {
+   "id": "89",
+   "name": "Ace Dragon Rider"
+  },
+  {
+   "id": "31",
+   "name": "Ampoule Addict"
+  },
+  {
+   "id": "23",
+   "name": "Draco Delta-731"
+  },
+  {
+   "id": "45",
+   "name": "Seeker General"
+  },
+  {
+   "id": "113",
+   "name": "The Finer Things"
+  },
+  {
+   "id": "118",
+   "name": "Enhanced Abilities"
+  },
+  {
+   "id": "107",
+   "name": "Breaking the Bank"
+  },
+  {
+   "id": "110",
+   "name": "Open Season"
+  },
+  {
+   "id": "105",
+   "name": "Seeker Legend"
+  },
+  {
+   "id": "29",
+   "name": "Overachiever"
+  }
+ ]
+}

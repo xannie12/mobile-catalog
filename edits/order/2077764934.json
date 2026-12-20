@@ -1,0 +1,166 @@
+{
+ "name": "Crysis Remastered",
+ "source": "XboxDB 40-achievement list in ID order 1-40. Ordered as a Delta campaign run: animal/binocular/weapon-customisation and stealth feats in Contact, story achievements in mission order with secondary-objective tiers (3/6/all) and kill counters (200/400, tanks, helicopters) accumulated along the way, Delta Acts I-III as each act closes, then campaign completion achievements last.",
+ "achievements": [
+  {
+   "id": "37",
+   "name": "Zoology"
+  },
+  {
+   "id": "38",
+   "name": "Keen Observer"
+  },
+  {
+   "id": "40",
+   "name": "This Is My Rifle"
+  },
+  {
+   "id": "1",
+   "name": "A Little Trouble Parking"
+  },
+  {
+   "id": "35",
+   "name": "Nano Ninja"
+  },
+  {
+   "id": "23",
+   "name": "Following Orders"
+  },
+  {
+   "id": "2",
+   "name": "Easy Darlin'"
+  },
+  {
+   "id": "30",
+   "name": "Long Distance Relationship"
+  },
+  {
+   "id": "3",
+   "name": "You Knew, Didn't You?"
+  },
+  {
+   "id": "4",
+   "name": "Very Strange Readings"
+  },
+  {
+   "id": "17",
+   "name": "Delta: Act I"
+  },
+  {
+   "id": "34",
+   "name": "Marathon Man"
+  },
+  {
+   "id": "5",
+   "name": "Livin' Up To Your Name"
+  },
+  {
+   "id": "6",
+   "name": "Pro-Aircraft"
+  },
+  {
+   "id": "7",
+   "name": "Enjoy The Fireworks"
+  },
+  {
+   "id": "8",
+   "name": "Empty Platform"
+  },
+  {
+   "id": "24",
+   "name": "Without Question"
+  },
+  {
+   "id": "9",
+   "name": "You're On Your Own"
+  },
+  {
+   "id": "10",
+   "name": "One Careful Owner"
+  },
+  {
+   "id": "27",
+   "name": "Tank Buster"
+  },
+  {
+   "id": "11",
+   "name": "Going Underground"
+  },
+  {
+   "id": "12",
+   "name": "It's On Like General Kyong"
+  },
+  {
+   "id": "36",
+   "name": "Knock-off Knockout"
+  },
+  {
+   "id": "13",
+   "name": "I'm Coming Home"
+  },
+  {
+   "id": "14",
+   "name": "Expedition Team"
+  },
+  {
+   "id": "15",
+   "name": "I'm A Marine, Son!"
+  },
+  {
+   "id": "16",
+   "name": "Strickland Would Be Proud"
+  },
+  {
+   "id": "19",
+   "name": "Close Encounter"
+  },
+  {
+   "id": "25",
+   "name": "Perfect, Soldier!"
+  },
+  {
+   "id": "28",
+   "name": "Special Forces"
+  },
+  {
+   "id": "29",
+   "name": "Team Raptor"
+  },
+  {
+   "id": "26",
+   "name": "No Fly Zone"
+  },
+  {
+   "id": "31",
+   "name": "Weapons Master"
+  },
+  {
+   "id": "32",
+   "name": "Something For Every Occasion"
+  },
+  {
+   "id": "33",
+   "name": "Choke Hold"
+  },
+  {
+   "id": "39",
+   "name": "Catch This!"
+  },
+  {
+   "id": "18",
+   "name": "Delta: Act II"
+  },
+  {
+   "id": "20",
+   "name": "Delta: Act III"
+  },
+  {
+   "id": "21",
+   "name": "Crysis Controlled"
+  },
+  {
+   "id": "22",
+   "name": "Cool In A Crysis"
+  }
+ ]
+}

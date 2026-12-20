@@ -1,0 +1,154 @@
+{
+ "name": "BATTLE GAREGGA Rev.2016",
+ "source": "XboxDB 38 list in ID order; catalog 37 excludes the 0G COMPLETED!! meta achievement (position 38). Ordered by stage/boss progression, ship endings, mode clears, Arcade last",
+ "achievements": [
+  {
+   "id": "36",
+   "name": "KAMIKAZE BOMB"
+  },
+  {
+   "id": "30",
+   "name": "SPECIAL FORMATION"
+  },
+  {
+   "id": "37",
+   "name": "CRUSH NOSE"
+  },
+  {
+   "id": "17",
+   "name": "NOSE LAUGHIN"
+  },
+  {
+   "id": "35",
+   "name": "CRAWLER TRACK"
+  },
+  {
+   "id": "34",
+   "name": "ATTEMPTED PINK FLAMINGOES"
+  },
+  {
+   "id": "33",
+   "name": "PINK FLAMINGOES"
+  },
+  {
+   "id": "18",
+   "name": "MAD BALL"
+  },
+  {
+   "id": "19",
+   "name": "EARTH CRISIS"
+  },
+  {
+   "id": "20",
+   "name": "SATANIC SURFER"
+  },
+  {
+   "id": "21",
+   "name": "NOSE LAUGHIN Rev."
+  },
+  {
+   "id": "22",
+   "name": "MAD BALL Rev."
+  },
+  {
+   "id": "23",
+   "name": "SLAYER"
+  },
+  {
+   "id": "24",
+   "name": "BLACK HEART"
+  },
+  {
+   "id": "15",
+   "name": "EXPENSIVE DEBRIS"
+  },
+  {
+   "id": "16",
+   "name": "EXPENSIVE DEBRIS 2"
+  },
+  {
+   "id": "25",
+   "name": "FORTRESS"
+  },
+  {
+   "id": "14",
+   "name": "REAL PRICE"
+  },
+  {
+   "id": "26",
+   "name": "JUNKY MONKEY"
+  },
+  {
+   "id": "27",
+   "name": "CHARISMA"
+  },
+  {
+   "id": "28",
+   "name": "GLOW SQUID"
+  },
+  {
+   "id": "29",
+   "name": "FINAL BOSS"
+  },
+  {
+   "id": "12",
+   "name": "SECRET POWER"
+  },
+  {
+   "id": "32",
+   "name": "MILLIONAIRE WEAPONS"
+  },
+  {
+   "id": "31",
+   "name": "EXTENDEDPOINT SUCCESS"
+  },
+  {
+   "id": "1",
+   "name": "SUPER EASY"
+  },
+  {
+   "id": "4",
+   "name": "SILVER SWORD"
+  },
+  {
+   "id": "5",
+   "name": "GRASS HOPPER"
+  },
+  {
+   "id": "6",
+   "name": "FLYING BARON"
+  },
+  {
+   "id": "7",
+   "name": "WILD SNAIL"
+  },
+  {
+   "id": "8",
+   "name": "GAIN"
+  },
+  {
+   "id": "9",
+   "name": "CHITTA"
+  },
+  {
+   "id": "10",
+   "name": "MIYAMOTO"
+  },
+  {
+   "id": "11",
+   "name": "BORNNAM"
+  },
+  {
+   "id": "2",
+   "name": "PREMIUM"
+  },
+  {
+   "id": "13",
+   "name": "PROCURE WEAPONS"
+  },
+  {
+   "id": "3",
+   "name": "ARCADE"
+  }
+ ]
+}

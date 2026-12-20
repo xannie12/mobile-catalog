@@ -1,0 +1,114 @@
+{
+ "name": "Blue Estate",
+ "source": "XboxDB 27-achievement list verified, secret slots 12/13/25 identified from TrueAchievements/GameFAQs (Down boy, Keep quiet, Stolen Time); catalog recipe events HSLevel1CompletedSolo/Multi, boss kills, HS20Chihuahuas, HSAllLoudKamikazes, arcade S-rank and HSTapTotalFastForward confirm IDs 1-27 in list order. Ordered story solo route with boss feats, co-op level 1, story cumulative/collectible/ranking/Crazytrain, then Arcade S-ranks in level order (level 6 before 7) and Arcade cumulative/score/time feats last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Entered the Dragon"
+  },
+  {
+   "id": "3",
+   "name": "Sik, Bro"
+  },
+  {
+   "id": "4",
+   "name": "Robbed the grave"
+  },
+  {
+   "id": "5",
+   "name": "Bloodchopped"
+  },
+  {
+   "id": "6",
+   "name": "Made man"
+  },
+  {
+   "id": "2",
+   "name": "This thing of ours"
+  },
+  {
+   "id": "12",
+   "name": "Down boy"
+  },
+  {
+   "id": "13",
+   "name": "Keep quiet"
+  },
+  {
+   "id": "7",
+   "name": "A good earner"
+  },
+  {
+   "id": "8",
+   "name": "Headhunter"
+  },
+  {
+   "id": "9",
+   "name": "Nutcracker"
+  },
+  {
+   "id": "10",
+   "name": "Wiseguy"
+  },
+  {
+   "id": "11",
+   "name": "Capo"
+  },
+  {
+   "id": "14",
+   "name": "Double Dragon"
+  },
+  {
+   "id": "15",
+   "name": "Super Dead"
+  },
+  {
+   "id": "16",
+   "name": "The Right Hand of HUA"
+  },
+  {
+   "id": "17",
+   "name": "Breaking the Dawn"
+  },
+  {
+   "id": "18",
+   "name": "Grand Slam"
+  },
+  {
+   "id": "20",
+   "name": "Weed Watchers"
+  },
+  {
+   "id": "19",
+   "name": "Freshly Squeezed"
+  },
+  {
+   "id": "21",
+   "name": "Forehead Kiss"
+  },
+  {
+   "id": "22",
+   "name": "Angel Of Death"
+  },
+  {
+   "id": "23",
+   "name": "Killing Them Slowly"
+  },
+  {
+   "id": "24",
+   "name": "Golden Bullets"
+  },
+  {
+   "id": "25",
+   "name": "Stolen Time"
+  },
+  {
+   "id": "26",
+   "name": "Amandine is Down!"
+  },
+  {
+   "id": "27",
+   "name": "Cyrille is Down!"
+  }
+ ]
+}

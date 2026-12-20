@@ -1,0 +1,366 @@
+{
+ "name": "Call of Duty®: WWII",
+ "source": "XboxDB 90-achievement list in ID order 1-90 with the 28 secret slots identified from the TrueAchievements full list in the same order. Ordered by natural route: Veteran campaign missions D-Day through The Rhine with each mission feat, then squad-request counters, smoke/drag/surrender/rescue feats, all mementos and Veteran completion, multiplayer kills, War wins, daily challenges, Division prestige and Prestige 1, then Nazi Zombies maps in release order (Final Reich/Prologue, Darkest Shore, Shadowed Throne, Tortured Path, Frozen Dawn) with build/explore feats before each map's escape, boss and grind achievements, Kingfall last.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "One of the Lucky Few"
+  },
+  {
+   "id": "14",
+   "name": "Long Way from Texas"
+  },
+  {
+   "id": "6",
+   "name": "Potato Masher"
+  },
+  {
+   "id": "12",
+   "name": "Slow and Steady"
+  },
+  {
+   "id": "17",
+   "name": "Ack Ack"
+  },
+  {
+   "id": "16",
+   "name": "The Paddle"
+  },
+  {
+   "id": "19",
+   "name": "Marksman"
+  },
+  {
+   "id": "18",
+   "name": "No Sanctuary"
+  },
+  {
+   "id": "21",
+   "name": "Sunday Driver"
+  },
+  {
+   "id": "20",
+   "name": "Last Stop"
+  },
+  {
+   "id": "23",
+   "name": "Silent Night"
+  },
+  {
+   "id": "22",
+   "name": "Champagne and Caviar"
+  },
+  {
+   "id": "25",
+   "name": "Gasoline Cowboy"
+  },
+  {
+   "id": "24",
+   "name": "Human Cost"
+  },
+  {
+   "id": "27",
+   "name": "Fog of War"
+  },
+  {
+   "id": "26",
+   "name": "Death Factory"
+  },
+  {
+   "id": "29",
+   "name": "Suppressive Fire!"
+  },
+  {
+   "id": "28",
+   "name": "Our Men"
+  },
+  {
+   "id": "31",
+   "name": "Flyboy"
+  },
+  {
+   "id": "30",
+   "name": "Worst Christmas Ever"
+  },
+  {
+   "id": "33",
+   "name": "Infiltrated"
+  },
+  {
+   "id": "32",
+   "name": "No Sacrifice Too Great"
+  },
+  {
+   "id": "35",
+   "name": "Defender"
+  },
+  {
+   "id": "34",
+   "name": "To The End"
+  },
+  {
+   "id": "1",
+   "name": "Friend In Need"
+  },
+  {
+   "id": "2",
+   "name": "I See Movement!"
+  },
+  {
+   "id": "3",
+   "name": "Praise and Pass"
+  },
+  {
+   "id": "4",
+   "name": "School of Hard Knocks"
+  },
+  {
+   "id": "5",
+   "name": "Who Needs a Pendant?"
+  },
+  {
+   "id": "7",
+   "name": "Chain Smoker"
+  },
+  {
+   "id": "8",
+   "name": "I've Got You!"
+  },
+  {
+   "id": "9",
+   "name": "Quarter Given"
+  },
+  {
+   "id": "10",
+   "name": "Rescuer"
+  },
+  {
+   "id": "11",
+   "name": "Pieces of History"
+  },
+  {
+   "id": "13",
+   "name": "Distinguished Service"
+  },
+  {
+   "id": "36",
+   "name": "Buck Private"
+  },
+  {
+   "id": "39",
+   "name": "Tour of Duty"
+  },
+  {
+   "id": "37",
+   "name": "Ricky Recruit"
+  },
+  {
+   "id": "40",
+   "name": "Divisional Commander"
+  },
+  {
+   "id": "38",
+   "name": "General of the Army"
+  },
+  {
+   "id": "49",
+   "name": "Lightning Handler"
+  },
+  {
+   "id": "47",
+   "name": "Lurking Around"
+  },
+  {
+   "id": "46",
+   "name": "Strike!"
+  },
+  {
+   "id": "44",
+   "name": "Red Mist"
+  },
+  {
+   "id": "48",
+   "name": "Undertaker"
+  },
+  {
+   "id": "50",
+   "name": "White Knuckles"
+  },
+  {
+   "id": "41",
+   "name": "Fireworks"
+  },
+  {
+   "id": "45",
+   "name": "Dark Arts"
+  },
+  {
+   "id": "42",
+   "name": "Dark Reunion"
+  },
+  {
+   "id": "43",
+   "name": "Pressure Cooker"
+  },
+  {
+   "id": "59",
+   "name": "I Got This"
+  },
+  {
+   "id": "54",
+   "name": "Own the Fog, Be the Fog"
+  },
+  {
+   "id": "57",
+   "name": "Still Lurking"
+  },
+  {
+   "id": "56",
+   "name": "Going Up..."
+  },
+  {
+   "id": "60",
+   "name": "This Damn Island"
+  },
+  {
+   "id": "58",
+   "name": "Always On Spine"
+  },
+  {
+   "id": "55",
+   "name": "The Bakers Dozen Massacre"
+  },
+  {
+   "id": "52",
+   "name": "Black Winds to Darker Lands"
+  },
+  {
+   "id": "53",
+   "name": "Severe Pommeling"
+  },
+  {
+   "id": "51",
+   "name": "Making History"
+  },
+  {
+   "id": "62",
+   "name": "Das ist gut"
+  },
+  {
+   "id": "69",
+   "name": "Equal Opportunity Destroyer"
+  },
+  {
+   "id": "65",
+   "name": "Putting on a Show"
+  },
+  {
+   "id": "64",
+   "name": "Something Wunderful"
+  },
+  {
+   "id": "66",
+   "name": "Ammo Conservation"
+  },
+  {
+   "id": "68",
+   "name": "This Belongs in a Museum"
+  },
+  {
+   "id": "70",
+   "name": "Lumberjack"
+  },
+  {
+   "id": "63",
+   "name": "Ballistics Be Damned"
+  },
+  {
+   "id": "67",
+   "name": "Not a Prayer"
+  },
+  {
+   "id": "61",
+   "name": "Stadtjäger Down"
+  },
+  {
+   "id": "76",
+   "name": "We've Only Just Begun"
+  },
+  {
+   "id": "75",
+   "name": "Sea Sick"
+  },
+  {
+   "id": "73",
+   "name": "I'll Be Home for Christmas"
+  },
+  {
+   "id": "78",
+   "name": "Uber Lurker"
+  },
+  {
+   "id": "74",
+   "name": "Over Engineered"
+  },
+  {
+   "id": "77",
+   "name": "David, Meet Goliath"
+  },
+  {
+   "id": "72",
+   "name": "I Have the Power"
+  },
+  {
+   "id": "71",
+   "name": "Ride of the Century"
+  },
+  {
+   "id": "79",
+   "name": "B.A.T. Elite"
+  },
+  {
+   "id": "80",
+   "name": "Extra Tortured Path"
+  },
+  {
+   "id": "81",
+   "name": "The Final Descent"
+  },
+  {
+   "id": "82",
+   "name": "Superior Thulian Technology"
+  },
+  {
+   "id": "84",
+   "name": "Go Long!"
+  },
+  {
+   "id": "83",
+   "name": "Blood Transfusion"
+  },
+  {
+   "id": "85",
+   "name": "Moonraven's Chosen"
+  },
+  {
+   "id": "86",
+   "name": "Bloodraven's Chosen"
+  },
+  {
+   "id": "87",
+   "name": "Deathraven's Chosen"
+  },
+  {
+   "id": "88",
+   "name": "Stormraven's Chosen"
+  },
+  {
+   "id": "89",
+   "name": "Weapon Lord"
+  },
+  {
+   "id": "90",
+   "name": "Kingfall"
+  }
+ ]
+}

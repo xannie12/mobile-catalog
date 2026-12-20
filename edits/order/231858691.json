@@ -1,0 +1,126 @@
+{
+ "name": "Bomber Crew",
+ "source": "XboxDB 30-achievement list verified; catalog recipe Achievement000-029 events with IncAchievement counters (5 submarines, 50/250 fighters, 20/200 targets, 10/25/40 missions) confirm zipped IDs 4-29,31-34. Ordered first-mission basics, early mission feats, ace encounters, mission-count and kill/target thresholds ascending, crew qualification, late-campaign feats, Ace of Aces, emergency-landing feats, final mission last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Bomber Crew"
+  },
+  {
+   "id": "8",
+   "name": "Target Destroyed"
+  },
+  {
+   "id": "7",
+   "name": "Mission Success"
+  },
+  {
+   "id": "9",
+   "name": "Seven Survive Success"
+  },
+  {
+   "id": "10",
+   "name": "Photographer"
+  },
+  {
+   "id": "6",
+   "name": "Winging it"
+  },
+  {
+   "id": "29",
+   "name": "Ace Encounter"
+  },
+  {
+   "id": "31",
+   "name": "Ace in the Hole"
+  },
+  {
+   "id": "26",
+   "name": "Rookie"
+  },
+  {
+   "id": "5",
+   "name": "Sinking Feeling"
+  },
+  {
+   "id": "12",
+   "name": "Fifty Fighters"
+  },
+  {
+   "id": "13",
+   "name": "Twenty Targets"
+  },
+  {
+   "id": "17",
+   "name": "Seven Survive Seven"
+  },
+  {
+   "id": "27",
+   "name": "Experienced"
+  },
+  {
+   "id": "24",
+   "name": "Qualified"
+  },
+  {
+   "id": "25",
+   "name": "Double Qualified"
+  },
+  {
+   "id": "21",
+   "name": "V1 Destroyer"
+  },
+  {
+   "id": "22",
+   "name": "Focused Four"
+  },
+  {
+   "id": "18",
+   "name": "Tour Of Duty"
+  },
+  {
+   "id": "28",
+   "name": "Veteran"
+  },
+  {
+   "id": "14",
+   "name": "Fifty Fighters Five Times"
+  },
+  {
+   "id": "15",
+   "name": "Two hundred Targets"
+  },
+  {
+   "id": "32",
+   "name": "Four of a kind"
+  },
+  {
+   "id": "33",
+   "name": "Ace of Aces"
+  },
+  {
+   "id": "11",
+   "name": "Bail Out!"
+  },
+  {
+   "id": "16",
+   "name": "One Engine"
+  },
+  {
+   "id": "19",
+   "name": "Running On Fumes"
+  },
+  {
+   "id": "20",
+   "name": "Skeleton Crew"
+  },
+  {
+   "id": "23",
+   "name": "Grand Slam"
+  },
+  {
+   "id": "34",
+   "name": "The Bunker"
+  }
+ ]
+}

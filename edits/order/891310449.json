@@ -1,0 +1,94 @@
+{
+ "name": "Cosmo Run",
+ "source": "TrueAchievements 22-achievement list in ID order 1-22. Ordered by natural route: first game, stalled progress, credits/mini-game and Space Bubbles, share score and first multiplayer, Lost-numbers sequence, play-count and total-score tiers (Rookie/Serenity, Proficient, Nostromo) with Save Me tiers along the way, a week of daily play, Inhuman consecutive 200s, 180-second survival, die at 666, Master/Battlecruiser grinds, then Carnivore (10 achievements) and Predator (20) last.",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "First Blood"
+  },
+  {
+   "id": "2",
+   "name": "Nooooooooo!"
+  },
+  {
+   "id": "1",
+   "name": "This Is The End"
+  },
+  {
+   "id": "22",
+   "name": "Space Bubbles"
+  },
+  {
+   "id": "4",
+   "name": "Space Propaganda"
+  },
+  {
+   "id": "6",
+   "name": "Hello, Friend"
+  },
+  {
+   "id": "13",
+   "name": "Have You Lost It?"
+  },
+  {
+   "id": "3",
+   "name": "Rookie"
+  },
+  {
+   "id": "19",
+   "name": "Serenity"
+  },
+  {
+   "id": "16",
+   "name": "Kitten Saved"
+  },
+  {
+   "id": "14",
+   "name": "Proficient"
+  },
+  {
+   "id": "17",
+   "name": "Good Shepherd"
+  },
+  {
+   "id": "20",
+   "name": "Nostromo"
+  },
+  {
+   "id": "9",
+   "name": "A True Fan"
+  },
+  {
+   "id": "10",
+   "name": "Inhuman"
+  },
+  {
+   "id": "8",
+   "name": "I'm Afraid I Can't Do That"
+  },
+  {
+   "id": "7",
+   "name": "The Devil Within"
+  },
+  {
+   "id": "15",
+   "name": "Master"
+  },
+  {
+   "id": "18",
+   "name": "Messiah"
+  },
+  {
+   "id": "21",
+   "name": "Battlecruiser"
+  },
+  {
+   "id": "11",
+   "name": "Carnivore"
+  },
+  {
+   "id": "12",
+   "name": "Predator"
+  }
+ ]
+}

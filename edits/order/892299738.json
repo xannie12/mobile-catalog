@@ -1,0 +1,114 @@
+{
+ "name": "Bard's Gold",
+ "source": "TrueAchievements/XboxDB 27 list in ID order (secret slots 3,4,7,20-23 identified from TA, matching recipe events); ordered by early deaths/shop feats, world clears, grind, Bookworm/Invincible last",
+ "achievements": [
+  {
+   "id": "19",
+   "name": "I believe in reincarnation"
+  },
+  {
+   "id": "6",
+   "name": "Always wanted one of these !"
+  },
+  {
+   "id": "8",
+   "name": "Cloudy with a chance of Hadouken"
+  },
+  {
+   "id": "4",
+   "name": "You've got yourself a deal"
+  },
+  {
+   "id": "26",
+   "name": "Feeling Safe"
+  },
+  {
+   "id": "5",
+   "name": "A book worth reading"
+  },
+  {
+   "id": "9",
+   "name": "This might help"
+  },
+  {
+   "id": "22",
+   "name": "Bardlock H."
+  },
+  {
+   "id": "21",
+   "name": "Treasure Room"
+  },
+  {
+   "id": "3",
+   "name": "I ain't Afraid of No Ghost"
+  },
+  {
+   "id": "10",
+   "name": "No Goo can stop me !"
+  },
+  {
+   "id": "27",
+   "name": "Spender"
+  },
+  {
+   "id": "1",
+   "name": "Gemcholic"
+  },
+  {
+   "id": "11",
+   "name": "Riches !"
+  },
+  {
+   "id": "17",
+   "name": "Breaker"
+  },
+  {
+   "id": "18",
+   "name": "Bard the Warrior"
+  },
+  {
+   "id": "24",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "7",
+   "name": "a TOWER!?"
+  },
+  {
+   "id": "13",
+   "name": "Temple Raider"
+  },
+  {
+   "id": "20",
+   "name": "The Shadow"
+  },
+  {
+   "id": "14",
+   "name": "You shall not drill !"
+  },
+  {
+   "id": "15",
+   "name": "I want my gold back !"
+  },
+  {
+   "id": "16",
+   "name": "Is this a good idea ?"
+  },
+  {
+   "id": "23",
+   "name": "Secret Hunter"
+  },
+  {
+   "id": "2",
+   "name": "50000 !!"
+  },
+  {
+   "id": "12",
+   "name": "Bookworm"
+  },
+  {
+   "id": "25",
+   "name": "Invincible"
+  }
+ ]
+}

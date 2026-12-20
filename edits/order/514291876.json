@@ -1,0 +1,602 @@
+{
+ "name": "Assassin's Creed® The Ezio Collection",
+ "source": "XboxDB 149 list zipped in list order to sorted catalog recipe IDs (game codes in recipes confirm mapping); ordered ACII then ACB then ACR, DNA sequences in order, side/collectible feats after story, 100% sync last",
+ "achievements": [
+  {
+   "id": "119",
+   "name": "ACII | Arrivederci Abstergo"
+  },
+  {
+   "id": "120",
+   "name": "ACII | Welcome to the Animus 2.0"
+  },
+  {
+   "id": "118",
+   "name": "ACII | The Birth of an Assassin"
+  },
+  {
+   "id": "144",
+   "name": "ACII | Lightning Strike"
+  },
+  {
+   "id": "121",
+   "name": "ACII | The Pain of Betrayal"
+  },
+  {
+   "id": "158",
+   "name": "ACII | Mailman"
+  },
+  {
+   "id": "157",
+   "name": "ACII | High Dive"
+  },
+  {
+   "id": "122",
+   "name": "ACII | Vengeance"
+  },
+  {
+   "id": "159",
+   "name": "ACII | Tip of the Iceberg"
+  },
+  {
+   "id": "160",
+   "name": "ACII | A Piece of the Puzzle"
+  },
+  {
+   "id": "123",
+   "name": "ACII | Exit the Son"
+  },
+  {
+   "id": "156",
+   "name": "ACII | I like the view"
+  },
+  {
+   "id": "155",
+   "name": "ACII | Handy Man"
+  },
+  {
+   "id": "152",
+   "name": "ACII | Macho Man"
+  },
+  {
+   "id": "124",
+   "name": "ACII | Bloody Sunday"
+  },
+  {
+   "id": "150",
+   "name": "ACII | Choir Boy"
+  },
+  {
+   "id": "125",
+   "name": "ACII | Undertaker"
+  },
+  {
+   "id": "126",
+   "name": "ACII | The Conspirators"
+  },
+  {
+   "id": "151",
+   "name": "ACII | Assassin For Hire"
+  },
+  {
+   "id": "153",
+   "name": "ACII | Steal Home"
+  },
+  {
+   "id": "127",
+   "name": "ACII | An Unexpected Journey"
+  },
+  {
+   "id": "128",
+   "name": "ACII | Bleeding Effect"
+  },
+  {
+   "id": "147",
+   "name": "ACII | I can see your house from here!"
+  },
+  {
+   "id": "129",
+   "name": "ACII | The Merchant of Venice"
+  },
+  {
+   "id": "139",
+   "name": "ACII | Fly Swatter"
+  },
+  {
+   "id": "130",
+   "name": "ACII | The Impenetrable Palazzo"
+  },
+  {
+   "id": "149",
+   "name": "ACII | Prison Escape"
+  },
+  {
+   "id": "131",
+   "name": "ACII | Masquerade"
+  },
+  {
+   "id": "146",
+   "name": "ACII | Venetian Gladiator"
+  },
+  {
+   "id": "132",
+   "name": "ACII | Bianca's Man"
+  },
+  {
+   "id": "148",
+   "name": "ACII | Hallowed be thy name"
+  },
+  {
+   "id": "133",
+   "name": "ACII | The Prophet"
+  },
+  {
+   "id": "134",
+   "name": "ACII | The Vault"
+  },
+  {
+   "id": "135",
+   "name": "ACII | An Old Friend Returns"
+  },
+  {
+   "id": "136",
+   "name": "ACII | Myth Maker"
+  },
+  {
+   "id": "161",
+   "name": "ACII | Art Connoisseur"
+  },
+  {
+   "id": "162",
+   "name": "ACII | Podestà of Monteriggioni"
+  },
+  {
+   "id": "167",
+   "name": "ACII | Victory lies in preparation"
+  },
+  {
+   "id": "143",
+   "name": "ACII | Kleptomaniac"
+  },
+  {
+   "id": "142",
+   "name": "ACII | No-Hitter"
+  },
+  {
+   "id": "138",
+   "name": "ACII | Street Cleaner"
+  },
+  {
+   "id": "141",
+   "name": "ACII | Doctor"
+  },
+  {
+   "id": "140",
+   "name": "ACII | Messer Sandman"
+  },
+  {
+   "id": "145",
+   "name": "ACII | Sweeper"
+  },
+  {
+   "id": "166",
+   "name": "ACII | Man of the People"
+  },
+  {
+   "id": "165",
+   "name": "ACII | Red Light Addict"
+  },
+  {
+   "id": "163",
+   "name": "ACII | Perfect Harmony"
+  },
+  {
+   "id": "137",
+   "name": "ACII | Vitruvian Man"
+  },
+  {
+   "id": "164",
+   "name": "ACII | In Memory of Petruccio"
+  },
+  {
+   "id": "154",
+   "name": "ACII | Show your Colors"
+  },
+  {
+   "id": "29",
+   "name": "ACB | Battle Wounds"
+  },
+  {
+   "id": "33",
+   "name": "ACB | Sanctuary! Sanctuary!"
+  },
+  {
+   "id": "103",
+   "name": "ACB | Rome in Ruins"
+  },
+  {
+   "id": "102",
+   "name": "ACB | Mailer Daemon"
+  },
+  {
+   "id": "104",
+   "name": "ACB | Fixer-Upper"
+  },
+  {
+   "id": "82",
+   "name": "ACB | Brotherhood"
+  },
+  {
+   "id": "83",
+   "name": "ACB | Welcome to the Brotherhood"
+  },
+  {
+   "id": "105",
+   "name": "ACB | Principessa in Another Castello"
+  },
+  {
+   "id": "106",
+   "name": "ACB | Fundraiser"
+  },
+  {
+   "id": "107",
+   "name": "ACB | Forget Paris"
+  },
+  {
+   "id": "108",
+   "name": "ACB | Bloody Sunday"
+  },
+  {
+   "id": "109",
+   "name": "ACB | Vittoria Agli Assassini"
+  },
+  {
+   "id": "115",
+   "name": "ACB | A Knife to the Heart"
+  },
+  {
+   "id": "26",
+   "name": "ACB | Technical Difficulties"
+  },
+  {
+   "id": "34",
+   "name": "ACB | Requiescat In Pace"
+  },
+  {
+   "id": "78",
+   "name": "ACB | Home Improvement"
+  },
+  {
+   "id": "79",
+   "name": "ACB | Tower Offense"
+  },
+  {
+   "id": "80",
+   "name": "ACB | Show Off"
+  },
+  {
+   "id": "84",
+   "name": "ACB | Capture the Flag"
+  },
+  {
+   "id": "85",
+   "name": "ACB | In Memoriam"
+  },
+  {
+   "id": "86",
+   "name": "ACB | Dust to Dust"
+  },
+  {
+   "id": "87",
+   "name": "ACB | Serial Killer"
+  },
+  {
+   "id": "88",
+   "name": "ACB | Strong Arm"
+  },
+  {
+   "id": "89",
+   "name": "ACB | Spring Cleaning"
+  },
+  {
+   "id": "90",
+   "name": "ACB | High Roller"
+  },
+  {
+   "id": "92",
+   "name": "ACB | Airstrike"
+  },
+  {
+   "id": "93",
+   "name": "ACB | GPS"
+  },
+  {
+   "id": "94",
+   "name": "ACB | Clowning Around"
+  },
+  {
+   "id": "95",
+   "name": "ACB | Special Delivery"
+  },
+  {
+   "id": "96",
+   "name": "ACB | Grand Theft Dressage"
+  },
+  {
+   "id": "97",
+   "name": "ACB | Going Up"
+  },
+  {
+   "id": "98",
+   "name": "ACB | Easy Come, Easy Go"
+  },
+  {
+   "id": "99",
+   "name": "ACB | Your Wish is Granted"
+  },
+  {
+   "id": "100",
+   "name": "ACB | Fly Like an Eagle"
+  },
+  {
+   "id": "101",
+   "name": "ACB | The Gloves Come Off"
+  },
+  {
+   "id": "110",
+   "name": "ACB | Gladiator"
+  },
+  {
+   "id": "111",
+   "name": "ACB | Plumber"
+  },
+  {
+   "id": "112",
+   "name": "ACB | One-Man Wrecking Crew"
+  },
+  {
+   "id": "113",
+   "name": "ACB | Amen"
+  },
+  {
+   "id": "74",
+   "name": "ACB | Bang!"
+  },
+  {
+   "id": "75",
+   "name": "ACB | Splash!"
+  },
+  {
+   "id": "76",
+   "name": "ACB | Boom!"
+  },
+  {
+   "id": "77",
+   "name": "ACB | Kaboom!"
+  },
+  {
+   "id": "73",
+   "name": "ACB | Golden Boy"
+  },
+  {
+   "id": "72",
+   "name": "ACB | Undertaker 2.0"
+  },
+  {
+   "id": "71",
+   "name": "ACB | Déjà Vu"
+  },
+  {
+   "id": "70",
+   "name": "ACB | Perfect Recall"
+  },
+  {
+   "id": "114",
+   "name": "ACB | .. .- -- .- .-.. .. ...- ."
+  },
+  {
+   "id": "81",
+   "name": "ACB | Perfectionist"
+  },
+  {
+   "id": "91",
+   "name": "ACB | Il Principe"
+  },
+  {
+   "id": "52",
+   "name": "ACR | The Early Years"
+  },
+  {
+   "id": "53",
+   "name": "ACR | Best Served Cold"
+  },
+  {
+   "id": "54",
+   "name": "ACR | The Reluctant Assassin"
+  },
+  {
+   "id": "55",
+   "name": "ACR | Istanbul and Constantinople"
+  },
+  {
+   "id": "57",
+   "name": "ACR | Seal the Deal"
+  },
+  {
+   "id": "58",
+   "name": "ACR | The Prince"
+  },
+  {
+   "id": "59",
+   "name": "ACR | The Plot Thickens"
+  },
+  {
+   "id": "16",
+   "name": "ACR | Successes and Failures"
+  },
+  {
+   "id": "18",
+   "name": "ACR | Old Boss, New Boss"
+  },
+  {
+   "id": "19",
+   "name": "ACR | Priorities"
+  },
+  {
+   "id": "21",
+   "name": "ACR | Revelations"
+  },
+  {
+   "id": "24",
+   "name": "ACR | Capped"
+  },
+  {
+   "id": "25",
+   "name": "ACR | Worth A Thousand Words"
+  },
+  {
+   "id": "27",
+   "name": "ACR | Pyromaniac"
+  },
+  {
+   "id": "35",
+   "name": "ACR | A Friend Indeed"
+  },
+  {
+   "id": "36",
+   "name": "ACR | Tax Evasion"
+  },
+  {
+   "id": "46",
+   "name": "ACR | My Protégé"
+  },
+  {
+   "id": "37",
+   "name": "ACR | The Mentor"
+  },
+  {
+   "id": "38",
+   "name": "ACR | Lightning Strikes"
+  },
+  {
+   "id": "39",
+   "name": "ACR | Overkiller"
+  },
+  {
+   "id": "40",
+   "name": "ACR | Show-Off"
+  },
+  {
+   "id": "41",
+   "name": "ACR | Sage"
+  },
+  {
+   "id": "42",
+   "name": "ACR | Fast Fingers"
+  },
+  {
+   "id": "43",
+   "name": "ACR | Mosh Pit"
+  },
+  {
+   "id": "44",
+   "name": "ACR | Mouse Trap"
+  },
+  {
+   "id": "45",
+   "name": "ACR | Craft Maniac"
+  },
+  {
+   "id": "47",
+   "name": "ACR | Almost Flying"
+  },
+  {
+   "id": "48",
+   "name": "ACR | Silent But Deadly"
+  },
+  {
+   "id": "49",
+   "name": "ACR | I can see you"
+  },
+  {
+   "id": "50",
+   "name": "ACR | Monster's Dance"
+  },
+  {
+   "id": "51",
+   "name": "ACR | Bully"
+  },
+  {
+   "id": "23",
+   "name": "ACR | Holy Wisdom"
+  },
+  {
+   "id": "32",
+   "name": "ACR | Spider Assassin"
+  },
+  {
+   "id": "31",
+   "name": "ACR | Iron Curtain"
+  },
+  {
+   "id": "30",
+   "name": "ACR | Armchair General"
+  },
+  {
+   "id": "62",
+   "name": "ACR | Enter the Animus"
+  },
+  {
+   "id": "63",
+   "name": "ACR | Meet your maker"
+  },
+  {
+   "id": "56",
+   "name": "ACR | Escape To New York"
+  },
+  {
+   "id": "17",
+   "name": "ACR | The Rotten Apple"
+  },
+  {
+   "id": "20",
+   "name": "ACR | Are You Desmond Miles?"
+  },
+  {
+   "id": "60",
+   "name": "ACR | Part of the Creed"
+  },
+  {
+   "id": "61",
+   "name": "ACR | Jump they say"
+  },
+  {
+   "id": "64",
+   "name": "ACR | The Loop"
+  },
+  {
+   "id": "65",
+   "name": "ACR | Find all Pieces"
+  },
+  {
+   "id": "66",
+   "name": "ACR | Breaking the Loop"
+  },
+  {
+   "id": "67",
+   "name": "ACR | Save yourself"
+  },
+  {
+   "id": "68",
+   "name": "ACR | Impress Warren Vidic"
+  },
+  {
+   "id": "69",
+   "name": "ACR | Cross Styx without dying"
+  },
+  {
+   "id": "22",
+   "name": "ACR | Fond Memories"
+  }
+ ]
+}

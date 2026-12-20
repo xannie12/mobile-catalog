@@ -1,0 +1,102 @@
+{
+ "name": "Beast Quest",
+ "source": "TrueAchievements 24 list zipped in list order to catalog recipe IDs 1-24; story beasts in order, chests/side-quests interleaved, Beast Master and True Hero last",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "With My Bow"
+  },
+  {
+   "id": "24",
+   "name": "Hey Puppy!"
+  },
+  {
+   "id": "7",
+   "name": "Be Free, Ferno"
+  },
+  {
+   "id": "19",
+   "name": "Treasure Finder"
+  },
+  {
+   "id": "11",
+   "name": "Beast Hunter"
+  },
+  {
+   "id": "8",
+   "name": "Nanook Unchained"
+  },
+  {
+   "id": "18",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "14",
+   "name": "Tastes Like Swords"
+  },
+  {
+   "id": "9",
+   "name": "Open Your Eye"
+  },
+  {
+   "id": "15",
+   "name": "Tiny Knight"
+  },
+  {
+   "id": "17",
+   "name": "All That Glitters"
+  },
+  {
+   "id": "13",
+   "name": "Little Rock Holiday"
+  },
+  {
+   "id": "12",
+   "name": "Artful Adventure"
+  },
+  {
+   "id": "16",
+   "name": "You Call That Magic?"
+  },
+  {
+   "id": "5",
+   "name": "Strong Ally"
+  },
+  {
+   "id": "3",
+   "name": "Blood In My Veins"
+  },
+  {
+   "id": "6",
+   "name": "Hero of Avantia"
+  },
+  {
+   "id": "10",
+   "name": "Bounty Hunter"
+  },
+  {
+   "id": "23",
+   "name": "Battle Waltz"
+  },
+  {
+   "id": "22",
+   "name": "Broad Strike"
+  },
+  {
+   "id": "21",
+   "name": "Unharmed"
+  },
+  {
+   "id": "4",
+   "name": "Super Tom"
+  },
+  {
+   "id": "2",
+   "name": "Beast Master"
+  },
+  {
+   "id": "1",
+   "name": "True Hero"
+  }
+ ]
+}

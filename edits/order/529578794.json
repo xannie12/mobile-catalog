@@ -1,0 +1,46 @@
+{
+ "name": "Ben-Hur",
+ "source": "TrueAchievements 10-achievement list; catalog recipe events map BH_Ach_KillChariot=Spoils of the Victor, KillChariotWhip=Gauntlet of Might, LapUnder2x=Falcon's Swiftness (120s), WinRace=Mercury's Touch, WinRaceNoPotion=Mercury's Gale, LapUnder1x=Falcon's Ascension (60s), KillAllChariotsInRace=Executioner's Touch, Kill5ChariotsWhip=Emperor's Gauntlet, WinGame=Ben-Hur's Redemption (full season), KillAllChariotsInSeason=Emperor's Glory. Ordered by natural season route, single-race feats before season feats, Emperor's Glory last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Spoils of the Victor"
+  },
+  {
+   "id": "9",
+   "name": "Gauntlet of Might"
+  },
+  {
+   "id": "2",
+   "name": "Falcon's Swiftness"
+  },
+  {
+   "id": "7",
+   "name": "Mercury's Touch"
+  },
+  {
+   "id": "8",
+   "name": "Mercury's Gale"
+  },
+  {
+   "id": "3",
+   "name": "Falcon's Ascension"
+  },
+  {
+   "id": "5",
+   "name": "Executioner's Touch"
+  },
+  {
+   "id": "10",
+   "name": "Emperor's Gauntlet"
+  },
+  {
+   "id": "1",
+   "name": "Ben-Hur's Redemption"
+  },
+  {
+   "id": "6",
+   "name": "Emperor's Glory"
+  }
+ ]
+}

@@ -1,0 +1,494 @@
+{
+ "name": "Cities: Skylines - Windows 10 Edition",
+ "source": "TrueAchievements 122-achievement list (36 base plus DLC packs in list order) zipped to sorted catalog IDs 1-85,93-129. Ordered by natural city-building route: first city, info views, first tile, districts and policies, specialized zones, fire/police/prison and landfill services, education and pollution goals, unpopular-mayor and police-inspection feats, weekly income and transport lines, all city services, nine tiles and 100k population, happiness/crime/tax year-long goals, monuments and every building, 50 transport lines, then DLC packs in release order (Snowfall, Natural Disasters, Scenarios, Mass Transit, Green Cities, Parklife, Industries, Campus, Sunset Harbor, Airports, Plazas and Promenades, Financial Districts, Hotels and Retreats), and 1001 Nights last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Pioneer"
+  },
+  {
+   "id": "2",
+   "name": "Well Informed"
+  },
+  {
+   "id": "36",
+   "name": "SIMulated Town"
+  },
+  {
+   "id": "3",
+   "name": "City Planner"
+  },
+  {
+   "id": "4",
+   "name": "Lawmaker"
+  },
+  {
+   "id": "14",
+   "name": "Distroy"
+  },
+  {
+   "id": "33",
+   "name": "Leisure Suites"
+  },
+  {
+   "id": "34",
+   "name": "Playing With The Boys"
+  },
+  {
+   "id": "23",
+   "name": "Fire Watch"
+  },
+  {
+   "id": "24",
+   "name": "The Safest Town"
+  },
+  {
+   "id": "35",
+   "name": "Prison Break"
+  },
+  {
+   "id": "25",
+   "name": "Professional Dumper"
+  },
+  {
+   "id": "17",
+   "name": "Climbing the Social Ladder"
+  },
+  {
+   "id": "27",
+   "name": "Higher Education"
+  },
+  {
+   "id": "26",
+   "name": "Earthloving City"
+  },
+  {
+   "id": "18",
+   "name": "Unpopular Mayor"
+  },
+  {
+   "id": "20",
+   "name": "Frenetic Player"
+  },
+  {
+   "id": "19",
+   "name": "Rolling in Dough"
+  },
+  {
+   "id": "15",
+   "name": "City in Motion"
+  },
+  {
+   "id": "5",
+   "name": "Power at Your Fingertips"
+  },
+  {
+   "id": "28",
+   "name": "SIMulated City"
+  },
+  {
+   "id": "13",
+   "name": "Metropolis"
+  },
+  {
+   "id": "21",
+   "name": "Happy Town"
+  },
+  {
+   "id": "29",
+   "name": "Safe City"
+  },
+  {
+   "id": "30",
+   "name": "Power to the People"
+  },
+  {
+   "id": "31",
+   "name": "Make Them Pay"
+  },
+  {
+   "id": "22",
+   "name": "Tough City"
+  },
+  {
+   "id": "6",
+   "name": "Heavenly City"
+  },
+  {
+   "id": "7",
+   "name": "Medic!"
+  },
+  {
+   "id": "8",
+   "name": "A Huge Hadron"
+  },
+  {
+   "id": "9",
+   "name": "Beam Me Up"
+  },
+  {
+   "id": "10",
+   "name": "New Eden"
+  },
+  {
+   "id": "11",
+   "name": "Short Fuse"
+  },
+  {
+   "id": "12",
+   "name": "I Want It All"
+  },
+  {
+   "id": "16",
+   "name": "City in Motion 2"
+  },
+  {
+   "id": "37",
+   "name": "Are They Naked In There?"
+  },
+  {
+   "id": "38",
+   "name": "Get Your Snowshoes Ready!"
+  },
+  {
+   "id": "39",
+   "name": "Here's A Tram"
+  },
+  {
+   "id": "40",
+   "name": "I Love Trams!"
+  },
+  {
+   "id": "41",
+   "name": "Speed Up!"
+  },
+  {
+   "id": "42",
+   "name": "The Plowmaster"
+  },
+  {
+   "id": "43",
+   "name": "Singing In The-"
+  },
+  {
+   "id": "44",
+   "name": "Does My Bum Look Big In This?"
+  },
+  {
+   "id": "45",
+   "name": "Foggy Weather"
+  },
+  {
+   "id": "46",
+   "name": "It's Wintertime!"
+  },
+  {
+   "id": "47",
+   "name": "Thunder and Lightning"
+  },
+  {
+   "id": "48",
+   "name": "Twist and Shout"
+  },
+  {
+   "id": "49",
+   "name": "Run, Bambi!"
+  },
+  {
+   "id": "50",
+   "name": "Drop the Base"
+  },
+  {
+   "id": "51",
+   "name": "It's Heading Right For Us!"
+  },
+  {
+   "id": "52",
+   "name": "We Need Snorkels!"
+  },
+  {
+   "id": "53",
+   "name": "Shake It Up!"
+  },
+  {
+   "id": "54",
+   "name": "Eternal City"
+  },
+  {
+   "id": "55",
+   "name": "What the...?"
+  },
+  {
+   "id": "56",
+   "name": "We Have A Winner!"
+  },
+  {
+   "id": "57",
+   "name": "The Underdog"
+  },
+  {
+   "id": "58",
+   "name": "Blimp? Blimp."
+  },
+  {
+   "id": "59",
+   "name": "Put Some Blimp In Your Blimp"
+  },
+  {
+   "id": "60",
+   "name": "Clark Cable"
+  },
+  {
+   "id": "61",
+   "name": "Cables Galore"
+  },
+  {
+   "id": "62",
+   "name": "Rejoice and Be Ferry"
+  },
+  {
+   "id": "63",
+   "name": "Ferry Faerie"
+  },
+  {
+   "id": "64",
+   "name": "Triorail"
+  },
+  {
+   "id": "65",
+   "name": "Not So Mono"
+  },
+  {
+   "id": "66",
+   "name": "Combo Breaker!"
+  },
+  {
+   "id": "67",
+   "name": "Totally in Motion"
+  },
+  {
+   "id": "68",
+   "name": "Nomen Est Omen"
+  },
+  {
+   "id": "69",
+   "name": "It's Called Steve"
+  },
+  {
+   "id": "70",
+   "name": "Centurion"
+  },
+  {
+   "id": "71",
+   "name": "Reporting!"
+  },
+  {
+   "id": "72",
+   "name": "Super Self-Sufficient"
+  },
+  {
+   "id": "73",
+   "name": "Organistic"
+  },
+  {
+   "id": "74",
+   "name": "I To The T"
+  },
+  {
+   "id": "75",
+   "name": "Friendly Teaching"
+  },
+  {
+   "id": "76",
+   "name": "Green Energy"
+  },
+  {
+   "id": "77",
+   "name": "Greenest City"
+  },
+  {
+   "id": "78",
+   "name": "The Park To Rule All Parks"
+  },
+  {
+   "id": "79",
+   "name": "Parking Not Forbidden"
+  },
+  {
+   "id": "80",
+   "name": "Z00"
+  },
+  {
+   "id": "81",
+   "name": "Ambulare"
+  },
+  {
+   "id": "82",
+   "name": "Maintain That Park"
+  },
+  {
+   "id": "83",
+   "name": "Coaster Tycoon"
+  },
+  {
+   "id": "84",
+   "name": "Naturally"
+  },
+  {
+   "id": "85",
+   "name": "Sights To Be Seen"
+  },
+  {
+   "id": "93",
+   "name": "Full Capacity"
+  },
+  {
+   "id": "94",
+   "name": "Industry Tycoon"
+  },
+  {
+   "id": "95",
+   "name": "Offshore Assets"
+  },
+  {
+   "id": "96",
+   "name": "Postman"
+  },
+  {
+   "id": "97",
+   "name": "Scaling Up"
+  },
+  {
+   "id": "98",
+   "name": "Serial Investor"
+  },
+  {
+   "id": "99",
+   "name": "Just Tolling"
+  },
+  {
+   "id": "100",
+   "name": "Academic Scholar"
+  },
+  {
+   "id": "101",
+   "name": "Distinguished Academics"
+  },
+  {
+   "id": "102",
+   "name": "For For-Profit Education!"
+  },
+  {
+   "id": "103",
+   "name": "Education Nation"
+  },
+  {
+   "id": "104",
+   "name": "Higher Learning"
+  },
+  {
+   "id": "105",
+   "name": "Student Housing Project"
+  },
+  {
+   "id": "106",
+   "name": "Varsity Sports Patron"
+  },
+  {
+   "id": "107",
+   "name": "Aquaculture"
+  },
+  {
+   "id": "108",
+   "name": "Come Fly With Me!"
+  },
+  {
+   "id": "109",
+   "name": "Multidisciplinary Transport Tycoon"
+  },
+  {
+   "id": "110",
+   "name": "The Waters of Our Lives"
+  },
+  {
+   "id": "111",
+   "name": "Trolleyface"
+  },
+  {
+   "id": "112",
+   "name": "World of Rotorcraft"
+  },
+  {
+   "id": "113",
+   "name": "Fisher King"
+  },
+  {
+   "id": "114",
+   "name": "Airline Tycoon"
+  },
+  {
+   "id": "115",
+   "name": "Airlifter"
+  },
+  {
+   "id": "116",
+   "name": "Airport Architect"
+  },
+  {
+   "id": "117",
+   "name": "Airfield Expertise"
+  },
+  {
+   "id": "118",
+   "name": "High-cost-carrier"
+  },
+  {
+   "id": "119",
+   "name": "The Sweetest City"
+  },
+  {
+   "id": "120",
+   "name": "Garbage Collection Issues"
+  },
+  {
+   "id": "121",
+   "name": "Very Focused"
+  },
+  {
+   "id": "122",
+   "name": "Can't Buy Me Love"
+  },
+  {
+   "id": "123",
+   "name": "All In"
+  },
+  {
+   "id": "124",
+   "name": "Cash Flow"
+  },
+  {
+   "id": "125",
+   "name": "So Much Cash!"
+  },
+  {
+   "id": "126",
+   "name": "No risk, no fun!"
+  },
+  {
+   "id": "127",
+   "name": "Very Accommodating"
+  },
+  {
+   "id": "128",
+   "name": "Peak Season"
+  },
+  {
+   "id": "129",
+   "name": "Fully Booked!"
+  },
+  {
+   "id": "32",
+   "name": "1001 Nights"
+  }
+ ]
+}

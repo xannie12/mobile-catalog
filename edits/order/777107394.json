@@ -1,0 +1,58 @@
+{
+ "name": "DayZ",
+ "source": "XboxDB 13-achievement list zipped to catalog IDs 0-12, cross-checked against recipe events (0 eat+drink ActionIds, 2 first infected kill, 7 350m Marksman kill, 8 soldier-rank Pacify kill, 11 melee kills, 12 headshot kills). Ordered by natural survival route: eat/drink and first infected kill, gear up, cook/fire/shave/gut deer, soldier and headshot kills, then the long survivor grinds (melee, handcuffs, bandaging others) last.",
+ "achievements": [
+  {
+   "id": "0",
+   "name": "Bodily needs"
+  },
+  {
+   "id": "2",
+   "name": "Act of mercy"
+  },
+  {
+   "id": "1",
+   "name": "Geared"
+  },
+  {
+   "id": "3",
+   "name": "Field cook"
+  },
+  {
+   "id": "4",
+   "name": "I'm the firestarter"
+  },
+  {
+   "id": "5",
+   "name": "Babyface"
+  },
+  {
+   "id": "6",
+   "name": "Natural instincts"
+  },
+  {
+   "id": "8",
+   "name": "Pacify"
+  },
+  {
+   "id": "12",
+   "name": "Lobotomy"
+  },
+  {
+   "id": "7",
+   "name": "Marksman"
+  },
+  {
+   "id": "11",
+   "name": "Close and personal"
+  },
+  {
+   "id": "10",
+   "name": "You have the right..."
+  },
+  {
+   "id": "9",
+   "name": "Heal the world"
+  }
+ ]
+}

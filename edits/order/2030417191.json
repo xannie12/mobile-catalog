@@ -1,0 +1,58 @@
+{
+ "name": "Bridge Constructor: The Walking Dead",
+ "source": "XboxDB 13-achievement list verified; catalog recipe IDs deadland/hardcommute/urbanescapade/higherorder/tothehills, pennypincher..austerityace, trainingday/aherdsworth/grimreaper confirm IDs 1-13 in list order. Ordered Training Day (first kill) first, then each chapter followed by its excellent-resource-management achievement, with 100/400 kill thresholds last.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "Training Day"
+  },
+  {
+   "id": "1",
+   "name": "Dead Land"
+  },
+  {
+   "id": "6",
+   "name": "Penny Pincher"
+  },
+  {
+   "id": "2",
+   "name": "Hard Commute"
+  },
+  {
+   "id": "7",
+   "name": "Frugal Fox"
+  },
+  {
+   "id": "3",
+   "name": "Urban Escapade"
+  },
+  {
+   "id": "8",
+   "name": "Budget Boss"
+  },
+  {
+   "id": "4",
+   "name": "Higher Order"
+  },
+  {
+   "id": "9",
+   "name": "Savings Savior"
+  },
+  {
+   "id": "5",
+   "name": "To The Hills"
+  },
+  {
+   "id": "10",
+   "name": "Austerity Ace"
+  },
+  {
+   "id": "12",
+   "name": "A Herd's Worth"
+  },
+  {
+   "id": "13",
+   "name": "Grim Reaper"
+  }
+ ]
+}

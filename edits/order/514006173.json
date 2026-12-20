@@ -1,0 +1,286 @@
+{
+ "name": "Batman: Return to Arkham - Arkham City",
+ "source": "XboxDB 70 list in ID order; story and side missions, Riddler hostages ascending, Harley Quinn's Revenge, challenge medals, NG+/Perfect Knight - Day 2, DLC character medals last",
+ "achievements": [
+  {
+   "id": "52",
+   "name": "Arkham City Sirens"
+  },
+  {
+   "id": "1",
+   "name": "I'm Batman"
+  },
+  {
+   "id": "2",
+   "name": "Acid Bath"
+  },
+  {
+   "id": "21",
+   "name": "Ring Ring"
+  },
+  {
+   "id": "19",
+   "name": "Distress Flare"
+  },
+  {
+   "id": "28",
+   "name": "IQ Test"
+  },
+  {
+   "id": "3",
+   "name": "Savior"
+  },
+  {
+   "id": "4",
+   "name": "Chimney Sweep"
+  },
+  {
+   "id": "5",
+   "name": "One-Armed Bandit"
+  },
+  {
+   "id": "6",
+   "name": "Communication Breakdown"
+  },
+  {
+   "id": "7",
+   "name": "Gladiator"
+  },
+  {
+   "id": "8",
+   "name": "Wrecking Ball"
+  },
+  {
+   "id": "9",
+   "name": "Lost And Found"
+  },
+  {
+   "id": "10",
+   "name": "Sandstorm"
+  },
+  {
+   "id": "11",
+   "name": "Hide And Seek"
+  },
+  {
+   "id": "12",
+   "name": "Ghost Train"
+  },
+  {
+   "id": "13",
+   "name": "Freefall"
+  },
+  {
+   "id": "14",
+   "name": "Exit Stage Right"
+  },
+  {
+   "id": "53",
+   "name": "Pick Pocket"
+  },
+  {
+   "id": "15",
+   "name": "Forensic Expert"
+  },
+  {
+   "id": "16",
+   "name": "Contract Terminated"
+  },
+  {
+   "id": "22",
+   "name": "Dial Z For Murder"
+  },
+  {
+   "id": "20",
+   "name": "Broken Toys"
+  },
+  {
+   "id": "23",
+   "name": "Stop the Clock"
+  },
+  {
+   "id": "24",
+   "name": "Bargaining Chip"
+  },
+  {
+   "id": "18",
+   "name": "Mystery Stalker"
+  },
+  {
+   "id": "17",
+   "name": "Serial Killer"
+  },
+  {
+   "id": "25",
+   "name": "AR Knight"
+  },
+  {
+   "id": "29",
+   "name": "Conundrum"
+  },
+  {
+   "id": "30",
+   "name": "Mastermind"
+  },
+  {
+   "id": "31",
+   "name": "Puzzler"
+  },
+  {
+   "id": "32",
+   "name": "Intellectual"
+  },
+  {
+   "id": "33",
+   "name": "Brainteaser"
+  },
+  {
+   "id": "34",
+   "name": "Genius"
+  },
+  {
+   "id": "26",
+   "name": "Fully Loaded"
+  },
+  {
+   "id": "27",
+   "name": "Aggravated Assault"
+  },
+  {
+   "id": "47",
+   "name": "50x Combo"
+  },
+  {
+   "id": "49",
+   "name": "Gadget Attack"
+  },
+  {
+   "id": "46",
+   "name": "Catch"
+  },
+  {
+   "id": "44",
+   "name": "Pay Your Respects"
+  },
+  {
+   "id": "43",
+   "name": "Gotham Base Jumper"
+  },
+  {
+   "id": "54",
+   "name": "Family Jewels"
+  },
+  {
+   "id": "51",
+   "name": "Sphinx' Riddle"
+  },
+  {
+   "id": "61",
+   "name": "Lost Property"
+  },
+  {
+   "id": "62",
+   "name": "Breaking and Entering"
+  },
+  {
+   "id": "63",
+   "name": "How's It Hanging?"
+  },
+  {
+   "id": "64",
+   "name": "The Last Laugh"
+  },
+  {
+   "id": "65",
+   "name": "Frequent Flyer"
+  },
+  {
+   "id": "66",
+   "name": "Battering Ram"
+  },
+  {
+   "id": "67",
+   "name": "Snap To It"
+  },
+  {
+   "id": "68",
+   "name": "Bomb Squad"
+  },
+  {
+   "id": "69",
+   "name": "A Few New Tricks"
+  },
+  {
+   "id": "70",
+   "name": "Party's Over"
+  },
+  {
+   "id": "41",
+   "name": "Flawless Freeflow Fighter 2.0"
+  },
+  {
+   "id": "35",
+   "name": "Bronze Revenge"
+  },
+  {
+   "id": "38",
+   "name": "Campaign Bronze"
+  },
+  {
+   "id": "36",
+   "name": "Silver Revenge"
+  },
+  {
+   "id": "39",
+   "name": "Campaign Silver"
+  },
+  {
+   "id": "37",
+   "name": "Gold Revenge"
+  },
+  {
+   "id": "40",
+   "name": "Campaign Gold"
+  },
+  {
+   "id": "48",
+   "name": "Perfect Freeflow 2.0"
+  },
+  {
+   "id": "42",
+   "name": "Twice Nightly"
+  },
+  {
+   "id": "45",
+   "name": "Storyteller"
+  },
+  {
+   "id": "50",
+   "name": "Perfect Knight - Day 2"
+  },
+  {
+   "id": "55",
+   "name": "Feline Revenge"
+  },
+  {
+   "id": "56",
+   "name": "Campaign Kitty"
+  },
+  {
+   "id": "57",
+   "name": "Robin Revenge"
+  },
+  {
+   "id": "58",
+   "name": "Campaign Wonder"
+  },
+  {
+   "id": "59",
+   "name": "Nightwing Revenge"
+  },
+  {
+   "id": "60",
+   "name": "Campaign Nightwing"
+  }
+ ]
+}

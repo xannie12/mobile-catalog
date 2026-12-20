@@ -1,0 +1,94 @@
+{
+ "name": "Crimsonland",
+ "source": "XboxDB 22-achievement list in ID order 1-22, confirmed by catalog recipe event names (CHAPTER_1-7, HARDCORE, GRIM, NOT_A_SCRATCH, IMPALER, PACK_RAT, CHAIN_MASTER, HOME_WRECKER, GIBBER, PERKY, SURVIVOR_1/2, ARMS_RACE, RUSH, BLITZ, NUKEFISM). Ordered by natural route: Normal chapters 1-7 with in-quest feats (gibs, chains, Impaler in Ch2Q5, nests) along the way, then the score modes in ascending difficulty (Survival 250k/500k, Weapon Picker, Rush, Blitz, Nukefism), blowtorch/perk grinds, full-health Normal sweep, and Hardcore then Grim completions last.",
+ "achievements": [
+  {
+   "id": "14",
+   "name": "Bloody Good Time"
+  },
+  {
+   "id": "1",
+   "name": "Chapter 1 Complete"
+  },
+  {
+   "id": "12",
+   "name": "Master of Chains"
+  },
+  {
+   "id": "2",
+   "name": "Chapter 2 Complete"
+  },
+  {
+   "id": "10",
+   "name": "Impaler"
+  },
+  {
+   "id": "3",
+   "name": "Chapter 3 Complete"
+  },
+  {
+   "id": "13",
+   "name": "Home Wrecker"
+  },
+  {
+   "id": "4",
+   "name": "Chapter 4 Complete"
+  },
+  {
+   "id": "5",
+   "name": "Chapter 5 Complete"
+  },
+  {
+   "id": "6",
+   "name": "Chapter 6 Complete"
+  },
+  {
+   "id": "22",
+   "name": "Chapter 7 Complete"
+  },
+  {
+   "id": "16",
+   "name": "Little Survivor"
+  },
+  {
+   "id": "17",
+   "name": "Mr Survivor"
+  },
+  {
+   "id": "18",
+   "name": "Arms Race"
+  },
+  {
+   "id": "19",
+   "name": "Feel the Rush"
+  },
+  {
+   "id": "20",
+   "name": "Quickly!"
+  },
+  {
+   "id": "21",
+   "name": "Booom"
+  },
+  {
+   "id": "11",
+   "name": "Smart Pack Rat"
+  },
+  {
+   "id": "15",
+   "name": "Perky"
+  },
+  {
+   "id": "9",
+   "name": "Not a Scratch"
+  },
+  {
+   "id": "7",
+   "name": "Club Hardcore"
+  },
+  {
+   "id": "8",
+   "name": "Grim Reaper"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "name": "Batman: The Telltale Series",
+ "source": "XboxDB 30-achievement full-series list verified identical (first/last chapter achievements and count) to the Episode 1 title set; episode/chapter order",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Welcome to Gotham"
+  },
+  {
+   "id": "2",
+   "name": "The One that Got Away"
+  },
+  {
+   "id": "3",
+   "name": "Meet the Press"
+  },
+  {
+   "id": "4",
+   "name": "World's Greatest Detective"
+  },
+  {
+   "id": "5",
+   "name": "Room with a View"
+  },
+  {
+   "id": "6",
+   "name": "Family Secrets"
+  },
+  {
+   "id": "7",
+   "name": "Broken Memories"
+  },
+  {
+   "id": "8",
+   "name": "The Children"
+  },
+  {
+   "id": "9",
+   "name": "A Big Fan"
+  },
+  {
+   "id": "10",
+   "name": "Two of a Kind"
+  },
+  {
+   "id": "11",
+   "name": "The Incumbent"
+  },
+  {
+   "id": "12",
+   "name": "Narrow Margins"
+  },
+  {
+   "id": "13",
+   "name": "State of the Union"
+  },
+  {
+   "id": "14",
+   "name": "A Man Unhinged"
+  },
+  {
+   "id": "15",
+   "name": "Hostile Takeover"
+  },
+  {
+   "id": "16",
+   "name": "Off the Rails"
+  },
+  {
+   "id": "17",
+   "name": "Third Wheel"
+  },
+  {
+   "id": "18",
+   "name": "The Best of Us"
+  },
+  {
+   "id": "19",
+   "name": "Price of Admission"
+  },
+  {
+   "id": "20",
+   "name": "A Serious House"
+  },
+  {
+   "id": "21",
+   "name": "Home Sweet Home"
+  },
+  {
+   "id": "22",
+   "name": "Back to Business"
+  },
+  {
+   "id": "23",
+   "name": "Another Night at the Office"
+  },
+  {
+   "id": "24",
+   "name": "The Good, the Bat, and the Ugly"
+  },
+  {
+   "id": "25",
+   "name": "Loose Ends"
+  },
+  {
+   "id": "26",
+   "name": "Revelations"
+  },
+  {
+   "id": "27",
+   "name": "On the Trail"
+  },
+  {
+   "id": "28",
+   "name": "The Legacy"
+  },
+  {
+   "id": "29",
+   "name": "Executive Decision"
+  },
+  {
+   "id": "30",
+   "name": "A New Day in Gotham"
+  }
+ ]
+}

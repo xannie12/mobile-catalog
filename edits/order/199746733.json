@@ -1,0 +1,150 @@
+{
+ "name": "Conan Exiles",
+ "source": "XboxDB 36-achievement list zipped to sorted catalog IDs 1-15,20-40, DLC secret slots identified from TrueAchievements (Isle of Siptah and sorcery achievements in list order). Ordered by natural route: Journey chapter 1, weapon/bed/building and level tiers 10-60 interleaved with altar, Wheel of Pain and thrall crafter, region bosses in travel order (crocodile, spider, highlands, sewer abomination, volcano, Hrungnir, Kinscourge, Undead Dragon, King Beneath), fall/skies/head-standing feats, then Isle of Siptah exploration, Maelstrom/surges, sigils and Eldarium crafting, Silver Key last.",
+ "achievements": [
+  {
+   "id": "29",
+   "name": "The Road of Kings"
+  },
+  {
+   "id": "7",
+   "name": "By this Axe I Rule!"
+  },
+  {
+   "id": "9",
+   "name": "O Sleeper Awake"
+  },
+  {
+   "id": "8",
+   "name": "The Scarlet Citadel"
+  },
+  {
+   "id": "1",
+   "name": "Hither Came the Exile..."
+  },
+  {
+   "id": "10",
+   "name": "The God in the Bowl"
+  },
+  {
+   "id": "2",
+   "name": "...A Scavenger…"
+  },
+  {
+   "id": "22",
+   "name": "The Snout in the Dark"
+  },
+  {
+   "id": "3",
+   "name": "...A Reaver…"
+  },
+  {
+   "id": "11",
+   "name": "What do I know of Cultured Ways?"
+  },
+  {
+   "id": "12",
+   "name": "The Gilt, The Craft and the Lie"
+  },
+  {
+   "id": "24",
+   "name": "Wolves Beyond the Border"
+  },
+  {
+   "id": "21",
+   "name": "From What Hell Have You Crawled?"
+  },
+  {
+   "id": "4",
+   "name": "...A Slayer…"
+  },
+  {
+   "id": "23",
+   "name": "The Haunter of the Pits"
+  },
+  {
+   "id": "25",
+   "name": "Dying Embers"
+  },
+  {
+   "id": "26",
+   "name": "The Cliffs Reel"
+  },
+  {
+   "id": "5",
+   "name": "...A Warrior…"
+  },
+  {
+   "id": "20",
+   "name": "Gods of the North"
+  },
+  {
+   "id": "15",
+   "name": "The Devil in Iron"
+  },
+  {
+   "id": "13",
+   "name": "The Hour of the Dragon"
+  },
+  {
+   "id": "14",
+   "name": "It is the King, or his ghost!"
+  },
+  {
+   "id": "6",
+   "name": "...A Champion…"
+  },
+  {
+   "id": "28",
+   "name": "The Tower of the Elephant"
+  },
+  {
+   "id": "27",
+   "name": "Iron Shadows in the Moon"
+  },
+  {
+   "id": "34",
+   "name": "The Gem in the Tower"
+  },
+  {
+   "id": "31",
+   "name": "The Temple"
+  },
+  {
+   "id": "30",
+   "name": "In the Vault"
+  },
+  {
+   "id": "32",
+   "name": "Beyond the Wall of Sleep"
+  },
+  {
+   "id": "33",
+   "name": "The Haunter of the Dark"
+  },
+  {
+   "id": "36",
+   "name": "Memory"
+  },
+  {
+   "id": "38",
+   "name": "From Beyond"
+  },
+  {
+   "id": "37",
+   "name": "The Shadow Out of Time"
+  },
+  {
+   "id": "35",
+   "name": "The Other Gods"
+  },
+  {
+   "id": "39",
+   "name": "The Outsider"
+  },
+  {
+   "id": "40",
+   "name": "The Silver Key"
+  }
+ ]
+}

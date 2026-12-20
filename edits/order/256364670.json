@@ -1,0 +1,90 @@
+{
+ "name": "Battlefield V",
+ "source": "XboxDB 21 list zipped in list order to sorted catalog recipe IDs; War Stories in order, multiplayer feats by rarity, score grind, Hardcore last",
+ "achievements": [
+  {
+   "id": "75",
+   "name": "Lovely"
+  },
+  {
+   "id": "76",
+   "name": "Store fuglar fanga ingi flugor"
+  },
+  {
+   "id": "77",
+   "name": "Ou La Mort"
+  },
+  {
+   "id": "72",
+   "name": "Storyteller"
+  },
+  {
+   "id": "91",
+   "name": "Last Man Standing"
+  },
+  {
+   "id": "79",
+   "name": "Enemy Attrition"
+  },
+  {
+   "id": "102",
+   "name": "Grim Reaper"
+  },
+  {
+   "id": "87",
+   "name": "Heads Down"
+  },
+  {
+   "id": "92",
+   "name": "Not On My Watch"
+  },
+  {
+   "id": "86",
+   "name": "Combat Engineer"
+  },
+  {
+   "id": "85",
+   "name": "Call \u2019em in!"
+  },
+  {
+   "id": "89",
+   "name": "Eager Beaver"
+  },
+  {
+   "id": "81",
+   "name": "Globetrotter"
+  },
+  {
+   "id": "83",
+   "name": "Fender Bender"
+  },
+  {
+   "id": "80",
+   "name": "Hoist the Flag"
+  },
+  {
+   "id": "78",
+   "name": "Off-hand"
+  },
+  {
+   "id": "88",
+   "name": "Jack of All Trades"
+  },
+  {
+   "id": "90",
+   "name": "Elite"
+  },
+  {
+   "id": "82",
+   "name": "Death from Above"
+  },
+  {
+   "id": "73",
+   "name": "Veteran"
+  },
+  {
+   "id": "74",
+   "name": "Sins of the Fathers"
+  }
+ ]
+}

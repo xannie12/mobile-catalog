@@ -1,0 +1,154 @@
+{
+ "name": "Dangun Feveron",
+ "source": "XboxDB 37-achievement list in ID order 1-37, confirmed by catalog recipe medal event names (YOU_ARE_A_DANCE_STAR, ARCADE, FEVER, SUPER_EASY, GRAZIE/Tea Time, ship and stage medals, score and On Stage medals). Ordered by natural route: start each mode and the secret ships, stage clears 1-4 with miss/auto-bomb/extend/full-stock feats, Don't Leave Me Alone, Super Easy clear and no-hit Graduate, 999 cyborgs and exactly-777, restart code and Harvest Festival in Time Attack, no-hit Time Attack, final-stage clears with each ship and speed level, score tiers 1M then 10M, Fever and Arcade clears, Dance Master last.",
+ "achievements": [
+  {
+   "id": "35",
+   "name": "Easy On Stage"
+  },
+  {
+   "id": "26",
+   "name": "Opening ceremony"
+  },
+  {
+   "id": "23",
+   "name": "Noooooooooooooo!!"
+  },
+  {
+   "id": "19",
+   "name": "DANCING BOMBER"
+  },
+  {
+   "id": "29",
+   "name": "Watch Out!!"
+  },
+  {
+   "id": "16",
+   "name": "Don't Leave Me Alone."
+  },
+  {
+   "id": "20",
+   "name": "HELLO Mr.CYBORG"
+  },
+  {
+   "id": "21",
+   "name": "BAROFEVER"
+  },
+  {
+   "id": "22",
+   "name": "SOUL SUPERMARKET"
+  },
+  {
+   "id": "27",
+   "name": "Not If I Bomb You First...!"
+  },
+  {
+   "id": "18",
+   "name": "Gotcha!"
+  },
+  {
+   "id": "30",
+   "name": "Use Them Carefully..."
+  },
+  {
+   "id": "28",
+   "name": "Fever Millionaire"
+  },
+  {
+   "id": "34",
+   "name": "Arcade On Stage"
+  },
+  {
+   "id": "24",
+   "name": "Uotaro's Makin' Money"
+  },
+  {
+   "id": "25",
+   "name": "Poko is a Cutey, Honey"
+  },
+  {
+   "id": "36",
+   "name": "Fever On Stage"
+  },
+  {
+   "id": "37",
+   "name": "Custom On Stage"
+  },
+  {
+   "id": "4",
+   "name": "Super Easy Mode Clear"
+  },
+  {
+   "id": "5",
+   "name": "Tea Time's Over"
+  },
+  {
+   "id": "17",
+   "name": "Super Easy Graduate"
+  },
+  {
+   "id": "11",
+   "name": "999 Disco Fans!"
+  },
+  {
+   "id": "32",
+   "name": "Cyborg Fever 7"
+  },
+  {
+   "id": "33",
+   "name": "Use the Restart Feature Too!"
+  },
+  {
+   "id": "31",
+   "name": "Harvest Festival"
+  },
+  {
+   "id": "12",
+   "name": "Beautiful 3 Minute Dance"
+  },
+  {
+   "id": "6",
+   "name": "Afro"
+  },
+  {
+   "id": "7",
+   "name": "McCoy"
+  },
+  {
+   "id": "8",
+   "name": "Stephanie"
+  },
+  {
+   "id": "9",
+   "name": "Uotaro"
+  },
+  {
+   "id": "10",
+   "name": "Poko"
+  },
+  {
+   "id": "13",
+   "name": "Speedy Speed Boy"
+  },
+  {
+   "id": "14",
+   "name": "Slowy Slow Boy"
+  },
+  {
+   "id": "15",
+   "name": "Fever 10 Millionaire"
+  },
+  {
+   "id": "3",
+   "name": "Fever Mode Clear"
+  },
+  {
+   "id": "2",
+   "name": "Arcade Mode Clear"
+  },
+  {
+   "id": "1",
+   "name": "Dance Master"
+  }
+ ]
+}

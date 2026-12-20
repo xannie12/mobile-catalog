@@ -1,0 +1,110 @@
+{
+ "name": "Bridge Constructor Portal",
+ "source": "XboxDB 26-achievement list verified (base 16 + Portal Proficiency DLC 10), secret slots 23/25/26 identified from TrueAchievements/XCT numbering (Portal Deficiency Certificate, Deliverance from Non-delivery, Condolence Letter Delivery Boom); catalog recipe AchievementId achievement1-26 confirms IDs 1-26 in list order. Ordered first turret, base chapters with convoy/portal-transition thresholds ascending and portal feats, then Portal Proficiency chapters/convoy thresholds and its secret feats last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "No Hard Feelings"
+  },
+  {
+   "id": "1",
+   "name": "Extended Testing Opportunity"
+  },
+  {
+   "id": "11",
+   "name": "66% Loss"
+  },
+  {
+   "id": "2",
+   "name": "Food and Artificial Sunlight"
+  },
+  {
+   "id": "3",
+   "name": "Post-Insignificance"
+  },
+  {
+   "id": "12",
+   "name": "66% Delivery"
+  },
+  {
+   "id": "4",
+   "name": "Official Pre-Admittance"
+  },
+  {
+   "id": "14",
+   "name": "For Science!"
+  },
+  {
+   "id": "16",
+   "name": "You monster."
+  },
+  {
+   "id": "5",
+   "name": "Full Chief Custodian candidate"
+  },
+  {
+   "id": "6",
+   "name": "Spectacularly Lonely"
+  },
+  {
+   "id": "13",
+   "name": "0% Non-Delivery"
+  },
+  {
+   "id": "7",
+   "name": "Centrifugal Convoy Adjustment System"
+  },
+  {
+   "id": "8",
+   "name": "Entry-Exit Relay Repeater System"
+  },
+  {
+   "id": "10",
+   "name": "Aerial Mobility Support System"
+  },
+  {
+   "id": "15",
+   "name": "For More Science!"
+  },
+  {
+   "id": "17",
+   "name": "Principals of Portalability"
+  },
+  {
+   "id": "20",
+   "name": "Convoyability 10"
+  },
+  {
+   "id": "18",
+   "name": "Criação de Túneis Avançada"
+  },
+  {
+   "id": "21",
+   "name": "Convoyability 20"
+  },
+  {
+   "id": "19",
+   "name": "Profound Portal Proficiency"
+  },
+  {
+   "id": "22",
+   "name": "Convoyability 30"
+  },
+  {
+   "id": "23",
+   "name": "Portal Deficiency Certificate"
+  },
+  {
+   "id": "24",
+   "name": "Tunneling at Full Capacity"
+  },
+  {
+   "id": "25",
+   "name": "Deliverance from Non-delivery"
+  },
+  {
+   "id": "26",
+   "name": "Condolence Letter Delivery Boom"
+  }
+ ]
+}
