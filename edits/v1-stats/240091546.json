@@ -51,8 +51,7 @@
       "Target": "REPLACEDATA",
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeated\",\"serviceConfigId\":\"f2220100-f81b-411c-8d12-4e7c0e4f819a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":240091546,\"userId\":\"REPLACEXUID\",\"ver\":1,\"measurements\":{\"EndllessKills\":\"STATPAYLOADINPUT\"}}}"
      }
-    },
-    "Source": "Events.man"
+    }
    },
    "TimeAttackKills": {
     "Type": "Integer",
