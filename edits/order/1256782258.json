@@ -1,0 +1,342 @@
+{
+ "name": "Fallout 4",
+ "source": "TrueAchievements/Exophase Xbox list for ID-name mapping (84, base 50 + 6 DLC packs); main quest first (War Never Changes through faction joins/quests to Nuclear Option/Nuclear Family/Prepared for the Future), then base side/collectible/level in Xbox list order, then DLC in release order (Automatron, Wasteland Workshop, Far Harbor, Contraptions, Vault-Tec, Nuka-World) with each pack's story quests before its side/collectible",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "War Never Changes"
+  },
+  {
+   "id": "2",
+   "name": "When Freedom Calls"
+  },
+  {
+   "id": "13",
+   "name": "The First Step"
+  },
+  {
+   "id": "14",
+   "name": "Taking Independence"
+  },
+  {
+   "id": "15",
+   "name": "Old Guns"
+  },
+  {
+   "id": "3",
+   "name": "Unlikely Valentine"
+  },
+  {
+   "id": "4",
+   "name": "Reunions"
+  },
+  {
+   "id": "16",
+   "name": "Semper Invicta"
+  },
+  {
+   "id": "19",
+   "name": "Tradecraft"
+  },
+  {
+   "id": "5",
+   "name": "Dangerous Minds"
+  },
+  {
+   "id": "6",
+   "name": "Hunter/Hunted"
+  },
+  {
+   "id": "7",
+   "name": "The Molecular Level"
+  },
+  {
+   "id": "9",
+   "name": "Institutionalized"
+  },
+  {
+   "id": "10",
+   "name": "Mankind-Redefined"
+  },
+  {
+   "id": "20",
+   "name": "Underground Undercover"
+  },
+  {
+   "id": "17",
+   "name": "Blind Betrayal"
+  },
+  {
+   "id": "11",
+   "name": "Powering Up"
+  },
+  {
+   "id": "18",
+   "name": "Ad Victoriam"
+  },
+  {
+   "id": "21",
+   "name": "Rockets' Red Glare"
+  },
+  {
+   "id": "8",
+   "name": "The Nuclear Option"
+  },
+  {
+   "id": "12",
+   "name": "Nuclear Family"
+  },
+  {
+   "id": "50",
+   "name": "Prepared for the Future"
+  },
+  {
+   "id": "22",
+   "name": "Sanctuary"
+  },
+  {
+   "id": "23",
+   "name": "Community Organizer"
+  },
+  {
+   "id": "24",
+   "name": "Benevolent Leader"
+  },
+  {
+   "id": "25",
+   "name": "Gun-For-Hire"
+  },
+  {
+   "id": "26",
+   "name": "Mercenary"
+  },
+  {
+   "id": "27",
+   "name": "Scavver"
+  },
+  {
+   "id": "28",
+   "name": "What's Yours Is Mine"
+  },
+  {
+   "id": "29",
+   "name": "RobCo's Worst Nightmare"
+  },
+  {
+   "id": "30",
+   "name": "Armed and Dangerous"
+  },
+  {
+   "id": "31",
+   "name": "Wasteland D.I.Y."
+  },
+  {
+   "id": "32",
+   "name": "Never Go It Alone"
+  },
+  {
+   "id": "33",
+   "name": "Lovable"
+  },
+  {
+   "id": "34",
+   "name": "Fix-Er-Upper"
+  },
+  {
+   "id": "35",
+   "name": "Future Retro"
+  },
+  {
+   "id": "36",
+   "name": "…The Harder They Fall"
+  },
+  {
+   "id": "37",
+   "name": "Ranger Corps"
+  },
+  {
+   "id": "38",
+   "name": "Print's Not Dead"
+  },
+  {
+   "id": "39",
+   "name": "Prankster's Return"
+  },
+  {
+   "id": "40",
+   "name": "Masshole"
+  },
+  {
+   "id": "41",
+   "name": "Animal Control"
+  },
+  {
+   "id": "42",
+   "name": "Homerun!"
+  },
+  {
+   "id": "43",
+   "name": "Touchdown!"
+  },
+  {
+   "id": "44",
+   "name": "They're Not Dolls…"
+  },
+  {
+   "id": "45",
+   "name": "…They're Action Figures"
+  },
+  {
+   "id": "46",
+   "name": "Born Survivor"
+  },
+  {
+   "id": "47",
+   "name": "Commonwealth Citizen"
+  },
+  {
+   "id": "48",
+   "name": "Unstoppable Wanderer"
+  },
+  {
+   "id": "49",
+   "name": "Legend Of The Wastes"
+  },
+  {
+   "id": "51",
+   "name": "Mechanical Menace"
+  },
+  {
+   "id": "52",
+   "name": "Headhunting"
+  },
+  {
+   "id": "53",
+   "name": "Restoring Order"
+  },
+  {
+   "id": "54",
+   "name": "Robot Hunter"
+  },
+  {
+   "id": "55",
+   "name": "The Most Toys"
+  },
+  {
+   "id": "59",
+   "name": "Docile"
+  },
+  {
+   "id": "60",
+   "name": "Instigator"
+  },
+  {
+   "id": "61",
+   "name": "Trapper"
+  },
+  {
+   "id": "62",
+   "name": "Far From Home"
+  },
+  {
+   "id": "63",
+   "name": "Where You Belong"
+  },
+  {
+   "id": "64",
+   "name": "The Way Life Should Be"
+  },
+  {
+   "id": "65",
+   "name": "Cleansing The Land"
+  },
+  {
+   "id": "66",
+   "name": "Close To Home"
+  },
+  {
+   "id": "67",
+   "name": "The Islander's Almanac"
+  },
+  {
+   "id": "68",
+   "name": "Hooked"
+  },
+  {
+   "id": "69",
+   "name": "New England Vacationer"
+  },
+  {
+   "id": "70",
+   "name": "Push Back The Fog"
+  },
+  {
+   "id": "71",
+   "name": "Just Add Saltwater"
+  },
+  {
+   "id": "72",
+   "name": "Show Off"
+  },
+  {
+   "id": "73",
+   "name": "Time Out"
+  },
+  {
+   "id": "74",
+   "name": "Mass Production"
+  },
+  {
+   "id": "76",
+   "name": "Better Living Underground"
+  },
+  {
+   "id": "77",
+   "name": "Vault Dweller"
+  },
+  {
+   "id": "75",
+   "name": "Oversight"
+  },
+  {
+   "id": "84",
+   "name": "Taken for a Ride"
+  },
+  {
+   "id": "85",
+   "name": "The Grand Tour"
+  },
+  {
+   "id": "86",
+   "name": "Home Sweet Home"
+  },
+  {
+   "id": "87",
+   "name": "Power Play"
+  },
+  {
+   "id": "78",
+   "name": "Raiding for a Living"
+  },
+  {
+   "id": "79",
+   "name": "Diebrarian"
+  },
+  {
+   "id": "80",
+   "name": "Beverageer"
+  },
+  {
+   "id": "81",
+   "name": "Hostile Takeover"
+  },
+  {
+   "id": "82",
+   "name": "All Sugared Up"
+  },
+  {
+   "id": "83",
+   "name": "Eyes on the Prize"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "name": "Destiny 2",
+ "source": "TrueAchievements/GameFAQs Xbox list for ID-name mapping (23, base 13 + Forsaken 10, excl. PS platinum Traveler's Chosen; recipe UnlockAchievement0001-0023 = IDs 36-58 in list order); Red War progression first (level/subclasses, public events, Crucible, Nightfall, raid, Trials, exotics/challenges), then Forsaken campaign/Dreaming City/Nightfall/raid/Gambit, then Forsaken grind/collectible",
+ "achievements": [
+  {
+   "id": "36",
+   "name": "Long and Winding Road"
+  },
+  {
+   "id": "37",
+   "name": "Zavala's Lieutenant"
+  },
+  {
+   "id": "38",
+   "name": "Cayde's Pathfinder"
+  },
+  {
+   "id": "39",
+   "name": "Ikora's Protégé"
+  },
+  {
+   "id": "42",
+   "name": "The People's Hero"
+  },
+  {
+   "id": "41",
+   "name": "In A Flash"
+  },
+  {
+   "id": "40",
+   "name": "Show Me What You Got"
+  },
+  {
+   "id": "43",
+   "name": "Heart of Darkness"
+  },
+  {
+   "id": "46",
+   "name": "Belly Of The Beast"
+  },
+  {
+   "id": "47",
+   "name": "The Prestige"
+  },
+  {
+   "id": "48",
+   "name": "Lest Ye Be Judged"
+  },
+  {
+   "id": "44",
+   "name": "The Life Exotic"
+  },
+  {
+   "id": "45",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "57",
+   "name": "Nothing Left to Say"
+  },
+  {
+   "id": "53",
+   "name": "Heart of the Awoken"
+  },
+  {
+   "id": "56",
+   "name": "Darkness Falls"
+  },
+  {
+   "id": "58",
+   "name": "Wishing for the Best"
+  },
+  {
+   "id": "55",
+   "name": "High-Stakes Play"
+  },
+  {
+   "id": "49",
+   "name": "Legends Grow"
+  },
+  {
+   "id": "50",
+   "name": "Exotique"
+  },
+  {
+   "id": "51",
+   "name": "Seal the Deal"
+  },
+  {
+   "id": "52",
+   "name": "Fashion Statement"
+  },
+  {
+   "id": "54",
+   "name": "An Exotic Journey"
+  }
+ ]
+}

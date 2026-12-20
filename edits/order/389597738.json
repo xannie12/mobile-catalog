@@ -1,0 +1,158 @@
+{
+ "name": "Terraria",
+ "source": "TrueAchievements Terraria Xbox list (30 base + DLC packs through 1.4; catalog holds 38 of 39 pre-1.4.4 achievements, missing 23=Head in the Clouds) and Terraria Wiki achievements; catalog recipe triggers confirm ID-name mapping (1=AllTutorialTasksCompleted/Terraria Expert, 19=InTheSky/Into Orbit, 31=EmpressOfLight/Fae Flayer, 32=ZenithObtained/Infinity +1 Sword, 37=Deerclops/An Eye For An Eye). Ordered by natural progression: Guide/NPC/first night, vanity and space, Blood Moon/Goblin Army/Deerclops, Underworld/Rock Bottom, crafting/wiring/stat grinds, Hardmode and biome spread, Queen Slime and mechanical bosses, 1.4 items, NPC/pet/slime/armor/smelting completion, Zenith, Slayer of Worlds, all Guide quests last",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Terraria Student"
+  },
+  {
+   "id": "3",
+   "name": "No Hobo"
+  },
+  {
+   "id": "18",
+   "name": "You Can Do It!"
+  },
+  {
+   "id": "20",
+   "name": "Fashion Statement"
+  },
+  {
+   "id": "19",
+   "name": "Into Orbit"
+  },
+  {
+   "id": "28",
+   "name": "Bloodbath"
+  },
+  {
+   "id": "17",
+   "name": "Goblin Punter"
+  },
+  {
+   "id": "37",
+   "name": "An Eye For An Eye"
+  },
+  {
+   "id": "30",
+   "name": "To Hell and Back"
+  },
+  {
+   "id": "5",
+   "name": "Rock Bottom"
+  },
+  {
+   "id": "22",
+   "name": "Be Prepared"
+  },
+  {
+   "id": "15",
+   "name": "Marathon Medalist"
+  },
+  {
+   "id": "16",
+   "name": "Bulldozer"
+  },
+  {
+   "id": "24",
+   "name": "Blacksmith"
+  },
+  {
+   "id": "29",
+   "name": "Crafty"
+  },
+  {
+   "id": "27",
+   "name": "Wired Up"
+  },
+  {
+   "id": "9",
+   "name": "Topped Off"
+  },
+  {
+   "id": "8",
+   "name": "It's Hard"
+  },
+  {
+   "id": "11",
+   "name": "In the Hallow"
+  },
+  {
+   "id": "10",
+   "name": "Corruptible"
+  },
+  {
+   "id": "36",
+   "name": "Hey! Listen!"
+  },
+  {
+   "id": "34",
+   "name": "Just Desserts"
+  },
+  {
+   "id": "14",
+   "name": "Walk Without Rhythm"
+  },
+  {
+   "id": "12",
+   "name": "Double Vision"
+  },
+  {
+   "id": "13",
+   "name": "Prime Directive"
+  },
+  {
+   "id": "33",
+   "name": "Dead Men Tell No Tales"
+  },
+  {
+   "id": "35",
+   "name": "Boots of the Hero"
+  },
+  {
+   "id": "38",
+   "name": "Feast of Midas"
+  },
+  {
+   "id": "39",
+   "name": "Unusual Survival Strategies"
+  },
+  {
+   "id": "31",
+   "name": "Fae Flayer"
+  },
+  {
+   "id": "4",
+   "name": "Real Estate Agent"
+  },
+  {
+   "id": "21",
+   "name": "Pet Collector"
+  },
+  {
+   "id": "7",
+   "name": "Gelatin World Tour"
+  },
+  {
+   "id": "26",
+   "name": "Armory"
+  },
+  {
+   "id": "25",
+   "name": "I'm Smelting!"
+  },
+  {
+   "id": "32",
+   "name": "Infinity +1 Sword"
+  },
+  {
+   "id": "6",
+   "name": "Slayer of Worlds"
+  },
+  {
+   "id": "1",
+   "name": "Terraria Expert"
+  }
+ ]
+}

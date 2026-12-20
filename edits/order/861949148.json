@@ -1,0 +1,46 @@
+{
+ "name": "What Remains of Edith Finch",
+ "source": "TrueAchievements What Remains of Edith Finch story walkthrough unlock sequence (All Roads at the fork, Great Owl and Let Him Finish in Molly's story, Clear the Table in Barbara's, Wildlife Photographer in Sam's, G-R-E-G-O-R-Y in Gregory's, A Closer Look at the last peephole before Lewis, Everything Ends then Thanks, Johann! in credits, Loop-de-loop-de-loop replaying Calvin post-game); TA/XboxDB 10-achievement list gives ID-name mapping 1=Everything Ends through 10=Wildlife Photographer",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "All Roads"
+  },
+  {
+   "id": "4",
+   "name": "Great Owl"
+  },
+  {
+   "id": "5",
+   "name": "Let Him Finish"
+  },
+  {
+   "id": "6",
+   "name": "Clear the Table"
+  },
+  {
+   "id": "10",
+   "name": "Wildlife Photographer"
+  },
+  {
+   "id": "7",
+   "name": "G-R-E-G-O-R-Y"
+  },
+  {
+   "id": "2",
+   "name": "A Closer Look"
+  },
+  {
+   "id": "1",
+   "name": "Everything Ends"
+  },
+  {
+   "id": "8",
+   "name": "Thanks, Johann!"
+  },
+  {
+   "id": "9",
+   "name": "Loop-de-loop-de-loop"
+  }
+ ]
+}

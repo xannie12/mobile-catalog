@@ -1,0 +1,318 @@
+{
+ "name": "The Witcher 3: Wild Hunt",
+ "source": "TrueAchievements Xbox list (78, base 52 + 3 DLC packs) for names; catalog recipe Achievement values confirm ID-name mapping (6=LilacandGooseberries through 84=Goliath/David and Golyat, incl. 26=Finesse/Can't Touch This, 57=FundamentalsFirst/Even Odds, 58=TrialofGrasses/Mutant); main story first (Lilac and Gooseberries, Family Counselor, A Friend in Need, Necromancer, Something More, Xenonaut, King is Dead, difficulty), then subplots/contracts and base side/collectible in guide/list order, then Hearts of Stone story then side, then Blood and Wine story then side",
+ "achievements": [
+  {
+   "id": "6",
+   "name": "Lilac and Gooseberries"
+  },
+  {
+   "id": "9",
+   "name": "Family Counselor"
+  },
+  {
+   "id": "7",
+   "name": "A Friend in Need"
+  },
+  {
+   "id": "8",
+   "name": "Necromancer"
+  },
+  {
+   "id": "10",
+   "name": "Something More"
+  },
+  {
+   "id": "11",
+   "name": "Xenonaut"
+  },
+  {
+   "id": "12",
+   "name": "The King is Dead"
+  },
+  {
+   "id": "13",
+   "name": "Passed the Trial"
+  },
+  {
+   "id": "14",
+   "name": "Ran the Gauntlet"
+  },
+  {
+   "id": "15",
+   "name": "Walked the Path"
+  },
+  {
+   "id": "19",
+   "name": "Friends With Benefits"
+  },
+  {
+   "id": "17",
+   "name": "Kingmaker"
+  },
+  {
+   "id": "18",
+   "name": "Assassin of Kings"
+  },
+  {
+   "id": "20",
+   "name": "Full Crew"
+  },
+  {
+   "id": "16",
+   "name": "Geralt: The Professional"
+  },
+  {
+   "id": "51",
+   "name": "Shrieker"
+  },
+  {
+   "id": "52",
+   "name": "Fearless Vampire Slayer"
+  },
+  {
+   "id": "53",
+   "name": "Woodland Spirit"
+  },
+  {
+   "id": "54",
+   "name": "Fiend or Foe?"
+  },
+  {
+   "id": "55",
+   "name": "Ashes to Ashes"
+  },
+  {
+   "id": "56",
+   "name": "The Doppler Effect"
+  },
+  {
+   "id": "57",
+   "name": "Even Odds"
+  },
+  {
+   "id": "21",
+   "name": "Dendrologist"
+  },
+  {
+   "id": "22",
+   "name": "The Enemy of My Enemy"
+  },
+  {
+   "id": "23",
+   "name": "Humpty Dumpty"
+  },
+  {
+   "id": "24",
+   "name": "Environmentally Unfriendly"
+  },
+  {
+   "id": "25",
+   "name": "Kaer Morhen Trained"
+  },
+  {
+   "id": "26",
+   "name": "Can't Touch This!"
+  },
+  {
+   "id": "27",
+   "name": "That Is the Evilest Thing…"
+  },
+  {
+   "id": "28",
+   "name": "Butcher of Blaviken"
+  },
+  {
+   "id": "29",
+   "name": "Triple Threat"
+  },
+  {
+   "id": "30",
+   "name": "Brawler"
+  },
+  {
+   "id": "31",
+   "name": "Overkill"
+  },
+  {
+   "id": "32",
+   "name": "Master Marksman"
+  },
+  {
+   "id": "33",
+   "name": "What Was That?"
+  },
+  {
+   "id": "34",
+   "name": "Globetrotter"
+  },
+  {
+   "id": "35",
+   "name": "Pest Control"
+  },
+  {
+   "id": "36",
+   "name": "Card Collector"
+  },
+  {
+   "id": "37",
+   "name": "Gwent Master"
+  },
+  {
+   "id": "38",
+   "name": "Let's Cook!"
+  },
+  {
+   "id": "39",
+   "name": "Bombardier"
+  },
+  {
+   "id": "40",
+   "name": "Bookworm"
+  },
+  {
+   "id": "41",
+   "name": "Armed and Dangerous"
+  },
+  {
+   "id": "42",
+   "name": "Power Overwhelming"
+  },
+  {
+   "id": "43",
+   "name": "Brawl Master"
+  },
+  {
+   "id": "44",
+   "name": "Fast and Furious"
+  },
+  {
+   "id": "45",
+   "name": "Munchkin"
+  },
+  {
+   "id": "46",
+   "name": "Fire in the Hole"
+  },
+  {
+   "id": "48",
+   "name": "Fist of the South Star"
+  },
+  {
+   "id": "49",
+   "name": "Geralt and Friends"
+  },
+  {
+   "id": "50",
+   "name": "All In"
+  },
+  {
+   "id": "58",
+   "name": "Mutant"
+  },
+  {
+   "id": "59",
+   "name": "I'm Not Kissing That"
+  },
+  {
+   "id": "60",
+   "name": "Let the Good Times Roll!"
+  },
+  {
+   "id": "61",
+   "name": "Shopaholic"
+  },
+  {
+   "id": "62",
+   "name": "Curator of Nightmares"
+  },
+  {
+   "id": "63",
+   "name": "Pacta Sunt Servanda"
+  },
+  {
+   "id": "71",
+   "name": "Killed It"
+  },
+  {
+   "id": "64",
+   "name": "When It's Many Against One…"
+  },
+  {
+   "id": "65",
+   "name": "Return to Sender"
+  },
+  {
+   "id": "66",
+   "name": "Can Quit Anytime I Want"
+  },
+  {
+   "id": "67",
+   "name": "Wild Rose Dethorned"
+  },
+  {
+   "id": "68",
+   "name": "I Wore Ofieri Before It Was Cool"
+  },
+  {
+   "id": "69",
+   "name": "Moo-rderer"
+  },
+  {
+   "id": "70",
+   "name": "Rad Steez, Bro!"
+  },
+  {
+   "id": "72",
+   "name": "The Witcher's Gone South"
+  },
+  {
+   "id": "75",
+   "name": "A Knight to Remember"
+  },
+  {
+   "id": "76",
+   "name": "Embodiment of the Five Virtues"
+  },
+  {
+   "id": "73",
+   "name": "Last Action Hero"
+  },
+  {
+   "id": "74",
+   "name": "Kling of the Clink"
+  },
+  {
+   "id": "77",
+   "name": "Playing House"
+  },
+  {
+   "id": "78",
+   "name": "Turned Every Stone"
+  },
+  {
+   "id": "79",
+   "name": "I Have a Gwent Problem"
+  },
+  {
+   "id": "80",
+   "name": "The Grapes of Wrath Stomped"
+  },
+  {
+   "id": "81",
+   "name": "Dressed to Kill"
+  },
+  {
+   "id": "82",
+   "name": "Weapon \"W\""
+  },
+  {
+   "id": "83",
+   "name": "Hasta la Vista™"
+  },
+  {
+   "id": "84",
+   "name": "David and Golyat"
+  }
+ ]
+}

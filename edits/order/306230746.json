@@ -1,0 +1,202 @@
+{
+ "name": "Stardew Valley",
+ "source": "TrueAchievements Stardew Valley 49 list (40 base + 9 1.6 Update) and Stardew Valley Wiki achievements; catalog recipe events confirm ID-name mapping (1=AchievementGreenhorn through 49=AchievementPerfection). Ordered by natural farm progression: early earnings/help/fishing/crafting and first friendship, Year 1 Luau/Fair and mines bottom, house/friendship/cooking tiers, Community Center then movie theater, Ginger Island, museum/cooking/crafting/fishing/shipping completion, Qi dangerous mines and Infinity Blade, 10M earnings, all power books and Fector's Challenge, Joja route on a separate playthrough, Perfection last",
+ "achievements": [
+  {
+   "id": "26",
+   "name": "Gofer"
+  },
+  {
+   "id": "1",
+   "name": "Greenhorn"
+  },
+  {
+   "id": "21",
+   "name": "Fisherman"
+  },
+  {
+   "id": "18",
+   "name": "D.I.Y."
+  },
+  {
+   "id": "7",
+   "name": "A New Friend"
+  },
+  {
+   "id": "13",
+   "name": "Cook"
+  },
+  {
+   "id": "25",
+   "name": "Treasure Trove"
+  },
+  {
+   "id": "16",
+   "name": "Moving Up"
+  },
+  {
+   "id": "2",
+   "name": "Cowpoke"
+  },
+  {
+   "id": "44",
+   "name": "An Unforgettable Soup"
+  },
+  {
+   "id": "43",
+   "name": "Blue Ribbon"
+  },
+  {
+   "id": "32",
+   "name": "The Bottom"
+  },
+  {
+   "id": "38",
+   "name": "Singular Talent"
+  },
+  {
+   "id": "10",
+   "name": "Cliques"
+  },
+  {
+   "id": "19",
+   "name": "Artisan"
+  },
+  {
+   "id": "22",
+   "name": "Ol' Mariner"
+  },
+  {
+   "id": "27",
+   "name": "A Big Help"
+  },
+  {
+   "id": "3",
+   "name": "Homesteader"
+  },
+  {
+   "id": "8",
+   "name": "Best Friends"
+  },
+  {
+   "id": "11",
+   "name": "Networking"
+  },
+  {
+   "id": "14",
+   "name": "Sous Chef"
+  },
+  {
+   "id": "24",
+   "name": "Mother Catch"
+  },
+  {
+   "id": "28",
+   "name": "Polyculture"
+  },
+  {
+   "id": "29",
+   "name": "Monoculture"
+  },
+  {
+   "id": "33",
+   "name": "Local Legend"
+  },
+  {
+   "id": "42",
+   "name": "Two Thumbs Up"
+  },
+  {
+   "id": "17",
+   "name": "Living Large"
+  },
+  {
+   "id": "37",
+   "name": "Full House"
+  },
+  {
+   "id": "9",
+   "name": "The Beloved Farmer"
+  },
+  {
+   "id": "12",
+   "name": "Popular"
+  },
+  {
+   "id": "31",
+   "name": "Prairie King"
+  },
+  {
+   "id": "4",
+   "name": "Millionaire"
+  },
+  {
+   "id": "46",
+   "name": "A Distant Shore"
+  },
+  {
+   "id": "45",
+   "name": "Good Neighbors"
+  },
+  {
+   "id": "6",
+   "name": "A Complete Collection"
+  },
+  {
+   "id": "15",
+   "name": "Gourmet Chef"
+  },
+  {
+   "id": "20",
+   "name": "Craft Master"
+  },
+  {
+   "id": "23",
+   "name": "Master Angler"
+  },
+  {
+   "id": "30",
+   "name": "Full Shipment"
+  },
+  {
+   "id": "39",
+   "name": "Master Of The Five Ways"
+  },
+  {
+   "id": "35",
+   "name": "Mystery Of The Stardrops"
+  },
+  {
+   "id": "40",
+   "name": "Protector Of The Valley"
+  },
+  {
+   "id": "47",
+   "name": "Danger in the Deep"
+  },
+  {
+   "id": "48",
+   "name": "Infinite Power"
+  },
+  {
+   "id": "5",
+   "name": "Legend"
+  },
+  {
+   "id": "41",
+   "name": "Well-Read"
+  },
+  {
+   "id": "36",
+   "name": "Fector's Challenge"
+  },
+  {
+   "id": "34",
+   "name": "Joja Co. Member Of The Year"
+  },
+  {
+   "id": "49",
+   "name": "Perfection"
+  }
+ ]
+}

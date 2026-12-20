@@ -1,0 +1,186 @@
+{
+ "name": "Need for Speed",
+ "source": "TrueAchievements/Exophase Xbox list for ID-name mapping (45, base 30 + 5 update packs); icon story progression first (garage/REP, Build/Speed/Style/Outlaw/crew icons to Ultimate Icon), then base side/collectible in Xbox list order, then update packs in release order (Icons, Legends with Eddie's Challenge before REP 70, Showcase, Hot Rods, SpeedLists)",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Home Is Where Your Car Is"
+  },
+  {
+   "id": "18",
+   "name": "Early Days"
+  },
+  {
+   "id": "2",
+   "name": "Guidance From Amy"
+  },
+  {
+   "id": "3",
+   "name": "RWB"
+  },
+  {
+   "id": "4",
+   "name": "Iconic Builder"
+  },
+  {
+   "id": "5",
+   "name": "I am speed"
+  },
+  {
+   "id": "6",
+   "name": "Urban Outlaw"
+  },
+  {
+   "id": "7",
+   "name": "Fulfilling The Need"
+  },
+  {
+   "id": "8",
+   "name": "Training Wheels Off"
+  },
+  {
+   "id": "9",
+   "name": "Single Take Star"
+  },
+  {
+   "id": "10",
+   "name": "The Hoonigan"
+  },
+  {
+   "id": "11",
+   "name": "Unstoppable"
+  },
+  {
+   "id": "12",
+   "name": "Surprised? Me Neither"
+  },
+  {
+   "id": "13",
+   "name": "Above The Law"
+  },
+  {
+   "id": "14",
+   "name": "One For All..."
+  },
+  {
+   "id": "15",
+   "name": "Choo Choo!"
+  },
+  {
+   "id": "16",
+   "name": "... And All For One"
+  },
+  {
+   "id": "17",
+   "name": "The Ultimate Icon"
+  },
+  {
+   "id": "19",
+   "name": "Getting Noticed"
+  },
+  {
+   "id": "20",
+   "name": "Can I Get Your Autograph?"
+  },
+  {
+   "id": "24",
+   "name": "Tuned for Excellence"
+  },
+  {
+   "id": "25",
+   "name": "Social Scene"
+  },
+  {
+   "id": "26",
+   "name": "Triple Crown"
+  },
+  {
+   "id": "27",
+   "name": "Beyond Extreme"
+  },
+  {
+   "id": "28",
+   "name": "Full Power"
+  },
+  {
+   "id": "29",
+   "name": "Full House"
+  },
+  {
+   "id": "30",
+   "name": "Building Your Stable"
+  },
+  {
+   "id": "31",
+   "name": "That Perfect Moment"
+  },
+  {
+   "id": "32",
+   "name": "No filter"
+  },
+  {
+   "id": "33",
+   "name": "Serious Fun"
+  },
+  {
+   "id": "34",
+   "name": "Fanboi"
+  },
+  {
+   "id": "35",
+   "name": "Iconoclast"
+  },
+  {
+   "id": "36",
+   "name": "Mental Unblock"
+  },
+  {
+   "id": "38",
+   "name": "Eddie Is Back"
+  },
+  {
+   "id": "39",
+   "name": "Zero To Hero"
+  },
+  {
+   "id": "37",
+   "name": "Hit The Ceiling"
+  },
+  {
+   "id": "40",
+   "name": "Wrap Artist"
+  },
+  {
+   "id": "41",
+   "name": "Climbing the Ranks"
+  },
+  {
+   "id": "42",
+   "name": "Filter Addict"
+  },
+  {
+   "id": "43",
+   "name": "Kustom Kar"
+  },
+  {
+   "id": "44",
+   "name": "Wrap It Up"
+  },
+  {
+   "id": "45",
+   "name": "Drag Queen"
+  },
+  {
+   "id": "46",
+   "name": "Basic Bronze"
+  },
+  {
+   "id": "47",
+   "name": "Gold Plated"
+  },
+  {
+   "id": "48",
+   "name": "Speed Master"
+  }
+ ]
+}

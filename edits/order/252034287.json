@@ -1,0 +1,306 @@
+{
+ "name": "The Elder Scrolls V: Skyrim Special Edition",
+ "source": "TrueAchievements (75) / UESP Skyrim:Achievements Xbox list for ID-name mapping; main quest first (Unbound, Bleak Falls Barrow, Dragon Soul, Way of the Voice through Dragonslayer), then faction questlines (Companions, College, Thieves Guild, Dark Brotherhood, Civil War), then general side/collectible/level in Xbox list order, then Dawnguard, Hearthfire and Dragonborn in release order with story before side",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Unbound"
+  },
+  {
+   "id": "2",
+   "name": "Bleak Falls Barrow"
+  },
+  {
+   "id": "43",
+   "name": "Dragon Soul"
+  },
+  {
+   "id": "3",
+   "name": "The Way of the Voice"
+  },
+  {
+   "id": "4",
+   "name": "Diplomatic Immunity"
+  },
+  {
+   "id": "5",
+   "name": "Alduin's Wall"
+  },
+  {
+   "id": "6",
+   "name": "Elder Knowledge"
+  },
+  {
+   "id": "7",
+   "name": "The Fallen"
+  },
+  {
+   "id": "8",
+   "name": "Dragonslayer"
+  },
+  {
+   "id": "9",
+   "name": "Take Up Arms"
+  },
+  {
+   "id": "10",
+   "name": "Blood Oath"
+  },
+  {
+   "id": "11",
+   "name": "Glory of the Dead"
+  },
+  {
+   "id": "12",
+   "name": "Gatekeeper"
+  },
+  {
+   "id": "13",
+   "name": "Revealing the Unseen"
+  },
+  {
+   "id": "14",
+   "name": "The Eye of Magnus"
+  },
+  {
+   "id": "15",
+   "name": "Taking Care of Business"
+  },
+  {
+   "id": "16",
+   "name": "Darkness Returns"
+  },
+  {
+   "id": "17",
+   "name": "One with the Shadows"
+  },
+  {
+   "id": "18",
+   "name": "With Friends Like These…"
+  },
+  {
+   "id": "19",
+   "name": "Bound Until Death"
+  },
+  {
+   "id": "20",
+   "name": "Hail Sithis!"
+  },
+  {
+   "id": "21",
+   "name": "Taking Sides"
+  },
+  {
+   "id": "22",
+   "name": "War Hero"
+  },
+  {
+   "id": "23",
+   "name": "Hero of Skyrim"
+  },
+  {
+   "id": "24",
+   "name": "Sideways"
+  },
+  {
+   "id": "25",
+   "name": "Hero of the People"
+  },
+  {
+   "id": "26",
+   "name": "Hard Worker"
+  },
+  {
+   "id": "27",
+   "name": "Thief"
+  },
+  {
+   "id": "28",
+   "name": "Snake Tongue"
+  },
+  {
+   "id": "29",
+   "name": "Blessed"
+  },
+  {
+   "id": "30",
+   "name": "Standing Stones"
+  },
+  {
+   "id": "31",
+   "name": "Citizen"
+  },
+  {
+   "id": "32",
+   "name": "Wanted"
+  },
+  {
+   "id": "33",
+   "name": "Married"
+  },
+  {
+   "id": "34",
+   "name": "Artificer"
+  },
+  {
+   "id": "35",
+   "name": "Master Criminal"
+  },
+  {
+   "id": "36",
+   "name": "Golden Touch"
+  },
+  {
+   "id": "37",
+   "name": "Delver"
+  },
+  {
+   "id": "38",
+   "name": "Skill Master"
+  },
+  {
+   "id": "39",
+   "name": "Explorer"
+  },
+  {
+   "id": "40",
+   "name": "Reader"
+  },
+  {
+   "id": "41",
+   "name": "Daedric Influence"
+  },
+  {
+   "id": "42",
+   "name": "Oblivion Walker"
+  },
+  {
+   "id": "44",
+   "name": "Dragon Hunter"
+  },
+  {
+   "id": "45",
+   "name": "Words of Power"
+  },
+  {
+   "id": "46",
+   "name": "Thu'um Master"
+  },
+  {
+   "id": "47",
+   "name": "Apprentice"
+  },
+  {
+   "id": "48",
+   "name": "Adept"
+  },
+  {
+   "id": "49",
+   "name": "Expert"
+  },
+  {
+   "id": "50",
+   "name": "Master"
+  },
+  {
+   "id": "51",
+   "name": "Awakening"
+  },
+  {
+   "id": "52",
+   "name": "Beyond Death"
+  },
+  {
+   "id": "53",
+   "name": "Kindred Judgement"
+  },
+  {
+   "id": "54",
+   "name": "Lost to the Ages"
+  },
+  {
+   "id": "55",
+   "name": "Soul Tear"
+  },
+  {
+   "id": "56",
+   "name": "Auriel's Bow"
+  },
+  {
+   "id": "57",
+   "name": "Werewolf Mastered"
+  },
+  {
+   "id": "58",
+   "name": "Vampire Mastered"
+  },
+  {
+   "id": "59",
+   "name": "A New You"
+  },
+  {
+   "id": "60",
+   "name": "Legend"
+  },
+  {
+   "id": "62",
+   "name": "Landowner"
+  },
+  {
+   "id": "63",
+   "name": "Architect"
+  },
+  {
+   "id": "61",
+   "name": "Proud Parent"
+  },
+  {
+   "id": "64",
+   "name": "Land Baron"
+  },
+  {
+   "id": "65",
+   "name": "Master Architect"
+  },
+  {
+   "id": "66",
+   "name": "Outlander"
+  },
+  {
+   "id": "67",
+   "name": "The Temple of Miraak"
+  },
+  {
+   "id": "68",
+   "name": "The Path of Knowledge"
+  },
+  {
+   "id": "69",
+   "name": "At the Summit of Apocrypha"
+  },
+  {
+   "id": "70",
+   "name": "Dragon Aspect"
+  },
+  {
+   "id": "71",
+   "name": "Hidden Knowledge"
+  },
+  {
+   "id": "72",
+   "name": "Stalhrim Crafter"
+  },
+  {
+   "id": "73",
+   "name": "Dragonrider"
+  },
+  {
+   "id": "74",
+   "name": "Raven Rock Owner"
+  },
+  {
+   "id": "75",
+   "name": "Solstheim Explorer"
+  }
+ ]
+}
