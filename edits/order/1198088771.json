@@ -1,0 +1,246 @@
+{
+ "name": "FOR HONOR",
+ "source": "XboxDB 60-achievement list zipped to sorted catalog IDs 1-54,65-70 (Breach/Arcade/Wu Lin DLC at 65-70). Ordered by natural route: story Mission 1 and Knight/Viking/Samurai chapters with story levels 10/20 and Normal completion, recruit/customization/gear, Faction War deployments and season, first PvP mode wins plus Breach/Arcade/Wu Lin introductions, PvP feats and 20-win masters, Reputation 1 per faction then Reputation 5, Hard/Realistic story and level 30, breakables/observables, Serial Quester and Wu Lin Reputation 7 last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Welcome To The Blackstone Legion"
+  },
+  {
+   "id": "1",
+   "name": "Dishonorable Discharge"
+  },
+  {
+   "id": "10",
+   "name": "A Beginning"
+  },
+  {
+   "id": "2",
+   "name": "Working Hard for the Loot"
+  },
+  {
+   "id": "11",
+   "name": "A Middle"
+  },
+  {
+   "id": "3",
+   "name": "If you want peace, prepare for war"
+  },
+  {
+   "id": "7",
+   "name": "An Average Accomplishment"
+  },
+  {
+   "id": "13",
+   "name": "Getting the band back together"
+  },
+  {
+   "id": "41",
+   "name": "Discerning Taste"
+  },
+  {
+   "id": "44",
+   "name": "Makeover!"
+  },
+  {
+   "id": "47",
+   "name": "You're A Wizard"
+  },
+  {
+   "id": "45",
+   "name": "Evening Wear"
+  },
+  {
+   "id": "46",
+   "name": "You're So Vain"
+  },
+  {
+   "id": "42",
+   "name": "Play Your Way"
+  },
+  {
+   "id": "43",
+   "name": "Swag Up"
+  },
+  {
+   "id": "40",
+   "name": "Gear Head"
+  },
+  {
+   "id": "48",
+   "name": "Cry Havoc"
+  },
+  {
+   "id": "53",
+   "name": "Warmonger"
+  },
+  {
+   "id": "54",
+   "name": "Protector"
+  },
+  {
+   "id": "49",
+   "name": "Let Slip The Dogs Of War"
+  },
+  {
+   "id": "51",
+   "name": "A Reservist"
+  },
+  {
+   "id": "52",
+   "name": "Active Duty"
+  },
+  {
+   "id": "50",
+   "name": "For Honor!"
+  },
+  {
+   "id": "34",
+   "name": "Dominator"
+  },
+  {
+   "id": "32",
+   "name": "Brawler"
+  },
+  {
+   "id": "30",
+   "name": "Duelist"
+  },
+  {
+   "id": "36",
+   "name": "Skirmisher"
+  },
+  {
+   "id": "38",
+   "name": "Eliminator"
+  },
+  {
+   "id": "65",
+   "name": "Breach Apprentice"
+  },
+  {
+   "id": "67",
+   "name": "Quest for Glory"
+  },
+  {
+   "id": "69",
+   "name": "An Unstoppable Force"
+  },
+  {
+   "id": "20",
+   "name": "Unfair Fight"
+  },
+  {
+   "id": "22",
+   "name": "Principled Warrior"
+  },
+  {
+   "id": "28",
+   "name": "You Can't Touch This"
+  },
+  {
+   "id": "27",
+   "name": "Revenge Spammer"
+  },
+  {
+   "id": "23",
+   "name": "Do it for the Honor!"
+  },
+  {
+   "id": "18",
+   "name": "Long Way Down"
+  },
+  {
+   "id": "29",
+   "name": "Like Killing Ants"
+  },
+  {
+   "id": "14",
+   "name": "Get Knighted"
+  },
+  {
+   "id": "15",
+   "name": "Impressive"
+  },
+  {
+   "id": "16",
+   "name": "I've Heard Your Name"
+  },
+  {
+   "id": "35",
+   "name": "Dominion Master"
+  },
+  {
+   "id": "33",
+   "name": "Brawl Master"
+  },
+  {
+   "id": "31",
+   "name": "Duel Master"
+  },
+  {
+   "id": "39",
+   "name": "Elimination Master"
+  },
+  {
+   "id": "37",
+   "name": "Skirmish Master"
+  },
+  {
+   "id": "66",
+   "name": "Breach Master"
+  },
+  {
+   "id": "24",
+   "name": "I've Got Your Back!"
+  },
+  {
+   "id": "26",
+   "name": "Look At All These Feats"
+  },
+  {
+   "id": "21",
+   "name": "Heads Up!"
+  },
+  {
+   "id": "19",
+   "name": "Anything Can Be A Weapon"
+  },
+  {
+   "id": "25",
+   "name": "You're On Fire!"
+  },
+  {
+   "id": "17",
+   "name": "Legendary Hero"
+  },
+  {
+   "id": "8",
+   "name": "A Remarkable Accomplishment"
+  },
+  {
+   "id": "9",
+   "name": "An Exceptional Accomplishment"
+  },
+  {
+   "id": "12",
+   "name": "An End"
+  },
+  {
+   "id": "5",
+   "name": "Hooligan"
+  },
+  {
+   "id": "6",
+   "name": "Lore Master"
+  },
+  {
+   "id": "68",
+   "name": "Serial Quester"
+  },
+  {
+   "id": "70",
+   "name": "Loyalty and Righteousness"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "name": "Decay - The Mare",
+ "source": "TrueAchievements 42-achievement list in list order zipped to sorted catalog recipe IDs 2-43. Ordered episode 1, 2 and 3 puzzle/story sequence as listed, coin collectors before each episode completion, good ending with episode 3 completion, bad ending replay last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Get Out"
+  },
+  {
+   "id": "3",
+   "name": "Got Item"
+  },
+  {
+   "id": "4",
+   "name": "Red Butterfly"
+  },
+  {
+   "id": "5",
+   "name": "The Blinking Eyes"
+  },
+  {
+   "id": "6",
+   "name": "The Fan"
+  },
+  {
+   "id": "7",
+   "name": "Broken Table"
+  },
+  {
+   "id": "8",
+   "name": "The Sledgehammer"
+  },
+  {
+   "id": "9",
+   "name": "The Bag"
+  },
+  {
+   "id": "10",
+   "name": "The Maze"
+  },
+  {
+   "id": "11",
+   "name": "Time is an Illusion"
+  },
+  {
+   "id": "12",
+   "name": "Master of Drawings"
+  },
+  {
+   "id": "13",
+   "name": "Coin Collector 1"
+  },
+  {
+   "id": "14",
+   "name": "Decay Master 1"
+  },
+  {
+   "id": "15",
+   "name": "Break the Wall"
+  },
+  {
+   "id": "16",
+   "name": "The Chair"
+  },
+  {
+   "id": "17",
+   "name": "Code Finder"
+  },
+  {
+   "id": "18",
+   "name": "Button Master"
+  },
+  {
+   "id": "19",
+   "name": "Numbers"
+  },
+  {
+   "id": "20",
+   "name": "The Metal Box"
+  },
+  {
+   "id": "21",
+   "name": "Hidden Text"
+  },
+  {
+   "id": "22",
+   "name": "Meet Jack"
+  },
+  {
+   "id": "23",
+   "name": "Nail Collector"
+  },
+  {
+   "id": "24",
+   "name": "Coin Collector 2"
+  },
+  {
+   "id": "25",
+   "name": "Plate Master"
+  },
+  {
+   "id": "26",
+   "name": "Decay Master 2"
+  },
+  {
+   "id": "27",
+   "name": "First Shot"
+  },
+  {
+   "id": "28",
+   "name": "Hurt Teddy"
+  },
+  {
+   "id": "29",
+   "name": "Jack's Body"
+  },
+  {
+   "id": "30",
+   "name": "Time Traveller"
+  },
+  {
+   "id": "31",
+   "name": "Circles"
+  },
+  {
+   "id": "32",
+   "name": "Ball Collector"
+  },
+  {
+   "id": "33",
+   "name": "Colors"
+  },
+  {
+   "id": "34",
+   "name": "Symbols"
+  },
+  {
+   "id": "35",
+   "name": "Rafael's Confession"
+  },
+  {
+   "id": "36",
+   "name": "Detective"
+  },
+  {
+   "id": "37",
+   "name": "Zombie of the Dead"
+  },
+  {
+   "id": "38",
+   "name": "The Knife"
+  },
+  {
+   "id": "39",
+   "name": "Tory"
+  },
+  {
+   "id": "40",
+   "name": "Coin Collector 3"
+  },
+  {
+   "id": "42",
+   "name": "Good Ending"
+  },
+  {
+   "id": "41",
+   "name": "Decay Master 3"
+  },
+  {
+   "id": "43",
+   "name": "Bad Ending"
+  }
+ ]
+}

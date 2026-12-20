@@ -1,0 +1,74 @@
+{
+ "name": "FINAL FANTASY XV MULTIPLAYER: COMRADES",
+ "source": "Xbox achievement list (GamerDVR/TrueAchievements 17 incl. Kenny Crow DLC) zipped in list order to sorted catalog IDs 17-33; ordered Lestallum/sigil/crafting first, story and bonus quests, rulers/Deathgaze/Ardyn-Ravus, chocobo and kW grind, Kenny Crow, unlock-all last.",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "Welcome to the Crow's Nest"
+  },
+  {
+   "id": "18",
+   "name": "Royal Protection"
+  },
+  {
+   "id": "17",
+   "name": "City of Light"
+  },
+  {
+   "id": "19",
+   "name": "Fine Craftsmanship"
+  },
+  {
+   "id": "27",
+   "name": "A Reliable Warrior"
+  },
+  {
+   "id": "24",
+   "name": "Blessings of Yore"
+  },
+  {
+   "id": "22",
+   "name": "A Glaive's Duty"
+  },
+  {
+   "id": "26",
+   "name": "Comrades in Arms"
+  },
+  {
+   "id": "28",
+   "name": "Loyalty to Royalty"
+  },
+  {
+   "id": "29",
+   "name": "Ghostbuster"
+  },
+  {
+   "id": "30",
+   "name": "Vanquisher of Villainy"
+  },
+  {
+   "id": "21",
+   "name": "King of Combat"
+  },
+  {
+   "id": "25",
+   "name": "Birdybuilder"
+  },
+  {
+   "id": "31",
+   "name": "Peerless"
+  },
+  {
+   "id": "23",
+   "name": "Lights over Eos"
+  },
+  {
+   "id": "33",
+   "name": "Golden Nester"
+  },
+  {
+   "id": "32",
+   "name": "An Indomitable Soul"
+  }
+ ]
+}

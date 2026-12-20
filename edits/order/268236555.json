@@ -1,0 +1,122 @@
+{
+ "name": "Disney Infinity [2.0]",
+ "source": "XboxDB/MyGamerProfile numbered list (29) zipped to sorted catalog IDs (1-8,10-30); recipe events confirm each mapping (character level/skills, hall, travel, UGC, doors, publish, AI defeated, save, four-player, friendly defeated, feats, toy page/purchases, multiplayer, sidekicks, traps, survival, INterior). Natural order: hub/tutorials and early feats ascending, toy box/multiplayer, level/feat/completion grinds last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "The Long Hall"
+  },
+  {
+   "id": "27",
+   "name": "INterior Specialist"
+  },
+  {
+   "id": "5",
+   "name": "Seasoned Traveler"
+  },
+  {
+   "id": "10",
+   "name": "Enemy Combatant"
+  },
+  {
+   "id": "16",
+   "name": "Feat First"
+  },
+  {
+   "id": "12",
+   "name": "Save It for Later"
+  },
+  {
+   "id": "22",
+   "name": "Double Trouble"
+  },
+  {
+   "id": "14",
+   "name": "Friendly Fire"
+  },
+  {
+   "id": "20",
+   "name": "Good Buy"
+  },
+  {
+   "id": "6",
+   "name": "World Traveler"
+  },
+  {
+   "id": "7",
+   "name": "Door to Door"
+  },
+  {
+   "id": "8",
+   "name": "Toy Box Maker"
+  },
+  {
+   "id": "3",
+   "name": "You Got Skills"
+  },
+  {
+   "id": "23",
+   "name": "Sidekickin' It into Gear"
+  },
+  {
+   "id": "11",
+   "name": "Enemy Onslaught"
+  },
+  {
+   "id": "17",
+   "name": "Get on Your Feat"
+  },
+  {
+   "id": "13",
+   "name": "All Four One"
+  },
+  {
+   "id": "28",
+   "name": "Room for Expansion"
+  },
+  {
+   "id": "29",
+   "name": "INterior Decorator"
+  },
+  {
+   "id": "1",
+   "name": "On the Level"
+  },
+  {
+   "id": "18",
+   "name": "Put Your Feat Up"
+  },
+  {
+   "id": "21",
+   "name": "Shopping Spree"
+  },
+  {
+   "id": "25",
+   "name": "Trap Master"
+  },
+  {
+   "id": "15",
+   "name": "With Friends Like These…"
+  },
+  {
+   "id": "2",
+   "name": "Level With You"
+  },
+  {
+   "id": "24",
+   "name": "Super Sidekick"
+  },
+  {
+   "id": "30",
+   "name": "Master Decorator"
+  },
+  {
+   "id": "19",
+   "name": "The World at Your Feat"
+  },
+  {
+   "id": "26",
+   "name": "Survival of the Fittest"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "name": "Bunny Parking",
+ "source": "TrueAchievements 72-achievement list in catalog ID order 1-72; catalog recipe events confirm mapping (Easy/Normal/HardDays, KickingCars, Buff, PlayerTrip, Trampoline, carrots/chickens/Kappa/goals/well, day-5 steps, wheels, tickets/fashion, lion/flags, summer/winter days). Ordered by natural route: day 1 and early kicks/feats, day 5 on each difficulty, ticket/fashion thresholds ascending, 1000-car grind, then summer days, winter days and winter feats last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "First small step"
+  },
+  {
+   "id": "4",
+   "name": "Beginner"
+  },
+  {
+   "id": "14",
+   "name": "Carrot Vandal # 3"
+  },
+  {
+   "id": "13",
+   "name": "Carrot Vandal # 2"
+  },
+  {
+   "id": "7",
+   "name": "Buffed"
+  },
+  {
+   "id": "9",
+   "name": "Water trip"
+  },
+  {
+   "id": "10",
+   "name": "Car trip"
+  },
+  {
+   "id": "11",
+   "name": "Trampoline Champion"
+  },
+  {
+   "id": "15",
+   "name": "Chickens Hater"
+  },
+  {
+   "id": "18",
+   "name": "Goalkicker"
+  },
+  {
+   "id": "19",
+   "name": "All is well!"
+  },
+  {
+   "id": "20",
+   "name": "Colorful"
+  },
+  {
+   "id": "2",
+   "name": "First big step"
+  },
+  {
+   "id": "21",
+   "name": "Second small step"
+  },
+  {
+   "id": "5",
+   "name": "Good progress!"
+  },
+  {
+   "id": "12",
+   "name": "Carrot Vandal # 1"
+  },
+  {
+   "id": "16",
+   "name": "The Master"
+  },
+  {
+   "id": "17",
+   "name": "Kappa Kappa Kappa"
+  },
+  {
+   "id": "8",
+   "name": "All buffs"
+  },
+  {
+   "id": "3",
+   "name": "First greatest step"
+  },
+  {
+   "id": "22",
+   "name": "Second big step"
+  },
+  {
+   "id": "23",
+   "name": "Second greatest step"
+  },
+  {
+   "id": "24",
+   "name": "Garbage collector #3"
+  },
+  {
+   "id": "25",
+   "name": "Garbage collector #2"
+  },
+  {
+   "id": "26",
+   "name": "Garbage collector #1"
+  },
+  {
+   "id": "27",
+   "name": "Make me chicken!"
+  },
+  {
+   "id": "28",
+   "name": "Punishment"
+  },
+  {
+   "id": "29",
+   "name": "Top Dance"
+  },
+  {
+   "id": "30",
+   "name": "Portal"
+  },
+  {
+   "id": "31",
+   "name": "5 tickets"
+  },
+  {
+   "id": "36",
+   "name": "Fashion 1"
+  },
+  {
+   "id": "32",
+   "name": "15 tickets"
+  },
+  {
+   "id": "37",
+   "name": "Fashion 2"
+  },
+  {
+   "id": "33",
+   "name": "30 tickets"
+  },
+  {
+   "id": "38",
+   "name": "Fashion 3"
+  },
+  {
+   "id": "34",
+   "name": "50 tickets"
+  },
+  {
+   "id": "39",
+   "name": "Fashion 4"
+  },
+  {
+   "id": "40",
+   "name": "Almost naked"
+  },
+  {
+   "id": "35",
+   "name": "100 tickets"
+  },
+  {
+   "id": "41",
+   "name": "Cheater"
+  },
+  {
+   "id": "42",
+   "name": "Lion's kick"
+  },
+  {
+   "id": "43",
+   "name": "Lion's kick 5"
+  },
+  {
+   "id": "44",
+   "name": "Lion's kick 10"
+  },
+  {
+   "id": "45",
+   "name": "Flags collector"
+  },
+  {
+   "id": "46",
+   "name": "Keep order"
+  },
+  {
+   "id": "47",
+   "name": "150 tickets"
+  },
+  {
+   "id": "48",
+   "name": "200 tickets"
+  },
+  {
+   "id": "6",
+   "name": "Great kicker!"
+  },
+  {
+   "id": "64",
+   "name": "Summer day 1"
+  },
+  {
+   "id": "65",
+   "name": "Summer day 2"
+  },
+  {
+   "id": "66",
+   "name": "Summer day 3"
+  },
+  {
+   "id": "67",
+   "name": "Summer day 4"
+  },
+  {
+   "id": "68",
+   "name": "Summer day 5"
+  },
+  {
+   "id": "69",
+   "name": "Summer day 6"
+  },
+  {
+   "id": "70",
+   "name": "Summer day 7"
+  },
+  {
+   "id": "71",
+   "name": "Summer day 8"
+  },
+  {
+   "id": "72",
+   "name": "Summer day 9"
+  },
+  {
+   "id": "49",
+   "name": "Summer Vacation"
+  },
+  {
+   "id": "50",
+   "name": "Winter day 1"
+  },
+  {
+   "id": "51",
+   "name": "Winter day 2"
+  },
+  {
+   "id": "52",
+   "name": "Winter day 3"
+  },
+  {
+   "id": "53",
+   "name": "Winter day 4"
+  },
+  {
+   "id": "54",
+   "name": "Winter day 5"
+  },
+  {
+   "id": "55",
+   "name": "Winter day 6"
+  },
+  {
+   "id": "56",
+   "name": "Winter day 7"
+  },
+  {
+   "id": "57",
+   "name": "Winter day 8"
+  },
+  {
+   "id": "58",
+   "name": "Winter day 9"
+  },
+  {
+   "id": "59",
+   "name": "Happy winter!"
+  },
+  {
+   "id": "60",
+   "name": "Mad penguin"
+  },
+  {
+   "id": "61",
+   "name": "Mad bunny"
+  },
+  {
+   "id": "62",
+   "name": "Penguins mad at chickens"
+  },
+  {
+   "id": "63",
+   "name": "Sliding is fun!"
+  }
+ ]
+}

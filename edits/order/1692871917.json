@@ -1,0 +1,74 @@
+{
+ "name": "Frozen Free Fall: Snowball Fight",
+ "source": "XboxDB 17-achievement list zipped to sorted catalog IDs 11-27; recipe events confirm mapping (level finished, stars, points, gem combines, multiplayer snowballs/matches). Ordered by natural route: single-level and overall point feats and 100 stars early, snowball-fight feats, gem-combination counts, 100 Winter levels and 500 stars, 50 matches and beat opponent with 10 characters last.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "50,000 Point Game"
+  },
+  {
+   "id": "14",
+   "name": "1,000,000 Overall Points"
+  },
+  {
+   "id": "12",
+   "name": "Obtain 100 Stars"
+  },
+  {
+   "id": "16",
+   "name": "150,000 Point Game"
+  },
+  {
+   "id": "23",
+   "name": "Throw 10 Snowballs"
+  },
+  {
+   "id": "25",
+   "name": "Super Snowballs"
+  },
+  {
+   "id": "24",
+   "name": "Snowball Dodge"
+  },
+  {
+   "id": "17",
+   "name": "30 Double Windchill"
+  },
+  {
+   "id": "18",
+   "name": "25 Windchill Iceberg"
+  },
+  {
+   "id": "19",
+   "name": "20 Windchill Glacier"
+  },
+  {
+   "id": "20",
+   "name": "15 Double Iceberg"
+  },
+  {
+   "id": "21",
+   "name": "10 Iceberg Glacier"
+  },
+  {
+   "id": "22",
+   "name": "5 Double Glacier"
+  },
+  {
+   "id": "11",
+   "name": "100 Winter Levels"
+  },
+  {
+   "id": "13",
+   "name": "Obtain 500 Stars"
+  },
+  {
+   "id": "27",
+   "name": "Total Matches 50"
+  },
+  {
+   "id": "26",
+   "name": "Beat 10 characters"
+  }
+ ]
+}

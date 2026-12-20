@@ -1,0 +1,158 @@
+{
+ "name": "Die for Valhalla!",
+ "source": "TrueAchievements 38-achievement list in list order zipped to sorted catalog recipe IDs. Ordered early level feats and trap/friendly-fire, bosses Troll to Yog Sothoth with Friend-of class clears interleaved, kill/block/multikill/ultimate/summon/skill/stat/glory tiers ascending, clans and barrels, overpowered damage, upgrade waste, million glory last.",
+ "achievements": [
+  {
+   "id": "10",
+   "name": "Broken Button"
+  },
+  {
+   "id": "11",
+   "name": "Can't Touch This"
+  },
+  {
+   "id": "33",
+   "name": "Martial Artist"
+  },
+  {
+   "id": "9",
+   "name": "Ghost Power"
+  },
+  {
+   "id": "7",
+   "name": "Surprise!"
+  },
+  {
+   "id": "44",
+   "name": "Friendly Fire"
+  },
+  {
+   "id": "30",
+   "name": "SHIELD training"
+  },
+  {
+   "id": "26",
+   "name": "Kill Troll"
+  },
+  {
+   "id": "37",
+   "name": "Friend of a Warrior"
+  },
+  {
+   "id": "38",
+   "name": "Friend of an Archer"
+  },
+  {
+   "id": "15",
+   "name": "A Practicing Summoner"
+  },
+  {
+   "id": "24",
+   "name": "Blessed"
+  },
+  {
+   "id": "27",
+   "name": "Kill Monstrous Spider"
+  },
+  {
+   "id": "39",
+   "name": "Friend of a Berserk"
+  },
+  {
+   "id": "40",
+   "name": "Friend of a Thrall"
+  },
+  {
+   "id": "28",
+   "name": "Kill Overlord"
+  },
+  {
+   "id": "41",
+   "name": "Friend of a Jarl"
+  },
+  {
+   "id": "42",
+   "name": "Friend of a Volva"
+  },
+  {
+   "id": "43",
+   "name": "Friend of a Skald"
+  },
+  {
+   "id": "29",
+   "name": "Kill Yog Sothoth"
+  },
+  {
+   "id": "45",
+   "name": "Facedancer"
+  },
+  {
+   "id": "36",
+   "name": "I'm Used to this Viking"
+  },
+  {
+   "id": "34",
+   "name": "Little slasher"
+  },
+  {
+   "id": "35",
+   "name": "That Must Hurt"
+  },
+  {
+   "id": "31",
+   "name": "Nice Shield"
+  },
+  {
+   "id": "23",
+   "name": "M-m-monster Kill!"
+  },
+  {
+   "id": "25",
+   "name": "Hand of the Gods"
+  },
+  {
+   "id": "16",
+   "name": "Zen and Art of Summoning"
+  },
+  {
+   "id": "17",
+   "name": "A Very Particular Set of Skills"
+  },
+  {
+   "id": "18",
+   "name": "The Skill Collector"
+  },
+  {
+   "id": "20",
+   "name": "Dude, I Love Numbers!"
+  },
+  {
+   "id": "21",
+   "name": "Mine is Bigger!"
+  },
+  {
+   "id": "12",
+   "name": "My Precious"
+  },
+  {
+   "id": "14",
+   "name": "Know Your Tools"
+  },
+  {
+   "id": "22",
+   "name": "Who Needs Vikings?"
+  },
+  {
+   "id": "32",
+   "name": "This is Clearly Overpowered"
+  },
+  {
+   "id": "19",
+   "name": "What a Waste!"
+  },
+  {
+   "id": "13",
+   "name": "Oh Dear, I'm Fabulous!"
+  }
+ ]
+}

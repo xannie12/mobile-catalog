@@ -1,0 +1,222 @@
+{
+ "name": "Arcade Paradise",
+ "source": "TrueAchievements 54-achievement list in catalog ID order 1-54; catalog recipe events confirm mapping (Entry/4Hopper/Machine/Ext4/Lose/Complete/1337/1CC etc. through Racer/Ride). Ordered by natural route: opening laundrette and first machine, early goals/objectives and expansion, machine-specific feats as machines unlock, goal/income/trash/gum and Zombat grinds, story endings last with Crowning Achievement final.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Pushing a pull door"
+  },
+  {
+   "id": "2",
+   "name": "Fetch Quest Complete"
+  },
+  {
+   "id": "3",
+   "name": "I can't wait!"
+  },
+  {
+   "id": "31",
+   "name": "Goal"
+  },
+  {
+   "id": "25",
+   "name": "Bug Fixer"
+  },
+  {
+   "id": "21",
+   "name": "Slacker"
+  },
+  {
+   "id": "11",
+   "name": "Existential dread"
+  },
+  {
+   "id": "23",
+   "name": "Smells like teen spirit"
+  },
+  {
+   "id": "13",
+   "name": "Nose to the Grindstone"
+  },
+  {
+   "id": "4",
+   "name": "New Kid on the Block"
+  },
+  {
+   "id": "36",
+   "name": "Once Upon a Slime"
+  },
+  {
+   "id": "35",
+   "name": "Friends Reunited"
+  },
+  {
+   "id": "8",
+   "name": "1CC"
+  },
+  {
+   "id": "9",
+   "name": "Ballz To The Wallz"
+  },
+  {
+   "id": "10",
+   "name": "Fat Princess"
+  },
+  {
+   "id": "14",
+   "name": "GoldGuy Jr"
+  },
+  {
+   "id": "15",
+   "name": "Drop the Ball"
+  },
+  {
+   "id": "42",
+   "name": "Rhythm is a Dancer"
+  },
+  {
+   "id": "49",
+   "name": "It's a horror game"
+  },
+  {
+   "id": "52",
+   "name": "Bombscare"
+  },
+  {
+   "id": "53",
+   "name": "GTA: Crime City"
+  },
+  {
+   "id": "54",
+   "name": "Pimp My Ride"
+  },
+  {
+   "id": "43",
+   "name": "Intergalactic, planetary, planetary..."
+  },
+  {
+   "id": "44",
+   "name": "You Spin Me Round"
+  },
+  {
+   "id": "45",
+   "name": "Hammer Time"
+  },
+  {
+   "id": "51",
+   "name": "We come in peace"
+  },
+  {
+   "id": "39",
+   "name": "Corporate Restructrure"
+  },
+  {
+   "id": "22",
+   "name": "Arcadeception"
+  },
+  {
+   "id": "7",
+   "name": "1337 HAXXOR"
+  },
+  {
+   "id": "12",
+   "name": "IMANOK CODE"
+  },
+  {
+   "id": "38",
+   "name": "Hexadecimal"
+  },
+  {
+   "id": "48",
+   "name": "Gerald of Riviera"
+  },
+  {
+   "id": "50",
+   "name": "Video killed the radio star"
+  },
+  {
+   "id": "26",
+   "name": "Ahoy Hoy"
+  },
+  {
+   "id": "37",
+   "name": "Swish"
+  },
+  {
+   "id": "16",
+   "name": "Taking the Plunge"
+  },
+  {
+   "id": "24",
+   "name": "Your Bloody Valentine"
+  },
+  {
+   "id": "46",
+   "name": "Another all nighter?"
+  },
+  {
+   "id": "32",
+   "name": "GOOOAAAL"
+  },
+  {
+   "id": "29",
+   "name": "Machine Maxed"
+  },
+  {
+   "id": "17",
+   "name": "Sonically Youthful"
+  },
+  {
+   "id": "27",
+   "name": "Fresh Prince of Grindstone"
+  },
+  {
+   "id": "18",
+   "name": "Jimmy Goldman Would be Proud"
+  },
+  {
+   "id": "47",
+   "name": "I ran the numbers"
+  },
+  {
+   "id": "33",
+   "name": "GOOOOOOAAAAAAALLLL!!!!"
+  },
+  {
+   "id": "19",
+   "name": "Clean up on Aisle 9"
+  },
+  {
+   "id": "20",
+   "name": "Hidden Packages"
+  },
+  {
+   "id": "40",
+   "name": "Modern Gorefare"
+  },
+  {
+   "id": "41",
+   "name": "Got 9999 Probles but a Zombie Ain't One"
+  },
+  {
+   "id": "30",
+   "name": "Many Machines Maxed"
+  },
+  {
+   "id": "34",
+   "name": "To do. Done!"
+  },
+  {
+   "id": "28",
+   "name": "True Capitalist"
+  },
+  {
+   "id": "5",
+   "name": "Waking Nightmare"
+  },
+  {
+   "id": "6",
+   "name": "Crowning Achievement"
+  }
+ ]
+}

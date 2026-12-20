@@ -1,0 +1,346 @@
+{
+ "name": "Goat Simulator",
+ "source": "TrueAchievements default 85 list (base 30 + MMO 16 + Goatz 14 + PAYDAY/Waste of Space 25) zipped to sorted catalog IDs (1-73, 86-97). Order: base Goat Ville stunts then mutator/quest/collectible completion, MMO level, Goatz survival, PAYDAY then Waste of Space, collectible/money completion feats last in each block.",
+ "achievements": [
+  {
+   "id": "13",
+   "name": "Disgusting"
+  },
+  {
+   "id": "14",
+   "name": "Ling Ling Into Battle Go"
+  },
+  {
+   "id": "10",
+   "name": "Goats 'n' Stuff"
+  },
+  {
+   "id": "15",
+   "name": "Dodge This"
+  },
+  {
+   "id": "2",
+   "name": "Alexander Goatstafsson"
+  },
+  {
+   "id": "5",
+   "name": "Boulder of Death"
+  },
+  {
+   "id": "3",
+   "name": "What is its purpose?"
+  },
+  {
+   "id": "9",
+   "name": "Pedestrian"
+  },
+  {
+   "id": "8",
+   "name": "LOEK Master"
+  },
+  {
+   "id": "25",
+   "name": "Valkyrie"
+  },
+  {
+   "id": "26",
+   "name": "One Ball"
+  },
+  {
+   "id": "21",
+   "name": "Around the World on 5 Trampolines"
+  },
+  {
+   "id": "19",
+   "name": "Mattress Madness"
+  },
+  {
+   "id": "16",
+   "name": "Mile High Club"
+  },
+  {
+   "id": "11",
+   "name": "Rymdskepp I Rymden"
+  },
+  {
+   "id": "12",
+   "name": "A Story About My Goat"
+  },
+  {
+   "id": "18",
+   "name": "A Story About My Elevator"
+  },
+  {
+   "id": "17",
+   "name": "Goat Of The Hill"
+  },
+  {
+   "id": "6",
+   "name": "Demogoat"
+  },
+  {
+   "id": "4",
+   "name": "Angel Goat"
+  },
+  {
+   "id": "7",
+   "name": "Devil Goat"
+  },
+  {
+   "id": "20",
+   "name": "Trying to Bring Forth Sanctum 3?"
+  },
+  {
+   "id": "1",
+   "name": "Goat Queen"
+  },
+  {
+   "id": "24",
+   "name": "The Flapmaster"
+  },
+  {
+   "id": "27",
+   "name": "Builder Goat"
+  },
+  {
+   "id": "28",
+   "name": "Is That A Goat?"
+  },
+  {
+   "id": "29",
+   "name": "Hat Simulator"
+  },
+  {
+   "id": "30",
+   "name": "I Freaking Love Goats"
+  },
+  {
+   "id": "22",
+   "name": "Try Hard"
+  },
+  {
+   "id": "23",
+   "name": "Tony Goat"
+  },
+  {
+   "id": "31",
+   "name": "Boat Ride"
+  },
+  {
+   "id": "35",
+   "name": "Gravity Goat"
+  },
+  {
+   "id": "39",
+   "name": "Music Non Stop"
+  },
+  {
+   "id": "42",
+   "name": "Steal the Show"
+  },
+  {
+   "id": "33",
+   "name": "Elfstreet Boys"
+  },
+  {
+   "id": "36",
+   "name": "Jörgen"
+  },
+  {
+   "id": "40",
+   "name": "Not Again"
+  },
+  {
+   "id": "41",
+   "name": "Old Goat"
+  },
+  {
+   "id": "45",
+   "name": "Voluntary QA"
+  },
+  {
+   "id": "32",
+   "name": "Butthurt"
+  },
+  {
+   "id": "34",
+   "name": "Excalitgoat"
+  },
+  {
+   "id": "38",
+   "name": "Mermaid Goat"
+  },
+  {
+   "id": "46",
+   "name": "Wheel Goat"
+  },
+  {
+   "id": "44",
+   "name": "The Icelandic Experience"
+  },
+  {
+   "id": "43",
+   "name": "The Charter Trip"
+  },
+  {
+   "id": "37",
+   "name": "Love or Hate?"
+  },
+  {
+   "id": "52",
+   "name": "I am Goat"
+  },
+  {
+   "id": "60",
+   "name": "Warm bath"
+  },
+  {
+   "id": "51",
+   "name": "Hang tight"
+  },
+  {
+   "id": "50",
+   "name": "Goat from above"
+  },
+  {
+   "id": "53",
+   "name": "Look at it go!"
+  },
+  {
+   "id": "59",
+   "name": "Too much fun"
+  },
+  {
+   "id": "49",
+   "name": "Don't starve"
+  },
+  {
+   "id": "55",
+   "name": "Shattered dreams"
+  },
+  {
+   "id": "48",
+   "name": "Big in Japan"
+  },
+  {
+   "id": "54",
+   "name": "Masterchef"
+  },
+  {
+   "id": "47",
+   "name": "A new challenger has appeared"
+  },
+  {
+   "id": "58",
+   "name": "The Goa'th amendment"
+  },
+  {
+   "id": "56",
+   "name": "Survivalist"
+  },
+  {
+   "id": "57",
+   "name": "Survive for your life"
+  },
+  {
+   "id": "63",
+   "name": "Bounce it!"
+  },
+  {
+   "id": "71",
+   "name": "The Song of my People"
+  },
+  {
+   "id": "68",
+   "name": "What’s the count?"
+  },
+  {
+   "id": "64",
+   "name": "Goatfellas"
+  },
+  {
+   "id": "62",
+   "name": "Goatipede"
+  },
+  {
+   "id": "61",
+   "name": "You raise me up!"
+  },
+  {
+   "id": "67",
+   "name": "GoatBall"
+  },
+  {
+   "id": "66",
+   "name": "Le Voyage Dans la Lune"
+  },
+  {
+   "id": "69",
+   "name": "Itsamee!"
+  },
+  {
+   "id": "73",
+   "name": "Dastardly"
+  },
+  {
+   "id": "70",
+   "name": "Plentiful masquerade"
+  },
+  {
+   "id": "72",
+   "name": "The Big Score"
+  },
+  {
+   "id": "65",
+   "name": "Retirement"
+  },
+  {
+   "id": "86",
+   "name": "Use the sword, goat"
+  },
+  {
+   "id": "96",
+   "name": "Splishy splashy"
+  },
+  {
+   "id": "97",
+   "name": "The world is your canvas"
+  },
+  {
+   "id": "95",
+   "name": "It's working... IT'S WORKING!"
+  },
+  {
+   "id": "87",
+   "name": "Be not afreight"
+  },
+  {
+   "id": "88",
+   "name": "Ruler of the seven skies"
+  },
+  {
+   "id": "89",
+   "name": "Bacon marauder"
+  },
+  {
+   "id": "90",
+   "name": "The alien or the egg?"
+  },
+  {
+   "id": "93",
+   "name": "My little brony"
+  },
+  {
+   "id": "94",
+   "name": "Testaholic"
+  },
+  {
+   "id": "92",
+   "name": "I wanna be a baahlionaire"
+  },
+  {
+   "id": "91",
+   "name": "NERD!"
+  }
+ ]
+}

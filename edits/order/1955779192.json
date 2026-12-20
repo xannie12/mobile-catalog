@@ -1,0 +1,270 @@
+{
+ "name": "MechWarrior 5: Clans",
+ "source": "TrueAchievements/XboxDB 67-achievement list (base 41 + 2 DLC packs 26); catalog contains 66, IDs 1-40 and 42-67, i.e. list positions with position 41 'The Illustrious' (obtain all achievements) excluded, and recipe AchievementIndex equals catalog ID. Ordered campaign arcs with honor levels and combat feats interleaved, both Luthien endings after grinds, then Flash Storm DLC and Wolves of Tukayyid DLC with Trueborn/New Game+ completions last in each pack.",
+ "achievements": [
+  {
+   "id": "23",
+   "name": "A Mere Warrior"
+  },
+  {
+   "id": "1",
+   "name": "On the Prowl"
+  },
+  {
+   "id": "37",
+   "name": "My Defense is Impregnable"
+  },
+  {
+   "id": "38",
+   "name": "Quick Fix"
+  },
+  {
+   "id": "18",
+   "name": "Avicide"
+  },
+  {
+   "id": "20",
+   "name": "Simply Prey"
+  },
+  {
+   "id": "29",
+   "name": "Power Surge"
+  },
+  {
+   "id": "28",
+   "name": "OmniPotent"
+  },
+  {
+   "id": "30",
+   "name": "Debonair"
+  },
+  {
+   "id": "17",
+   "name": "Spearhead"
+  },
+  {
+   "id": "34",
+   "name": "In High Standing"
+  },
+  {
+   "id": "2",
+   "name": "Exterminator"
+  },
+  {
+   "id": "24",
+   "name": "An Adept Jaguar"
+  },
+  {
+   "id": "21",
+   "name": "Clip the Wings"
+  },
+  {
+   "id": "3",
+   "name": "Fire and Brimstone"
+  },
+  {
+   "id": "4",
+   "name": "Closing A Rift"
+  },
+  {
+   "id": "25",
+   "name": "The Paragon of Honor"
+  },
+  {
+   "id": "7",
+   "name": "Melting Point"
+  },
+  {
+   "id": "8",
+   "name": "Full Metal Jacket"
+  },
+  {
+   "id": "9",
+   "name": "Unrelenting Salvo"
+  },
+  {
+   "id": "10",
+   "name": "Giantsbane"
+  },
+  {
+   "id": "11",
+   "name": "Herculean"
+  },
+  {
+   "id": "12",
+   "name": "Greatest of All Time"
+  },
+  {
+   "id": "13",
+   "name": "Apex Predator"
+  },
+  {
+   "id": "15",
+   "name": "Goliath Incarnate"
+  },
+  {
+   "id": "14",
+   "name": "The Mauler and the Viper"
+  },
+  {
+   "id": "33",
+   "name": "Demolition Man"
+  },
+  {
+   "id": "22",
+   "name": "Fall From Grace"
+  },
+  {
+   "id": "19",
+   "name": "Bare Your Fangs"
+  },
+  {
+   "id": "16",
+   "name": "Optimized, Primed"
+  },
+  {
+   "id": "27",
+   "name": "No Small Feat"
+  },
+  {
+   "id": "31",
+   "name": "Doomsday Machine"
+  },
+  {
+   "id": "32",
+   "name": "The Strength of 10 Jaguars"
+  },
+  {
+   "id": "39",
+   "name": "Iron Sharpens Iron"
+  },
+  {
+   "id": "40",
+   "name": "No Room for Imprudence"
+  },
+  {
+   "id": "36",
+   "name": "Maverick"
+  },
+  {
+   "id": "35",
+   "name": "Generational Wealth"
+  },
+  {
+   "id": "26",
+   "name": "The Khan of Khans"
+  },
+  {
+   "id": "5",
+   "name": "Warden of Order"
+  },
+  {
+   "id": "6",
+   "name": "Crusader of Conquest"
+  },
+  {
+   "id": "42",
+   "name": "That New 'Mech Smell"
+  },
+  {
+   "id": "43",
+   "name": "Resilience"
+  },
+  {
+   "id": "50",
+   "name": "Chop Shop"
+  },
+  {
+   "id": "54",
+   "name": "Gotta Go Fast"
+  },
+  {
+   "id": "53",
+   "name": "SaKhan Kabrinski Bids..."
+  },
+  {
+   "id": "52",
+   "name": "Second Line Star"
+  },
+  {
+   "id": "51",
+   "name": "Quartermaster"
+  },
+  {
+   "id": "47",
+   "name": "Another One For My Collection"
+  },
+  {
+   "id": "48",
+   "name": "Curated Collection"
+  },
+  {
+   "id": "46",
+   "name": "Spirit Animal"
+  },
+  {
+   "id": "44",
+   "name": "A New Home"
+  },
+  {
+   "id": "49",
+   "name": "The Complete Set"
+  },
+  {
+   "id": "45",
+   "name": "Worthy of the Remembrance"
+  },
+  {
+   "id": "55",
+   "name": "Into the Fire"
+  },
+  {
+   "id": "56",
+   "name": "Climbed the Mountain"
+  },
+  {
+   "id": "63",
+   "name": "No Kill Like Overkill"
+  },
+  {
+   "id": "67",
+   "name": "Bring the Rain"
+  },
+  {
+   "id": "66",
+   "name": "D-line"
+  },
+  {
+   "id": "65",
+   "name": "Wolf Pack"
+  },
+  {
+   "id": "64",
+   "name": "Packmaster"
+  },
+  {
+   "id": "60",
+   "name": "Assemble the Pack"
+  },
+  {
+   "id": "61",
+   "name": "Canis Lupus"
+  },
+  {
+   "id": "57",
+   "name": "Last of the Wardens"
+  },
+  {
+   "id": "62",
+   "name": "Caninae Study"
+  },
+  {
+   "id": "59",
+   "name": "Lives for the Hunt"
+  },
+  {
+   "id": "58",
+   "name": "We do the Impossible"
+  }
+ ]
+}

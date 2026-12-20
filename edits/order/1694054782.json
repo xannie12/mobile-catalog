@@ -1,0 +1,358 @@
+{
+ "name": "Forza Motorsport 6",
+ "source": "XboxDB 95-achievement list; catalog holds 88 of them (absent: Forza Triple Crown, Thru the Pack, Homestead 305, The Big One, Shake and Bake, Stop and Go, Traffic Jam), zipped to catalog IDs 2-104 with gaps. Recipe events verify anchors: 2 CarPurchased=Cover Car, 7 LinkToHub=Community Welcome, 20 Payouts=Collecting the Checks, 24 TrackSpecialistModUsed=Home Field, 25 ModDiscovered=Mod Buff, 40 TombolaSpin=Spin to Win, 45 MultiplayerTrackVote=Speaking Up, 51 RaceStart=Giving it a Go, 53 LapEnd=Unrivaled, 59 league RaceEnd=Joining the Ranks, 60/61/62 CareerResultsUpdate=Showstopper/Championship Legend/Volumes Closed, 79 LapTime=Forest Fire, 82 EquipBadge=Show Off, 84 ForzaVistaStarted=Rattle The Cage, 94-98 50-mile (80467m) RaceEnd in five NASCAR team cars=Hendrick/Ganassi/Penske/Stewart-Haas/Gibbs, 101/102 ShowcaseEventId 7501/7509=In The Groove/Dropping the Hammer, 103 NumPerfectDrafts 100=Dirty Air, 104 EquipBadge=Geared Up. Ordered: first race/community/cover car and early single-race feats, mods/objectives/showcases, career completion (Volumes/Championship/Showstopper/History), badge tiers, multiplayer/league/rivals/community, then Porsche expansion, then NASCAR expansion.",
+ "achievements": [
+  {
+   "id": "8",
+   "name": "Welcome to Forza Motorsport"
+  },
+  {
+   "id": "7",
+   "name": "Community Welcome"
+  },
+  {
+   "id": "2",
+   "name": "Cover Car"
+  },
+  {
+   "id": "56",
+   "name": "Takin' a Spin"
+  },
+  {
+   "id": "9",
+   "name": "Posting a Selfie"
+  },
+  {
+   "id": "10",
+   "name": "Greatest Moments"
+  },
+  {
+   "id": "57",
+   "name": "Working Artist"
+  },
+  {
+   "id": "58",
+   "name": "Working Tuner"
+  },
+  {
+   "id": "24",
+   "name": "Home Field"
+  },
+  {
+   "id": "23",
+   "name": "Modified"
+  },
+  {
+   "id": "26",
+   "name": "Kickback"
+  },
+  {
+   "id": "25",
+   "name": "Mod Buff"
+  },
+  {
+   "id": "65",
+   "name": "Setting Pace"
+  },
+  {
+   "id": "66",
+   "name": "Chase Car"
+  },
+  {
+   "id": "64",
+   "name": "Record Breaker"
+  },
+  {
+   "id": "63",
+   "name": "One Down"
+  },
+  {
+   "id": "14",
+   "name": "First Time"
+  },
+  {
+   "id": "15",
+   "name": "Street Legal"
+  },
+  {
+   "id": "16",
+   "name": "Best of Spa"
+  },
+  {
+   "id": "17",
+   "name": "Down Under"
+  },
+  {
+   "id": "18",
+   "name": "Turning Left"
+  },
+  {
+   "id": "32",
+   "name": "I Got This"
+  },
+  {
+   "id": "33",
+   "name": "Dodging and Weaving"
+  },
+  {
+   "id": "34",
+   "name": "Showdown"
+  },
+  {
+   "id": "30",
+   "name": "Meeting Objectives"
+  },
+  {
+   "id": "31",
+   "name": "Accomplished"
+  },
+  {
+   "id": "27",
+   "name": "Up to the Challenge"
+  },
+  {
+   "id": "28",
+   "name": "I Dare You"
+  },
+  {
+   "id": "29",
+   "name": "You Shouldn't"
+  },
+  {
+   "id": "20",
+   "name": "Collecting the Checks"
+  },
+  {
+   "id": "40",
+   "name": "Spin to Win"
+  },
+  {
+   "id": "12",
+   "name": "Car Culture"
+  },
+  {
+   "id": "35",
+   "name": "Just Getting Started"
+  },
+  {
+   "id": "62",
+   "name": "Volumes Closed"
+  },
+  {
+   "id": "61",
+   "name": "Championship Legend"
+  },
+  {
+   "id": "60",
+   "name": "Showstopper"
+  },
+  {
+   "id": "36",
+   "name": "One for the History Books"
+  },
+  {
+   "id": "3",
+   "name": "Bronzed"
+  },
+  {
+   "id": "4",
+   "name": "Smooth Silver"
+  },
+  {
+   "id": "5",
+   "name": "Digging Gold"
+  },
+  {
+   "id": "6",
+   "name": "Going Platinum"
+  },
+  {
+   "id": "45",
+   "name": "Speaking Up"
+  },
+  {
+   "id": "41",
+   "name": "Gaining Experience"
+  },
+  {
+   "id": "42",
+   "name": "Devoted Racer"
+  },
+  {
+   "id": "43",
+   "name": "Nightvision"
+  },
+  {
+   "id": "44",
+   "name": "Rain Dancer"
+  },
+  {
+   "id": "46",
+   "name": "Racking up the Mileage"
+  },
+  {
+   "id": "47",
+   "name": "World Traveler"
+  },
+  {
+   "id": "49",
+   "name": "Real Deal"
+  },
+  {
+   "id": "51",
+   "name": "Giving it a Go"
+  },
+  {
+   "id": "59",
+   "name": "Joining the Ranks"
+  },
+  {
+   "id": "53",
+   "name": "Unrivaled"
+  },
+  {
+   "id": "54",
+   "name": "Cashing In"
+  },
+  {
+   "id": "55",
+   "name": "Making a Name"
+  },
+  {
+   "id": "67",
+   "name": "Welcome To Porsche"
+  },
+  {
+   "id": "68",
+   "name": "Origin Story"
+  },
+  {
+   "id": "69",
+   "name": "Better and Better"
+  },
+  {
+   "id": "70",
+   "name": "Pursuit Of Perfection"
+  },
+  {
+   "id": "72",
+   "name": "Creating An Identity"
+  },
+  {
+   "id": "73",
+   "name": "Built For Speed"
+  },
+  {
+   "id": "74",
+   "name": "Latest And Greatest"
+  },
+  {
+   "id": "75",
+   "name": "The Benchmark"
+  },
+  {
+   "id": "76",
+   "name": "Driving Technology"
+  },
+  {
+   "id": "77",
+   "name": "Potpourri"
+  },
+  {
+   "id": "78",
+   "name": "Titan of Motorsport"
+  },
+  {
+   "id": "79",
+   "name": "Forest Fire"
+  },
+  {
+   "id": "80",
+   "name": "Party At The Country Club"
+  },
+  {
+   "id": "81",
+   "name": "Racing Through The Woods"
+  },
+  {
+   "id": "82",
+   "name": "Show Off"
+  },
+  {
+   "id": "83",
+   "name": "All-Terrain"
+  },
+  {
+   "id": "84",
+   "name": "Rattle The Cage"
+  },
+  {
+   "id": "85",
+   "name": "Business In Front, Party Out Back"
+  },
+  {
+   "id": "86",
+   "name": "Middle Child"
+  },
+  {
+   "id": "87",
+   "name": "Welcome To NASCAR"
+  },
+  {
+   "id": "88",
+   "name": "Hometown Hero"
+  },
+  {
+   "id": "89",
+   "name": "Around the World"
+  },
+  {
+   "id": "90",
+   "name": "Roadtrip USA"
+  },
+  {
+   "id": "91",
+   "name": "Mastering Mulsanne"
+  },
+  {
+   "id": "92",
+   "name": "NASCAR World Champion"
+  },
+  {
+   "id": "94",
+   "name": "Hendrick Motorsports Driver"
+  },
+  {
+   "id": "95",
+   "name": "Chip Ganassi Racing Driver"
+  },
+  {
+   "id": "96",
+   "name": "Team Penske Driver"
+  },
+  {
+   "id": "97",
+   "name": "Stewart-Haas Racing Driver"
+  },
+  {
+   "id": "98",
+   "name": "Joe Gibbs Racing Driver"
+  },
+  {
+   "id": "101",
+   "name": "In The Groove"
+  },
+  {
+   "id": "102",
+   "name": "Dropping the Hammer"
+  },
+  {
+   "id": "103",
+   "name": "Dirty Air"
+  },
+  {
+   "id": "104",
+   "name": "Geared Up"
+  }
+ ]
+}

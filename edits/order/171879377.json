@@ -1,0 +1,202 @@
+{
+ "name": "Call of Cthulhu",
+ "source": "XboxDB 49-achievement list (11 secret) cross-checked with TrueAchievements 49 list, which names the secret slots in list order (Abomination of Darkwater, aficionado of horror, Caught in the trap, curse of Sarah, footsteps of Daniel Upton, voice beyond the grave, Beast in the Cave, and the four endings). Catalog recipe AchievementIndex 0-48 maps sequentially to catalog IDs 78-126 = list positions 1-49. Ordered by story progression through Darkwater chapters, collectible/skill completions before the finale, never-drink and kill-5-controlled late, four endings last.",
+ "achievements": [
+  {
+   "id": "90",
+   "name": "The Sarah Hawkins case"
+  },
+  {
+   "id": "81",
+   "name": "Ex Oblivione"
+  },
+  {
+   "id": "91",
+   "name": "The delusional investigator"
+  },
+  {
+   "id": "92",
+   "name": "The Strange High House"
+  },
+  {
+   "id": "93",
+   "name": "The Terrible Old Man"
+  },
+  {
+   "id": "94",
+   "name": "Memory"
+  },
+  {
+   "id": "95",
+   "name": "The Secret Cave"
+  },
+  {
+   "id": "96",
+   "name": "A brilliant mind"
+  },
+  {
+   "id": "97",
+   "name": "The pit of horror"
+  },
+  {
+   "id": "98",
+   "name": "The Temple"
+  },
+  {
+   "id": "99",
+   "name": "Sandman"
+  },
+  {
+   "id": "100",
+   "name": "The aficionado of horror"
+  },
+  {
+   "id": "101",
+   "name": "Shared guilt"
+  },
+  {
+   "id": "102",
+   "name": "From Beyond"
+  },
+  {
+   "id": "103",
+   "name": "The Thing on the Doorstep"
+  },
+  {
+   "id": "104",
+   "name": "Scholar of the unspeakable"
+  },
+  {
+   "id": "88",
+   "name": "Beyond reality"
+  },
+  {
+   "id": "105",
+   "name": "The Book"
+  },
+  {
+   "id": "106",
+   "name": "Caught in the trap"
+  },
+  {
+   "id": "107",
+   "name": "The White Ship"
+  },
+  {
+   "id": "108",
+   "name": "The curse of Sarah"
+  },
+  {
+   "id": "109",
+   "name": "The amulet of the Ancients"
+  },
+  {
+   "id": "110",
+   "name": "The dreamlike investigation"
+  },
+  {
+   "id": "111",
+   "name": "No prohibition for Darkwater"
+  },
+  {
+   "id": "112",
+   "name": "The Outsider"
+  },
+  {
+   "id": "113",
+   "name": "Companion in arms"
+  },
+  {
+   "id": "114",
+   "name": "Attack the docks"
+  },
+  {
+   "id": "115",
+   "name": "The Good Samaritan"
+  },
+  {
+   "id": "116",
+   "name": "The Rats in the Walls"
+  },
+  {
+   "id": "117",
+   "name": "Hippocratic Oath"
+  },
+  {
+   "id": "118",
+   "name": "In the footsteps of Daniel Upton"
+  },
+  {
+   "id": "119",
+   "name": "The voice beyond the grave"
+  },
+  {
+   "id": "120",
+   "name": "Voyage into history"
+  },
+  {
+   "id": "121",
+   "name": "The Beast in the Cave"
+  },
+  {
+   "id": "122",
+   "name": "Fluent in R\u2019lyehian"
+  },
+  {
+   "id": "80",
+   "name": "Jack of all trades"
+  },
+  {
+   "id": "78",
+   "name": "Detective Edward Pierce"
+  },
+  {
+   "id": "85",
+   "name": "Strange secrets"
+  },
+  {
+   "id": "82",
+   "name": "The most trivial object"
+  },
+  {
+   "id": "83",
+   "name": "Detective historian"
+  },
+  {
+   "id": "84",
+   "name": "The Shadow Out of Time"
+  },
+  {
+   "id": "79",
+   "name": "John Raymond Legrasse"
+  },
+  {
+   "id": "89",
+   "name": "Complete revelation"
+  },
+  {
+   "id": "87",
+   "name": "The Abomination of Darkwater"
+  },
+  {
+   "id": "86",
+   "name": "More sober than Zadok Allen"
+  },
+  {
+   "id": "123",
+   "name": "Nameless Cults"
+  },
+  {
+   "id": "124",
+   "name": "Farewell"
+  },
+  {
+   "id": "125",
+   "name": "Fight destiny"
+  },
+  {
+   "id": "126",
+   "name": "The Call of Cthulhu"
+  }
+ ]
+}

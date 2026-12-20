@@ -1,0 +1,46 @@
+{
+ "name": "Don't Starve: Giant Edition",
+ "source": "XboxDB/TrueAchievements 10-achievement list in ID order 1-10, secret slots 9-10 identified from TrueAchievements (Look on my works, ye Mighty, 100G; ...and despair! 200G, matching XboxDB gamerscore/rarity). Ordered by character XP unlock thresholds ascending, Accomploshrine build then 725 uses, Wes and Maxwell Adventure-mode unlocks last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "The Firestarter"
+  },
+  {
+   "id": "2",
+   "name": "The Strongman"
+  },
+  {
+   "id": "3",
+   "name": "The Bereaved"
+  },
+  {
+   "id": "4",
+   "name": "The Soulless Automaton"
+  },
+  {
+   "id": "5",
+   "name": "The Librarian"
+  },
+  {
+   "id": "6",
+   "name": "The Lumberjack"
+  },
+  {
+   "id": "9",
+   "name": "Look on my works, ye Mighty,"
+  },
+  {
+   "id": "10",
+   "name": "...and despair!"
+  },
+  {
+   "id": "7",
+   "name": "The Silent"
+  },
+  {
+   "id": "8",
+   "name": "The Puppetmaster"
+  }
+ ]
+}

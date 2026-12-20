@@ -1,0 +1,166 @@
+{
+ "name": "Feist",
+ "source": "XboxDB 40-achievement list in ID order; catalog recipe events confirm mapping (1 Escape crate, 2 Catch fly, 3 Weight trap, 13 Free mate, 17 All beasts, 21-30 speed levels 1-10, 31-40 no-death levels 1-10). Ordered first-run story/misc feats, then no-death levels 1-10, then speedrun levels 1-10.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Escape Artist"
+  },
+  {
+   "id": "31",
+   "name": "Early Bird"
+  },
+  {
+   "id": "2",
+   "name": "Flycatcher"
+  },
+  {
+   "id": "9",
+   "name": "Vegetarian"
+  },
+  {
+   "id": "8",
+   "name": "Troublemaker"
+  },
+  {
+   "id": "10",
+   "name": "Ward off the evil"
+  },
+  {
+   "id": "7",
+   "name": "Take a ride on the wild side"
+  },
+  {
+   "id": "3",
+   "name": "Good head on your shoulders"
+  },
+  {
+   "id": "5",
+   "name": "Stockpile"
+  },
+  {
+   "id": "6",
+   "name": "Strong cover"
+  },
+  {
+   "id": "11",
+   "name": "Watch your toes"
+  },
+  {
+   "id": "12",
+   "name": "Who placed it there anyway?"
+  },
+  {
+   "id": "4",
+   "name": "Hard luck"
+  },
+  {
+   "id": "14",
+   "name": "Ouch!"
+  },
+  {
+   "id": "15",
+   "name": "Pure luck!"
+  },
+  {
+   "id": "16",
+   "name": "Run like hell"
+  },
+  {
+   "id": "13",
+   "name": "Never feel lonely again"
+  },
+  {
+   "id": "19",
+   "name": "It was never meant to work like this"
+  },
+  {
+   "id": "20",
+   "name": "Natural born brawler"
+  },
+  {
+   "id": "18",
+   "name": "Barbecue"
+  },
+  {
+   "id": "17",
+   "name": "Avenger"
+  },
+  {
+   "id": "32",
+   "name": "Trapper"
+  },
+  {
+   "id": "33",
+   "name": "Allrounder"
+  },
+  {
+   "id": "34",
+   "name": "Water strider"
+  },
+  {
+   "id": "35",
+   "name": "Lumberjack"
+  },
+  {
+   "id": "36",
+   "name": "Spelunker"
+  },
+  {
+   "id": "37",
+   "name": "Intruder"
+  },
+  {
+   "id": "38",
+   "name": "Avalanche rider"
+  },
+  {
+   "id": "39",
+   "name": "Archaeologist"
+  },
+  {
+   "id": "40",
+   "name": "Fire eater"
+  },
+  {
+   "id": "21",
+   "name": "Jump start"
+  },
+  {
+   "id": "22",
+   "name": "Relay race"
+  },
+  {
+   "id": "23",
+   "name": "Steeplechase"
+  },
+  {
+   "id": "24",
+   "name": "Dancing in the rain"
+  },
+  {
+   "id": "25",
+   "name": "Parkour"
+  },
+  {
+   "id": "26",
+   "name": "Short break"
+  },
+  {
+   "id": "27",
+   "name": "Brief visit"
+  },
+  {
+   "id": "28",
+   "name": "Rollercoaster"
+  },
+  {
+   "id": "29",
+   "name": "Raid through the ruins"
+  },
+  {
+   "id": "30",
+   "name": "Fire walk with me"
+  }
+ ]
+}

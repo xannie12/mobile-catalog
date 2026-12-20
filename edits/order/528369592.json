@@ -1,0 +1,402 @@
+{
+ "name": "Devil May Cry HD Collection",
+ "source": "TrueAchievements no-gamerid list in list order (99) zipped to catalog IDs 1-99. Natural order: DMC1 boss progression, Normal/Hard/Dante Must Die finishes and collections; DMC2 boss progression, character/difficulty finishes, weapon collections, Bloody Palace tiers; DMC3 boss progression, difficulty/Vergil finishes, style/health/DT maxing, Yellow Orb mode, Bloody Palace, all-mission S ranks last.",
+ "achievements": [
+  {
+   "id": "21",
+   "name": "Thunderstruck"
+  },
+  {
+   "id": "25",
+   "name": "I Read You Like A Book"
+  },
+  {
+   "id": "33",
+   "name": "Untouchable"
+  },
+  {
+   "id": "29",
+   "name": "Blue Demon"
+  },
+  {
+   "id": "2",
+   "name": "Boiling!!"
+  },
+  {
+   "id": "11",
+   "name": "Squashed Like A Bug"
+  },
+  {
+   "id": "26",
+   "name": "Seeing Red"
+  },
+  {
+   "id": "3",
+   "name": "Combustible!!!"
+  },
+  {
+   "id": "1",
+   "name": "Warming Up!"
+  },
+  {
+   "id": "5",
+   "name": "Can You Keep A Secret?"
+  },
+  {
+   "id": "6",
+   "name": "The Secret Six"
+  },
+  {
+   "id": "9",
+   "name": "Arachnophobia"
+  },
+  {
+   "id": "10",
+   "name": "You're No Angel"
+  },
+  {
+   "id": "13",
+   "name": "Broken Halo"
+  },
+  {
+   "id": "14",
+   "name": "Cold Turkey"
+  },
+  {
+   "id": "16",
+   "name": "Night Terrors"
+  },
+  {
+   "id": "17",
+   "name": "Fallen Angel"
+  },
+  {
+   "id": "18",
+   "name": "Good Night"
+  },
+  {
+   "id": "19",
+   "name": "The Nightmare is Over"
+  },
+  {
+   "id": "20",
+   "name": "The Devil Went Down To..."
+  },
+  {
+   "id": "7",
+   "name": "The Secret's Out"
+  },
+  {
+   "id": "15",
+   "name": "Plucked"
+  },
+  {
+   "id": "30",
+   "name": "Blue Devil"
+  },
+  {
+   "id": "31",
+   "name": "Gun Collector"
+  },
+  {
+   "id": "32",
+   "name": "The Devil Made Me Do It"
+  },
+  {
+   "id": "8",
+   "name": "Smashing Sensation"
+  },
+  {
+   "id": "22",
+   "name": "Hot As Hell"
+  },
+  {
+   "id": "27",
+   "name": "Blood Flows Red"
+  },
+  {
+   "id": "12",
+   "name": "Bird of Prey"
+  },
+  {
+   "id": "28",
+   "name": "Redemption"
+  },
+  {
+   "id": "23",
+   "name": "Table Of Contents"
+  },
+  {
+   "id": "24",
+   "name": "Bookworm"
+  },
+  {
+   "id": "4",
+   "name": "The Devil's In The Details"
+  },
+  {
+   "id": "47",
+   "name": "Two Heads are Better Than One"
+  },
+  {
+   "id": "60",
+   "name": "Armed and Dangerous"
+  },
+  {
+   "id": "63",
+   "name": "To The Max"
+  },
+  {
+   "id": "59",
+   "name": "En Vogue"
+  },
+  {
+   "id": "36",
+   "name": "Every Tongue Will Confess"
+  },
+  {
+   "id": "64",
+   "name": "Full Armory"
+  },
+  {
+   "id": "65",
+   "name": "Check Out My Collection"
+  },
+  {
+   "id": "66",
+   "name": "Take Heart, Lucia"
+  },
+  {
+   "id": "49",
+   "name": "No Joke"
+  },
+  {
+   "id": "50",
+   "name": "Sin City"
+  },
+  {
+   "id": "54",
+   "name": "Ball 'n Chain"
+  },
+  {
+   "id": "55",
+   "name": "Not Just Any Ordinary Human"
+  },
+  {
+   "id": "53",
+   "name": "Hungry Like the Wolves"
+  },
+  {
+   "id": "34",
+   "name": "Every Knee Will Bend"
+  },
+  {
+   "id": "35",
+   "name": "Every Head Will Bow"
+  },
+  {
+   "id": "38",
+   "name": "A Secret Revealed"
+  },
+  {
+   "id": "39",
+   "name": "First Blood"
+  },
+  {
+   "id": "40",
+   "name": "Blood Letting"
+  },
+  {
+   "id": "41",
+   "name": "Over 9000!"
+  },
+  {
+   "id": "42",
+   "name": "Highest Honor"
+  },
+  {
+   "id": "43",
+   "name": "The Sky's The Limit"
+  },
+  {
+   "id": "44",
+   "name": "Vita Maxima"
+  },
+  {
+   "id": "45",
+   "name": "Magica Maxima"
+  },
+  {
+   "id": "46",
+   "name": "Caeruleus Diabolus"
+  },
+  {
+   "id": "37",
+   "name": "Barehand Beauty"
+  },
+  {
+   "id": "48",
+   "name": "Monkeying Around"
+  },
+  {
+   "id": "51",
+   "name": "Deep One"
+  },
+  {
+   "id": "52",
+   "name": "That's A Big Mother..."
+  },
+  {
+   "id": "61",
+   "name": "Arms Race"
+  },
+  {
+   "id": "62",
+   "name": "Like A Hot Knife Through Butter"
+  },
+  {
+   "id": "56",
+   "name": "Never Forget a Face"
+  },
+  {
+   "id": "57",
+   "name": "Extinguished"
+  },
+  {
+   "id": "58",
+   "name": "Stylish!"
+  },
+  {
+   "id": "82",
+   "name": "Pest Control"
+  },
+  {
+   "id": "89",
+   "name": "Brotherly Love"
+  },
+  {
+   "id": "92",
+   "name": "Asylum"
+  },
+  {
+   "id": "93",
+   "name": "Big Spender"
+  },
+  {
+   "id": "94",
+   "name": "Who's Laughing Now?"
+  },
+  {
+   "id": "88",
+   "name": "Rough Rider"
+  },
+  {
+   "id": "68",
+   "name": "Gone To Hell"
+  },
+  {
+   "id": "90",
+   "name": "That's Not Lady-Like"
+  },
+  {
+   "id": "83",
+   "name": "Double Trouble"
+  },
+  {
+   "id": "96",
+   "name": "Trend Setter"
+  },
+  {
+   "id": "97",
+   "name": "Locked 'n Loaded"
+  },
+  {
+   "id": "98",
+   "name": "Maximize Your Health"
+  },
+  {
+   "id": "69",
+   "name": "To Hell And Back"
+  },
+  {
+   "id": "99",
+   "name": "Give 'em Hell"
+  },
+  {
+   "id": "67",
+   "name": "Hell of a Start"
+  },
+  {
+   "id": "70",
+   "name": "Hell Hath No Fury…"
+  },
+  {
+   "id": "71",
+   "name": "Heaven Can Wait"
+  },
+  {
+   "id": "72",
+   "name": "Am I My Brother's Keeper"
+  },
+  {
+   "id": "73",
+   "name": "Worst Kept Secret"
+  },
+  {
+   "id": "74",
+   "name": "Left No Stone Unturned"
+  },
+  {
+   "id": "75",
+   "name": "To Hell With That"
+  },
+  {
+   "id": "76",
+   "name": "Blood, Sweat, and Tears"
+  },
+  {
+   "id": "77",
+   "name": "Blood Donor"
+  },
+  {
+   "id": "78",
+   "name": "Bloody Hell"
+  },
+  {
+   "id": "79",
+   "name": "Devilish Deed"
+  },
+  {
+   "id": "80",
+   "name": "Hellish Honor"
+  },
+  {
+   "id": "87",
+   "name": "Lights Out"
+  },
+  {
+   "id": "81",
+   "name": "Man's Best Friend"
+  },
+  {
+   "id": "95",
+   "name": "The Path Less Travelled"
+  },
+  {
+   "id": "91",
+   "name": "Step Into The Light"
+  },
+  {
+   "id": "84",
+   "name": "Sibling Rivalry"
+  },
+  {
+   "id": "85",
+   "name": "Inside Out"
+  },
+  {
+   "id": "86",
+   "name": "Lightning In A Bottle"
+  }
+ ]
+}

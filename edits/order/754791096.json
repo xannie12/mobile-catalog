@@ -1,0 +1,358 @@
+{
+ "name": "Call of Duty\u00ae: Infinite Warfare",
+ "source": "TrueAchievements/XboxDB full 88-achievement list (base 50 + Sabotage/Continuum/Absolution/Retribution 38). Catalog recipe events give the mapping: Achievement0-49 = base list positions 1-50 (Achievement28 encoded as DLC1Achievement28, catalog ID 2), DLC1-4AchievementN = Nth achievement of each DLC pack. Ordered campaign operations and side missions with feats/collectibles, Veteran completion, Spaceland zombies, multiplayer, then each DLC zombies map with its Soul Key completion last in pack.",
+ "achievements": [
+  {
+   "id": "39",
+   "name": "Rising Threat"
+  },
+  {
+   "id": "21",
+   "name": "New Gun Collector"
+  },
+  {
+   "id": "8",
+   "name": "Captain's Log"
+  },
+  {
+   "id": "38",
+   "name": "Reality TV"
+  },
+  {
+   "id": "4",
+   "name": "Black Sky"
+  },
+  {
+   "id": "20",
+   "name": "Make it Personal"
+  },
+  {
+   "id": "12",
+   "name": "Gear Up"
+  },
+  {
+   "id": "10",
+   "name": "Fangs Out"
+  },
+  {
+   "id": "2",
+   "name": "Ante Up"
+  },
+  {
+   "id": "30",
+   "name": "Operation Port Armor"
+  },
+  {
+   "id": "24",
+   "name": "Operation Burn Water"
+  },
+  {
+   "id": "25",
+   "name": "Operation Dark Quarry"
+  },
+  {
+   "id": "34",
+   "name": "Operation Taken Dagger"
+  },
+  {
+   "id": "29",
+   "name": "Operation Phoenix"
+  },
+  {
+   "id": "26",
+   "name": "Operation D-Con"
+  },
+  {
+   "id": "27",
+   "name": "Operation Deep Execute"
+  },
+  {
+   "id": "32",
+   "name": "Operation Safe Harbor"
+  },
+  {
+   "id": "31",
+   "name": "Operation Pure Threat"
+  },
+  {
+   "id": "28",
+   "name": "Operation Grave Robber"
+  },
+  {
+   "id": "33",
+   "name": "Operation Sudden Death"
+  },
+  {
+   "id": "35",
+   "name": "Operation Trace Kill"
+  },
+  {
+   "id": "5",
+   "name": "Boots on the Ground"
+  },
+  {
+   "id": "37",
+   "name": "Peek-a-boo!"
+  },
+  {
+   "id": "14",
+   "name": "Gravity Kills"
+  },
+  {
+   "id": "7",
+   "name": "C12"
+  },
+  {
+   "id": "9",
+   "name": "Danger Close"
+  },
+  {
+   "id": "49",
+   "name": "You Know Nothing"
+  },
+  {
+   "id": "42",
+   "name": "Serious Gun Collector"
+  },
+  {
+   "id": "1",
+   "name": "Aces High"
+  },
+  {
+   "id": "45",
+   "name": "Targets of Opportunity"
+  },
+  {
+   "id": "48",
+   "name": "Top Gun"
+  },
+  {
+   "id": "11",
+   "name": "Fully Equipped"
+  },
+  {
+   "id": "19",
+   "name": "Jackal Ace"
+  },
+  {
+   "id": "15",
+   "name": "Gun Nut"
+  },
+  {
+   "id": "36",
+   "name": "Peace to the Fallen"
+  },
+  {
+   "id": "41",
+   "name": "Royal Flush"
+  },
+  {
+   "id": "22",
+   "name": "Operation Black Flag"
+  },
+  {
+   "id": "23",
+   "name": "Operation Blood Storm"
+  },
+  {
+   "id": "47",
+   "name": "The Longest Day"
+  },
+  {
+   "id": "44",
+   "name": "Sticker Collector"
+  },
+  {
+   "id": "40",
+   "name": "Rock On!"
+  },
+  {
+   "id": "13",
+   "name": "Get Packed"
+  },
+  {
+   "id": "17",
+   "name": "I Love the 80s"
+  },
+  {
+   "id": "18",
+   "name": "Insert Coin"
+  },
+  {
+   "id": "46",
+   "name": "The Bigger They Are"
+  },
+  {
+   "id": "16",
+   "name": "Hoff The Charts!"
+  },
+  {
+   "id": "3",
+   "name": "Batteries Not Included"
+  },
+  {
+   "id": "43",
+   "name": "Sooooul Key"
+  },
+  {
+   "id": "6",
+   "name": "Brain Dead"
+  },
+  {
+   "id": "50",
+   "name": "Dominion"
+  },
+  {
+   "id": "59",
+   "name": "Pump It Up"
+  },
+  {
+   "id": "56",
+   "name": "Rave On"
+  },
+  {
+   "id": "57",
+   "name": "Ride For Your Life"
+  },
+  {
+   "id": "53",
+   "name": "Stick 'em"
+  },
+  {
+   "id": "54",
+   "name": "Hallucination Nation"
+  },
+  {
+   "id": "55",
+   "name": "Tables Turned"
+  },
+  {
+   "id": "52",
+   "name": "Super Slacker"
+  },
+  {
+   "id": "58",
+   "name": "Scrapbooking"
+  },
+  {
+   "id": "60",
+   "name": "Top Camper"
+  },
+  {
+   "id": "51",
+   "name": "Locksmith"
+  },
+  {
+   "id": "63",
+   "name": "Coin-Op"
+  },
+  {
+   "id": "64",
+   "name": "Beat of the Drum"
+  },
+  {
+   "id": "71",
+   "name": "Some Assembly Required"
+  },
+  {
+   "id": "68",
+   "name": "Shaolin Skills"
+  },
+  {
+   "id": "65",
+   "name": "Sliced and Diced"
+  },
+  {
+   "id": "62",
+   "name": "Book Worm"
+  },
+  {
+   "id": "70",
+   "name": "Soul Brother"
+  },
+  {
+   "id": "66",
+   "name": "Pest Control"
+  },
+  {
+   "id": "67",
+   "name": "Exterminator"
+  },
+  {
+   "id": "69",
+   "name": "Message Received"
+  },
+  {
+   "id": "75",
+   "name": "Quarter Muncher"
+  },
+  {
+   "id": "76",
+   "name": "Bait and Switch"
+  },
+  {
+   "id": "78",
+   "name": "MAD Proto"
+  },
+  {
+   "id": "79",
+   "name": "Dear Diary"
+  },
+  {
+   "id": "74",
+   "name": "Mistress of the Dark"
+  },
+  {
+   "id": "77",
+   "name": "Belly of the Beast"
+  },
+  {
+   "id": "73",
+   "name": "Unpleasant Dreams"
+  },
+  {
+   "id": "72",
+   "name": "Soul-Less"
+  },
+  {
+   "id": "89",
+   "name": "Super Duper Combo"
+  },
+  {
+   "id": "87",
+   "name": "Cracking Skulls"
+  },
+  {
+   "id": "81",
+   "name": "Egg Slayer"
+  },
+  {
+   "id": "88",
+   "name": "Encryption Decryption"
+  },
+  {
+   "id": "82",
+   "name": "Failed Maintenance"
+  },
+  {
+   "id": "83",
+   "name": "Broken Record"
+  },
+  {
+   "id": "86",
+   "name": "Friends Forever"
+  },
+  {
+   "id": "85",
+   "name": "Double Feature"
+  },
+  {
+   "id": "80",
+   "name": "The End?"
+  },
+  {
+   "id": "84",
+   "name": "Message Sent"
+  }
+ ]
+}

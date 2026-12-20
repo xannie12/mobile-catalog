@@ -1,0 +1,114 @@
+{
+ "name": "Fire: Ungh's Quest",
+ "source": "27-achievement list verified against catalog recipe events: level-completion IDs 1,2,4-11 = Onk Boga I-IX + AKRE, special IDs carry level numbers (13=001 Mjam-Mjam, 12=002 Sniarb!, 15=003 Bzzzzzz, 16=004 Danka, 18=005 BumBum, 17=006 IQ62, 19=007 1978, 3=008 Blubb, 14=009 ParaPara!, 20=010 Kokakoka), coin tiers 21-27 = Blunga 1-30. Ordered level by level with coin tiers ascending.",
+ "achievements": [
+  {
+   "id": "21",
+   "name": "Blunga 1"
+  },
+  {
+   "id": "13",
+   "name": "Mjam-Mjam"
+  },
+  {
+   "id": "1",
+   "name": "Onk Boga I"
+  },
+  {
+   "id": "22",
+   "name": "Blunga 5"
+  },
+  {
+   "id": "12",
+   "name": "Sniarb!"
+  },
+  {
+   "id": "2",
+   "name": "Onk Boga II"
+  },
+  {
+   "id": "15",
+   "name": "Bzzzzzz"
+  },
+  {
+   "id": "4",
+   "name": "Onk Boga III"
+  },
+  {
+   "id": "23",
+   "name": "Blunga 10"
+  },
+  {
+   "id": "16",
+   "name": "Danka, Lagga, Wonwon"
+  },
+  {
+   "id": "5",
+   "name": "Onk Boga IV"
+  },
+  {
+   "id": "18",
+   "name": "BumBum"
+  },
+  {
+   "id": "6",
+   "name": "Onk Boga V"
+  },
+  {
+   "id": "24",
+   "name": "Blunga 15"
+  },
+  {
+   "id": "17",
+   "name": "IQ62"
+  },
+  {
+   "id": "7",
+   "name": "Onk Boga VI"
+  },
+  {
+   "id": "19",
+   "name": "1978"
+  },
+  {
+   "id": "8",
+   "name": "Onk Boga VII"
+  },
+  {
+   "id": "3",
+   "name": "Blubb"
+  },
+  {
+   "id": "9",
+   "name": "Onk Boga VIII"
+  },
+  {
+   "id": "25",
+   "name": "Blunga 20"
+  },
+  {
+   "id": "14",
+   "name": "ParaPara!"
+  },
+  {
+   "id": "10",
+   "name": "Onk Boga IX"
+  },
+  {
+   "id": "20",
+   "name": "Kokakoka"
+  },
+  {
+   "id": "11",
+   "name": "AKRE!"
+  },
+  {
+   "id": "26",
+   "name": "Blunga 25"
+  },
+  {
+   "id": "27",
+   "name": "Blunga 30"
+  }
+ ]
+}

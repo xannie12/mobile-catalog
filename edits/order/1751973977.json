@@ -1,0 +1,230 @@
+{
+ "name": "Gears of War: Ultimate Edition for Windows 10",
+ "source": "XboxDB 56-achievement Windows list zipped to sorted catalog IDs 2-57 (this version's ID order differs from Xbox). Ordered by natural route: campaign acts in story order with reload feats, Whack-A-Grub, COG tags and co-op chapters interleaved, Casual/Normal then Hardcore/Insane completions with co-op acts and Brothers To The End, comic, then Versus (first match/skin, levels 5/10/25, match-type/map/Boxes wins, weapon/spotting/revive feats, Annex/Nub Pwn3r, Re-up, Seriously 10,000 Versus kills last).",
+ "achievements": [
+  {
+   "id": "46",
+   "name": "Prison Breakout"
+  },
+  {
+   "id": "43",
+   "name": "Welcome to Delta Squad"
+  },
+  {
+   "id": "51",
+   "name": "Zen and the Art of Reloading"
+  },
+  {
+   "id": "53",
+   "name": "Zen and the Art Part 2"
+  },
+  {
+   "id": "13",
+   "name": "Cole? As in Cole Train?"
+  },
+  {
+   "id": "47",
+   "name": "Yeah, yeah, Group Hug"
+  },
+  {
+   "id": "41",
+   "name": "My Love for You Is Like a Truck"
+  },
+  {
+   "id": "18",
+   "name": "Dom-curious"
+  },
+  {
+   "id": "40",
+   "name": "No More Favors"
+  },
+  {
+   "id": "21",
+   "name": "Lights, Action!"
+  },
+  {
+   "id": "55",
+   "name": "Taking Laverne for a Ride"
+  },
+  {
+   "id": "45",
+   "name": "Whack-A-Grub"
+  },
+  {
+   "id": "25",
+   "name": "The Biggest E-hole"
+  },
+  {
+   "id": "57",
+   "name": "Smell Good Too..."
+  },
+  {
+   "id": "33",
+   "name": "Go Time, Show Time"
+  },
+  {
+   "id": "7",
+   "name": "Broken Fingers"
+  },
+  {
+   "id": "19",
+   "name": "Lethal Acoustics"
+  },
+  {
+   "id": "29",
+   "name": "Time to Remember"
+  },
+  {
+   "id": "48",
+   "name": "Raven Down"
+  },
+  {
+   "id": "30",
+   "name": "Fry Up With a Side of Greens"
+  },
+  {
+   "id": "31",
+   "name": "Know Place Like Home"
+  },
+  {
+   "id": "49",
+   "name": "YEEEEHAAAAA!"
+  },
+  {
+   "id": "44",
+   "name": "Power Up"
+  },
+  {
+   "id": "34",
+   "name": "Marcus? Is That You?"
+  },
+  {
+   "id": "56",
+   "name": "Shock Therapy"
+  },
+  {
+   "id": "3",
+   "name": "All Aboard! Uh... We're Aboard!"
+  },
+  {
+   "id": "2",
+   "name": "A Dish Best Served Cold"
+  },
+  {
+   "id": "37",
+   "name": "Mercenary"
+  },
+  {
+   "id": "10",
+   "name": "Classic Mercenary"
+  },
+  {
+   "id": "20",
+   "name": "Domination"
+  },
+  {
+   "id": "28",
+   "name": "I Can't Quit You Dom"
+  },
+  {
+   "id": "38",
+   "name": "Honor-Bound"
+  },
+  {
+   "id": "26",
+   "name": "For the Fallen"
+  },
+  {
+   "id": "54",
+   "name": "Soldier"
+  },
+  {
+   "id": "15",
+   "name": "Commando"
+  },
+  {
+   "id": "8",
+   "name": "Brothers To The End"
+  },
+  {
+   "id": "35",
+   "name": "G-reader"
+  },
+  {
+   "id": "4",
+   "name": "Always Remember Your First"
+  },
+  {
+   "id": "32",
+   "name": "Gimme Some Skin"
+  },
+  {
+   "id": "16",
+   "name": "Level 5"
+  },
+  {
+   "id": "22",
+   "name": "Don't Hate the Player"
+  },
+  {
+   "id": "12",
+   "name": "Level 10"
+  },
+  {
+   "id": "9",
+   "name": "Can't Touch Me"
+  },
+  {
+   "id": "14",
+   "name": "Level 25"
+  },
+  {
+   "id": "6",
+   "name": "Better Late Than Never"
+  },
+  {
+   "id": "5",
+   "name": "Around the World"
+  },
+  {
+   "id": "39",
+   "name": "Mix It Up"
+  },
+  {
+   "id": "17",
+   "name": "CQC"
+  },
+  {
+   "id": "36",
+   "name": "Handyman"
+  },
+  {
+   "id": "23",
+   "name": "I Can See You!"
+  },
+  {
+   "id": "24",
+   "name": "Don't You Die On Me"
+  },
+  {
+   "id": "11",
+   "name": "Clusterluck"
+  },
+  {
+   "id": "27",
+   "name": "THIS! IS! ANNEX!"
+  },
+  {
+   "id": "42",
+   "name": "Nub Pwn3r"
+  },
+  {
+   "id": "50",
+   "name": "Re-up"
+  },
+  {
+   "id": "52",
+   "name": "Seriously..."
+  }
+ ]
+}

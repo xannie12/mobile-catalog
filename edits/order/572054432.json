@@ -1,0 +1,250 @@
+{
+ "name": "Project CARS 3",
+ "source": "Title ID 572054432 identified as Project CARS 3 (Hunter's Cabin Xbox title page, 61 achievements); TrueAchievements full list (base 37 + DLC/update packs) in catalog ID order 1-61, corroborated by recipe events (e.g. ObjectiveEnd=The Treble, MetricAccoladeWon=Deserved Recognition, MultiplayerRoundEnd=Right On Time). Ordered first car/race, early career feats, objective/track/championship milestones, multiplayer/Rivals, level 3, 200 objectives, then DLC pack achievements with pack completions late and Slightly Mad Racer last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Here's The Keys"
+  },
+  {
+   "id": "3",
+   "name": "The Journey Begins"
+  },
+  {
+   "id": "5",
+   "name": "The Treble"
+  },
+  {
+   "id": "7",
+   "name": "Deserved Recognition"
+  },
+  {
+   "id": "4",
+   "name": "Mastering the trade"
+  },
+  {
+   "id": "10",
+   "name": "Stickered"
+  },
+  {
+   "id": "18",
+   "name": "Custom Plates"
+  },
+  {
+   "id": "12",
+   "name": "Bargain Hunter"
+  },
+  {
+   "id": "14",
+   "name": "Grease Monkey"
+  },
+  {
+   "id": "9",
+   "name": "Splish Splash"
+  },
+  {
+   "id": "11",
+   "name": "Pace Setter"
+  },
+  {
+   "id": "21",
+   "name": "Smashed It"
+  },
+  {
+   "id": "13",
+   "name": "A Smashing Time"
+  },
+  {
+   "id": "15",
+   "name": "Achieving Those Goals"
+  },
+  {
+   "id": "19",
+   "name": "Making Contacts"
+  },
+  {
+   "id": "23",
+   "name": "Silverware"
+  },
+  {
+   "id": "25",
+   "name": "Seasoned Racer"
+  },
+  {
+   "id": "17",
+   "name": "Perfectionist"
+  },
+  {
+   "id": "16",
+   "name": "Track Master In Training"
+  },
+  {
+   "id": "22",
+   "name": "Under The Hood"
+  },
+  {
+   "id": "8",
+   "name": "Right On Time"
+  },
+  {
+   "id": "20",
+   "name": "Rapid Fire Racer"
+  },
+  {
+   "id": "6",
+   "name": "New Challenger Approaching"
+  },
+  {
+   "id": "29",
+   "name": "Making Adversaries"
+  },
+  {
+   "id": "24",
+   "name": "Taskmaster"
+  },
+  {
+   "id": "28",
+   "name": "Stripped To The Bone"
+  },
+  {
+   "id": "27",
+   "name": "Goal Orientated"
+  },
+  {
+   "id": "26",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "32",
+   "name": "Objectively Brilliant"
+  },
+  {
+   "id": "34",
+   "name": "Silverware Collection"
+  },
+  {
+   "id": "33",
+   "name": "Car Collector"
+  },
+  {
+   "id": "37",
+   "name": "Veteran Racer"
+  },
+  {
+   "id": "30",
+   "name": "Maximising Potential"
+  },
+  {
+   "id": "31",
+   "name": "They Call Me The Track Master"
+  },
+  {
+   "id": "36",
+   "name": "Objectively Mad"
+  },
+  {
+   "id": "35",
+   "name": "Overcome Your Rivals"
+  },
+  {
+   "id": "38",
+   "name": "Yaaaass"
+  },
+  {
+   "id": "44",
+   "name": "Bahh Bahh Baaaahh"
+  },
+  {
+   "id": "50",
+   "name": "Zandvoort Pro"
+  },
+  {
+   "id": "61",
+   "name": "Stadium Master"
+  },
+  {
+   "id": "39",
+   "name": "Sen-Esque"
+  },
+  {
+   "id": "51",
+   "name": "My Kind Of Poison"
+  },
+  {
+   "id": "56",
+   "name": "Trueno Sprint"
+  },
+  {
+   "id": "45",
+   "name": "Power Trip"
+  },
+  {
+   "id": "46",
+   "name": "Harnessing Energy"
+  },
+  {
+   "id": "52",
+   "name": "Latest Swag"
+  },
+  {
+   "id": "57",
+   "name": "Plus 5HP"
+  },
+  {
+   "id": "40",
+   "name": "Class Representative"
+  },
+  {
+   "id": "53",
+   "name": "Fast As Lightning"
+  },
+  {
+   "id": "58",
+   "name": "Riders On The Storm"
+  },
+  {
+   "id": "41",
+   "name": "From Icon To Icon"
+  },
+  {
+   "id": "47",
+   "name": "Can't Touch This"
+  },
+  {
+   "id": "42",
+   "name": "Wankel Fever"
+  },
+  {
+   "id": "48",
+   "name": "Just Electric"
+  },
+  {
+   "id": "59",
+   "name": "JDM Dream"
+  },
+  {
+   "id": "43",
+   "name": "Legend In The Making"
+  },
+  {
+   "id": "49",
+   "name": "Fully Charged"
+  },
+  {
+   "id": "55",
+   "name": "Style Over Substance"
+  },
+  {
+   "id": "60",
+   "name": "Max Power"
+  },
+  {
+   "id": "54",
+   "name": "Hype Machine"
+  },
+  {
+   "id": "1",
+   "name": "Slightly Mad Racer"
+  }
+ ]
+}

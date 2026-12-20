@@ -1,0 +1,254 @@
+{
+ "name": "Forza Motorsport 7",
+ "source": "XboxDB 62 shown achievement list (Xbox lists 99, rest hidden/unreleased) zipped to sorted catalog IDs 361-422; recipe events confirm start (361 RaceEnd, 362 CarPurchased, 363 CarSold in Auction). Ordered by natural route: first race and rain scenarios, collector tiers 2-8 and Driver Gear suits ascending interleaved with Seeker through Masters championships and Driver's Cup, mods and speed/difficulty feats, sharing/auction, car collection 100/300, Elite championships and showcases, specific car/track races and Spa 100, multiplayer laps ascending, collection 500/700 and every-Porsche, community credits, every multiplayer track and Underdog last.",
+ "achievements": [
+  {
+   "id": "361",
+   "name": "Welcome to Forza Motorsport"
+  },
+  {
+   "id": "407",
+   "name": "Storm Chaser"
+  },
+  {
+   "id": "372",
+   "name": "Uncommon Collector"
+  },
+  {
+   "id": "373",
+   "name": "Rare Collector"
+  },
+  {
+   "id": "368",
+   "name": "Suit Up"
+  },
+  {
+   "id": "396",
+   "name": "Modified"
+  },
+  {
+   "id": "383",
+   "name": "Seeker Champion"
+  },
+  {
+   "id": "415",
+   "name": "Joy Ride"
+  },
+  {
+   "id": "406",
+   "name": "Making It Rain"
+  },
+  {
+   "id": "369",
+   "name": "If The Shoe Fits…"
+  },
+  {
+   "id": "384",
+   "name": "Breakout Champion"
+  },
+  {
+   "id": "374",
+   "name": "Super Rare Collector"
+  },
+  {
+   "id": "379",
+   "name": "Rennsport Driver"
+  },
+  {
+   "id": "370",
+   "name": "Decked Out"
+  },
+  {
+   "id": "385",
+   "name": "Evolution Champion"
+  },
+  {
+   "id": "375",
+   "name": "Legendary Collector"
+  },
+  {
+   "id": "386",
+   "name": "Domination Champion"
+  },
+  {
+   "id": "371",
+   "name": "Fashion Statement"
+  },
+  {
+   "id": "376",
+   "name": "Exclusive Collector"
+  },
+  {
+   "id": "387",
+   "name": "Masters Champion"
+  },
+  {
+   "id": "377",
+   "name": "Elite Collector"
+  },
+  {
+   "id": "364",
+   "name": "Bronze Collector"
+  },
+  {
+   "id": "388",
+   "name": "Driver’s Cup Champion"
+  },
+  {
+   "id": "378",
+   "name": "Ultimate Collector"
+  },
+  {
+   "id": "382",
+   "name": "Moonlighting"
+  },
+  {
+   "id": "397",
+   "name": "Playing With A Full Deck"
+  },
+  {
+   "id": "398",
+   "name": "Discard Pile"
+  },
+  {
+   "id": "399",
+   "name": "Cash Rules Everything Around Me"
+  },
+  {
+   "id": "400",
+   "name": "I Am Legend"
+  },
+  {
+   "id": "405",
+   "name": "Two-Fifty"
+  },
+  {
+   "id": "414",
+   "name": "Super Human"
+  },
+  {
+   "id": "380",
+   "name": "Paparazzi"
+  },
+  {
+   "id": "381",
+   "name": "Show Off"
+  },
+  {
+   "id": "409",
+   "name": "Paint Booth"
+  },
+  {
+   "id": "411",
+   "name": "Tune It Up"
+  },
+  {
+   "id": "362",
+   "name": "Buyer's Market"
+  },
+  {
+   "id": "363",
+   "name": "Wheelin' Dealin'"
+  },
+  {
+   "id": "365",
+   "name": "Silver Collector"
+  },
+  {
+   "id": "389",
+   "name": "Seeker Elite Champion"
+  },
+  {
+   "id": "390",
+   "name": "Breakout Elite Champion"
+  },
+  {
+   "id": "391",
+   "name": "Evolution Elite Champion"
+  },
+  {
+   "id": "392",
+   "name": "Domination Elite Champion"
+  },
+  {
+   "id": "393",
+   "name": "Masters Elite Champion"
+  },
+  {
+   "id": "394",
+   "name": "Driver’s Cup Elite Champion"
+  },
+  {
+   "id": "395",
+   "name": "Show and Tell"
+  },
+  {
+   "id": "401",
+   "name": "'Bahn Burner"
+  },
+  {
+   "id": "402",
+   "name": "Italian Tune Up"
+  },
+  {
+   "id": "403",
+   "name": "Monster"
+  },
+  {
+   "id": "408",
+   "name": "Survival of the Fastest"
+  },
+  {
+   "id": "418",
+   "name": "Gaining Experience"
+  },
+  {
+   "id": "417",
+   "name": "Rain Dancer"
+  },
+  {
+   "id": "416",
+   "name": "Nightvision"
+  },
+  {
+   "id": "419",
+   "name": "Devoted Racer"
+  },
+  {
+   "id": "421",
+   "name": "Hard Driver"
+  },
+  {
+   "id": "413",
+   "name": "Unrivaled"
+  },
+  {
+   "id": "366",
+   "name": "Gold Collector"
+  },
+  {
+   "id": "367",
+   "name": "Platinum Collector"
+  },
+  {
+   "id": "404",
+   "name": "No Substitute"
+  },
+  {
+   "id": "410",
+   "name": "All About the Benjamins"
+  },
+  {
+   "id": "412",
+   "name": "Skills to Pay the Bills"
+  },
+  {
+   "id": "420",
+   "name": "World Traveller"
+  },
+  {
+   "id": "422",
+   "name": "Underdog"
+  }
+ ]
+}

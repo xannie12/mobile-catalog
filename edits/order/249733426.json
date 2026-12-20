@@ -1,0 +1,118 @@
+{
+ "name": "Don't Knock Twice",
+ "source": "TrueAchievements 28-achievement list in list order zipped to sorted catalog recipe IDs 29-56. Ordered candle and house interactables/diaries early, pentagram parts Fire through Air with axe/door/flamethrower and crow feats interleaved, collectible percentages and doll tiers ascending, Spirit, 100% collectables, restraint ending, aggression ending on replay, no-wall-candles run last.",
+ "achievements": [
+  {
+   "id": "34",
+   "name": "Relight My Fire"
+  },
+  {
+   "id": "50",
+   "name": "Matricide"
+  },
+  {
+   "id": "48",
+   "name": "Tuppence a Bag"
+  },
+  {
+   "id": "46",
+   "name": "Pot Black"
+  },
+  {
+   "id": "47",
+   "name": "Alley-Oop!"
+  },
+  {
+   "id": "42",
+   "name": "Wales Interactive"
+  },
+  {
+   "id": "44",
+   "name": "Confessions of a Teenager"
+  },
+  {
+   "id": "43",
+   "name": "This Is Your Life"
+  },
+  {
+   "id": "29",
+   "name": "Fire"
+  },
+  {
+   "id": "30",
+   "name": "Earth"
+  },
+  {
+   "id": "31",
+   "name": "Water"
+  },
+  {
+   "id": "32",
+   "name": "Air"
+  },
+  {
+   "id": "35",
+   "name": "Soul Axiom"
+  },
+  {
+   "id": "40",
+   "name": "Here's Johnny!"
+  },
+  {
+   "id": "36",
+   "name": "Pyrotechnic"
+  },
+  {
+   "id": "49",
+   "name": "Filet-O-Crow"
+  },
+  {
+   "id": "37",
+   "name": "Pass"
+  },
+  {
+   "id": "38",
+   "name": "Merit"
+  },
+  {
+   "id": "39",
+   "name": "Distinction"
+  },
+  {
+   "id": "51",
+   "name": "Mother Russia"
+  },
+  {
+   "id": "52",
+   "name": "Matryoshka No More"
+  },
+  {
+   "id": "53",
+   "name": "Family Album"
+  },
+  {
+   "id": "33",
+   "name": "Spirit"
+  },
+  {
+   "id": "45",
+   "name": "Bibliophile"
+  },
+  {
+   "id": "55",
+   "name": "Dead Clever"
+  },
+  {
+   "id": "41",
+   "name": "A Mother's Love"
+  },
+  {
+   "id": "56",
+   "name": "The Servant's Curse"
+  },
+  {
+   "id": "54",
+   "name": "Faster Than Light"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "name": "Demon's Tier+",
+ "source": "TrueAchievements 18-achievement list in ID order 1-18, catalog IDs 1-18. Ordered early potion/weapon/prisoner and first death, Tier 1 bosses and clear, Tier 2 bosses and clear, illusion/final battle and Tier 3, then three-prisoner run, chests, fly-queen repeats, full party and meta-key last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "I need more HP"
+  },
+  {
+   "id": "3",
+   "name": "First new weapon"
+  },
+  {
+   "id": "4",
+   "name": "Save a prisoner"
+  },
+  {
+   "id": "1",
+   "name": "The hero's tomb"
+  },
+  {
+   "id": "6",
+   "name": "Earthworm"
+  },
+  {
+   "id": "7",
+   "name": "One less spider"
+  },
+  {
+   "id": "15",
+   "name": "Tier 1"
+  },
+  {
+   "id": "8",
+   "name": "A creature from inferno"
+  },
+  {
+   "id": "9",
+   "name": "A detestable abomination"
+  },
+  {
+   "id": "16",
+   "name": "Tier 2"
+  },
+  {
+   "id": "10",
+   "name": "Not what it seems"
+  },
+  {
+   "id": "11",
+   "name": "Final battle"
+  },
+  {
+   "id": "17",
+   "name": "Tier 3"
+  },
+  {
+   "id": "5",
+   "name": "Save all prisoners"
+  },
+  {
+   "id": "12",
+   "name": "Chest master"
+  },
+  {
+   "id": "13",
+   "name": "Darn flies"
+  },
+  {
+   "id": "14",
+   "name": "Full party"
+  },
+  {
+   "id": "18",
+   "name": "Meta-key"
+  }
+ ]
+}

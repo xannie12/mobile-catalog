@@ -1,0 +1,126 @@
+{
+ "name": "Goat Simulator: Mmore Goatz Edition",
+ "source": "TrueAchievements default 30 list zipped to catalog IDs 1-30. Order: MMO level exploration and mutators first, simple stunts, survival crafting/quests/food/zombie feats, trophies and zones, survive 10 days and craft-all completion feats last.",
+ "achievements": [
+  {
+   "id": "30",
+   "name": "I am Goat"
+  },
+  {
+   "id": "6",
+   "name": "Warm bath"
+  },
+  {
+   "id": "10",
+   "name": "Boat Ride"
+  },
+  {
+   "id": "11",
+   "name": "Elfstreet Boys"
+  },
+  {
+   "id": "16",
+   "name": "Music Non Stop"
+  },
+  {
+   "id": "28",
+   "name": "Steal the Show"
+  },
+  {
+   "id": "26",
+   "name": "Butthurt"
+  },
+  {
+   "id": "13",
+   "name": "Jörgen"
+  },
+  {
+   "id": "17",
+   "name": "Not Again"
+  },
+  {
+   "id": "20",
+   "name": "Voluntary QA"
+  },
+  {
+   "id": "12",
+   "name": "Excalitgoat"
+  },
+  {
+   "id": "15",
+   "name": "Mermaid Goat"
+  },
+  {
+   "id": "21",
+   "name": "Wheel Goat"
+  },
+  {
+   "id": "27",
+   "name": "Gravity Goat"
+  },
+  {
+   "id": "25",
+   "name": "Big in Japan"
+  },
+  {
+   "id": "29",
+   "name": "The Icelandic Experience"
+  },
+  {
+   "id": "18",
+   "name": "Old Goat"
+  },
+  {
+   "id": "24",
+   "name": "Hang tight"
+  },
+  {
+   "id": "8",
+   "name": "Goat from above"
+  },
+  {
+   "id": "7",
+   "name": "Too much fun"
+  },
+  {
+   "id": "9",
+   "name": "Look at it go!"
+  },
+  {
+   "id": "22",
+   "name": "Shattered dreams"
+  },
+  {
+   "id": "23",
+   "name": "Don't starve"
+  },
+  {
+   "id": "4",
+   "name": "Masterchef"
+  },
+  {
+   "id": "5",
+   "name": "A new challenger has appeared"
+  },
+  {
+   "id": "14",
+   "name": "Love or Hate?"
+  },
+  {
+   "id": "19",
+   "name": "The Charter Trip"
+  },
+  {
+   "id": "1",
+   "name": "The Goa'th amendment"
+  },
+  {
+   "id": "2",
+   "name": "Survivalist"
+  },
+  {
+   "id": "3",
+   "name": "Survive for your life"
+  }
+ ]
+}

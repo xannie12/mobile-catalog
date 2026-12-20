@@ -1,0 +1,206 @@
+{
+ "name": "Gimme Five",
+ "source": "TrueAchievements default 50 list zipped to sorted catalog IDs (1-52 missing 38,40); recipe events confirm in sequence (TooSlow, Exhausted, PerfectStart, BeatenOwnHighscore, LightningFast, Top99/Top1000, Kudos spend/unlock counts, Level 10-50, games played 50-1000, questions, continues). Order: enter game and menu feats, early question feats, levels/games/questions ascending, Kudos wall, continues, top-1000/99, level 50, 24 hours, 1000 games, 10,000 questions last.",
+ "achievements": [
+  {
+   "id": "46",
+   "name": "In For A Penny"
+  },
+  {
+   "id": "34",
+   "name": "Credit Where It's Due"
+  },
+  {
+   "id": "39",
+   "name": "Variations On A Theme"
+  },
+  {
+   "id": "45",
+   "name": "Vital Statistics"
+  },
+  {
+   "id": "3",
+   "name": "Perfect Start"
+  },
+  {
+   "id": "1",
+   "name": "Too Slow"
+  },
+  {
+   "id": "2",
+   "name": "Exhausted"
+  },
+  {
+   "id": "10",
+   "name": "Remember Your First"
+  },
+  {
+   "id": "23",
+   "name": "Ten In One"
+  },
+  {
+   "id": "28",
+   "name": "Perfect 10"
+  },
+  {
+   "id": "24",
+   "name": "Twenty In One"
+  },
+  {
+   "id": "5",
+   "name": "Lightning Fast"
+  },
+  {
+   "id": "4",
+   "name": "Personal Best"
+  },
+  {
+   "id": "31",
+   "name": "The Century"
+  },
+  {
+   "id": "11",
+   "name": "Level 10"
+  },
+  {
+   "id": "47",
+   "name": "Level 15"
+  },
+  {
+   "id": "17",
+   "name": "Experimentation"
+  },
+  {
+   "id": "16",
+   "name": "Happy Hour"
+  },
+  {
+   "id": "36",
+   "name": "OUST 'em Out"
+  },
+  {
+   "id": "22",
+   "name": "Help Meow-t"
+  },
+  {
+   "id": "42",
+   "name": "Try Hard"
+  },
+  {
+   "id": "51",
+   "name": "Try Harder"
+  },
+  {
+   "id": "52",
+   "name": "Try Hard With A Vengeance"
+  },
+  {
+   "id": "25",
+   "name": "Thirty In One"
+  },
+  {
+   "id": "12",
+   "name": "Level 20"
+  },
+  {
+   "id": "48",
+   "name": "Level 25"
+  },
+  {
+   "id": "18",
+   "name": "Regular Use"
+  },
+  {
+   "id": "26",
+   "name": "Forty In One"
+  },
+  {
+   "id": "13",
+   "name": "Level 30"
+  },
+  {
+   "id": "49",
+   "name": "Level 35"
+  },
+  {
+   "id": "19",
+   "name": "Risky Use"
+  },
+  {
+   "id": "27",
+   "name": "Fifty In One"
+  },
+  {
+   "id": "14",
+   "name": "Level 40"
+  },
+  {
+   "id": "50",
+   "name": "Level 45"
+  },
+  {
+   "id": "32",
+   "name": "The Millennium"
+  },
+  {
+   "id": "43",
+   "name": "Chicken Dinner"
+  },
+  {
+   "id": "37",
+   "name": "A. King's Ransom"
+  },
+  {
+   "id": "30",
+   "name": "Diamonds Are Forever"
+  },
+  {
+   "id": "35",
+   "name": "Pricey Potato"
+  },
+  {
+   "id": "29",
+   "name": "Check Out My Equipment"
+  },
+  {
+   "id": "8",
+   "name": "Splash The Cash"
+  },
+  {
+   "id": "9",
+   "name": "Unlock Master"
+  },
+  {
+   "id": "44",
+   "name": "Just Won't Quit"
+  },
+  {
+   "id": "20",
+   "name": "Dependence"
+  },
+  {
+   "id": "7",
+   "name": "Top 1000"
+  },
+  {
+   "id": "6",
+   "name": "Top 99"
+  },
+  {
+   "id": "15",
+   "name": "Level 50"
+  },
+  {
+   "id": "41",
+   "name": "Mehrunes Dagon"
+  },
+  {
+   "id": "21",
+   "name": "Addiction"
+  },
+  {
+   "id": "33",
+   "name": "The Myriad"
+  }
+ ]
+}

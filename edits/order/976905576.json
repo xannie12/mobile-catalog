@@ -1,0 +1,282 @@
+{
+ "name": "Dragon Age: Inquisition",
+ "source": "XboxDB numbered list (69, base+Jaws of Hakkon+The Descent+Trespasser) zipped to sorted catalog IDs 51-108,120-130. Natural order: main story with companion/Skyhold beats interleaved, exploration/crafting/combat thresholds, Jaws of Hakkon then The Descent, crafting/dragon completion, Trespasser caches/story, trial feats and Hard/Nightmare campaign finishes last.",
+ "achievements": [
+  {
+   "id": "51",
+   "name": "The Wrath of Heaven"
+  },
+  {
+   "id": "62",
+   "name": "Speak Only the Word"
+  },
+  {
+   "id": "63",
+   "name": "Saddled Up"
+  },
+  {
+   "id": "71",
+   "name": "Specialized"
+  },
+  {
+   "id": "73",
+   "name": "Synergized"
+  },
+  {
+   "id": "74",
+   "name": "Botanist"
+  },
+  {
+   "id": "75",
+   "name": "Wyrmslayer"
+  },
+  {
+   "id": "95",
+   "name": "People Person"
+  },
+  {
+   "id": "68",
+   "name": "Sharp-Eyed"
+  },
+  {
+   "id": "70",
+   "name": "Skilled"
+  },
+  {
+   "id": "56",
+   "name": "What Pride Had Wrought"
+  },
+  {
+   "id": "58",
+   "name": "Doom upon All the World"
+  },
+  {
+   "id": "79",
+   "name": "Master Builder"
+  },
+  {
+   "id": "59",
+   "name": "The Brightest of Their Age"
+  },
+  {
+   "id": "60",
+   "name": "Beloved and Precious"
+  },
+  {
+   "id": "61",
+   "name": "They Who Stand"
+  },
+  {
+   "id": "53",
+   "name": "In Your Heart Shall Burn"
+  },
+  {
+   "id": "55",
+   "name": "Here Lies the Abyss"
+  },
+  {
+   "id": "80",
+   "name": "Master Alchemist"
+  },
+  {
+   "id": "54",
+   "name": "Wicked Eyes and Wicked Hearts"
+  },
+  {
+   "id": "67",
+   "name": "Trailblazer"
+  },
+  {
+   "id": "57",
+   "name": "On Burning Wings"
+  },
+  {
+   "id": "52",
+   "name": "Opposition in All Things"
+  },
+  {
+   "id": "66",
+   "name": "Commander"
+  },
+  {
+   "id": "88",
+   "name": "Pathfinder"
+  },
+  {
+   "id": "64",
+   "name": "Well-Prepared"
+  },
+  {
+   "id": "72",
+   "name": "Cavalier"
+  },
+  {
+   "id": "87",
+   "name": "Keymaster"
+  },
+  {
+   "id": "104",
+   "name": "Winter's End"
+  },
+  {
+   "id": "105",
+   "name": "Deep Roads Commander"
+  },
+  {
+   "id": "106",
+   "name": "Giant Slayer"
+  },
+  {
+   "id": "129",
+   "name": "Lateral Thinker"
+  },
+  {
+   "id": "130",
+   "name": "Coroner"
+  },
+  {
+   "id": "81",
+   "name": "Dragons' Bane"
+  },
+  {
+   "id": "86",
+   "name": "Well-Funded"
+  },
+  {
+   "id": "91",
+   "name": "Regal"
+  },
+  {
+   "id": "82",
+   "name": "Herald"
+  },
+  {
+   "id": "76",
+   "name": "Decorator"
+  },
+  {
+   "id": "77",
+   "name": "Belle of the Ball"
+  },
+  {
+   "id": "83",
+   "name": "Inquisitor"
+  },
+  {
+   "id": "65",
+   "name": "Customized"
+  },
+  {
+   "id": "78",
+   "name": "Hard Hitter"
+  },
+  {
+   "id": "89",
+   "name": "Liberator"
+  },
+  {
+   "id": "90",
+   "name": "High Commander"
+  },
+  {
+   "id": "69",
+   "name": "Well-Read"
+  },
+  {
+   "id": "85",
+   "name": "Focused"
+  },
+  {
+   "id": "92",
+   "name": "Persuasive"
+  },
+  {
+   "id": "93",
+   "name": "Veteran"
+  },
+  {
+   "id": "84",
+   "name": "Stargazer"
+  },
+  {
+   "id": "94",
+   "name": "Peerless"
+  },
+  {
+   "id": "96",
+   "name": "Loremaster"
+  },
+  {
+   "id": "97",
+   "name": "Demonslayer"
+  },
+  {
+   "id": "98",
+   "name": "Invincible"
+  },
+  {
+   "id": "99",
+   "name": "Quartermaster"
+  },
+  {
+   "id": "100",
+   "name": "Marked for Greatness"
+  },
+  {
+   "id": "101",
+   "name": "Firestarter"
+  },
+  {
+   "id": "102",
+   "name": "Legend-Marked"
+  },
+  {
+   "id": "103",
+   "name": "Historian"
+  },
+  {
+   "id": "125",
+   "name": "Trial of the Empress"
+  },
+  {
+   "id": "126",
+   "name": "Trial of the Fool"
+  },
+  {
+   "id": "122",
+   "name": "Trial of the Magician"
+  },
+  {
+   "id": "127",
+   "name": "Trial of the Lovers"
+  },
+  {
+   "id": "124",
+   "name": "Trial of the Emperor"
+  },
+  {
+   "id": "128",
+   "name": "Forever Marked"
+  },
+  {
+   "id": "121",
+   "name": "Trial of Temperance"
+  },
+  {
+   "id": "123",
+   "name": "Trial of the Tower"
+  },
+  {
+   "id": "120",
+   "name": "Trial of the Hermit"
+  },
+  {
+   "id": "107",
+   "name": "Fact Finder"
+  },
+  {
+   "id": "108",
+   "name": "Shaper of Stone"
+  }
+ ]
+}

@@ -1,0 +1,990 @@
+{
+ "name": "FINAL FANTASY XIV Online",
+ "source": "TrueAchievements full 246-achievement list mapped to catalog IDs 1-246 by recipe events: MainQuestProgress values fix MSQ slots (1-7 ARR patches 3760-8240, 8 Far Edge of Fate Part 2=16090, 9 Requiem for Heroes Part 2=26070, 10 Death Unto Dawn Part 1=36060, 53-58 Heavensward patches, 66-71 Stormblood, 79-83 Shadowbringers, 91 Death Unto Dawn Part 2, 92 Endwalker, 159 Dawntrail, patch MSQs thereafter); level/FATE/dungeon/collectable thresholds fix 11-39; Raid8/Raid24 content codes fix raid and alliance slots (40-52, 59-65, 72-78, 84-90 and expansion tiers); Endwalker block 92-158 and Dawntrail block 159-246 follow patch order with trial/raid24/beast-reputation/custom-delivery/island-rank/VVD/deep-dungeon/tool/weapon events matching each name (e.g. 101 TTCard 344=Triple-decker, 105 Adventure600 46=End in Sight, 172 TTCard 423=Triple-decker Gold, 243-246 Beastmaster). XboxDB shown order corroborates named slots (11 Art of War I through 52 Witness Me!, secret MSQ slots at 1-10/53-58/66-71/79-83). Ordered by MSQ progression ARR through Dawntrail with each expansion's raids/alliance/trials and patch content as it unlocks, crafter/gatherer level tiers and FATE/dungeon/collectable grinds last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "A Realm Reborn"
+  },
+  {
+   "id": "2",
+   "name": "A Realm Awoken"
+  },
+  {
+   "id": "3",
+   "name": "Through the Maelstrom"
+  },
+  {
+   "id": "4",
+   "name": "Defenders of Eorzea"
+  },
+  {
+   "id": "5",
+   "name": "Dreams of Ice"
+  },
+  {
+   "id": "6",
+   "name": "Before the Fall - Part 1"
+  },
+  {
+   "id": "7",
+   "name": "Before the Fall - Part 2"
+  },
+  {
+   "id": "11",
+   "name": "The Art of War I"
+  },
+  {
+   "id": "23",
+   "name": "Oh Captain, My Captain"
+  },
+  {
+   "id": "47",
+   "name": "You Call That a Labyrinth"
+  },
+  {
+   "id": "48",
+   "name": "Life Is a Syrcus"
+  },
+  {
+   "id": "49",
+   "name": "Let the Sun Shine In"
+  },
+  {
+   "id": "40",
+   "name": "The Binds that Tie"
+  },
+  {
+   "id": "41",
+   "name": "In Another Bind"
+  },
+  {
+   "id": "42",
+   "name": "Out of a Bind"
+  },
+  {
+   "id": "43",
+   "name": "In Another Savage Bind"
+  },
+  {
+   "id": "53",
+   "name": "Heavensward"
+  },
+  {
+   "id": "54",
+   "name": "As Goes Light, So Goes Darkness"
+  },
+  {
+   "id": "55",
+   "name": "The Gears of Change"
+  },
+  {
+   "id": "56",
+   "name": "Revenge of the Horde"
+  },
+  {
+   "id": "57",
+   "name": "Soul Surrender"
+  },
+  {
+   "id": "58",
+   "name": "The Far Edge of Fate - Part 1"
+  },
+  {
+   "id": "12",
+   "name": "The Art of War II"
+  },
+  {
+   "id": "59",
+   "name": "Sins of the Father"
+  },
+  {
+   "id": "60",
+   "name": "Sins of the Son"
+  },
+  {
+   "id": "61",
+   "name": "Sins of the Savage Father"
+  },
+  {
+   "id": "62",
+   "name": "Sins of the Savage Son"
+  },
+  {
+   "id": "63",
+   "name": "Sins of the Savage Creator"
+  },
+  {
+   "id": "64",
+   "name": "Touching the Void"
+  },
+  {
+   "id": "65",
+   "name": "Ex Mhachina"
+  },
+  {
+   "id": "50",
+   "name": "What's Dun Is Done"
+  },
+  {
+   "id": "44",
+   "name": "Sins of the Creator"
+  },
+  {
+   "id": "8",
+   "name": "The Far Edge of Fate - Part 2"
+  },
+  {
+   "id": "66",
+   "name": "Stormblood"
+  },
+  {
+   "id": "67",
+   "name": "The Legend Returns"
+  },
+  {
+   "id": "68",
+   "name": "Rise of a New Sun"
+  },
+  {
+   "id": "69",
+   "name": "Under the Moonlight"
+  },
+  {
+   "id": "70",
+   "name": "Prelude in Violet"
+  },
+  {
+   "id": "71",
+   "name": "A Requiem for Heroes - Part 1"
+  },
+  {
+   "id": "13",
+   "name": "The Art of War III"
+  },
+  {
+   "id": "72",
+   "name": "I Am the Delta, I Am the Omega"
+  },
+  {
+   "id": "73",
+   "name": "I Am the Sigma, I Am the Omega"
+  },
+  {
+   "id": "74",
+   "name": "I Am the Savage Delta, I Am the Savage Omega"
+  },
+  {
+   "id": "75",
+   "name": "I Am the Savage Sigma, I Am the Savage Omega"
+  },
+  {
+   "id": "76",
+   "name": "I Am the Savage Alpha, I Am the Savage Omega"
+  },
+  {
+   "id": "77",
+   "name": "Zodiac Thriller"
+  },
+  {
+   "id": "78",
+   "name": "Didn't Stop, Made It Pop"
+  },
+  {
+   "id": "51",
+   "name": "Orbonne to Pick"
+  },
+  {
+   "id": "45",
+   "name": "I Am the Alpha, I Am the Omega"
+  },
+  {
+   "id": "9",
+   "name": "A Requiem for Heroes - Part 2"
+  },
+  {
+   "id": "79",
+   "name": "Shadowbringers"
+  },
+  {
+   "id": "80",
+   "name": "Vows of Virtue, Deeds of Cruelty"
+  },
+  {
+   "id": "81",
+   "name": "Echoes of a Fallen Star"
+  },
+  {
+   "id": "82",
+   "name": "Reflections in Crystal"
+  },
+  {
+   "id": "83",
+   "name": "Futures Rewritten"
+  },
+  {
+   "id": "14",
+   "name": "The Art of War IV"
+  },
+  {
+   "id": "84",
+   "name": "Paradise Found"
+  },
+  {
+   "id": "85",
+   "name": "Trouble in Paradise"
+  },
+  {
+   "id": "86",
+   "name": "Savage Paradise Found"
+  },
+  {
+   "id": "87",
+   "name": "Savage Trouble in Paradise"
+  },
+  {
+   "id": "88",
+   "name": "Savage Paradise Within Thee"
+  },
+  {
+   "id": "89",
+   "name": "The First Law"
+  },
+  {
+   "id": "90",
+   "name": "Uncanny Valley"
+  },
+  {
+   "id": "52",
+   "name": "Witness Me!"
+  },
+  {
+   "id": "46",
+   "name": "Paradise Within Thee"
+  },
+  {
+   "id": "10",
+   "name": "Death Unto Dawn - Part 1"
+  },
+  {
+   "id": "91",
+   "name": "Death Unto Dawn - Part 2"
+  },
+  {
+   "id": "92",
+   "name": "Endwalker"
+  },
+  {
+   "id": "93",
+   "name": "The Art of War V"
+  },
+  {
+   "id": "96",
+   "name": "Bound by Hope"
+  },
+  {
+   "id": "102",
+   "name": "Bat Out of Hell"
+  },
+  {
+   "id": "103",
+   "name": "Savage Bat Out of Hell"
+  },
+  {
+   "id": "104",
+   "name": "Milk Those Ways"
+  },
+  {
+   "id": "105",
+   "name": "End in Sight"
+  },
+  {
+   "id": "97",
+   "name": "Take Your S Game Further"
+  },
+  {
+   "id": "98",
+   "name": "Take Your A Game Further"
+  },
+  {
+   "id": "99",
+   "name": "Don't Go Into the Light"
+  },
+  {
+   "id": "100",
+   "name": "Prototypical"
+  },
+  {
+   "id": "101",
+   "name": "Triple-decker"
+  },
+  {
+   "id": "106",
+   "name": "Newfound Adventure"
+  },
+  {
+   "id": "107",
+   "name": "Silence Is Golden"
+  },
+  {
+   "id": "108",
+   "name": "Divine Intervention"
+  },
+  {
+   "id": "109",
+   "name": "Satisfaction Guaranteed: Ameliance"
+  },
+  {
+   "id": "110",
+   "name": "Buried Memory"
+  },
+  {
+   "id": "111",
+   "name": "No Mammet Is an Island"
+  },
+  {
+   "id": "112",
+   "name": "Razor's Edge"
+  },
+  {
+   "id": "113",
+   "name": "Gaze of the Abyss"
+  },
+  {
+   "id": "114",
+   "name": "Savage Gaze of the Abyss"
+  },
+  {
+   "id": "115",
+   "name": "Fully Caffeinated"
+  },
+  {
+   "id": "116",
+   "name": "Dig Deep: The Sil'dihn Subterrane"
+  },
+  {
+   "id": "117",
+   "name": "The Bloodsands Below"
+  },
+  {
+   "id": "118",
+   "name": "Gods Revel, Lands Tremble"
+  },
+  {
+   "id": "119",
+   "name": "Ordeal by Fire"
+  },
+  {
+   "id": "120",
+   "name": "Divine Revelry"
+  },
+  {
+   "id": "121",
+   "name": "Mammet Is the Architect"
+  },
+  {
+   "id": "122",
+   "name": "Satisfaction Guaranteed: Anden"
+  },
+  {
+   "id": "123",
+   "name": "Let None but Gymnasts Enter Here"
+  },
+  {
+   "id": "124",
+   "name": "Le Morte d'Allagan Monstrosities I"
+  },
+  {
+   "id": "125",
+   "name": "Le Morte d'Allagan Monstrosities II"
+  },
+  {
+   "id": "126",
+   "name": "Every Which Way"
+  },
+  {
+   "id": "127",
+   "name": "Crystal Accord"
+  },
+  {
+   "id": "128",
+   "name": "Well-oiled"
+  },
+  {
+   "id": "129",
+   "name": "All by Eurekaself"
+  },
+  {
+   "id": "130",
+   "name": "The Dark Throne"
+  },
+  {
+   "id": "131",
+   "name": "Shadow's Fall"
+  },
+  {
+   "id": "132",
+   "name": "No Gods or Kings, Only Mammets"
+  },
+  {
+   "id": "133",
+   "name": "Near, Far, Wherever Fish Are"
+  },
+  {
+   "id": "134",
+   "name": "Apotheosis"
+  },
+  {
+   "id": "135",
+   "name": "Apotheosis Agria"
+  },
+  {
+   "id": "136",
+   "name": "Whose Tool"
+  },
+  {
+   "id": "137",
+   "name": "Fit for a Gentleman"
+  },
+  {
+   "id": "138",
+   "name": "The More You Know"
+  },
+  {
+   "id": "139",
+   "name": "Jack of All Trades"
+  },
+  {
+   "id": "140",
+   "name": "Mononopeke"
+  },
+  {
+   "id": "141",
+   "name": "Spirited Away"
+  },
+  {
+   "id": "142",
+   "name": "Growing Light - Part 1"
+  },
+  {
+   "id": "143",
+   "name": "Capital Gains"
+  },
+  {
+   "id": "144",
+   "name": "Dusk to Dusk"
+  },
+  {
+   "id": "145",
+   "name": "Divine Satisfaction"
+  },
+  {
+   "id": "146",
+   "name": "Mammet Is the Measure of Most Things"
+  },
+  {
+   "id": "147",
+   "name": "Satisfaction Guaranteed: Margrat"
+  },
+  {
+   "id": "148",
+   "name": "I Found That: Miner"
+  },
+  {
+   "id": "149",
+   "name": "I Found That: Botanist"
+  },
+  {
+   "id": "150",
+   "name": "I Caught That"
+  },
+  {
+   "id": "151",
+   "name": "Pal-less Palace"
+  },
+  {
+   "id": "152",
+   "name": "Heaven Is a Lonely Place"
+  },
+  {
+   "id": "153",
+   "name": "Good-willed Hunting"
+  },
+  {
+   "id": "154",
+   "name": "Alo, Goodbye"
+  },
+  {
+   "id": "155",
+   "name": "Identified Flying Gentlemen"
+  },
+  {
+   "id": "156",
+   "name": "It's Vrandtastic"
+  },
+  {
+   "id": "157",
+   "name": "Growing Light - Part 2"
+  },
+  {
+   "id": "158",
+   "name": "Plus Ultra"
+  },
+  {
+   "id": "159",
+   "name": "Dawntrail"
+  },
+  {
+   "id": "160",
+   "name": "The Art of War VI"
+  },
+  {
+   "id": "163",
+   "name": "Bound by Amity"
+  },
+  {
+   "id": "164",
+   "name": "Everkept"
+  },
+  {
+   "id": "165",
+   "name": "Valigarmastered"
+  },
+  {
+   "id": "166",
+   "name": "Happy Trails"
+  },
+  {
+   "id": "167",
+   "name": "Transcontinental Trade"
+  },
+  {
+   "id": "168",
+   "name": "Terrible Ttokrrone"
+  },
+  {
+   "id": "169",
+   "name": "Thanks for the Mu-mories"
+  },
+  {
+   "id": "170",
+   "name": "Dawn of a New S Game"
+  },
+  {
+   "id": "171",
+   "name": "Dawn of a New A Game"
+  },
+  {
+   "id": "172",
+   "name": "Triple-decker Gold"
+  },
+  {
+   "id": "173",
+   "name": "Pick on Someone Your Own Size"
+  },
+  {
+   "id": "174",
+   "name": "Soulshifter's Bane"
+  },
+  {
+   "id": "175",
+   "name": "Ja-Ja-Jackpot!"
+  },
+  {
+   "id": "176",
+   "name": "Crossroads"
+  },
+  {
+   "id": "177",
+   "name": "Long Lived the Queen"
+  },
+  {
+   "id": "178",
+   "name": "Home Away from Home"
+  },
+  {
+   "id": "179",
+   "name": "Extra-special Advisor"
+  },
+  {
+   "id": "180",
+   "name": "A Passage Rebound"
+  },
+  {
+   "id": "181",
+   "name": "Trade and True"
+  },
+  {
+   "id": "182",
+   "name": "Cloud Strife"
+  },
+  {
+   "id": "183",
+   "name": "Satisfaction Guaranteed: Nitowikwe"
+  },
+  {
+   "id": "184",
+   "name": "Seekers of Eternity"
+  },
+  {
+   "id": "185",
+   "name": "Throw Down the Gauntlet"
+  },
+  {
+   "id": "186",
+   "name": "Cruising at the Apex"
+  },
+  {
+   "id": "187",
+   "name": "Cruising at the Savage Apex"
+  },
+  {
+   "id": "188",
+   "name": "Research and Development"
+  },
+  {
+   "id": "189",
+   "name": "Crafting in Spaaace"
+  },
+  {
+   "id": "190",
+   "name": "Gathering in Spaaace"
+  },
+  {
+   "id": "191",
+   "name": "Just One More Spin"
+  },
+  {
+   "id": "192",
+   "name": "Harvest of Hope"
+  },
+  {
+   "id": "193",
+   "name": "Highly Crescentialed"
+  },
+  {
+   "id": "194",
+   "name": "Observing the Occult"
+  },
+  {
+   "id": "195",
+   "name": "Phantomastery"
+  },
+  {
+   "id": "196",
+   "name": "The Might Phantastick"
+  },
+  {
+   "id": "197",
+   "name": "Occult Erudition"
+  },
+  {
+   "id": "198",
+   "name": "Critical Thinking"
+  },
+  {
+   "id": "199",
+   "name": "Horns of Plenty"
+  },
+  {
+   "id": "200",
+   "name": "In Pot Pursuit"
+  },
+  {
+   "id": "201",
+   "name": "Where Rabbits Roam"
+  },
+  {
+   "id": "202",
+   "name": "A Fork to Be Reckoned With"
+  },
+  {
+   "id": "203",
+   "name": "The Promise of Tomorrow"
+  },
+  {
+   "id": "204",
+   "name": "Not Today, Necron"
+  },
+  {
+   "id": "205",
+   "name": "O Brother, Where Zilart Thou"
+  },
+  {
+   "id": "206",
+   "name": "Viva Vault Oneiron"
+  },
+  {
+   "id": "207",
+   "name": "Research for the Stars"
+  },
+  {
+   "id": "208",
+   "name": "Phantom of the Umbra"
+  },
+  {
+   "id": "209",
+   "name": "Peak Performance"
+  },
+  {
+   "id": "210",
+   "name": "Pilgrim's Progress"
+  },
+  {
+   "id": "211",
+   "name": "Solo Traveler"
+  },
+  {
+   "id": "212",
+   "name": "Unholy Sacrament"
+  },
+  {
+   "id": "213",
+   "name": "Wilds' Wakening"
+  },
+  {
+   "id": "214",
+   "name": "Into the Mist"
+  },
+  {
+   "id": "215",
+   "name": "Ascension"
+  },
+  {
+   "id": "216",
+   "name": "I Choo-Choo-Choose Doom"
+  },
+  {
+   "id": "217",
+   "name": "On Top of the World"
+  },
+  {
+   "id": "218",
+   "name": "On Top of the Savage World"
+  },
+  {
+   "id": "219",
+   "name": "Groundbreaking Research"
+  },
+  {
+   "id": "220",
+   "name": "Clare Obscurum"
+  },
+  {
+   "id": "221",
+   "name": "A Storied Collection"
+  },
+  {
+   "id": "222",
+   "name": "Stranger than Fiction"
+  },
+  {
+   "id": "223",
+   "name": "One Thousand and One Fights"
+  },
+  {
+   "id": "224",
+   "name": "Trail to the Heavens"
+  },
+  {
+   "id": "225",
+   "name": "Nothing Out of Nothing"
+  },
+  {
+   "id": "226",
+   "name": "The Pursuit of Emptiness"
+  },
+  {
+   "id": "227",
+   "name": "I Found That II: Miner"
+  },
+  {
+   "id": "228",
+   "name": "I Found That II: Botanist"
+  },
+  {
+   "id": "229",
+   "name": "I Caught That II"
+  },
+  {
+   "id": "230",
+   "name": "Master of the Universe"
+  },
+  {
+   "id": "231",
+   "name": "The Outer Researches"
+  },
+  {
+   "id": "232",
+   "name": "Satisfaction Guaranteed: Aunt Tii's Tacos"
+  },
+  {
+   "id": "233",
+   "name": "Hard-boiled Gentleman"
+  },
+  {
+   "id": "234",
+   "name": "Universally Crescentialed"
+  },
+  {
+   "id": "235",
+   "name": "Archiving the Arcane"
+  },
+  {
+   "id": "236",
+   "name": "Cut Above the Rest"
+  },
+  {
+   "id": "237",
+   "name": "Occult Enlightenment"
+  },
+  {
+   "id": "238",
+   "name": "Critical Analysis"
+  },
+  {
+   "id": "239",
+   "name": "A Show of Fork"
+  },
+  {
+   "id": "240",
+   "name": "Tour de Fork"
+  },
+  {
+   "id": "241",
+   "name": "Phantomastery II"
+  },
+  {
+   "id": "242",
+   "name": "Windborne"
+  },
+  {
+   "id": "243",
+   "name": "Wild Child"
+  },
+  {
+   "id": "244",
+   "name": "A Beast in the Hand"
+  },
+  {
+   "id": "245",
+   "name": "Friend to the Fierce"
+  },
+  {
+   "id": "246",
+   "name": "Freeing the Beast"
+  },
+  {
+   "id": "15",
+   "name": "You've Got the Touch I"
+  },
+  {
+   "id": "16",
+   "name": "You've Got the Touch II"
+  },
+  {
+   "id": "17",
+   "name": "You've Got the Touch III"
+  },
+  {
+   "id": "18",
+   "name": "You've Got the Touch IV"
+  },
+  {
+   "id": "19",
+   "name": "Green Thumb I"
+  },
+  {
+   "id": "20",
+   "name": "Green Thumb II"
+  },
+  {
+   "id": "21",
+   "name": "Green Thumb III"
+  },
+  {
+   "id": "22",
+   "name": "Green Thumb IV"
+  },
+  {
+   "id": "94",
+   "name": "You've Got the Touch V"
+  },
+  {
+   "id": "95",
+   "name": "Green Thumb V"
+  },
+  {
+   "id": "161",
+   "name": "You've Got the Touch VI"
+  },
+  {
+   "id": "162",
+   "name": "Green Thumb VI"
+  },
+  {
+   "id": "24",
+   "name": "Destiny's Cordial Acquaintance"
+  },
+  {
+   "id": "25",
+   "name": "Destiny's Former Roommate"
+  },
+  {
+   "id": "26",
+   "name": "Destiny's Second Cousin"
+  },
+  {
+   "id": "27",
+   "name": "Destiny's Child"
+  },
+  {
+   "id": "28",
+   "name": "Thrillseeker I"
+  },
+  {
+   "id": "29",
+   "name": "Thrillseeker II"
+  },
+  {
+   "id": "30",
+   "name": "Thrillseeker III"
+  },
+  {
+   "id": "31",
+   "name": "Thrillseeker IV"
+  },
+  {
+   "id": "32",
+   "name": "Made to Order I"
+  },
+  {
+   "id": "33",
+   "name": "Made to Order II"
+  },
+  {
+   "id": "34",
+   "name": "Made to Order III"
+  },
+  {
+   "id": "35",
+   "name": "Made to Order IV"
+  },
+  {
+   "id": "36",
+   "name": "Living off the Land I"
+  },
+  {
+   "id": "37",
+   "name": "Living off the Land II"
+  },
+  {
+   "id": "38",
+   "name": "Living off the Land III"
+  },
+  {
+   "id": "39",
+   "name": "Living off the Land IV"
+  }
+ ]
+}

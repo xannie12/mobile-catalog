@@ -1,0 +1,678 @@
+{
+ "name": "Gems of War",
+ "source": "TrueAchievements default 168 list (base 18 + 57 update/DLC packs in release order) zipped to catalog IDs 2-169. Order: tutorial, first trial/PvP/guild, then base level/kingdom/troop thresholds ascending, then update achievements in their release sequence (each pack thresholds ascending), which is the natural progression as modes unlock.",
+ "achievements": [
+  {
+   "id": "13",
+   "name": "Student"
+  },
+  {
+   "id": "15",
+   "name": "Challenger"
+  },
+  {
+   "id": "16",
+   "name": "Champion"
+  },
+  {
+   "id": "17",
+   "name": "Brawler"
+  },
+  {
+   "id": "14",
+   "name": "Team Player"
+  },
+  {
+   "id": "18",
+   "name": "Fashionista"
+  },
+  {
+   "id": "2",
+   "name": "Double Digits"
+  },
+  {
+   "id": "6",
+   "name": "Robber Baron"
+  },
+  {
+   "id": "10",
+   "name": "Rabble Rouser"
+  },
+  {
+   "id": "19",
+   "name": "Mentor"
+  },
+  {
+   "id": "3",
+   "name": "Silver Platter"
+  },
+  {
+   "id": "7",
+   "name": "Arch Duke"
+  },
+  {
+   "id": "11",
+   "name": "Raid Leader"
+  },
+  {
+   "id": "20",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "4",
+   "name": "Golden Jubilee"
+  },
+  {
+   "id": "8",
+   "name": "Prince Regent"
+  },
+  {
+   "id": "12",
+   "name": "General"
+  },
+  {
+   "id": "21",
+   "name": "Mythical Creature"
+  },
+  {
+   "id": "5",
+   "name": "Centurion"
+  },
+  {
+   "id": "9",
+   "name": "King of Kings"
+  },
+  {
+   "id": "22",
+   "name": "Power Up!"
+  },
+  {
+   "id": "23",
+   "name": "The Hero's Journey"
+  },
+  {
+   "id": "24",
+   "name": "Professor Campbell Would Be Proud..."
+  },
+  {
+   "id": "25",
+   "name": "Champion of PvP"
+  },
+  {
+   "id": "26",
+   "name": "Obtainer of Rare Antiques"
+  },
+  {
+   "id": "27",
+   "name": "Counselor"
+  },
+  {
+   "id": "28",
+   "name": "The Emperor"
+  },
+  {
+   "id": "29",
+   "name": "Team Synergy"
+  },
+  {
+   "id": "30",
+   "name": "I'm Not Scared Of The Boogeyman"
+  },
+  {
+   "id": "31",
+   "name": "Hordemaster"
+  },
+  {
+   "id": "32",
+   "name": "Game Breaker"
+  },
+  {
+   "id": "33",
+   "name": "The Other Side of Dawn"
+  },
+  {
+   "id": "34",
+   "name": "Sentinel Prime"
+  },
+  {
+   "id": "35",
+   "name": "Olympus Has Fallen"
+  },
+  {
+   "id": "36",
+   "name": "Gladiator"
+  },
+  {
+   "id": "37",
+   "name": "Reaver"
+  },
+  {
+   "id": "38",
+   "name": "Defender"
+  },
+  {
+   "id": "39",
+   "name": "Dark Ritual"
+  },
+  {
+   "id": "40",
+   "name": "Soul Legion"
+  },
+  {
+   "id": "41",
+   "name": "Onwards and Upwards"
+  },
+  {
+   "id": "42",
+   "name": "Master of Strength"
+  },
+  {
+   "id": "43",
+   "name": "Siegebreaker"
+  },
+  {
+   "id": "44",
+   "name": "Godslayer"
+  },
+  {
+   "id": "45",
+   "name": "Shiny Distraction"
+  },
+  {
+   "id": "46",
+   "name": "A Friend in Need"
+  },
+  {
+   "id": "47",
+   "name": "A Friend Indeed"
+  },
+  {
+   "id": "48",
+   "name": "I Have the Power"
+  },
+  {
+   "id": "49",
+   "name": "Now This is a Knife"
+  },
+  {
+   "id": "50",
+   "name": "We are the Champions"
+  },
+  {
+   "id": "51",
+   "name": "A Whole New (Under)World"
+  },
+  {
+   "id": "52",
+   "name": "Exalted"
+  },
+  {
+   "id": "53",
+   "name": "Die Another Day"
+  },
+  {
+   "id": "54",
+   "name": "Scrooge McMoa"
+  },
+  {
+   "id": "55",
+   "name": "Kind of a Big Deal"
+  },
+  {
+   "id": "56",
+   "name": "IDDQD"
+  },
+  {
+   "id": "57",
+   "name": "Millennial"
+  },
+  {
+   "id": "58",
+   "name": "Colonel Muster'd"
+  },
+  {
+   "id": "59",
+   "name": "The Land Down Under"
+  },
+  {
+   "id": "60",
+   "name": "People Know Me"
+  },
+  {
+   "id": "61",
+   "name": "It's Been an Honor"
+  },
+  {
+   "id": "62",
+   "name": "Real Housewives of Krystara"
+  },
+  {
+   "id": "63",
+   "name": "The Real MVP"
+  },
+  {
+   "id": "64",
+   "name": "I'm Very Important"
+  },
+  {
+   "id": "65",
+   "name": "That Was Epic"
+  },
+  {
+   "id": "66",
+   "name": "Fully Functioning Knee"
+  },
+  {
+   "id": "67",
+   "name": "It's A Long Way To The Top"
+  },
+  {
+   "id": "68",
+   "name": "Dirty Deeds"
+  },
+  {
+   "id": "69",
+   "name": "Who's the Boss"
+  },
+  {
+   "id": "70",
+   "name": "Medal Not in the Affairs of Wizards"
+  },
+  {
+   "id": "71",
+   "name": "Full Medal Alchemist"
+  },
+  {
+   "id": "72",
+   "name": "Try this one, Geoff"
+  },
+  {
+   "id": "73",
+   "name": "505"
+  },
+  {
+   "id": "74",
+   "name": "I have many Leather-Bound Books"
+  },
+  {
+   "id": "75",
+   "name": "'Tis the Season"
+  },
+  {
+   "id": "76",
+   "name": "Keeping up with the Krakens"
+  },
+  {
+   "id": "77",
+   "name": "With Great Power, Comes Great Responsibility"
+  },
+  {
+   "id": "78",
+   "name": "My Kingdom Smells of Rich Mahogany"
+  },
+  {
+   "id": "79",
+   "name": "You Just Have To Task"
+  },
+  {
+   "id": "80",
+   "name": "This Journey Begins..."
+  },
+  {
+   "id": "81",
+   "name": "Quarter Pounder"
+  },
+  {
+   "id": "82",
+   "name": "Hard Taskmaster"
+  },
+  {
+   "id": "83",
+   "name": "...This Journey Ends"
+  },
+  {
+   "id": "84",
+   "name": "Sparkle Gnomies"
+  },
+  {
+   "id": "85",
+   "name": "General Knowledge"
+  },
+  {
+   "id": "86",
+   "name": "Crazy Pet Lady"
+  },
+  {
+   "id": "87",
+   "name": "Are you not Entertained?"
+  },
+  {
+   "id": "88",
+   "name": "The Better Part of Valor"
+  },
+  {
+   "id": "89",
+   "name": "One Time at Warband Camp…"
+  },
+  {
+   "id": "90",
+   "name": "My Time to Shrine"
+  },
+  {
+   "id": "91",
+   "name": "Well, I'm Very Happy For You"
+  },
+  {
+   "id": "92",
+   "name": "I Believe in a Higher Power"
+  },
+  {
+   "id": "93",
+   "name": "Social Climber"
+  },
+  {
+   "id": "94",
+   "name": "Dooooooom!"
+  },
+  {
+   "id": "95",
+   "name": "Bronzed and Beautiful"
+  },
+  {
+   "id": "96",
+   "name": "Lycan Subscribe"
+  },
+  {
+   "id": "97",
+   "name": "The Rolling Gnomes"
+  },
+  {
+   "id": "98",
+   "name": "Mic Drop"
+  },
+  {
+   "id": "99",
+   "name": "By the beard of Zeus!"
+  },
+  {
+   "id": "100",
+   "name": "I Would Walk 20,000 Miles"
+  },
+  {
+   "id": "101",
+   "name": "It's Elementary"
+  },
+  {
+   "id": "102",
+   "name": "It's all about Soul"
+  },
+  {
+   "id": "103",
+   "name": "Curse Be Gone"
+  },
+  {
+   "id": "104",
+   "name": "Mimic Menagerie"
+  },
+  {
+   "id": "105",
+   "name": "Lord of the Hoard"
+  },
+  {
+   "id": "106",
+   "name": "Delved Too Deep"
+  },
+  {
+   "id": "107",
+   "name": "Power Overwhelming"
+  },
+  {
+   "id": "108",
+   "name": "Kingdom Crusher"
+  },
+  {
+   "id": "109",
+   "name": "If I Were a Rich Man"
+  },
+  {
+   "id": "110",
+   "name": "Diamonds are Forever"
+  },
+  {
+   "id": "111",
+   "name": "Practice Makes Perfect"
+  },
+  {
+   "id": "112",
+   "name": "Holiday Hero"
+  },
+  {
+   "id": "113",
+   "name": "Power Unlimited"
+  },
+  {
+   "id": "114",
+   "name": "Dragonflight"
+  },
+  {
+   "id": "115",
+   "name": "Gnomeo and Dragonet"
+  },
+  {
+   "id": "116",
+   "name": "What Can I Do You For?"
+  },
+  {
+   "id": "117",
+   "name": "The Faustian Bargain"
+  },
+  {
+   "id": "118",
+   "name": "Touched By An Angel"
+  },
+  {
+   "id": "119",
+   "name": "The Midas Touch"
+  },
+  {
+   "id": "120",
+   "name": "Trials and Tribulations"
+  },
+  {
+   "id": "121",
+   "name": "Loot and Boot"
+  },
+  {
+   "id": "122",
+   "name": "A Diamond in the Rough"
+  },
+  {
+   "id": "123",
+   "name": "I'm So Shiny"
+  },
+  {
+   "id": "124",
+   "name": "Geoff is a Legend"
+  },
+  {
+   "id": "125",
+   "name": "Path Finder"
+  },
+  {
+   "id": "126",
+   "name": "Who Guards the Guardians"
+  },
+  {
+   "id": "127",
+   "name": "Time After Time"
+  },
+  {
+   "id": "128",
+   "name": "My Stuff Is So Shiny"
+  },
+  {
+   "id": "129",
+   "name": "Up All Night to Get VP"
+  },
+  {
+   "id": "130",
+   "name": "Ranks for the Memories"
+  },
+  {
+   "id": "131",
+   "name": "A Monumental Achievement"
+  },
+  {
+   "id": "132",
+   "name": "Put me on a Pedestal"
+  },
+  {
+   "id": "133",
+   "name": "Part of the Club"
+  },
+  {
+   "id": "134",
+   "name": "You Are Victorious!"
+  },
+  {
+   "id": "135",
+   "name": "20,000 VPs Under the Sea"
+  },
+  {
+   "id": "136",
+   "name": "There Can Be Only 10"
+  },
+  {
+   "id": "137",
+   "name": "Open the Gates"
+  },
+  {
+   "id": "138",
+   "name": "The Growing Tide"
+  },
+  {
+   "id": "139",
+   "name": "Wither and Decay"
+  },
+  {
+   "id": "140",
+   "name": "Weekly Plan"
+  },
+  {
+   "id": "141",
+   "name": "Touch By An Angel"
+  },
+  {
+   "id": "142",
+   "name": "Boo to You"
+  },
+  {
+   "id": "143",
+   "name": "Thunderstruck"
+  },
+  {
+   "id": "144",
+   "name": "Talkin' 'Bout A Revolution"
+  },
+  {
+   "id": "145",
+   "name": "Tangled"
+  },
+  {
+   "id": "146",
+   "name": "Taken To Task"
+  },
+  {
+   "id": "147",
+   "name": "Enchantée"
+  },
+  {
+   "id": "148",
+   "name": "Disco Inferno"
+  },
+  {
+   "id": "149",
+   "name": "Baby it's Cold Outside"
+  },
+  {
+   "id": "150",
+   "name": "Breaking Down Barriers"
+  },
+  {
+   "id": "151",
+   "name": "To the Victor..."
+  },
+  {
+   "id": "152",
+   "name": "Guild Paragon"
+  },
+  {
+   "id": "153",
+   "name": "Pillars of Might"
+  },
+  {
+   "id": "154",
+   "name": "Paragon of War"
+  },
+  {
+   "id": "155",
+   "name": "Anger Management"
+  },
+  {
+   "id": "156",
+   "name": "It's A Trap!"
+  },
+  {
+   "id": "157",
+   "name": "Drums in the Deep"
+  },
+  {
+   "id": "158",
+   "name": "Double the Powder"
+  },
+  {
+   "id": "159",
+   "name": "Capstone My Capstone"
+  },
+  {
+   "id": "160",
+   "name": "Super Star"
+  },
+  {
+   "id": "161",
+   "name": "Mixology"
+  },
+  {
+   "id": "162",
+   "name": "Twisted Web"
+  },
+  {
+   "id": "163",
+   "name": "Fathoms Below"
+  },
+  {
+   "id": "164",
+   "name": "There Can Be Only 11"
+  },
+  {
+   "id": "165",
+   "name": "Easily Distracted"
+  },
+  {
+   "id": "166",
+   "name": "No Pain, No Gain"
+  },
+  {
+   "id": "167",
+   "name": "Walk on the Wild Side"
+  },
+  {
+   "id": "168",
+   "name": "Bleeding Love"
+  },
+  {
+   "id": "169",
+   "name": "Wish Upon a Star"
+  }
+ ]
+}

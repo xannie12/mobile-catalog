@@ -1,0 +1,62 @@
+{
+ "name": "Divekick",
+ "source": "XboxDB/TrueAchievements 14-achievement list in ID order 1-14, catalog IDs 1-14. Ordered story clear first, ranked-match feats, all-characters story and YOLO story, then VS/ranked match-count grinds ascending with 2000 ranked last.",
+ "achievements": [
+  {
+   "id": "13",
+   "name": "I Have My Reasons"
+  },
+  {
+   "id": "6",
+   "name": "No Skills Needed"
+  },
+  {
+   "id": "7",
+   "name": "Not A Factor"
+  },
+  {
+   "id": "3",
+   "name": "Found A Fraud"
+  },
+  {
+   "id": "4",
+   "name": "Choked Out"
+  },
+  {
+   "id": "2",
+   "name": "A Real Headache"
+  },
+  {
+   "id": "5",
+   "name": "Dat Triple"
+  },
+  {
+   "id": "8",
+   "name": "Reversal of Fortune"
+  },
+  {
+   "id": "1",
+   "name": "You Only Live Once"
+  },
+  {
+   "id": "9",
+   "name": "Plot Matters"
+  },
+  {
+   "id": "12",
+   "name": "Perfection"
+  },
+  {
+   "id": "10",
+   "name": "Body Builder"
+  },
+  {
+   "id": "11",
+   "name": "Real Divekicker"
+  },
+  {
+   "id": "14",
+   "name": "Grinder Supreme"
+  }
+ ]
+}

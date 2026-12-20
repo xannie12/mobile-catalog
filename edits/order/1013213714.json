@@ -1,0 +1,70 @@
+{
+ "name": "FRU",
+ "source": "TrueAchievements 16-achievement list; catalog recipe events fix ID mapping (7-10 ChapterProgress chapters 1-4, 11 PlayerDeath, 14 DontTrust, 15 NoNeed, 16 LeapOfFaith, 17 ShowOff, 18 SaveFromStuck, 19 WaterJumpCatch, 21 ExtraLimb, 22 Collectibled, 23 Coppo co-op, 24 FourSingle, 25 GrandPrix). Ordered by natural route: chapter 1 trap/leap feats and completion with death/rescue counts, chapter 2 swim/silhouette feats, chapter 3 pose feats, chapter 4 completion, golden masks and co-op bonus, no-death chapter 4 and sub-40-minute playthrough last.",
+ "achievements": [
+  {
+   "id": "14",
+   "name": "Never trust developers"
+  },
+  {
+   "id": "16",
+   "name": "Leap of Faith"
+  },
+  {
+   "id": "7",
+   "name": "I am getting the hang of this"
+  },
+  {
+   "id": "11",
+   "name": "This is harder than it looks"
+  },
+  {
+   "id": "18",
+   "name": "Savior"
+  },
+  {
+   "id": "15",
+   "name": "I'd rather swim"
+  },
+  {
+   "id": "19",
+   "name": "Silhouette Surfer"
+  },
+  {
+   "id": "8",
+   "name": "So long, and thanks for all the fish"
+  },
+  {
+   "id": "21",
+   "name": "Not enough limbs"
+  },
+  {
+   "id": "17",
+   "name": "Self-centered"
+  },
+  {
+   "id": "9",
+   "name": "Gym Membership"
+  },
+  {
+   "id": "10",
+   "name": "Standing the heat"
+  },
+  {
+   "id": "22",
+   "name": "Gold Digger"
+  },
+  {
+   "id": "23",
+   "name": "Hand in Hand"
+  },
+  {
+   "id": "24",
+   "name": "Hot Wire"
+  },
+  {
+   "id": "25",
+   "name": "Speed Runner"
+  }
+ ]
+}

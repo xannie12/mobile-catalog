@@ -1,0 +1,34 @@
+{
+ "name": "Draw a Stickman: EPIC",
+ "source": "XboxDB 51-achievement list; catalog supports only 7 IDs, each verified by recipe event against XboxDB list position+1 (13 DrewFire=Firebug, 19 TreeChop=Lumberjack, 31 ArmakilloKilled=Stick-Avenger, 32 DamageTaken=Stick-Daredevil, 33 LevelComplete=Stick-Explorer, 37 ChestOpened=Thorough, 46 BunnyDied=Heartless). Ordered unlock 3 levels first, fire/tree counters, armakillos and damage counter during play, containers, bunny feat last.",
+ "achievements": [
+  {
+   "id": "33",
+   "name": "Stick-Explorer"
+  },
+  {
+   "id": "13",
+   "name": "Firebug"
+  },
+  {
+   "id": "19",
+   "name": "Lumberjack"
+  },
+  {
+   "id": "31",
+   "name": "Stick-Avenger"
+  },
+  {
+   "id": "32",
+   "name": "Stick-Daredevil"
+  },
+  {
+   "id": "37",
+   "name": "Thorough"
+  },
+  {
+   "id": "46",
+   "name": "Heartless"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "name": "Forza Horizon 2 Presents Fast & Furious",
+ "source": "TrueAchievements 25 list; catalog recipe events verify IDs (GarageCarReveal MissionId 2-10 gives story car sequence, BarnFindRestored, ShowcaseRaceStart, IEDroveToFirstEvent, SkillAchieved types, skill-chain payouts 7,000/50,000, NitrousUsed, PromoCarPhotographed). Order: arrive in Nice, first cars and early skill feats, mission cars in mission order, barn find, showcase, 50,000 chain last.",
+ "achievements": [
+  {
+   "id": "13",
+   "name": "Fast and Furious"
+  },
+  {
+   "id": "1",
+   "name": "900 Horses of Detroit Muscle"
+  },
+  {
+   "id": "2",
+   "name": "10 Second Car"
+  },
+  {
+   "id": "26",
+   "name": "Too Soon Junior"
+  },
+  {
+   "id": "27",
+   "name": "Selfie!"
+  },
+  {
+   "id": "18",
+   "name": "2 Fast"
+  },
+  {
+   "id": "14",
+   "name": "Burning Rubber"
+  },
+  {
+   "id": "21",
+   "name": "First Draft"
+  },
+  {
+   "id": "20",
+   "name": "Scratch That"
+  },
+  {
+   "id": "16",
+   "name": "High Flyer"
+  },
+  {
+   "id": "17",
+   "name": "2 Furious"
+  },
+  {
+   "id": "15",
+   "name": "Tokyo Drift"
+  },
+  {
+   "id": "19",
+   "name": "An Inch or a Mile"
+  },
+  {
+   "id": "22",
+   "name": "Fast 7,000"
+  },
+  {
+   "id": "3",
+   "name": "Winning's Winning"
+  },
+  {
+   "id": "4",
+   "name": "A Quarter Mile at a Time"
+  },
+  {
+   "id": "7",
+   "name": "Just don't scratch it"
+  },
+  {
+   "id": "6",
+   "name": "Fully Charged"
+  },
+  {
+   "id": "5",
+   "name": "What Do You Drift For?"
+  },
+  {
+   "id": "8",
+   "name": "Drift to Win"
+  },
+  {
+   "id": "9",
+   "name": "9 Second Car"
+  },
+  {
+   "id": "10",
+   "name": "Perks of the Job"
+  },
+  {
+   "id": "11",
+   "name": "Got nothin' but time"
+  },
+  {
+   "id": "12",
+   "name": "How Long Was That Runway?"
+  },
+  {
+   "id": "24",
+   "name": "Chain Reaction"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "name": "Fable Fortune",
+ "source": "XboxDB/TrueAchievements 17-achievement list zipped to sorted catalog IDs 2-18 (recipe MatchStatsUpdate thresholds confirm hero/win/co-op mapping). Ordered by natural route: co-op boss win first (most common), 10-win hero achievements, 100 total wins during hero grind, 100-win hero achievements, 18-seal co-op, 500 wins, 2,000 games played last.",
+ "achievements": [
+  {
+   "id": "18",
+   "name": "What a Lovely Pair"
+  },
+  {
+   "id": "2",
+   "name": "Brewing Up a Storm"
+  },
+  {
+   "id": "4",
+   "name": "Waking the Dead"
+  },
+  {
+   "id": "6",
+   "name": "Buying the Farm"
+  },
+  {
+   "id": "8",
+   "name": "Striking a Deal"
+  },
+  {
+   "id": "10",
+   "name": "Divine Intervention"
+  },
+  {
+   "id": "12",
+   "name": "Just Moonlighting"
+  },
+  {
+   "id": "14",
+   "name": "Playing to Win"
+  },
+  {
+   "id": "3",
+   "name": "Miracle Worker"
+  },
+  {
+   "id": "5",
+   "name": "Isn’t It Necromantic?"
+  },
+  {
+   "id": "7",
+   "name": "Defender of the Realm"
+  },
+  {
+   "id": "9",
+   "name": "Strictly Business"
+  },
+  {
+   "id": "11",
+   "name": "Beyond Belief"
+  },
+  {
+   "id": "13",
+   "name": "Claws for Concern"
+  },
+  {
+   "id": "17",
+   "name": "Sealing the Deal"
+  },
+  {
+   "id": "15",
+   "name": "Albion’s Champion"
+  },
+  {
+   "id": "16",
+   "name": "Can’t Stop, Won’t Stop"
+  }
+ ]
+}

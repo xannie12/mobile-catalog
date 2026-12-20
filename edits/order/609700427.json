@@ -1,0 +1,114 @@
+{
+ "name": "Call of Duty\u00ae: Modern Warfare\u00ae",
+ "source": "XboxDB Windows 27-achievement list in achievement-ID order; catalog recipe REPLACEID values confirm mapping (catalog 1=achievement 2, 2=1, 15-25=16-26, 26=15, rest identity). Ordered by campaign mission sequence Fog of War/Piccadilly/Embedded through Clean House, Embassy/Highway, Hometown/Wolf's Den/Captive, Old Comrades, Going Dark and Into the Furnace, generic combat feats interleaved early, campaign/Veteran completion then Special Ops Liberation last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Nothing but Net"
+  },
+  {
+   "id": "10",
+   "name": "Trigger Discipline"
+  },
+  {
+   "id": "25",
+   "name": "Circus Tour"
+  },
+  {
+   "id": "11",
+   "name": "Play Dead"
+  },
+  {
+   "id": "12",
+   "name": "Companion Block"
+  },
+  {
+   "id": "2",
+   "name": "Press [BOOM] to Defuse"
+  },
+  {
+   "id": "1",
+   "name": "Ashes to Ashes"
+  },
+  {
+   "id": "3",
+   "name": "Hang Time"
+  },
+  {
+   "id": "4",
+   "name": "Long Way Down"
+  },
+  {
+   "id": "5",
+   "name": "Wild Fire"
+  },
+  {
+   "id": "6",
+   "name": "Good Effect on Target"
+  },
+  {
+   "id": "13",
+   "name": "Wall Hax"
+  },
+  {
+   "id": "14",
+   "name": "Golden Path"
+  },
+  {
+   "id": "26",
+   "name": "Love from Above"
+  },
+  {
+   "id": "15",
+   "name": "Pit Stop"
+  },
+  {
+   "id": "16",
+   "name": "Driver's Ed"
+  },
+  {
+   "id": "17",
+   "name": "Two Birds"
+  },
+  {
+   "id": "18",
+   "name": "Tunnel Rat"
+  },
+  {
+   "id": "19",
+   "name": "Dodged a Bullet"
+  },
+  {
+   "id": "20",
+   "name": "Got Something on Your Face"
+  },
+  {
+   "id": "21",
+   "name": "Hot Swap"
+  },
+  {
+   "id": "22",
+   "name": "Lights Out"
+  },
+  {
+   "id": "23",
+   "name": "We Own the Night"
+  },
+  {
+   "id": "24",
+   "name": "Warheads on Foreheads"
+  },
+  {
+   "id": "8",
+   "name": "Tea Time"
+  },
+  {
+   "id": "7",
+   "name": "Out of the Fire"
+  },
+  {
+   "id": "27",
+   "name": "Liberation"
+  }
+ ]
+}

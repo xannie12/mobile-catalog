@@ -1,0 +1,126 @@
+{
+ "name": "Disney Infinity 3.0: Play Without Limits",
+ "source": "XboxDB numbered list (30) zipped to sorted catalog IDs; recipe events confirm each mapping (BuddyUnlocked, BuddyFed, PlantHarvested, FeatCompleted x4, ToyboxSaved, WorldsVisited, UGC theater, tutorials, room count, terrain, party room, arcade, friendly defeated, multiplayer, toy purchased/present, Marvel Battlegrounds and Morro Bay DLC events). Natural order: tutorials/hub basics, sidekick and feat tiers ascending, multiplayer/arcade, collectible/completion feats, then Marvel Battlegrounds and Morro Bay DLC.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "Tutorial Totality"
+  },
+  {
+   "id": "13",
+   "name": "Attained Terrain"
+  },
+  {
+   "id": "8",
+   "name": "Press Save to Continue"
+  },
+  {
+   "id": "1",
+   "name": "The Buddy System"
+  },
+  {
+   "id": "4",
+   "name": "Turquoise Feats"
+  },
+  {
+   "id": "18",
+   "name": "Double Trouble"
+  },
+  {
+   "id": "16",
+   "name": "Blow to Your Character"
+  },
+  {
+   "id": "17",
+   "name": "Friendly Competition"
+  },
+  {
+   "id": "14",
+   "name": "A Roomy Affair"
+  },
+  {
+   "id": "20",
+   "name": "On the Nice List"
+  },
+  {
+   "id": "2",
+   "name": "Feeding Frenzy"
+  },
+  {
+   "id": "3",
+   "name": "Fruitful Harvest"
+  },
+  {
+   "id": "5",
+   "name": "Silver Feats"
+  },
+  {
+   "id": "12",
+   "name": "INterior Mansion"
+  },
+  {
+   "id": "10",
+   "name": "Outside Concessions"
+  },
+  {
+   "id": "6",
+   "name": "Golden Feats"
+  },
+  {
+   "id": "19",
+   "name": "Toy Store Buyout"
+  },
+  {
+   "id": "7",
+   "name": "Diamond Feats"
+  },
+  {
+   "id": "9",
+   "name": "Born Adventurer"
+  },
+  {
+   "id": "15",
+   "name": "Arcade Ace"
+  },
+  {
+   "id": "26",
+   "name": "Special Delivery"
+  },
+  {
+   "id": "25",
+   "name": "Fighting Friends"
+  },
+  {
+   "id": "24",
+   "name": "Take My Wings"
+  },
+  {
+   "id": "23",
+   "name": "Veteran Hero"
+  },
+  {
+   "id": "27",
+   "name": "Great Collection"
+  },
+  {
+   "id": "31",
+   "name": "Morro Bay Builder"
+  },
+  {
+   "id": "29",
+   "name": "Shell Collector"
+  },
+  {
+   "id": "30",
+   "name": "Turn Out the Lights"
+  },
+  {
+   "id": "28",
+   "name": "Morro Bay Superstar"
+  },
+  {
+   "id": "32",
+   "name": "Challenge Accepted"
+  }
+ ]
+}

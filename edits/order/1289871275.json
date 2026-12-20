@@ -1,0 +1,542 @@
+{
+ "name": "Forza Horizon 3",
+ "source": "XboxDB shows 135 achievements (131 named + 4 secret 125G #Forzathon); catalog holds 134 in exact blocks: base 64 = IDs 8-71, Blizzard Mountain 28 = 159-186, Hot Wheels 29 = 293-321, Hoonigan 10 = 398-407, #Forzathon 3 = 791/793/794 (See You Horizon Boss absent). Recipe events verify block anchors (8 ShowcaseRaceEnd, 71 RivalsEverywhereEnd=Underdog, 159 FestivalSiteBuilt=Welcome to Base Camp, 186 MountainCompletedEvent=Gliding it Home, 293 FestivalSiteBuilt=Welcome to Horizon Hot Wheels, 295 StuntSwapped=Track Builder, 300 HorizonChampion=Hot Wheels Champion, 398 ChampionshipCompleted=A Complete Hoonatic) and secret identities by skill Type: 791 Snowman=Cleaning Up The Festival, 793 HotWheels=The Final Tour, 794 Ultimate=And Thanks For All The Drifts. Ordered base festival progression first (sites, exhibitions, championships, Final Showcase), then base collectibles/online/completion, then Blizzard Mountain, Hot Wheels, Hoonigan, and #Forzathon thresholds ascending last.",
+ "achievements": [
+  {
+   "id": "8",
+   "name": "Welcome to Your Horizon"
+  },
+  {
+   "id": "9",
+   "name": "You're the Boss"
+  },
+  {
+   "id": "10",
+   "name": "One of Us"
+  },
+  {
+   "id": "13",
+   "name": "You're Hired!"
+  },
+  {
+   "id": "16",
+   "name": "First Time Buyer"
+  },
+  {
+   "id": "54",
+   "name": "Staying Connected"
+  },
+  {
+   "id": "61",
+   "name": "Art Director"
+  },
+  {
+   "id": "62",
+   "name": "Spoiler Alert"
+  },
+  {
+   "id": "11",
+   "name": "Stay on Target"
+  },
+  {
+   "id": "12",
+   "name": "\"Do you even... oh, you do\""
+  },
+  {
+   "id": "15",
+   "name": "Racer's Paradise"
+  },
+  {
+   "id": "26",
+   "name": "Drive to the Music You Love"
+  },
+  {
+   "id": "18",
+   "name": "Tonight We Ride"
+  },
+  {
+   "id": "19",
+   "name": "The Architect"
+  },
+  {
+   "id": "20",
+   "name": "The Player"
+  },
+  {
+   "id": "22",
+   "name": "Like a Needle in The Outback"
+  },
+  {
+   "id": "17",
+   "name": "Champ"
+  },
+  {
+   "id": "55",
+   "name": "Mini Boss"
+  },
+  {
+   "id": "14",
+   "name": "You're Fired!"
+  },
+  {
+   "id": "27",
+   "name": "Screaming through the Valley"
+  },
+  {
+   "id": "28",
+   "name": "Bushcraft"
+  },
+  {
+   "id": "29",
+   "name": "Maxed Out"
+  },
+  {
+   "id": "30",
+   "name": "YOU MUST CONSTRUCT ADDITIONAL PYLONS"
+  },
+  {
+   "id": "21",
+   "name": "I'll Just Take This Now"
+  },
+  {
+   "id": "24",
+   "name": "Throwdown"
+  },
+  {
+   "id": "36",
+   "name": "Drop in the Bucket"
+  },
+  {
+   "id": "39",
+   "name": "This My Jam"
+  },
+  {
+   "id": "40",
+   "name": "Perks of the Job"
+  },
+  {
+   "id": "53",
+   "name": "Ooh, Shiny!"
+  },
+  {
+   "id": "68",
+   "name": "Forza First"
+  },
+  {
+   "id": "70",
+   "name": "Totally meant to do that..."
+  },
+  {
+   "id": "43",
+   "name": "Auction Fever"
+  },
+  {
+   "id": "42",
+   "name": "5 Star Seller - A+++++"
+  },
+  {
+   "id": "50",
+   "name": "High Roller"
+  },
+  {
+   "id": "44",
+   "name": "Welcome to Horizon Online"
+  },
+  {
+   "id": "46",
+   "name": "Bring a Friend"
+  },
+  {
+   "id": "33",
+   "name": "Eat My Dust"
+  },
+  {
+   "id": "34",
+   "name": "Got Ourselves a Convoy"
+  },
+  {
+   "id": "32",
+   "name": "Best. Horizon. Ever."
+  },
+  {
+   "id": "31",
+   "name": "Like a Boss"
+  },
+  {
+   "id": "23",
+   "name": "Relic Hunter"
+  },
+  {
+   "id": "64",
+   "name": "Starstruck"
+  },
+  {
+   "id": "67",
+   "name": "Backpacker"
+  },
+  {
+   "id": "49",
+   "name": "Aussie Rules!"
+  },
+  {
+   "id": "52",
+   "name": "Life's a Drag"
+  },
+  {
+   "id": "51",
+   "name": "Fly Like a Regal"
+  },
+  {
+   "id": "66",
+   "name": "Throw Your Weight Around"
+  },
+  {
+   "id": "69",
+   "name": "Clever Girl!"
+  },
+  {
+   "id": "71",
+   "name": "Underdog"
+  },
+  {
+   "id": "25",
+   "name": "Community Crusher"
+  },
+  {
+   "id": "35",
+   "name": "Life Complete"
+  },
+  {
+   "id": "37",
+   "name": "Who's Hiding These?"
+  },
+  {
+   "id": "38",
+   "name": "I Know These Roads"
+  },
+  {
+   "id": "41",
+   "name": "I Want It All"
+  },
+  {
+   "id": "45",
+   "name": "Online Adventurer"
+  },
+  {
+   "id": "47",
+   "name": "Road Buddy"
+  },
+  {
+   "id": "48",
+   "name": "Forzatographer"
+  },
+  {
+   "id": "63",
+   "name": "Street Racing Champion"
+  },
+  {
+   "id": "65",
+   "name": "PR Superstar"
+  },
+  {
+   "id": "59",
+   "name": "Exhibition Expert"
+  },
+  {
+   "id": "60",
+   "name": "Horizon Hardcore"
+  },
+  {
+   "id": "57",
+   "name": "This. Is. FORZA!"
+  },
+  {
+   "id": "58",
+   "name": "Endurance Hero"
+  },
+  {
+   "id": "56",
+   "name": "Final Boss"
+  },
+  {
+   "id": "159",
+   "name": "Welcome to Base Camp"
+  },
+  {
+   "id": "160",
+   "name": "Just Getting STARted"
+  },
+  {
+   "id": "161",
+   "name": "Triple Star Performance"
+  },
+  {
+   "id": "162",
+   "name": "Ding Ding"
+  },
+  {
+   "id": "166",
+   "name": "Frozen in Time"
+  },
+  {
+   "id": "175",
+   "name": "The Ice Breaker"
+  },
+  {
+   "id": "172",
+   "name": "Snow and Tell"
+  },
+  {
+   "id": "173",
+   "name": "Needs More Blizzard"
+  },
+  {
+   "id": "163",
+   "name": "Final Bout"
+  },
+  {
+   "id": "169",
+   "name": "Hail to the King"
+  },
+  {
+   "id": "167",
+   "name": "It's Not Over"
+  },
+  {
+   "id": "171",
+   "name": "Winter Wonderland"
+  },
+  {
+   "id": "170",
+   "name": "Snowboarding"
+  },
+  {
+   "id": "174",
+   "name": "Still Never Found That Yeti"
+  },
+  {
+   "id": "176",
+   "name": "Everyday I'm Shovellin'"
+  },
+  {
+   "id": "165",
+   "name": "And Long May They Reign"
+  },
+  {
+   "id": "168",
+   "name": "Mountain Mastery"
+  },
+  {
+   "id": "164",
+   "name": "Going Supernova"
+  },
+  {
+   "id": "179",
+   "name": "All Downhill from Here"
+  },
+  {
+   "id": "180",
+   "name": "What's \"Safety\"?"
+  },
+  {
+   "id": "181",
+   "name": "Slip Sliding"
+  },
+  {
+   "id": "182",
+   "name": "Snowdown"
+  },
+  {
+   "id": "183",
+   "name": "Personally, I Prefer the Air"
+  },
+  {
+   "id": "184",
+   "name": "It's Still Got It!"
+  },
+  {
+   "id": "185",
+   "name": "Snowboating"
+  },
+  {
+   "id": "186",
+   "name": "Gliding it Home"
+  },
+  {
+   "id": "177",
+   "name": "Chillin' With Friends"
+  },
+  {
+   "id": "178",
+   "name": "Ice to See You"
+  },
+  {
+   "id": "293",
+   "name": "Welcome to Horizon Hot Wheels"
+  },
+  {
+   "id": "294",
+   "name": "The Upside Down"
+  },
+  {
+   "id": "296",
+   "name": "Leadin' The Way"
+  },
+  {
+   "id": "295",
+   "name": "Track Builder"
+  },
+  {
+   "id": "305",
+   "name": "Collector's Edition"
+  },
+  {
+   "id": "306",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "297",
+   "name": "Speed Boost!"
+  },
+  {
+   "id": "298",
+   "name": "Floor It!"
+  },
+  {
+   "id": "299",
+   "name": "Hope You Can Handle It"
+  },
+  {
+   "id": "300",
+   "name": "Hot Wheels Champion"
+  },
+  {
+   "id": "304",
+   "name": "Founding Year"
+  },
+  {
+   "id": "319",
+   "name": "Orange is the New Track"
+  },
+  {
+   "id": "309",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "307",
+   "name": "Death Defying"
+  },
+  {
+   "id": "320",
+   "name": "Time To Get Serious"
+  },
+  {
+   "id": "301",
+   "name": "Hot Wheels Hardcore"
+  },
+  {
+   "id": "302",
+   "name": "Hot Wheels Stunt Master"
+  },
+  {
+   "id": "303",
+   "name": "Track Star"
+  },
+  {
+   "id": "321",
+   "name": "Higher, Farther, Faster"
+  },
+  {
+   "id": "310",
+   "name": "Putting that power to good use"
+  },
+  {
+   "id": "311",
+   "name": "Bones Shaken"
+  },
+  {
+   "id": "312",
+   "name": "Drifts for Days"
+  },
+  {
+   "id": "313",
+   "name": "Jeep Trick"
+  },
+  {
+   "id": "314",
+   "name": "Ultimate Zen"
+  },
+  {
+   "id": "315",
+   "name": "Totally meant to do that too!"
+  },
+  {
+   "id": "316",
+   "name": "Hot Lap"
+  },
+  {
+   "id": "317",
+   "name": "CHARGE!"
+  },
+  {
+   "id": "318",
+   "name": "Wild Card!"
+  },
+  {
+   "id": "308",
+   "name": "Master of Friendship"
+  },
+  {
+   "id": "400",
+   "name": "Send It!"
+  },
+  {
+   "id": "401",
+   "name": "Light The Tires"
+  },
+  {
+   "id": "402",
+   "name": "Flight Of The Hoonicorn"
+  },
+  {
+   "id": "404",
+   "name": "Land, Sea And Air"
+  },
+  {
+   "id": "405",
+   "name": "Rockin' Horse"
+  },
+  {
+   "id": "406",
+   "name": "Got That Swagger"
+  },
+  {
+   "id": "407",
+   "name": "Squashed Banana"
+  },
+  {
+   "id": "403",
+   "name": "Air Sick"
+  },
+  {
+   "id": "399",
+   "name": "Born to Hoon"
+  },
+  {
+   "id": "398",
+   "name": "A Complete Hoonatic"
+  },
+  {
+   "id": "791",
+   "name": "#Forzathon Cleaning Up The Festival"
+  },
+  {
+   "id": "793",
+   "name": "#Forzathon The Final Tour"
+  },
+  {
+   "id": "794",
+   "name": "#Forzathon And Thanks For All The Drifts"
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "name": "Forza Motorsport 5",
+ "source": "TrueAchievements default 98 list (base 78 + DLC/update 20) zipped to sorted catalog IDs. Order: first race and early feats, driver levels, career gold medals and championship series ascending, car-specific gold feats, affinity tiers, community credits/downloads, multiplayer medals and lead miles ascending, level 150 and 325 medals; then Long Beach and Nürburgring DLC blocks.",
+ "achievements": [
+  {
+   "id": "38",
+   "name": "Welcome to Forza Motorsport"
+  },
+  {
+   "id": "7",
+   "name": "Start Your Engine"
+  },
+  {
+   "id": "39",
+   "name": "Patron of the Arts"
+  },
+  {
+   "id": "40",
+   "name": "Good Citizen"
+  },
+  {
+   "id": "79",
+   "name": "Head over Heels"
+  },
+  {
+   "id": "82",
+   "name": "Caboose"
+  },
+  {
+   "id": "81",
+   "name": "Drifting Away"
+  },
+  {
+   "id": "8",
+   "name": "Up and Comer"
+  },
+  {
+   "id": "9",
+   "name": "Semi-Pro"
+  },
+  {
+   "id": "2",
+   "name": "My Kind of Car"
+  },
+  {
+   "id": "28",
+   "name": "Gold Medalist"
+  },
+  {
+   "id": "29",
+   "name": "Gold Fever"
+  },
+  {
+   "id": "57",
+   "name": "Series Sweep"
+  },
+  {
+   "id": "53",
+   "name": "Slipstreamer"
+  },
+  {
+   "id": "56",
+   "name": "Sidewinder"
+  },
+  {
+   "id": "54",
+   "name": "Movin' Up"
+  },
+  {
+   "id": "55",
+   "name": "Apex Ace"
+  },
+  {
+   "id": "10",
+   "name": "Forza Lifestyle"
+  },
+  {
+   "id": "30",
+   "name": "Gold Digger"
+  },
+  {
+   "id": "31",
+   "name": "Gold Rush"
+  },
+  {
+   "id": "58",
+   "name": "Major League"
+  },
+  {
+   "id": "65",
+   "name": "Spring Break"
+  },
+  {
+   "id": "66",
+   "name": "Red and Bleu!"
+  },
+  {
+   "id": "67",
+   "name": "Snake Bit"
+  },
+  {
+   "id": "64",
+   "name": "Rarified Air"
+  },
+  {
+   "id": "69",
+   "name": "Le Mans Gold"
+  },
+  {
+   "id": "70",
+   "name": "Grand Prix Gold"
+  },
+  {
+   "id": "71",
+   "name": "Indy Gold"
+  },
+  {
+   "id": "68",
+   "name": "Forza Triple Crown"
+  },
+  {
+   "id": "72",
+   "name": "What a Rush"
+  },
+  {
+   "id": "73",
+   "name": "Not Just for Show"
+  },
+  {
+   "id": "74",
+   "name": "Silver and Gold"
+  },
+  {
+   "id": "76",
+   "name": "Some say…"
+  },
+  {
+   "id": "11",
+   "name": "Committed"
+  },
+  {
+   "id": "32",
+   "name": "Golden"
+  },
+  {
+   "id": "33",
+   "name": "Pure Gold"
+  },
+  {
+   "id": "59",
+   "name": "League Leader"
+  },
+  {
+   "id": "12",
+   "name": "Professional"
+  },
+  {
+   "id": "34",
+   "name": "Golden Century"
+  },
+  {
+   "id": "60",
+   "name": "League King"
+  },
+  {
+   "id": "13",
+   "name": "VETERAN"
+  },
+  {
+   "id": "35",
+   "name": "Pot of Gold"
+  },
+  {
+   "id": "61",
+   "name": "Championship Legend"
+  },
+  {
+   "id": "14",
+   "name": "Forza Fifty"
+  },
+  {
+   "id": "3",
+   "name": "Brand Loyal"
+  },
+  {
+   "id": "47",
+   "name": "Painting by Numbers"
+  },
+  {
+   "id": "62",
+   "name": "Pro Tuner"
+  },
+  {
+   "id": "50",
+   "name": "New Wallpaper"
+  },
+  {
+   "id": "17",
+   "name": "First Five"
+  },
+  {
+   "id": "75",
+   "name": "Start to Finish"
+  },
+  {
+   "id": "41",
+   "name": "Down to the Wire"
+  },
+  {
+   "id": "78",
+   "name": "Photo Finisher"
+  },
+  {
+   "id": "18",
+   "name": "Pedal to the Medal"
+  },
+  {
+   "id": "19",
+   "name": "Trading Paint"
+  },
+  {
+   "id": "42",
+   "name": "Follow Me"
+  },
+  {
+   "id": "20",
+   "name": "Rubbing is Racing"
+  },
+  {
+   "id": "21",
+   "name": "The Big 5-0"
+  },
+  {
+   "id": "22",
+   "name": "Medal Head"
+  },
+  {
+   "id": "43",
+   "name": "Born Leader"
+  },
+  {
+   "id": "23",
+   "name": "Precious Medals"
+  },
+  {
+   "id": "24",
+   "name": "Born Competitor"
+  },
+  {
+   "id": "48",
+   "name": "Museum Quality"
+  },
+  {
+   "id": "63",
+   "name": "Master Tuner"
+  },
+  {
+   "id": "51",
+   "name": "Gone Viral"
+  },
+  {
+   "id": "49",
+   "name": "Colour of Money"
+  },
+  {
+   "id": "84",
+   "name": "Artisan Tuner"
+  },
+  {
+   "id": "4",
+   "name": "Die-Hard"
+  },
+  {
+   "id": "36",
+   "name": "Gold Bars"
+  },
+  {
+   "id": "15",
+   "name": "Centurion"
+  },
+  {
+   "id": "37",
+   "name": "Golden Standard"
+  },
+  {
+   "id": "5",
+   "name": "Fanatic"
+  },
+  {
+   "id": "25",
+   "name": "Heavy Medal"
+  },
+  {
+   "id": "44",
+   "name": "Eat My Dust"
+  },
+  {
+   "id": "45",
+   "name": "Pace Setter"
+  },
+  {
+   "id": "6",
+   "name": "Factory Legend"
+  },
+  {
+   "id": "16",
+   "name": "Hall of Famer"
+  },
+  {
+   "id": "26",
+   "name": "Full Medal Jacket"
+  },
+  {
+   "id": "46",
+   "name": "Lead Dog"
+  },
+  {
+   "id": "93",
+   "name": "West Coast Gold"
+  },
+  {
+   "id": "94",
+   "name": "I Could Do That in a Van"
+  },
+  {
+   "id": "95",
+   "name": "Panoramic"
+  },
+  {
+   "id": "101",
+   "name": "Celebrity Style"
+  },
+  {
+   "id": "102",
+   "name": "California Drifter"
+  },
+  {
+   "id": "96",
+   "name": "Long Beach 101"
+  },
+  {
+   "id": "97",
+   "name": "Career Minded"
+  },
+  {
+   "id": "111",
+   "name": "Long Beach Customs"
+  },
+  {
+   "id": "99",
+   "name": "Long Time Rivals"
+  },
+  {
+   "id": "98",
+   "name": "Beach Hopper"
+  },
+  {
+   "id": "100",
+   "name": "Grand Prix Veteran"
+  },
+  {
+   "id": "112",
+   "name": "A Familiar Ring"
+  },
+  {
+   "id": "113",
+   "name": "Money Well Spent"
+  },
+  {
+   "id": "114",
+   "name": "The German Connection"
+  },
+  {
+   "id": "115",
+   "name": "Rush Hour"
+  },
+  {
+   "id": "116",
+   "name": "Nurburgring Professional"
+  },
+  {
+   "id": "118",
+   "name": "Free-For-All"
+  },
+  {
+   "id": "119",
+   "name": "Uber Rival"
+  },
+  {
+   "id": "117",
+   "name": "Ringer"
+  },
+  {
+   "id": "120",
+   "name": "P1 vs. the Nordschleife"
+  }
+ ]
+}

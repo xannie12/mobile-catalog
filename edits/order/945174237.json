@@ -1,0 +1,126 @@
+{
+ "name": "Geometry Wars™ 3: Dimensions Evolved",
+ "source": "TrueAchievements default 30 list zipped to sorted catalog IDs; recipe tail confirms zip (Beat Andy, King Killer/KingSlayer, Cleaning Up/KillMary are final three catalog IDs). Order: Adventure first stars/score/boss, drone and multiplier, enemy-type and super-state feats, Classic mode feats, developer scores ascending, co-op, rocket/geoms grinds, drone max, 100M, all 50 levels 3-starred last.",
+ "achievements": [
+  {
+   "id": "17",
+   "name": "First Step"
+  },
+  {
+   "id": "24",
+   "name": "Millionaire"
+  },
+  {
+   "id": "28",
+   "name": "Boom"
+  },
+  {
+   "id": "19",
+   "name": "Keen Adventurer"
+  },
+  {
+   "id": "44",
+   "name": "Bossman"
+  },
+  {
+   "id": "21",
+   "name": "Specialist"
+  },
+  {
+   "id": "26",
+   "name": "Geomtastic"
+  },
+  {
+   "id": "29",
+   "name": "Kill Them All"
+  },
+  {
+   "id": "30",
+   "name": "Dying Time"
+  },
+  {
+   "id": "31",
+   "name": "Powered Up"
+  },
+  {
+   "id": "55",
+   "name": "Cleaning Up"
+  },
+  {
+   "id": "46",
+   "name": "Sharp Shooter"
+  },
+  {
+   "id": "50",
+   "name": "Stationary"
+  },
+  {
+   "id": "48",
+   "name": "Survivalist"
+  },
+  {
+   "id": "49",
+   "name": "Peacekeeper"
+  },
+  {
+   "id": "54",
+   "name": "King Killer"
+  },
+  {
+   "id": "43",
+   "name": "Deadliest"
+  },
+  {
+   "id": "51",
+   "name": "Bullet Proof"
+  },
+  {
+   "id": "45",
+   "name": "Retro"
+  },
+  {
+   "id": "40",
+   "name": "Beat Col"
+  },
+  {
+   "id": "39",
+   "name": "Beat Craig"
+  },
+  {
+   "id": "41",
+   "name": "Beat Phil"
+  },
+  {
+   "id": "53",
+   "name": "Beat Andy"
+  },
+  {
+   "id": "36",
+   "name": "Best Friends"
+  },
+  {
+   "id": "37",
+   "name": "BFF"
+  },
+  {
+   "id": "42",
+   "name": "Rocket Destroyer"
+  },
+  {
+   "id": "38",
+   "name": "Gatherer"
+  },
+  {
+   "id": "22",
+   "name": "Maximise"
+  },
+  {
+   "id": "25",
+   "name": "Multi Millionaire"
+  },
+  {
+   "id": "18",
+   "name": "Geometry Warrior"
+  }
+ ]
+}

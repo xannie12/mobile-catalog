@@ -1,0 +1,206 @@
+{
+ "name": "Far Cry Primal",
+ "source": "XboxDB 50-achievement list in ID order; secret slots 1-12 and 50 identified from TrueAchievements/Questly full list in same order (This Way To Oros through Evolution in Action, Mark 4 Wenja). Ordered by natural route: intro/Tensay/village, taming and weapon kills, specialists and story missions to Batari/Ull, outposts/forts, specialist/collectible cleanup, Expert Wenja last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "This Way To Oros"
+  },
+  {
+   "id": "7",
+   "name": "Spiritual Advisor"
+  },
+  {
+   "id": "17",
+   "name": "Home Improvement"
+  },
+  {
+   "id": "18",
+   "name": "Subdivisions"
+  },
+  {
+   "id": "47",
+   "name": "Mapmaker"
+  },
+  {
+   "id": "43",
+   "name": "Fancy Friend"
+  },
+  {
+   "id": "42",
+   "name": "Menagerie"
+  },
+  {
+   "id": "44",
+   "name": "Veterinarian"
+  },
+  {
+   "id": "34",
+   "name": "Sic 'Em"
+  },
+  {
+   "id": "37",
+   "name": "Armorer"
+  },
+  {
+   "id": "9",
+   "name": "Gray Huntress"
+  },
+  {
+   "id": "8",
+   "name": "Mister Fix-It"
+  },
+  {
+   "id": "6",
+   "name": "Deadeye"
+  },
+  {
+   "id": "2",
+   "name": "Spearproof"
+  },
+  {
+   "id": "24",
+   "name": "Sharpshooter"
+  },
+  {
+   "id": "23",
+   "name": "Skewered"
+  },
+  {
+   "id": "22",
+   "name": "And Stay Down"
+  },
+  {
+   "id": "21",
+   "name": "Killer's Belief"
+  },
+  {
+   "id": "27",
+   "name": "Outta My Way"
+  },
+  {
+   "id": "29",
+   "name": "BEES!"
+  },
+  {
+   "id": "35",
+   "name": "Feathered Friend"
+  },
+  {
+   "id": "13",
+   "name": "Here Kitty"
+  },
+  {
+   "id": "14",
+   "name": "Big Teddy"
+  },
+  {
+   "id": "16",
+   "name": "Good Boy"
+  },
+  {
+   "id": "15",
+   "name": "Endangered"
+  },
+  {
+   "id": "39",
+   "name": "Skirmish"
+  },
+  {
+   "id": "41",
+   "name": "Conquest"
+  },
+  {
+   "id": "46",
+   "name": "Good Neighbor"
+  },
+  {
+   "id": "49",
+   "name": "Master Tracker"
+  },
+  {
+   "id": "48",
+   "name": "Crush Your Enemies"
+  },
+  {
+   "id": "3",
+   "name": "Liberator"
+  },
+  {
+   "id": "4",
+   "name": "Uncaged"
+  },
+  {
+   "id": "5",
+   "name": "Krati, Krati, Krati!"
+  },
+  {
+   "id": "10",
+   "name": "Twelve Labors"
+  },
+  {
+   "id": "20",
+   "name": "Real Estate Baron"
+  },
+  {
+   "id": "40",
+   "name": "Expansion"
+  },
+  {
+   "id": "11",
+   "name": "To Ash"
+  },
+  {
+   "id": "12",
+   "name": "Evolution in Action"
+  },
+  {
+   "id": "50",
+   "name": "Mark 4 Wenja"
+  },
+  {
+   "id": "38",
+   "name": "Kanda Of Faith"
+  },
+  {
+   "id": "19",
+   "name": "Tears of Shame"
+  },
+  {
+   "id": "25",
+   "name": "Inflammable"
+  },
+  {
+   "id": "28",
+   "name": "Bad Trip"
+  },
+  {
+   "id": "30",
+   "name": "Quickdraw"
+  },
+  {
+   "id": "32",
+   "name": "Bullseye"
+  },
+  {
+   "id": "31",
+   "name": "Right On Target"
+  },
+  {
+   "id": "33",
+   "name": "Gotcha"
+  },
+  {
+   "id": "26",
+   "name": "David And Goliath"
+  },
+  {
+   "id": "45",
+   "name": "Cave Hoarder"
+  },
+  {
+   "id": "36",
+   "name": "Expert Wenja"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "name": "Fallout Shelter",
+ "source": "XboxDB 35-achievement list in ID order (recipe events confirm: 1 caps, 2 room rush, 3/4 rooms built, 6-8 dweller levels, 15-17 room merges, 22-25 quest tiers); ordered by natural vault route: merges/caps/rooms first, dweller levels and crafting/themes, quest tiers ascending, rush/raider/objective grind and legendary collections last.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "Atom Splitter"
+  },
+  {
+   "id": "16",
+   "name": "Dine and Dash"
+  },
+  {
+   "id": "17",
+   "name": "Project Purity"
+  },
+  {
+   "id": "1",
+   "name": "Mattress Stuffer"
+  },
+  {
+   "id": "3",
+   "name": "Vault-Tec Architect"
+  },
+  {
+   "id": "5",
+   "name": "A Vault For My Vault"
+  },
+  {
+   "id": "6",
+   "name": "Better Settler"
+  },
+  {
+   "id": "4",
+   "name": "Vault-Tec Engineer"
+  },
+  {
+   "id": "34",
+   "name": "More Than Handy"
+  },
+  {
+   "id": "32",
+   "name": "Weaponsmith"
+  },
+  {
+   "id": "33",
+   "name": "Fashionista"
+  },
+  {
+   "id": "26",
+   "name": "Paint 'n Elbow Grease"
+  },
+  {
+   "id": "27",
+   "name": "Decorator"
+  },
+  {
+   "id": "35",
+   "name": "A Little Off the Top"
+  },
+  {
+   "id": "18",
+   "name": "Prepared For The Future"
+  },
+  {
+   "id": "7",
+   "name": "Higher and higher"
+  },
+  {
+   "id": "22",
+   "name": "Wasteland Wanderer"
+  },
+  {
+   "id": "20",
+   "name": "Smooth Talker"
+  },
+  {
+   "id": "21",
+   "name": "You're Fired!"
+  },
+  {
+   "id": "23",
+   "name": "Urban Ranger"
+  },
+  {
+   "id": "19",
+   "name": "A Better Future, Underground"
+  },
+  {
+   "id": "9",
+   "name": "Home Sweet Home"
+  },
+  {
+   "id": "2",
+   "name": "Hard Work is Happy Work"
+  },
+  {
+   "id": "13",
+   "name": "Get Off My Lawn"
+  },
+  {
+   "id": "24",
+   "name": "Survivalist"
+  },
+  {
+   "id": "29",
+   "name": "Enemy of the Wastes"
+  },
+  {
+   "id": "30",
+   "name": "Big Pharma"
+  },
+  {
+   "id": "28",
+   "name": "Interior Designer"
+  },
+  {
+   "id": "8",
+   "name": "Overseer"
+  },
+  {
+   "id": "25",
+   "name": "Legend of the Wastes"
+  },
+  {
+   "id": "31",
+   "name": "Scraptastic"
+  },
+  {
+   "id": "14",
+   "name": "Overachieve much?"
+  },
+  {
+   "id": "10",
+   "name": "Armed and Dangerous"
+  },
+  {
+   "id": "11",
+   "name": "Fashion Statement"
+  },
+  {
+   "id": "12",
+   "name": "Blast From The Past"
+  }
+ ]
+}

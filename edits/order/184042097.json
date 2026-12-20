@@ -1,0 +1,54 @@
+{
+ "name": "Fe",
+ "source": "XboxDB 12-achievement list in ID order, secret slot 10 identified from TrueAchievements full list (Hide & Seek); ordered by natural route: tree climbing and first helmet, shepherd/treetops feats, bear/owl/glide feats, helmet and hide-and-seek collection, reunion and completion, all abilities last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Tree Climber"
+  },
+  {
+   "id": "4",
+   "name": "Silence"
+  },
+  {
+   "id": "6",
+   "name": "Shepherd"
+  },
+  {
+   "id": "12",
+   "name": "In the Treetops"
+  },
+  {
+   "id": "7",
+   "name": "My Enemy's Enemy"
+  },
+  {
+   "id": "9",
+   "name": "The Longest Glide"
+  },
+  {
+   "id": "8",
+   "name": "Back to Back"
+  },
+  {
+   "id": "10",
+   "name": "Hide & Seek"
+  },
+  {
+   "id": "5",
+   "name": "Utter Silence"
+  },
+  {
+   "id": "11",
+   "name": "Reunion"
+  },
+  {
+   "id": "1",
+   "name": "Protector of the Forest"
+  },
+  {
+   "id": "3",
+   "name": "Citizen of the Forest"
+  }
+ ]
+}

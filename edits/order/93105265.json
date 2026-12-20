@@ -1,0 +1,214 @@
+{
+ "name": "Friday the 13th: The Game",
+ "source": "TrueAchievements 52-achievement list with catalog recipe StatValue thresholds fixing ID mapping 2-53 (counselor/Jason match tiers 1/500/1000, First Blood at 9, kill tiers 13/666/1313, repair/death/door/bat/medic 100s, Windows 99, Ph.D. 56 kills). Ordered by natural route: first counselor/Jason matches and kill, escapes and specific kills, all-Jason/all-counselor matches, 13-count counselor/Jason feats, 100-count repairs and feats, kill Jason and Final Girl, every-kill Ph.D., then 500/1000 match tiers and 666/1313 kill tiers with 1000 Jason matches last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Summercamp"
+  },
+  {
+   "id": "31",
+   "name": "He's Back"
+  },
+  {
+   "id": "5",
+   "name": "It's Friday the 13th"
+  },
+  {
+   "id": "9",
+   "name": "First Blood"
+  },
+  {
+   "id": "53",
+   "name": "Teddy Protector"
+  },
+  {
+   "id": "22",
+   "name": "Friday Driver"
+  },
+  {
+   "id": "25",
+   "name": "Aye Aye Captain"
+  },
+  {
+   "id": "50",
+   "name": "Chad Is A Dick"
+  },
+  {
+   "id": "39",
+   "name": "New Threads"
+  },
+  {
+   "id": "40",
+   "name": "Goalie"
+  },
+  {
+   "id": "41",
+   "name": "This Door Won't Close"
+  },
+  {
+   "id": "44",
+   "name": "A Classic"
+  },
+  {
+   "id": "45",
+   "name": "Cooking With Jason Vorhees"
+  },
+  {
+   "id": "49",
+   "name": "Let's Split Up"
+  },
+  {
+   "id": "13",
+   "name": "Doomed, you're all doomed!"
+  },
+  {
+   "id": "14",
+   "name": "One For Good Measure"
+  },
+  {
+   "id": "10",
+   "name": "My Lucky Number"
+  },
+  {
+   "id": "15",
+   "name": "Jack of all Jasons"
+  },
+  {
+   "id": "16",
+   "name": "Super Fan"
+  },
+  {
+   "id": "20",
+   "name": "Operator"
+  },
+  {
+   "id": "21",
+   "name": "Disc Jockey"
+  },
+  {
+   "id": "23",
+   "name": "Along For The Ride"
+  },
+  {
+   "id": "24",
+   "name": "I'm On A Boat"
+  },
+  {
+   "id": "34",
+   "name": "Crystal Lake Five-O"
+  },
+  {
+   "id": "26",
+   "name": "It's A Trap!"
+  },
+  {
+   "id": "27",
+   "name": "Heeeeere's Tommy!"
+  },
+  {
+   "id": "28",
+   "name": "That's A Good Boy"
+  },
+  {
+   "id": "29",
+   "name": "Voodoo Doll"
+  },
+  {
+   "id": "30",
+   "name": "Eenie Meenie Miney Mo"
+  },
+  {
+   "id": "33",
+   "name": "Slam Jam"
+  },
+  {
+   "id": "35",
+   "name": "Flaring Up"
+  },
+  {
+   "id": "36",
+   "name": "Snap, Crackle, Boom"
+  },
+  {
+   "id": "37",
+   "name": "Get Out Of Jail Free"
+  },
+  {
+   "id": "38",
+   "name": "Face Off"
+  },
+  {
+   "id": "48",
+   "name": "This Is My Boomstick!"
+  },
+  {
+   "id": "17",
+   "name": "Grease Monkey"
+  },
+  {
+   "id": "18",
+   "name": "Shipwright"
+  },
+  {
+   "id": "19",
+   "name": "Shock Jockey"
+  },
+  {
+   "id": "32",
+   "name": "You Died a Lot"
+  },
+  {
+   "id": "43",
+   "name": "Windows 99"
+  },
+  {
+   "id": "42",
+   "name": "This Door Won't Open"
+  },
+  {
+   "id": "46",
+   "name": "Smash Bros"
+  },
+  {
+   "id": "47",
+   "name": "I Need A Medic!"
+  },
+  {
+   "id": "8",
+   "name": "Roll Credits"
+  },
+  {
+   "id": "52",
+   "name": "The (Unlikely) Final Girl"
+  },
+  {
+   "id": "51",
+   "name": "A Ph.D. in Murder"
+  },
+  {
+   "id": "3",
+   "name": "Camp Counselor"
+  },
+  {
+   "id": "6",
+   "name": "The Sequel"
+  },
+  {
+   "id": "11",
+   "name": "Jason Goes To Hell"
+  },
+  {
+   "id": "12",
+   "name": "Gotta Kill Em All"
+  },
+  {
+   "id": "4",
+   "name": "Head Counselor"
+  },
+  {
+   "id": "7",
+   "name": "The Final Chapter"
+  }
+ ]
+}

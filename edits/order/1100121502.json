@@ -1,0 +1,326 @@
+{
+ "name": "Dishonored® Definitive Edition",
+ "source": "XboxDB numbered list (80) with secret slots 34-50,68-70,79-80 identified via Exophase Xbox One list in identical order (descriptions/gamerscore match: Dunwall in Chaos/Just Dark Enough 50G, Poetic Justice 30G, Missing Pieces 15G, Parting Shot/Wall of Flesh last). Zipped to sorted catalog IDs 4-53,57-86. Natural order: main campaign story/side missions and feats, low-chaos/ghost/clean-hands finishes, indirect/high-chaos replay, Knife of Dunwall, Brigmore Witches, Dunwall City Trials with Void Star last.",
+ "achievements": [
+  {
+   "id": "12",
+   "name": "Faceless"
+  },
+  {
+   "id": "42",
+   "name": "The Art of the Steal"
+  },
+  {
+   "id": "50",
+   "name": "Poetic Justice"
+  },
+  {
+   "id": "49",
+   "name": "Long Live the Empress"
+  },
+  {
+   "id": "51",
+   "name": "Food Chain"
+  },
+  {
+   "id": "8",
+   "name": "Mostly Flesh and Steel"
+  },
+  {
+   "id": "13",
+   "name": "Manipulator"
+  },
+  {
+   "id": "17",
+   "name": "Harm's Way"
+  },
+  {
+   "id": "16",
+   "name": "Clean Hands"
+  },
+  {
+   "id": "27",
+   "name": "Dishonored"
+  },
+  {
+   "id": "26",
+   "name": "Cleaner"
+  },
+  {
+   "id": "39",
+   "name": "Vanished"
+  },
+  {
+   "id": "48",
+   "name": "Lights Out"
+  },
+  {
+   "id": "43",
+   "name": "An Unfortunate Accident"
+  },
+  {
+   "id": "44",
+   "name": "Well Mannered"
+  },
+  {
+   "id": "45",
+   "name": "King of the World"
+  },
+  {
+   "id": "25",
+   "name": "The Escapist"
+  },
+  {
+   "id": "46",
+   "name": "Bodyguard"
+  },
+  {
+   "id": "38",
+   "name": "Just Dark Enough"
+  },
+  {
+   "id": "37",
+   "name": "Dunwall in Chaos"
+  },
+  {
+   "id": "11",
+   "name": "Specter"
+  },
+  {
+   "id": "6",
+   "name": "Ghost"
+  },
+  {
+   "id": "7",
+   "name": "Shadow"
+  },
+  {
+   "id": "4",
+   "name": "Thief"
+  },
+  {
+   "id": "15",
+   "name": "Surgical"
+  },
+  {
+   "id": "21",
+   "name": "Tempest"
+  },
+  {
+   "id": "24",
+   "name": "Occultist"
+  },
+  {
+   "id": "29",
+   "name": "Child Care"
+  },
+  {
+   "id": "30",
+   "name": "Capturing Genius and Madness"
+  },
+  {
+   "id": "31",
+   "name": "Regicide"
+  },
+  {
+   "id": "34",
+   "name": "Resolution"
+  },
+  {
+   "id": "41",
+   "name": "Street Conspiracy"
+  },
+  {
+   "id": "40",
+   "name": "Gentleman Caller"
+  },
+  {
+   "id": "53",
+   "name": "Creepy Crawly"
+  },
+  {
+   "id": "36",
+   "name": "Big Boy"
+  },
+  {
+   "id": "5",
+   "name": "Versatile"
+  },
+  {
+   "id": "18",
+   "name": "Inhabitant"
+  },
+  {
+   "id": "20",
+   "name": "Speed of Darkness"
+  },
+  {
+   "id": "19",
+   "name": "Hornets' Nest"
+  },
+  {
+   "id": "22",
+   "name": "Merchant of Disorder"
+  },
+  {
+   "id": "23",
+   "name": "Art Dealer"
+  },
+  {
+   "id": "47",
+   "name": "Mercy is the Mark"
+  },
+  {
+   "id": "14",
+   "name": "Razor Rain"
+  },
+  {
+   "id": "32",
+   "name": "Political Suicide"
+  },
+  {
+   "id": "33",
+   "name": "This Is Mine"
+  },
+  {
+   "id": "35",
+   "name": "Back Home"
+  },
+  {
+   "id": "52",
+   "name": "Alive Without Breath"
+  },
+  {
+   "id": "28",
+   "name": "Excommunication"
+  },
+  {
+   "id": "10",
+   "name": "Rogue"
+  },
+  {
+   "id": "9",
+   "name": "Wall of Sparks"
+  },
+  {
+   "id": "85",
+   "name": "Parting Shot"
+  },
+  {
+   "id": "77",
+   "name": "Breakout"
+  },
+  {
+   "id": "78",
+   "name": "Gangs of Dunwall"
+  },
+  {
+   "id": "79",
+   "name": "Deal Maker"
+  },
+  {
+   "id": "83",
+   "name": "Cleanest Hands"
+  },
+  {
+   "id": "80",
+   "name": "All Come To Ruin"
+  },
+  {
+   "id": "81",
+   "name": "Changed Ways"
+  },
+  {
+   "id": "82",
+   "name": "Silence is Golden"
+  },
+  {
+   "id": "84",
+   "name": "Enough Coin to Disappear"
+  },
+  {
+   "id": "86",
+   "name": "Wall of Flesh"
+  },
+  {
+   "id": "57",
+   "name": "Mrs Pilsen's Remorse"
+  },
+  {
+   "id": "59",
+   "name": "Assassin Vs. Machine"
+  },
+  {
+   "id": "65",
+   "name": "Time Management"
+  },
+  {
+   "id": "62",
+   "name": "Daredevil"
+  },
+  {
+   "id": "64",
+   "name": "Rare Collector"
+  },
+  {
+   "id": "63",
+   "name": "Headhunter"
+  },
+  {
+   "id": "60",
+   "name": "Natural Talent"
+  },
+  {
+   "id": "68",
+   "name": "Well Connected"
+  },
+  {
+   "id": "67",
+   "name": "Just Business"
+  },
+  {
+   "id": "58",
+   "name": "Long Way Down"
+  },
+  {
+   "id": "66",
+   "name": "Void Star"
+  },
+  {
+   "id": "69",
+   "name": "No Regrets"
+  },
+  {
+   "id": "71",
+   "name": "Whisper Ways"
+  },
+  {
+   "id": "76",
+   "name": "Message from the Empress"
+  },
+  {
+   "id": "72",
+   "name": "Cleaner Hands"
+  },
+  {
+   "id": "74",
+   "name": "Missing Pieces"
+  },
+  {
+   "id": "73",
+   "name": "Rats and Ashes"
+  },
+  {
+   "id": "75",
+   "name": "Stone Cold Heart"
+  },
+  {
+   "id": "61",
+   "name": "By My Hand Alone"
+  },
+  {
+   "id": "70",
+   "name": "Redemptive Path"
+  }
+ ]
+}

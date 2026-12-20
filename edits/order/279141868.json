@@ -1,0 +1,150 @@
+{
+ "name": "Demetrios - The BIG Cynical Adventure",
+ "source": "TrueAchievements 36-achievement list in list order, catalog IDs 1-36. Ordered chapter progression 1-6 with early rotten/police/death/cookie feats, funfair trophies and items in the funfair chapter, insult/clone/Henri/museum feats in their chapters, cookie tiers ascending, statue feats in the last room, game completion, then half/all Game Overs cleanup last.",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "I love rotten taste"
+  },
+  {
+   "id": "10",
+   "name": "No respect for the police"
+  },
+  {
+   "id": "4",
+   "name": "I love to die"
+  },
+  {
+   "id": "1",
+   "name": "Please help!"
+  },
+  {
+   "id": "19",
+   "name": "Chapter 1 complete"
+  },
+  {
+   "id": "32",
+   "name": "Leaving without closing the faucet"
+  },
+  {
+   "id": "20",
+   "name": "Chapter 2 complete"
+  },
+  {
+   "id": "6",
+   "name": "I hate little girls"
+  },
+  {
+   "id": "11",
+   "name": "Mommy, let's go to the funfair!"
+  },
+  {
+   "id": "12",
+   "name": "Perfect Plate Shoot"
+  },
+  {
+   "id": "13",
+   "name": "Perfect Pet Shoot"
+  },
+  {
+   "id": "14",
+   "name": "Perfect Worm Race"
+  },
+  {
+   "id": "15",
+   "name": "Perfect Horse Race"
+  },
+  {
+   "id": "16",
+   "name": "Bad luck!"
+  },
+  {
+   "id": "17",
+   "name": "Let's catch them all"
+  },
+  {
+   "id": "34",
+   "name": "Funfair complete"
+  },
+  {
+   "id": "21",
+   "name": "Chapter 3 complete"
+  },
+  {
+   "id": "7",
+   "name": "Insulting the parents"
+  },
+  {
+   "id": "8",
+   "name": "Insulting the hotel"
+  },
+  {
+   "id": "22",
+   "name": "Chapter 4 complete"
+  },
+  {
+   "id": "25",
+   "name": "Oops, I fell"
+  },
+  {
+   "id": "26",
+   "name": "I wanna live!"
+  },
+  {
+   "id": "27",
+   "name": "Doctor Frankenstein"
+  },
+  {
+   "id": "29",
+   "name": "Just die, I don't care"
+  },
+  {
+   "id": "30",
+   "name": "Will you wake up?!"
+  },
+  {
+   "id": "31",
+   "name": "I thought that would work!"
+  },
+  {
+   "id": "33",
+   "name": "Flood the museum ground"
+  },
+  {
+   "id": "23",
+   "name": "Chapter 5 complete"
+  },
+  {
+   "id": "18",
+   "name": "Play on tombs"
+  },
+  {
+   "id": "2",
+   "name": "Cookie collector"
+  },
+  {
+   "id": "9",
+   "name": "Insulting the statue"
+  },
+  {
+   "id": "28",
+   "name": "Lick that!"
+  },
+  {
+   "id": "3",
+   "name": "Cookie expert"
+  },
+  {
+   "id": "24",
+   "name": "Chapter 6 complete"
+  },
+  {
+   "id": "35",
+   "name": "Game Over fan"
+  },
+  {
+   "id": "36",
+   "name": "Game Over expert"
+  }
+ ]
+}

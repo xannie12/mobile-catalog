@@ -1,0 +1,258 @@
+{
+ "name": "Borderlands: The Pre-Sequel",
+ "source": "TrueAchievements full 63-achievement list (base 53 + Claptastic Voyage 10) in catalog ID order 1-63 (recipe events Achievement_1..Achievement_63). Ordered story missions with level milestones interleaved, side-mission/location/combat feats during the campaign, raid and level-50/all-side-missions completion, Holodome rounds, then Claptastic Voyage story and Mutator feats.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Invaders Must Die"
+  },
+  {
+   "id": "32",
+   "name": "Space Rookie"
+  },
+  {
+   "id": "2",
+   "name": "Welcome To The Rock"
+  },
+  {
+   "id": "3",
+   "name": "Dejamminated"
+  },
+  {
+   "id": "33",
+   "name": "Lunar Lieutenant"
+  },
+  {
+   "id": "36",
+   "name": "Moxxi's Sampler"
+  },
+  {
+   "id": "21",
+   "name": "Grind 'n' Bear It"
+  },
+  {
+   "id": "4",
+   "name": "I Shot The Meriff"
+  },
+  {
+   "id": "38",
+   "name": "I Come From The Land Up Over"
+  },
+  {
+   "id": "42",
+   "name": "High Fashion"
+  },
+  {
+   "id": "43",
+   "name": "The Duelist"
+  },
+  {
+   "id": "18",
+   "name": "Modern Fart"
+  },
+  {
+   "id": "5",
+   "name": "Drakensburg, Schmakensburg"
+  },
+  {
+   "id": "17",
+   "name": "Guardian Guardian"
+  },
+  {
+   "id": "6",
+   "name": "Who Constructs The Constructor?"
+  },
+  {
+   "id": "7",
+   "name": "Helios Rising"
+  },
+  {
+   "id": "39",
+   "name": "Beam Me Up"
+  },
+  {
+   "id": "8",
+   "name": "Brain Drain"
+  },
+  {
+   "id": "9",
+   "name": "The Guts Of Helios"
+  },
+  {
+   "id": "14",
+   "name": "Do Shoot the Messenger"
+  },
+  {
+   "id": "24",
+   "name": "Rocketeer"
+  },
+  {
+   "id": "25",
+   "name": "Super Secret Stash"
+  },
+  {
+   "id": "10",
+   "name": "A House Divided"
+  },
+  {
+   "id": "11",
+   "name": "Vault Hunter Superior"
+  },
+  {
+   "id": "12",
+   "name": "Multi Face-eted"
+  },
+  {
+   "id": "13",
+   "name": "Once More With Feeling"
+  },
+  {
+   "id": "15",
+   "name": "The Gun In The Stone"
+  },
+  {
+   "id": "34",
+   "name": "Moon Master"
+  },
+  {
+   "id": "19",
+   "name": "Side Quest Student"
+  },
+  {
+   "id": "37",
+   "name": "Lunar Looter"
+  },
+  {
+   "id": "40",
+   "name": "Eridian Explorer"
+  },
+  {
+   "id": "41",
+   "name": "Cosmic Completionist"
+  },
+  {
+   "id": "26",
+   "name": "Air Supremacy"
+  },
+  {
+   "id": "27",
+   "name": "No, I'm Athena!"
+  },
+  {
+   "id": "28",
+   "name": "That Helped, Right?"
+  },
+  {
+   "id": "29",
+   "name": "Executioner"
+  },
+  {
+   "id": "44",
+   "name": "Collateral Damage"
+  },
+  {
+   "id": "45",
+   "name": "360 No Scope"
+  },
+  {
+   "id": "46",
+   "name": "Expensive Taste"
+  },
+  {
+   "id": "47",
+   "name": "Ice To Meet You"
+  },
+  {
+   "id": "48",
+   "name": "Elementalist"
+  },
+  {
+   "id": "49",
+   "name": "Pancake Parlor"
+  },
+  {
+   "id": "50",
+   "name": "Who Needs Air?"
+  },
+  {
+   "id": "30",
+   "name": "That Tasted Purple!"
+  },
+  {
+   "id": "31",
+   "name": "Challenger"
+  },
+  {
+   "id": "16",
+   "name": "Who You Gonna Call?"
+  },
+  {
+   "id": "23",
+   "name": "Mouth To Mouth"
+  },
+  {
+   "id": "22",
+   "name": "The Bigger They Are"
+  },
+  {
+   "id": "20",
+   "name": "Moon Mission Meister"
+  },
+  {
+   "id": "35",
+   "name": "Space Lord"
+  },
+  {
+   "id": "51",
+   "name": "Smash the System"
+  },
+  {
+   "id": "52",
+   "name": "Stronger! Smarter!"
+  },
+  {
+   "id": "53",
+   "name": "I Welcome Your Attack, Fool"
+  },
+  {
+   "id": "54",
+   "name": "Digitize Me!"
+  },
+  {
+   "id": "63",
+   "name": "No Photographs, Please!"
+  },
+  {
+   "id": "55",
+   "name": "Smash and Not Grab"
+  },
+  {
+   "id": "56",
+   "name": "Totally Recalled"
+  },
+  {
+   "id": "57",
+   "name": "Shadow Play"
+  },
+  {
+   "id": "59",
+   "name": "Wheely Fast"
+  },
+  {
+   "id": "58",
+   "name": "Shadow of Your Former Self"
+  },
+  {
+   "id": "62",
+   "name": "It's Raining Cats and Hotdogs"
+  },
+  {
+   "id": "60",
+   "name": "Sociopathic Networker"
+  },
+  {
+   "id": "61",
+   "name": "The Gift that Keeps on Giving"
+  }
+ ]
+}

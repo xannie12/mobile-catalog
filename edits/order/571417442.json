@@ -1,0 +1,110 @@
+{
+ "name": "Gigantic",
+ "source": "TrueAchievements default 26 list zipped to sorted catalog IDs (1-27 missing 9). Order: tutorial and creature summon, account levels ascending interleaved with badge feats (comeback, kill badges ascending, executioner/power thief/ring out), fortune-card sets, hero mastery ranks, level 100, 100 wins last.",
+ "achievements": [
+  {
+   "id": "26",
+   "name": "Knowledge is Power"
+  },
+  {
+   "id": "17",
+   "name": "Creature Comforts"
+  },
+  {
+   "id": "1",
+   "name": "The Call to Adventure"
+  },
+  {
+   "id": "16",
+   "name": "Meteoric Rise"
+  },
+  {
+   "id": "18",
+   "name": "Never Give Up"
+  },
+  {
+   "id": "23",
+   "name": "The Harder They Fall"
+  },
+  {
+   "id": "24",
+   "name": "Power Thief!"
+  },
+  {
+   "id": "25",
+   "name": "Ring Out Your Dead!"
+  },
+  {
+   "id": "2",
+   "name": "The Path to Greatness"
+  },
+  {
+   "id": "19",
+   "name": "Never Surrender"
+  },
+  {
+   "id": "20",
+   "name": "Extra Deadly"
+  },
+  {
+   "id": "21",
+   "name": "Devastatingly Deadly"
+  },
+  {
+   "id": "22",
+   "name": "Exceptionally Deadly"
+  },
+  {
+   "id": "3",
+   "name": "Crossing the Threshold"
+  },
+  {
+   "id": "27",
+   "name": "Fortunate Champion"
+  },
+  {
+   "id": "12",
+   "name": "Major Arcana"
+  },
+  {
+   "id": "14",
+   "name": "Golden Fortune"
+  },
+  {
+   "id": "4",
+   "name": "The Road of Trials"
+  },
+  {
+   "id": "8",
+   "name": "Going for the Gold"
+  },
+  {
+   "id": "5",
+   "name": "The Vision Quest"
+  },
+  {
+   "id": "10",
+   "name": "Victory or Death!"
+  },
+  {
+   "id": "15",
+   "name": "Celestial Fortune"
+  },
+  {
+   "id": "6",
+   "name": "The Boon"
+  },
+  {
+   "id": "11",
+   "name": "Prestigious Effort"
+  },
+  {
+   "id": "7",
+   "name": "The Hero's Journey"
+  },
+  {
+   "id": "13",
+   "name": "Gladiator"
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "name": "Call of Duty\u00ae: Advanced Warfare",
+ "source": "TrueAchievements full 90-achievement list (base 50 + Havoc/Ascendance/Supremacy/Reckoning 10 each) in catalog ID order 1-90. Ordered campaign missions in sequence with mission feats, generic Exo feats and Intel/upgrade completions, difficulty completions, Exo Survival, then each Exo Zombies DLC pack with round milestones and feats, high-round completions last in pack.",
+ "achievements": [
+  {
+   "id": "22",
+   "name": "Not on my Watch"
+  },
+  {
+   "id": "1",
+   "name": "Seoul Mates"
+  },
+  {
+   "id": "23",
+   "name": "Deadeye"
+  },
+  {
+   "id": "24",
+   "name": "Grenadier"
+  },
+  {
+   "id": "2",
+   "name": "Welcome to Atlas"
+  },
+  {
+   "id": "18",
+   "name": "Advanced Soldier"
+  },
+  {
+   "id": "7",
+   "name": "Never Saw It Coming"
+  },
+  {
+   "id": "3",
+   "name": "Carma"
+  },
+  {
+   "id": "25",
+   "name": "Look Both Ways"
+  },
+  {
+   "id": "26",
+   "name": "Life in the Fast Lane"
+  },
+  {
+   "id": "27",
+   "name": "Fire and Forget"
+  },
+  {
+   "id": "28",
+   "name": "Radioactive"
+  },
+  {
+   "id": "29",
+   "name": "Motor City"
+  },
+  {
+   "id": "30",
+   "name": "Wheelman"
+  },
+  {
+   "id": "31",
+   "name": "Sitting Ducks"
+  },
+  {
+   "id": "32",
+   "name": "Born to Die"
+  },
+  {
+   "id": "33",
+   "name": "Betrayal"
+  },
+  {
+   "id": "34",
+   "name": "Party Crasher"
+  },
+  {
+   "id": "35",
+   "name": "Crates on a Plane"
+  },
+  {
+   "id": "36",
+   "name": "The Destroyer Returns"
+  },
+  {
+   "id": "37",
+   "name": "Restricted Airspace"
+  },
+  {
+   "id": "38",
+   "name": "Irons in the Fire"
+  },
+  {
+   "id": "39",
+   "name": "GG"
+  },
+  {
+   "id": "40",
+   "name": "Man Overboard!"
+  },
+  {
+   "id": "41",
+   "name": "Wrath of Atlas"
+  },
+  {
+   "id": "42",
+   "name": "Flying Ace"
+  },
+  {
+   "id": "43",
+   "name": "Manticore Unleashed"
+  },
+  {
+   "id": "44",
+   "name": "Heavy-Handed"
+  },
+  {
+   "id": "45",
+   "name": "The Wheat from the Chaff"
+  },
+  {
+   "id": "8",
+   "name": "Escape Artist"
+  },
+  {
+   "id": "9",
+   "name": "Loud Enough For You?"
+  },
+  {
+   "id": "10",
+   "name": "Maximum Overdrive"
+  },
+  {
+   "id": "11",
+   "name": "Genius"
+  },
+  {
+   "id": "12",
+   "name": "Threat Detected"
+  },
+  {
+   "id": "13",
+   "name": "Fly Swatter"
+  },
+  {
+   "id": "14",
+   "name": "Where Are You Going?"
+  },
+  {
+   "id": "17",
+   "name": "Riot Control"
+  },
+  {
+   "id": "19",
+   "name": "Second Skin"
+  },
+  {
+   "id": "20",
+   "name": "We Have the Technology"
+  },
+  {
+   "id": "15",
+   "name": "History In the Making"
+  },
+  {
+   "id": "21",
+   "name": "Power Changes Everything"
+  },
+  {
+   "id": "16",
+   "name": "Ferrum Absconsum"
+  },
+  {
+   "id": "4",
+   "name": "A New Era"
+  },
+  {
+   "id": "5",
+   "name": "Hard Hitter"
+  },
+  {
+   "id": "6",
+   "name": "SP Prestige"
+  },
+  {
+   "id": "49",
+   "name": "Exo Flip"
+  },
+  {
+   "id": "50",
+   "name": "Flip Flop"
+  },
+  {
+   "id": "47",
+   "name": "Exo Survivor"
+  },
+  {
+   "id": "48",
+   "name": "Class Warfare"
+  },
+  {
+   "id": "46",
+   "name": "Exo Survival Veteran"
+  },
+  {
+   "id": "51",
+   "name": "I'm Alive!"
+  },
+  {
+   "id": "55",
+   "name": "Cheapskate"
+  },
+  {
+   "id": "56",
+   "name": "Burgle Burgle Burgle"
+  },
+  {
+   "id": "58",
+   "name": "Come On And ..."
+  },
+  {
+   "id": "59",
+   "name": "PC Load Letter"
+  },
+  {
+   "id": "60",
+   "name": "Do You Even Exo?"
+  },
+  {
+   "id": "57",
+   "name": "Game Over, Man!"
+  },
+  {
+   "id": "54",
+   "name": "Moneybags"
+  },
+  {
+   "id": "53",
+   "name": "20/20"
+  },
+  {
+   "id": "52",
+   "name": "Survivor"
+  },
+  {
+   "id": "65",
+   "name": "Burgertown Escort Service"
+  },
+  {
+   "id": "61",
+   "name": "Alright, Alright"
+  },
+  {
+   "id": "63",
+   "name": "One Man's Poison..."
+  },
+  {
+   "id": "66",
+   "name": "Abandon All Hope"
+  },
+  {
+   "id": "67",
+   "name": "Blood-Spattered Savior"
+  },
+  {
+   "id": "70",
+   "name": "MEAT IS MURDER"
+  },
+  {
+   "id": "68",
+   "name": "Love Tap"
+  },
+  {
+   "id": "69",
+   "name": "Popcorn"
+  },
+  {
+   "id": "64",
+   "name": "Indirect Fire"
+  },
+  {
+   "id": "62",
+   "name": "Climbing the Corporate Ladder"
+  },
+  {
+   "id": "71",
+   "name": "Ensign"
+  },
+  {
+   "id": "73",
+   "name": "Flotsam & Jetsam"
+  },
+  {
+   "id": "80",
+   "name": "Mad Hops"
+  },
+  {
+   "id": "75",
+   "name": "Right of First Defusal"
+  },
+  {
+   "id": "74",
+   "name": "Slot Jockey"
+  },
+  {
+   "id": "79",
+   "name": "Hugs!"
+  },
+  {
+   "id": "78",
+   "name": "How Low Can You Go?"
+  },
+  {
+   "id": "76",
+   "name": "Take Off, Hoser!"
+  },
+  {
+   "id": "77",
+   "name": "Telefragathon"
+  },
+  {
+   "id": "72",
+   "name": "Admiral"
+  },
+  {
+   "id": "89",
+   "name": "Nah, I'm Good"
+  },
+  {
+   "id": "86",
+   "name": "Coast 2 Coast"
+  },
+  {
+   "id": "81",
+   "name": "Smooth Operator"
+  },
+  {
+   "id": "88",
+   "name": "K.O."
+  },
+  {
+   "id": "87",
+   "name": "Size DOES Matter"
+  },
+  {
+   "id": "90",
+   "name": "Trick Shot"
+  },
+  {
+   "id": "85",
+   "name": "Big Game"
+  },
+  {
+   "id": "82",
+   "name": "How The Mighty Have Fallen"
+  },
+  {
+   "id": "83",
+   "name": "Reunion"
+  },
+  {
+   "id": "84",
+   "name": "Double Tap"
+  }
+ ]
+}

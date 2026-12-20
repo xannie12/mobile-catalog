@@ -1,0 +1,82 @@
+{
+ "name": "Train Sim World 7",
+ "source": "TrueAchievements full 19-achievement list in catalog ID order 1-19, matching recipe event groups (DistanceDriven 1-6 = 5/20/50/100/250/500 miles, TutorialsCompleted 7-8, DriverLevel 9, LiveriesCreated 10, scenario/livery/collectible events 12-15). Ordered training and first scenarios first, designer/planner/photo feats, route tasks, then distance thresholds ascending to 500 miles.",
+ "achievements": [
+  {
+   "id": "7",
+   "name": "TSW7: Freshman"
+  },
+  {
+   "id": "8",
+   "name": "TSW7: Graduate"
+  },
+  {
+   "id": "9",
+   "name": "TSW7: First Step"
+  },
+  {
+   "id": "1",
+   "name": "TSW7: Pathfinder"
+  },
+  {
+   "id": "17",
+   "name": "TSW7: First Success"
+  },
+  {
+   "id": "18",
+   "name": "TSW7: Setting the Standard"
+  },
+  {
+   "id": "19",
+   "name": "TSW7: Top Link!"
+  },
+  {
+   "id": "16",
+   "name": "TSW7: Trainspotting"
+  },
+  {
+   "id": "10",
+   "name": "TSW7: Artist"
+  },
+  {
+   "id": "11",
+   "name": "TSW7: Livery Layer Leader"
+  },
+  {
+   "id": "12",
+   "name": "TSW7: Cunning Plan"
+  },
+  {
+   "id": "13",
+   "name": "TSW7: Quality Assurance"
+  },
+  {
+   "id": "14",
+   "name": "TSW7: Exhibitionist"
+  },
+  {
+   "id": "15",
+   "name": "TSW7: Taskmaster"
+  },
+  {
+   "id": "2",
+   "name": "TSW7: Score!"
+  },
+  {
+   "id": "3",
+   "name": "TSW7: Achieving Gold"
+  },
+  {
+   "id": "4",
+   "name": "TSW7: Centurion"
+  },
+  {
+   "id": "5",
+   "name": "TSW7: Intuition"
+  },
+  {
+   "id": "6",
+   "name": "TSW7: Proclaimer"
+  }
+ ]
+}

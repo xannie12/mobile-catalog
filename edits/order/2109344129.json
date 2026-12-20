@@ -1,0 +1,394 @@
+{
+ "name": "FINAL FANTASY XV WINDOWS EDITION",
+ "source": "Questly Xbox 97-achievement list in ID order zipped to sorted catalog recipe IDs (88-90 absent); ordered story chapters with early firsts and sidequest tiers interleaved, episodes, Comrades and Episode Ardyn blocks, skill-mastery grind last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Insomnia's Waking Nightmare"
+  },
+  {
+   "id": "17",
+   "name": "Learner's Permit"
+  },
+  {
+   "id": "20",
+   "name": "Quadruple Threat"
+  },
+  {
+   "id": "22",
+   "name": "New Power"
+  },
+  {
+   "id": "33",
+   "name": "Just Hangin' Around"
+  },
+  {
+   "id": "35",
+   "name": "Blind Spot"
+  },
+  {
+   "id": "34",
+   "name": "Brother-in-Arms"
+  },
+  {
+   "id": "36",
+   "name": "Noct You Like a Hurricane"
+  },
+  {
+   "id": "2",
+   "name": "Departure"
+  },
+  {
+   "id": "3",
+   "name": "No Turning Back"
+  },
+  {
+   "id": "43",
+   "name": "Spinning a Yarn I"
+  },
+  {
+   "id": "49",
+   "name": "My First Hunt"
+  },
+  {
+   "id": "26",
+   "name": "Survival Rookie"
+  },
+  {
+   "id": "27",
+   "name": "Photo Rookie"
+  },
+  {
+   "id": "28",
+   "name": "Cooking Rookie"
+  },
+  {
+   "id": "25",
+   "name": "Angling Rookie"
+  },
+  {
+   "id": "38",
+   "name": "Magical Worker"
+  },
+  {
+   "id": "39",
+   "name": "Black Mage"
+  },
+  {
+   "id": "4",
+   "name": "The Open World"
+  },
+  {
+   "id": "18",
+   "name": "Chocobo Jockey"
+  },
+  {
+   "id": "44",
+   "name": "Spinning a Yarn II"
+  },
+  {
+   "id": "45",
+   "name": "Spinning a Yarn III"
+  },
+  {
+   "id": "23",
+   "name": "Self-Improved"
+  },
+  {
+   "id": "41",
+   "name": "High Five for Justice!"
+  },
+  {
+   "id": "5",
+   "name": "Living Legend"
+  },
+  {
+   "id": "37",
+   "name": "The Power of Kings"
+  },
+  {
+   "id": "40",
+   "name": "Divine Intervention"
+  },
+  {
+   "id": "6",
+   "name": "Dark Clouds"
+  },
+  {
+   "id": "7",
+   "name": "A Way Forward"
+  },
+  {
+   "id": "8",
+   "name": "Party of Three"
+  },
+  {
+   "id": "46",
+   "name": "Spinning a Yarn IV"
+  },
+  {
+   "id": "47",
+   "name": "Spinning a Yarn V"
+  },
+  {
+   "id": "9",
+   "name": "Seaworthy"
+  },
+  {
+   "id": "10",
+   "name": "Callings"
+  },
+  {
+   "id": "42",
+   "name": "Immortal Photobomb"
+  },
+  {
+   "id": "11",
+   "name": "The Heart of a King"
+  },
+  {
+   "id": "12",
+   "name": "In the Dark"
+  },
+  {
+   "id": "13",
+   "name": "End of Days"
+  },
+  {
+   "id": "14",
+   "name": "Redemption"
+  },
+  {
+   "id": "15",
+   "name": "Homecoming"
+  },
+  {
+   "id": "21",
+   "name": "Faithful Heir"
+  },
+  {
+   "id": "24",
+   "name": "Self-Mastered"
+  },
+  {
+   "id": "48",
+   "name": "Weaving a Tapestry"
+  },
+  {
+   "id": "19",
+   "name": "Regalia Pilot"
+  },
+  {
+   "id": "50",
+   "name": "Tortoise Toppler"
+  },
+  {
+   "id": "16",
+   "name": "Chosen King"
+  },
+  {
+   "id": "51",
+   "name": "Picker-Upper"
+  },
+  {
+   "id": "52",
+   "name": "Column Colossus"
+  },
+  {
+   "id": "53",
+   "name": "Master and Pupil"
+  },
+  {
+   "id": "54",
+   "name": "Shield of the Chosen King"
+  },
+  {
+   "id": "55",
+   "name": "Transcendence"
+  },
+  {
+   "id": "56",
+   "name": "No Pain, No Gain"
+  },
+  {
+   "id": "57",
+   "name": "A New Blademaster"
+  },
+  {
+   "id": "58",
+   "name": "Unseen Assassin"
+  },
+  {
+   "id": "59",
+   "name": "Sharp Shooting"
+  },
+  {
+   "id": "60",
+   "name": "Field Photographer"
+  },
+  {
+   "id": "61",
+   "name": "Unbreakable Bonds"
+  },
+  {
+   "id": "62",
+   "name": "An Emperor Deposed"
+  },
+  {
+   "id": "63",
+   "name": "The Dragoonslayer"
+  },
+  {
+   "id": "64",
+   "name": "Dogged Rider"
+  },
+  {
+   "id": "65",
+   "name": "Seize the Moment"
+  },
+  {
+   "id": "66",
+   "name": "Love Turned Tragic"
+  },
+  {
+   "id": "67",
+   "name": "Beacon of Hope"
+  },
+  {
+   "id": "68",
+   "name": "Kingly Blessing"
+  },
+  {
+   "id": "69",
+   "name": "One with Your Blade"
+  },
+  {
+   "id": "70",
+   "name": "Come Back, Kenny!"
+  },
+  {
+   "id": "71",
+   "name": "Royal Retinue Rumble"
+  },
+  {
+   "id": "72",
+   "name": "Cleaving a Path"
+  },
+  {
+   "id": "73",
+   "name": "Let There Be Light"
+  },
+  {
+   "id": "74",
+   "name": "Hidden Power"
+  },
+  {
+   "id": "75",
+   "name": "Swift Retaliation"
+  },
+  {
+   "id": "76",
+   "name": "Master of the Elements"
+  },
+  {
+   "id": "77",
+   "name": "A Noble Sacrifice"
+  },
+  {
+   "id": "78",
+   "name": "Altissian Ambassador"
+  },
+  {
+   "id": "79",
+   "name": "Another Path"
+  },
+  {
+   "id": "80",
+   "name": "A New Protagonist"
+  },
+  {
+   "id": "81",
+   "name": "Maiden Voyage"
+  },
+  {
+   "id": "82",
+   "name": "Narwhal Watching"
+  },
+  {
+   "id": "83",
+   "name": "Pursuit of Knowledge"
+  },
+  {
+   "id": "84",
+   "name": "Speed Daemon"
+  },
+  {
+   "id": "85",
+   "name": "The Power Within"
+  },
+  {
+   "id": "86",
+   "name": "Tri-Headed Triumph"
+  },
+  {
+   "id": "87",
+   "name": "Through the Dimensional Rift"
+  },
+  {
+   "id": "91",
+   "name": "Blessed by All"
+  },
+  {
+   "id": "92",
+   "name": "Chocobreeder"
+  },
+  {
+   "id": "93",
+   "name": "Beacons of Hope"
+  },
+  {
+   "id": "94",
+   "name": "Fallen Savior"
+  },
+  {
+   "id": "95",
+   "name": "The Pyreburner's Keeper"
+  },
+  {
+   "id": "96",
+   "name": "King of the Daemons"
+  },
+  {
+   "id": "97",
+   "name": "The Nightmare Ends"
+  },
+  {
+   "id": "98",
+   "name": "Mastering the Darkness"
+  },
+  {
+   "id": "99",
+   "name": "Insomnia Insurgence"
+  },
+  {
+   "id": "100",
+   "name": "Return of the Founder King"
+  },
+  {
+   "id": "29",
+   "name": "Angling Expert"
+  },
+  {
+   "id": "30",
+   "name": "Survival Expert"
+  },
+  {
+   "id": "31",
+   "name": "Photo Expert"
+  },
+  {
+   "id": "32",
+   "name": "Cooking Expert"
+  }
+ ]
+}

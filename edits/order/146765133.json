@@ -1,0 +1,226 @@
+{
+ "name": "Distrust",
+ "source": "TrueAchievements 55-achievement list in list order, catalog IDs 1-55. Ordered first zone/madness and zone exits 1-5 with survivor/heartless and early feats, any-ending then bad/good/three-character/one-survivor endings, madness types, repair/door/food/tool/character completion, Challenge counters, secret ending last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "First drag"
+  },
+  {
+   "id": "14",
+   "name": "Insomnia"
+  },
+  {
+   "id": "27",
+   "name": "First madness"
+  },
+  {
+   "id": "33",
+   "name": "Burst of anger"
+  },
+  {
+   "id": "28",
+   "name": "First step"
+  },
+  {
+   "id": "22",
+   "name": "Survivor"
+  },
+  {
+   "id": "55",
+   "name": "Heartless behavior"
+  },
+  {
+   "id": "4",
+   "name": "Backhanded"
+  },
+  {
+   "id": "15",
+   "name": "More wood!"
+  },
+  {
+   "id": "16",
+   "name": "My poor lungs!"
+  },
+  {
+   "id": "29",
+   "name": "Two doors behind"
+  },
+  {
+   "id": "30",
+   "name": "Midway"
+  },
+  {
+   "id": "31",
+   "name": "Almost there"
+  },
+  {
+   "id": "25",
+   "name": "Warpath"
+  },
+  {
+   "id": "24",
+   "name": "Anomaly hunter"
+  },
+  {
+   "id": "32",
+   "name": "Last door"
+  },
+  {
+   "id": "53",
+   "name": "This is the end!"
+  },
+  {
+   "id": "52",
+   "name": "Hesitation"
+  },
+  {
+   "id": "20",
+   "name": "Fatal shot"
+  },
+  {
+   "id": "19",
+   "name": "Selfish act"
+  },
+  {
+   "id": "21",
+   "name": "Ideal manager"
+  },
+  {
+   "id": "9",
+   "name": "Last man standing"
+  },
+  {
+   "id": "34",
+   "name": "Intolerable hunger"
+  },
+  {
+   "id": "35",
+   "name": "Shakespearean expert"
+  },
+  {
+   "id": "36",
+   "name": "Night vision"
+  },
+  {
+   "id": "37",
+   "name": "Color blindness"
+  },
+  {
+   "id": "38",
+   "name": "Strange whisper"
+  },
+  {
+   "id": "39",
+   "name": "Obsessive singing"
+  },
+  {
+   "id": "40",
+   "name": "Crazy laughter"
+  },
+  {
+   "id": "41",
+   "name": "White noise"
+  },
+  {
+   "id": "42",
+   "name": "Attacks of aggression"
+  },
+  {
+   "id": "43",
+   "name": "Occult enlightenment"
+  },
+  {
+   "id": "44",
+   "name": "Hallucinations"
+  },
+  {
+   "id": "45",
+   "name": "Space distortion"
+  },
+  {
+   "id": "46",
+   "name": "Myopia"
+  },
+  {
+   "id": "47",
+   "name": "Hyperopia"
+  },
+  {
+   "id": "48",
+   "name": "Gluttony"
+  },
+  {
+   "id": "49",
+   "name": "Doubtful utility"
+  },
+  {
+   "id": "50",
+   "name": "Homesick"
+  },
+  {
+   "id": "54",
+   "name": "Too much"
+  },
+  {
+   "id": "17",
+   "name": "Repairs needed!"
+  },
+  {
+   "id": "18",
+   "name": "Handle with care"
+  },
+  {
+   "id": "13",
+   "name": "Rich ration"
+  },
+  {
+   "id": "12",
+   "name": "Collector"
+  },
+  {
+   "id": "23",
+   "name": "All present"
+  },
+  {
+   "id": "2",
+   "name": "Bouncer"
+  },
+  {
+   "id": "3",
+   "name": "Belissimo!"
+  },
+  {
+   "id": "5",
+   "name": "Clever hands"
+  },
+  {
+   "id": "6",
+   "name": "Gangster"
+  },
+  {
+   "id": "11",
+   "name": "Coffeeman"
+  },
+  {
+   "id": "26",
+   "name": "Fireman"
+  },
+  {
+   "id": "10",
+   "name": "Paramedic"
+  },
+  {
+   "id": "7",
+   "name": "Tesla"
+  },
+  {
+   "id": "8",
+   "name": "911"
+  },
+  {
+   "id": "51",
+   "name": "Overloaded reflector"
+  }
+ ]
+}

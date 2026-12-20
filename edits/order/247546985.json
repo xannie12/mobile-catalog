@@ -1,0 +1,246 @@
+{
+ "name": "Destiny",
+ "source": "XboxDB numbered list (60, base+Taken King+Rise of Iron) zipped to sorted catalog IDs 1-3,5-9,11-62. Secret slot 55 identified as Sing the Iron Song (20G, Rise of Iron bell puzzle). Natural order: campaign/patrol feats, strikes/Vanguard, gear and subclass mastery, Crucible, raids, then Taken King and Rise of Iron quest/raid progression ending with heroic Wrath of the Machine.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Ship Rite"
+  },
+  {
+   "id": "37",
+   "name": "Dragon Slayer"
+  },
+  {
+   "id": "15",
+   "name": "Blink of an Eye"
+  },
+  {
+   "id": "11",
+   "name": "Bane of the Kell"
+  },
+  {
+   "id": "13",
+   "name": "Bane of the Dead"
+  },
+  {
+   "id": "43",
+   "name": "Bane of the Machines"
+  },
+  {
+   "id": "3",
+   "name": "Bane of the Emperor"
+  },
+  {
+   "id": "14",
+   "name": "Inspector"
+  },
+  {
+   "id": "1",
+   "name": "Change of Heart"
+  },
+  {
+   "id": "8",
+   "name": "A New Steed"
+  },
+  {
+   "id": "33",
+   "name": "Rising Vanguard"
+  },
+  {
+   "id": "32",
+   "name": "A Friend Indeed"
+  },
+  {
+   "id": "18",
+   "name": "Public Defender"
+  },
+  {
+   "id": "16",
+   "name": "Valorous"
+  },
+  {
+   "id": "31",
+   "name": "Vanguard Honor"
+  },
+  {
+   "id": "12",
+   "name": "Lucky 7s"
+  },
+  {
+   "id": "5",
+   "name": "Decryptologist"
+  },
+  {
+   "id": "6",
+   "name": "Use of Weapons"
+  },
+  {
+   "id": "42",
+   "name": "Fully Weaponized"
+  },
+  {
+   "id": "7",
+   "name": "The Life Exotic"
+  },
+  {
+   "id": "41",
+   "name": "Packing Heat"
+  },
+  {
+   "id": "9",
+   "name": "Suited for War"
+  },
+  {
+   "id": "38",
+   "name": "Hunter Mastery"
+  },
+  {
+   "id": "39",
+   "name": "Titan Mastery"
+  },
+  {
+   "id": "40",
+   "name": "Warlock Mastery"
+  },
+  {
+   "id": "35",
+   "name": "Flawless Striker"
+  },
+  {
+   "id": "34",
+   "name": "Strength of the Pack"
+  },
+  {
+   "id": "36",
+   "name": "Ghost Hunter"
+  },
+  {
+   "id": "24",
+   "name": "Ask Questions Later"
+  },
+  {
+   "id": "19",
+   "name": "Finders Keepers"
+  },
+  {
+   "id": "20",
+   "name": "Relic Hunter"
+  },
+  {
+   "id": "25",
+   "name": "Excessive Force"
+  },
+  {
+   "id": "26",
+   "name": "Triple Play"
+  },
+  {
+   "id": "21",
+   "name": "Hunter Killer"
+  },
+  {
+   "id": "22",
+   "name": "Giant Slayer"
+  },
+  {
+   "id": "23",
+   "name": "Witch Hunt"
+  },
+  {
+   "id": "17",
+   "name": "Notorious"
+  },
+  {
+   "id": "27",
+   "name": "Raider"
+  },
+  {
+   "id": "29",
+   "name": "Epic Raider"
+  },
+  {
+   "id": "28",
+   "name": "Raiding Party"
+  },
+  {
+   "id": "30",
+   "name": "Flawless Raider"
+  },
+  {
+   "id": "44",
+   "name": "The Taken King"
+  },
+  {
+   "id": "48",
+   "name": "Stormcaller"
+  },
+  {
+   "id": "49",
+   "name": "Sunbreaker"
+  },
+  {
+   "id": "50",
+   "name": "Nightstalker"
+  },
+  {
+   "id": "45",
+   "name": "Night Court"
+  },
+  {
+   "id": "51",
+   "name": "Still Got Wolf Problems"
+  },
+  {
+   "id": "46",
+   "name": "Hunger Pangs"
+  },
+  {
+   "id": "47",
+   "name": "Second Wind"
+  },
+  {
+   "id": "52",
+   "name": "The King is Dead"
+  },
+  {
+   "id": "53",
+   "name": "Long Live the King"
+  },
+  {
+   "id": "54",
+   "name": "Mountain Climber"
+  },
+  {
+   "id": "55",
+   "name": "The Young Wolf"
+  },
+  {
+   "id": "57",
+   "name": "Sing the Iron Song"
+  },
+  {
+   "id": "60",
+   "name": "Forging Ahead"
+  },
+  {
+   "id": "59",
+   "name": "Eye for an Eye"
+  },
+  {
+   "id": "58",
+   "name": "Supremacy"
+  },
+  {
+   "id": "56",
+   "name": "Student of History"
+  },
+  {
+   "id": "61",
+   "name": "Spliced"
+  },
+  {
+   "id": "62",
+   "name": "Splicer God"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "name": "FINAL FANTASY TYPE-0 HD [US]",
+ "source": "TrueAchievements 49-achievement list in list order (same set all regions); ordered chapters 1-8 with cumulative combat/phantoma/chocobo tiers interleaved, mission/SO/tag cleanup and grind tiers last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Enter Class Zero"
+  },
+  {
+   "id": "24",
+   "name": "Make Mother Proud"
+  },
+  {
+   "id": "25",
+   "name": "Roaming Terror"
+  },
+  {
+   "id": "18",
+   "name": "Skilled Slayer"
+  },
+  {
+   "id": "20",
+   "name": "A Simple Skirmish"
+  },
+  {
+   "id": "22",
+   "name": "The White Tiger Roars"
+  },
+  {
+   "id": "2",
+   "name": "Shots Fired"
+  },
+  {
+   "id": "29",
+   "name": "New Recruit"
+  },
+  {
+   "id": "34",
+   "name": "The Ark of Agito"
+  },
+  {
+   "id": "37",
+   "name": "The Chocobo Whisperer"
+  },
+  {
+   "id": "38",
+   "name": "Eggs-citing Development"
+  },
+  {
+   "id": "41",
+   "name": "Practice Makes Perfect"
+  },
+  {
+   "id": "42",
+   "name": "Practice Pays Off"
+  },
+  {
+   "id": "43",
+   "name": "The Great Liberator"
+  },
+  {
+   "id": "3",
+   "name": "Expanding the Theater"
+  },
+  {
+   "id": "14",
+   "name": "Mystery of Magic"
+  },
+  {
+   "id": "16",
+   "name": "Communing with the Gods"
+  },
+  {
+   "id": "26",
+   "name": "The Hunted Becomes the Hunter"
+  },
+  {
+   "id": "27",
+   "name": "Total Domination"
+  },
+  {
+   "id": "48",
+   "name": "Forced Charity"
+  },
+  {
+   "id": "49",
+   "name": "Imperial Investigation"
+  },
+  {
+   "id": "4",
+   "name": "A Frantic Flight"
+  },
+  {
+   "id": "44",
+   "name": "Teacher's Pet"
+  },
+  {
+   "id": "45",
+   "name": "Moogle Mingler"
+  },
+  {
+   "id": "46",
+   "name": "Top Form in the Field"
+  },
+  {
+   "id": "47",
+   "name": "Collateral Damage"
+  },
+  {
+   "id": "5",
+   "name": "War of the Wyverns"
+  },
+  {
+   "id": "12",
+   "name": "Perfect Marks"
+  },
+  {
+   "id": "13",
+   "name": "Miraculous Mission"
+  },
+  {
+   "id": "31",
+   "name": "Above the Law"
+  },
+  {
+   "id": "32",
+   "name": "Collector of Memories"
+  },
+  {
+   "id": "33",
+   "name": "Mortal Validation"
+  },
+  {
+   "id": "6",
+   "name": "The Forbidden Savior"
+  },
+  {
+   "id": "36",
+   "name": "Rookie Wrangler"
+  },
+  {
+   "id": "7",
+   "name": "Conclusion to Combat"
+  },
+  {
+   "id": "35",
+   "name": "Master Marksman"
+  },
+  {
+   "id": "17",
+   "name": "The Beastmaster"
+  },
+  {
+   "id": "40",
+   "name": "Hard Work's Reward"
+  },
+  {
+   "id": "8",
+   "name": "What Lies Beyond"
+  },
+  {
+   "id": "9",
+   "name": "An Army of One"
+  },
+  {
+   "id": "10",
+   "name": "A Lonely Battle"
+  },
+  {
+   "id": "11",
+   "name": "A Select Few"
+  },
+  {
+   "id": "15",
+   "name": "Secret of Souls"
+  },
+  {
+   "id": "19",
+   "name": "The Executioner"
+  },
+  {
+   "id": "21",
+   "name": "A Full-Scale War"
+  },
+  {
+   "id": "23",
+   "name": "Taming the White Tiger"
+  },
+  {
+   "id": "28",
+   "name": "Emergency Evasion"
+  },
+  {
+   "id": "30",
+   "name": "Mission Master"
+  },
+  {
+   "id": "39",
+   "name": "One Big Happy Flock"
+  }
+ ]
+}

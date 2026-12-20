@@ -1,0 +1,102 @@
+{
+ "name": "Forza Motorsport 6: Apex",
+ "source": "TrueAchievements 24 list; catalog recipe events verify IDs (EquipBadge levels 1-4, SharePhoto, TopSpeed >200mph, Free Play car IDs, Spa rain scenario, DistanceLed 50/100 miles, cockpit+line-off win, objective 30/60, perfect-score 1/10, SoftComplete, VisitForzaHub, 50M race points, 50 medals, 5 spotlight). Order: first race/test drive/photo/hub, badges ascending, speed and car feats, lead/objective/medal thresholds ascending, tour and spotlight, 50M points last.",
+ "achievements": [
+  {
+   "id": "7",
+   "name": "Welcome to Forza Motorsport"
+  },
+  {
+   "id": "21",
+   "name": "Kicking the Tires"
+  },
+  {
+   "id": "8",
+   "name": "Snap!"
+  },
+  {
+   "id": "25",
+   "name": "Welcome to Forza Hub"
+  },
+  {
+   "id": "3",
+   "name": "Bronze Badger"
+  },
+  {
+   "id": "4",
+   "name": "Silver Lining"
+  },
+  {
+   "id": "9",
+   "name": "200 MPH Club"
+  },
+  {
+   "id": "16",
+   "name": "In the Driver's Seat"
+  },
+  {
+   "id": "22",
+   "name": "Nailed It"
+  },
+  {
+   "id": "10",
+   "name": "Leader of the Pack"
+  },
+  {
+   "id": "11",
+   "name": "Pony Up"
+  },
+  {
+   "id": "12",
+   "name": "Atomic"
+  },
+  {
+   "id": "13",
+   "name": "Spa Treatment"
+  },
+  {
+   "id": "14",
+   "name": "Out in Front"
+  },
+  {
+   "id": "17",
+   "name": "Objectivity"
+  },
+  {
+   "id": "5",
+   "name": "Gold Plated"
+  },
+  {
+   "id": "28",
+   "name": "In the Spotlight"
+  },
+  {
+   "id": "24",
+   "name": "Grand Tour"
+  },
+  {
+   "id": "15",
+   "name": "Born Leader"
+  },
+  {
+   "id": "18",
+   "name": "Bonus Hunter"
+  },
+  {
+   "id": "27",
+   "name": "Full Medal Jacket"
+  },
+  {
+   "id": "19",
+   "name": "Perfectionist"
+  },
+  {
+   "id": "6",
+   "name": "Pure Platinum"
+  },
+  {
+   "id": "26",
+   "name": "Top Rated Driver"
+  }
+ ]
+}

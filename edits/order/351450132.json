@@ -1,0 +1,54 @@
+{
+ "name": "Rocket Riot (Windows)",
+ "source": "TrueAchievements 12-achievement Windows list; catalog recipe events Award* confirm ID mapping (14 Deathless,15 NiceBeatingYou,16 OneMillion,17 FitsOfRage,18 KindOfRobot,19 BeenThereShotThat,20 TwoThumbMaster,21 GamersDiet,22 NaturalBornGamer,23 ThingsIveSeen,24 WilhelmScream,25 OneShotThriceScore). Ordered by campaign route: first Pirate boss and early feats, power-up/enemy-type sweep through campaign, Wilhelm on final boss before finishing it, block/enemy grinds last.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "Nice Beating You"
+  },
+  {
+   "id": "14",
+   "name": "Deathless Destruction"
+  },
+  {
+   "id": "17",
+   "name": "I'll Show You Fits Of Rage"
+  },
+  {
+   "id": "18",
+   "name": "You're Like Some Kind Of Robot"
+  },
+  {
+   "id": "25",
+   "name": "One Shot, Thrice The Score"
+  },
+  {
+   "id": "19",
+   "name": "Been There, Shot That"
+  },
+  {
+   "id": "23",
+   "name": "The Things I've Seen"
+  },
+  {
+   "id": "21",
+   "name": "On A Gamer's Diet"
+  },
+  {
+   "id": "24",
+   "name": "A Wilhelm Scream"
+  },
+  {
+   "id": "20",
+   "name": "Two Thumb Master"
+  },
+  {
+   "id": "16",
+   "name": "One Meeeeeelion Blocks!"
+  },
+  {
+   "id": "22",
+   "name": "Natural Born Gamer"
+  }
+ ]
+}

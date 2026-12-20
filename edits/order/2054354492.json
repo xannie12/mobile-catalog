@@ -1,0 +1,126 @@
+{
+ "name": "Fruit Ninja Kinect 2",
+ "source": "XboxDB 30-achievement list zipped to sorted catalog IDs 1-16,18-31; recipe events confirm mapping (CleanSlate, BonusesViewed, SwagEquipped, DaggerFrenzy, SeedStreak, NinjaRankChanged belt tiers, PowerupActivated, PosePerformed, JumpIn, PomegranateFinished). Ordered by natural route: jump-in/Arcade/Festival basics and common feats first, 5,000 then 10,000 fruit and belt levels 10/20/30 ascending interleaved with Festival and Party feats, Zen/target/lottery/clean-slate feats, shuriken and seed feats, all-propellers and all-Arcade-bonuses last.",
+ "achievements": [
+  {
+   "id": "28",
+   "name": "The more, the merrier"
+  },
+  {
+   "id": "1",
+   "name": "Comeback"
+  },
+  {
+   "id": "18",
+   "name": "Welcome to the Festival!"
+  },
+  {
+   "id": "3",
+   "name": "Fruit Salad"
+  },
+  {
+   "id": "29",
+   "name": "Golden Skills"
+  },
+  {
+   "id": "24",
+   "name": "Overpowered, much?"
+  },
+  {
+   "id": "4",
+   "name": "Big Money"
+  },
+  {
+   "id": "12",
+   "name": "Easy There, Tiger"
+  },
+  {
+   "id": "9",
+   "name": "In the Spotlight"
+  },
+  {
+   "id": "10",
+   "name": "Lightning Fast"
+  },
+  {
+   "id": "30",
+   "name": "What happened?"
+  },
+  {
+   "id": "2",
+   "name": "Pulpverizer"
+  },
+  {
+   "id": "27",
+   "name": "Surgeon"
+  },
+  {
+   "id": "26",
+   "name": "There ain't no party like a Ninja party"
+  },
+  {
+   "id": "19",
+   "name": "Fruit Adept"
+  },
+  {
+   "id": "22",
+   "name": "Juicinator"
+  },
+  {
+   "id": "8",
+   "name": "Dragon's Breath"
+  },
+  {
+   "id": "25",
+   "name": "Just like a mirror"
+  },
+  {
+   "id": "20",
+   "name": "Fruitarian"
+  },
+  {
+   "id": "5",
+   "name": "Zensei"
+  },
+  {
+   "id": "11",
+   "name": "Target Practice"
+  },
+  {
+   "id": "31",
+   "name": "Feels like the lottery"
+  },
+  {
+   "id": "6",
+   "name": "Clean Slate"
+  },
+  {
+   "id": "23",
+   "name": "All for one and one for all!"
+  },
+  {
+   "id": "16",
+   "name": "Bring on the Pain"
+  },
+  {
+   "id": "21",
+   "name": "Fruit Ninja"
+  },
+  {
+   "id": "13",
+   "name": "Nature Lover"
+  },
+  {
+   "id": "14",
+   "name": "Green Thumb"
+  },
+  {
+   "id": "15",
+   "name": "I Don't Give a Flying Fruit"
+  },
+  {
+   "id": "7",
+   "name": "All Bonused Out"
+  }
+ ]
+}

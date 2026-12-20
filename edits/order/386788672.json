@@ -1,0 +1,90 @@
+{
+ "name": "Cars 3: Driven to Win",
+ "source": "XboxDB 21-achievement list (same set Xbox One/360) zipped to sorted catalog recipe IDs 1-3,5-22; recipe events confirm mapping (2 PlaygroundChallengeTrophyEarned, 3 LapCompleted, 5 DrivingBackwards, 7 UniqueCarsRaced, 8 InTheZone, 11/17 SkillCheck, 12 StarsEarned, 13 CarsSideBashed, 14 TwoWheelDriving, 15 TurboBoost, 16 PerfectQuickStart, 18 HatCollected, 21 CrashKartsDestroyed). Ordered by natural route: quick-start/air/boost/zone feats first, bashing/takedown and cumulative driving feats during events, stars/skill-checks/hats/laps mid-to-late, every-character and playground rings, kart grind, all skill checks and star in every event last.",
+ "achievements": [
+  {
+   "id": "16",
+   "name": "Taking Off"
+  },
+  {
+   "id": "1",
+   "name": "Airing it Out"
+  },
+  {
+   "id": "10",
+   "name": "Give Me a Boost"
+  },
+  {
+   "id": "20",
+   "name": "Zoned Out"
+  },
+  {
+   "id": "8",
+   "name": "Livin' in the Zone"
+  },
+  {
+   "id": "9",
+   "name": "Master of Trickery"
+  },
+  {
+   "id": "13",
+   "name": "Bashing Through"
+  },
+  {
+   "id": "6",
+   "name": "Kart Contact"
+  },
+  {
+   "id": "19",
+   "name": "Takedown a Notch"
+  },
+  {
+   "id": "5",
+   "name": "Reverse Racer"
+  },
+  {
+   "id": "14",
+   "name": "2-Wheel Champ"
+  },
+  {
+   "id": "15",
+   "name": "Boosting at the Seams"
+  },
+  {
+   "id": "12",
+   "name": "Star Collector"
+  },
+  {
+   "id": "11",
+   "name": "On the Road to Fame"
+  },
+  {
+   "id": "18",
+   "name": "Mack's Hats"
+  },
+  {
+   "id": "3",
+   "name": "Best of the Best"
+  },
+  {
+   "id": "7",
+   "name": "Everybody's Here"
+  },
+  {
+   "id": "2",
+   "name": "King of the Playground"
+  },
+  {
+   "id": "21",
+   "name": "Kart Crasher"
+  },
+  {
+   "id": "17",
+   "name": "Hall of Famer"
+  },
+  {
+   "id": "22",
+   "name": "Stars All Around"
+  }
+ ]
+}

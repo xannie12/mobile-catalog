@@ -1,0 +1,398 @@
+{
+ "name": "Call of Duty: Black Ops III",
+ "source": "TrueAchievements full 98-achievement list (base 47 + 5 DLC packs 51) zipped to sorted catalog IDs; recipe event names confirm the mapping (CP_COMPLETE_NEWWORLD=A Second Chance, CP_ALL_COLLECTIBLES=Curator, ZM_CASTLE_EE=My Brother's Keeper, etc.). Ordered campaign missions and feats, collectible/decoration completions, difficulty completions, Shadows of Evil, multiplayer, then Awakening/Eclipse/Descent/Salvation/Chronicles zombies with each map's Easter egg last in its pack.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "A Second Chance"
+  },
+  {
+   "id": "2",
+   "name": "High Tide"
+  },
+  {
+   "id": "3",
+   "name": "Into the Abyss"
+  },
+  {
+   "id": "4",
+   "name": "Blood for Blood"
+  },
+  {
+   "id": "5",
+   "name": "Friends and Foes"
+  },
+  {
+   "id": "6",
+   "name": "Understanding Madness"
+  },
+  {
+   "id": "7",
+   "name": "Fly, Swim, Shoot"
+  },
+  {
+   "id": "8",
+   "name": "200 Stories of Sheer Adventure!"
+  },
+  {
+   "id": "10",
+   "name": "Belly of the Beast"
+  },
+  {
+   "id": "13",
+   "name": "Disavowed"
+  },
+  {
+   "id": "17",
+   "name": "Hold Still!"
+  },
+  {
+   "id": "18",
+   "name": "Rolling Heavy"
+  },
+  {
+   "id": "19",
+   "name": "Sting like a Talon"
+  },
+  {
+   "id": "20",
+   "name": "Decimator"
+  },
+  {
+   "id": "21",
+   "name": "Gun Game"
+  },
+  {
+   "id": "24",
+   "name": "Maximum Firepower"
+  },
+  {
+   "id": "26",
+   "name": "Crackshot"
+  },
+  {
+   "id": "27",
+   "name": "Can't Hide"
+  },
+  {
+   "id": "28",
+   "name": "Biff! Bap! KaPow!"
+  },
+  {
+   "id": "29",
+   "name": "Inertial Distance"
+  },
+  {
+   "id": "30",
+   "name": "For real this time"
+  },
+  {
+   "id": "31",
+   "name": "Foe To Friend"
+  },
+  {
+   "id": "32",
+   "name": "Throwing Flak"
+  },
+  {
+   "id": "33",
+   "name": "Unlocked Potential"
+  },
+  {
+   "id": "35",
+   "name": "In Their Sleep"
+  },
+  {
+   "id": "36",
+   "name": "Silverback In Black"
+  },
+  {
+   "id": "25",
+   "name": "Walking Encyclopedia"
+  },
+  {
+   "id": "11",
+   "name": "Curator"
+  },
+  {
+   "id": "34",
+   "name": "Lock, Stock, And Then Some"
+  },
+  {
+   "id": "23",
+   "name": "Doing Camo Right"
+  },
+  {
+   "id": "22",
+   "name": "Personal Decorator"
+  },
+  {
+   "id": "16",
+   "name": "Another Side of the Story"
+  },
+  {
+   "id": "9",
+   "name": "Full Circle"
+  },
+  {
+   "id": "14",
+   "name": "No One Will Believe You"
+  },
+  {
+   "id": "39",
+   "name": "From the Shadows"
+  },
+  {
+   "id": "40",
+   "name": "Not out of Gobblegum!"
+  },
+  {
+   "id": "41",
+   "name": "Sorry, we\u2019re DEAD"
+  },
+  {
+   "id": "42",
+   "name": "Strike!"
+  },
+  {
+   "id": "43",
+   "name": "Beat CoP"
+  },
+  {
+   "id": "44",
+   "name": "The Spider and the Fly"
+  },
+  {
+   "id": "45",
+   "name": "Margwa Party"
+  },
+  {
+   "id": "46",
+   "name": "Parasite-Seeing"
+  },
+  {
+   "id": "38",
+   "name": "The Beginning of the End"
+  },
+  {
+   "id": "47",
+   "name": "Welcome to the Club"
+  },
+  {
+   "id": "49",
+   "name": "Tactical Specialist"
+  },
+  {
+   "id": "50",
+   "name": "Deadly Specialist"
+  },
+  {
+   "id": "48",
+   "name": "Battle Tested"
+  },
+  {
+   "id": "58",
+   "name": "Quick Off Your Feet"
+  },
+  {
+   "id": "55",
+   "name": "Take a Bow"
+  },
+  {
+   "id": "53",
+   "name": "Der Meisterbogenschuetze"
+  },
+  {
+   "id": "54",
+   "name": "None Left Standing"
+  },
+  {
+   "id": "56",
+   "name": "Not Big Enough"
+  },
+  {
+   "id": "57",
+   "name": "Time to Slam"
+  },
+  {
+   "id": "59",
+   "name": "That\u2019s a lot of Jigawatts!"
+  },
+  {
+   "id": "60",
+   "name": "Fling Me to the Moon"
+  },
+  {
+   "id": "61",
+   "name": "Death From Above"
+  },
+  {
+   "id": "52",
+   "name": "My Brother\u2019s Keeper"
+  },
+  {
+   "id": "63",
+   "name": "Sanguine Serum"
+  },
+  {
+   "id": "64",
+   "name": "Herbal Remedy"
+  },
+  {
+   "id": "65",
+   "name": "The Ultimate Sacrifice"
+  },
+  {
+   "id": "66",
+   "name": "Crop Duster"
+  },
+  {
+   "id": "67",
+   "name": "Iron Lung"
+  },
+  {
+   "id": "68",
+   "name": "In the Belly of the Beast"
+  },
+  {
+   "id": "69",
+   "name": "Assault With Battery"
+  },
+  {
+   "id": "70",
+   "name": "Web of Defeat"
+  },
+  {
+   "id": "71",
+   "name": "One Too Many"
+  },
+  {
+   "id": "62",
+   "name": "Seeds of Doubt"
+  },
+  {
+   "id": "73",
+   "name": "Wield a Fist of Iron"
+  },
+  {
+   "id": "74",
+   "name": "Time Attack"
+  },
+  {
+   "id": "75",
+   "name": "Taking Flight"
+  },
+  {
+   "id": "76",
+   "name": "Not One Inch"
+  },
+  {
+   "id": "78",
+   "name": "Vaporeyezed"
+  },
+  {
+   "id": "79",
+   "name": "Fire Mission"
+  },
+  {
+   "id": "80",
+   "name": "Blown Away"
+  },
+  {
+   "id": "81",
+   "name": "Zombiepult"
+  },
+  {
+   "id": "77",
+   "name": "Viktorious Revenge"
+  },
+  {
+   "id": "72",
+   "name": "Love And War"
+  },
+  {
+   "id": "85",
+   "name": "Pack-A-Punch-ectomy"
+  },
+  {
+   "id": "86",
+   "name": "Keep Close"
+  },
+  {
+   "id": "87",
+   "name": "Death Ray"
+  },
+  {
+   "id": "88",
+   "name": "The Grand Tour"
+  },
+  {
+   "id": "89",
+   "name": "Wardrobe Change"
+  },
+  {
+   "id": "90",
+   "name": "Wonderful"
+  },
+  {
+   "id": "91",
+   "name": "Controlled Chaos"
+  },
+  {
+   "id": "82",
+   "name": "For The Good Of All"
+  },
+  {
+   "id": "83",
+   "name": "A Better Tomorrow"
+  },
+  {
+   "id": "92",
+   "name": "It's a Trap!"
+  },
+  {
+   "id": "93",
+   "name": "The Eagle has Landers"
+  },
+  {
+   "id": "94",
+   "name": "Chimp on the Barbie"
+  },
+  {
+   "id": "95",
+   "name": "Time Travel Will Tell"
+  },
+  {
+   "id": "96",
+   "name": "Small Consolation"
+  },
+  {
+   "id": "97",
+   "name": "Cryogenic Slumber Party"
+  },
+  {
+   "id": "98",
+   "name": "Ground Control"
+  },
+  {
+   "id": "99",
+   "name": "Little Lost Girl"
+  },
+  {
+   "id": "100",
+   "name": "Overachiever"
+  },
+  {
+   "id": "101",
+   "name": "I said we\u2019re CLOSED!"
+  },
+  {
+   "id": "102",
+   "name": "Acted Alone"
+  },
+  {
+   "id": "103",
+   "name": "I\u2019ve seen some things\u2026"
+  }
+ ]
+}
