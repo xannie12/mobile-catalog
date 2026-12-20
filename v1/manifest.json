@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 43,
+  "revision": 44,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -2141,10 +2141,10 @@
     },
     "357771563": {
       "name": "ChromaGun",
-      "path": "titles/357771563.207170b63b95.json",
+      "path": "titles/357771563.3dc08dbb5137.json",
       "revision": 16,
-      "sha256": "207170b63b952759c92847a8130a8e95f472e5a02b8801990c8e499458134a6d",
-      "size": 4622
+      "sha256": "3dc08dbb513739dfdb2f461a6d9d1c1acfeb95f72aa778831b257a0263d99595",
+      "size": 4800
     },
     "360551610": {
       "name": "Batman: The Enemy Within - The Telltale Series",
