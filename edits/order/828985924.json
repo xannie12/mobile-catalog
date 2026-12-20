@@ -1,0 +1,50 @@
+{
+ "name": "Resident Evil 6",
+ "source": "XboxDB numbered 70-achievement list; catalog IDs 1-11 = list positions 1-11, confirmed by recipe tokens AwardAfterHer (ID 9) and TheresAlwaysHopeAchievement (ID 10). Natural order: tutorial, Leon campaign chapters 1-5, Chris campaign chapters 1-5.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "The Longest Night"
+  },
+  {
+   "id": "2",
+   "name": "Gone to Hell"
+  },
+  {
+   "id": "3",
+   "name": "Buried Secrets"
+  },
+  {
+   "id": "4",
+   "name": "Get on the Plane"
+  },
+  {
+   "id": "5",
+   "name": "Big Trouble in China"
+  },
+  {
+   "id": "6",
+   "name": "The Trouble with Women"
+  },
+  {
+   "id": "7",
+   "name": "Rescue the Hostages"
+  },
+  {
+   "id": "8",
+   "name": "Tragedy in Europe"
+  },
+  {
+   "id": "9",
+   "name": "After Her!"
+  },
+  {
+   "id": "10",
+   "name": "There's Always Hope"
+  },
+  {
+   "id": "11",
+   "name": "Duty Calls"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "name": "Resident Evil 5",
+ "source": "XboxDB numbered 70-achievement list; catalog IDs 1-11 = list positions 1-11, confirmed by recipe tokens AwardCompletedChapter41 (ID 9) and CompletedChapter42Achievement (ID 10). Natural order: chapter completions in sequence 1-1 through 5-1.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Completed Chapter 1 - 1"
+  },
+  {
+   "id": "2",
+   "name": "Completed Chapter 1 - 2"
+  },
+  {
+   "id": "3",
+   "name": "Completed Chapter 2 - 1"
+  },
+  {
+   "id": "4",
+   "name": "Completed Chapter 2 - 2"
+  },
+  {
+   "id": "5",
+   "name": "Completed Chapter 2 - 3"
+  },
+  {
+   "id": "6",
+   "name": "Completed Chapter 3 - 1"
+  },
+  {
+   "id": "7",
+   "name": "Completed Chapter 3 - 2"
+  },
+  {
+   "id": "8",
+   "name": "Completed Chapter 3 - 3"
+  },
+  {
+   "id": "9",
+   "name": "Completed Chapter 4 - 1"
+  },
+  {
+   "id": "10",
+   "name": "Completed Chapter 4 - 2"
+  },
+  {
+   "id": "11",
+   "name": "Completed Chapter 5 - 1"
+  }
+ ]
+}

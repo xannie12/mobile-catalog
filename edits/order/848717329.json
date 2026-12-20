@@ -1,0 +1,142 @@
+{
+ "name": "Peggle 2",
+ "source": "XboxDB numbered 34-achievement list zipped to sorted catalog keys 2-29,31,32,34-37; CompleteObjective recipe keys align with the optional-objective tiers. Ordered shot feats, world levels in campaign order, DLC levels, trials, peg-count totals, optional objectives ascending to 240 last.",
+ "achievements": [
+  {
+   "id": "27",
+   "name": "I Got a Fever"
+  },
+  {
+   "id": "22",
+   "name": "Stylin'"
+  },
+  {
+   "id": "28",
+   "name": "Ace'd!"
+  },
+  {
+   "id": "21",
+   "name": "Superior Shot"
+  },
+  {
+   "id": "29",
+   "name": "Ultra Extreme Fever"
+  },
+  {
+   "id": "23",
+   "name": "Coolest Clear"
+  },
+  {
+   "id": "20",
+   "name": "Baller"
+  },
+  {
+   "id": "2",
+   "name": "Toured the Campus"
+  },
+  {
+   "id": "4",
+   "name": "Trolled"
+  },
+  {
+   "id": "6",
+   "name": "Found Frozen Friends"
+  },
+  {
+   "id": "8",
+   "name": "Found So Many Contraptions"
+  },
+  {
+   "id": "10",
+   "name": "Not Too Scary"
+  },
+  {
+   "id": "12",
+   "name": "Peggle Master"
+  },
+  {
+   "id": "35",
+   "name": "Multiballular Madness!"
+  },
+  {
+   "id": "31",
+   "name": "Fairily Complete"
+  },
+  {
+   "id": "3",
+   "name": "Institutionalized"
+  },
+  {
+   "id": "5",
+   "name": "Higher Ground"
+  },
+  {
+   "id": "7",
+   "name": "SSSlide"
+  },
+  {
+   "id": "9",
+   "name": "Grounded"
+  },
+  {
+   "id": "11",
+   "name": "Trials and Some Tribulations"
+  },
+  {
+   "id": "13",
+   "name": "Cryptic Cryptid"
+  },
+  {
+   "id": "36",
+   "name": "Jump That Shark!"
+  },
+  {
+   "id": "32",
+   "name": "Viva the Violet"
+  },
+  {
+   "id": "26",
+   "name": "I'd Hit That"
+  },
+  {
+   "id": "24",
+   "name": "Every day I'm Pegglin'"
+  },
+  {
+   "id": "25",
+   "name": "Orange Crusher"
+  },
+  {
+   "id": "14",
+   "name": "Opt-in"
+  },
+  {
+   "id": "15",
+   "name": "Objection!"
+  },
+  {
+   "id": "16",
+   "name": "Half-Way Yay!"
+  },
+  {
+   "id": "17",
+   "name": "Extreme Objectification"
+  },
+  {
+   "id": "18",
+   "name": "Ultra Extreme Objectification"
+  },
+  {
+   "id": "19",
+   "name": "All the Cheevos!"
+  },
+  {
+   "id": "34",
+   "name": "Even. More. Cheevos."
+  },
+  {
+   "id": "37",
+   "name": "Aww yiss... Dat Cheev"
+  }
+ ]
+}

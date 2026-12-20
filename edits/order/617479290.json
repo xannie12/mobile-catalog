@@ -1,0 +1,62 @@
+{
+ "name": "Neon Chrome",
+ "source": "XboxDB numbered 14-achievement list matching catalog AchievementID 1-14. Ordered boss progression Spiderbot/Centipede/Hovertank/Overseer with kill-count and explosion/railgun feats, level-style feats (pacifist/runner/sneaky/grit), special levels, stat 100 and all unlockables last.",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "Spiderbot"
+  },
+  {
+   "id": "8",
+   "name": "Hard Work"
+  },
+  {
+   "id": "9",
+   "name": "Explosive"
+  },
+  {
+   "id": "6",
+   "name": "Centipede"
+  },
+  {
+   "id": "10",
+   "name": "You've just been erased"
+  },
+  {
+   "id": "7",
+   "name": "Hovertank"
+  },
+  {
+   "id": "11",
+   "name": "Overseer"
+  },
+  {
+   "id": "1",
+   "name": "Pacifist"
+  },
+  {
+   "id": "2",
+   "name": "Runner"
+  },
+  {
+   "id": "3",
+   "name": "Sneaky"
+  },
+  {
+   "id": "4",
+   "name": "Grit"
+  },
+  {
+   "id": "12",
+   "name": "You're special"
+  },
+  {
+   "id": "13",
+   "name": "Stat Master"
+  },
+  {
+   "id": "14",
+   "name": "Unlocker"
+  }
+ ]
+}

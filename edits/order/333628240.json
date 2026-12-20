@@ -1,0 +1,66 @@
+{
+ "name": "Quantum Break",
+ "source": "XCT.live exact-title list (title 333628240, 42 achievements); catalog holds the 15 event feats at list positions 6-12,15-20,37,38 zipped to sorted catalog IDs 15,16,17,18,19,21,22,25,26,27,28,29,30,47,48. Recipe events confirm (EnemyDeath/InFocus, DistanceRushed, BulletCount, UpgradeUnlocked, ObjectInteract, CompletionPercent, TimeStopElapsed). Natural order: first collectible and combat/time feats by unlock rate, upgrade and collectible completion, Time Master last.",
+ "achievements": [
+  {
+   "id": "27",
+   "name": "A Link To The Future"
+  },
+  {
+   "id": "15",
+   "name": "Everybody Gather Around"
+  },
+  {
+   "id": "17",
+   "name": "One Foot in Front of Another"
+  },
+  {
+   "id": "18",
+   "name": "Personal Space"
+  },
+  {
+   "id": "30",
+   "name": "Daylight Saving Time"
+  },
+  {
+   "id": "21",
+   "name": "Break All Their Toys"
+  },
+  {
+   "id": "22",
+   "name": "Area Effect"
+  },
+  {
+   "id": "26",
+   "name": "Stop and Go"
+  },
+  {
+   "id": "19",
+   "name": "Frozen Lead"
+  },
+  {
+   "id": "28",
+   "name": "Knowledge Is Power"
+  },
+  {
+   "id": "16",
+   "name": "Focus. Aim. Pull."
+  },
+  {
+   "id": "47",
+   "name": "Tossing Stones in a Pond"
+  },
+  {
+   "id": "25",
+   "name": "Maximum Effort"
+  },
+  {
+   "id": "48",
+   "name": "Media Baron"
+  },
+  {
+   "id": "29",
+   "name": "Time Master"
+  }
+ ]
+}

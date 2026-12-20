@@ -1,0 +1,82 @@
+{
+ "name": "R.B.I. Baseball 18",
+ "source": "TrueAchievements 19-achievement list zipped to sorted catalog IDs 12-17,19-29,31,32. Natural order: tutorials/trade and single-game feats first, derby/online/Legend feats, franchise season and Top Dog records, World Series, 1000 RBIs last.",
+ "achievements": [
+  {
+   "id": "13",
+   "name": "Ready to Go"
+  },
+  {
+   "id": "14",
+   "name": "Wheel and Deal"
+  },
+  {
+   "id": "21",
+   "name": "Sac Attack"
+  },
+  {
+   "id": "22",
+   "name": "Patience Prevails"
+  },
+  {
+   "id": "29",
+   "name": "Pitcher's Best Friend"
+  },
+  {
+   "id": "15",
+   "name": "Derby Champ"
+  },
+  {
+   "id": "23",
+   "name": "Head to Head"
+  },
+  {
+   "id": "19",
+   "name": "Old-Time Tater"
+  },
+  {
+   "id": "20",
+   "name": "Old-Time Hurler"
+  },
+  {
+   "id": "12",
+   "name": "Big Grab"
+  },
+  {
+   "id": "32",
+   "name": "Taters Served All Day"
+  },
+  {
+   "id": "27",
+   "name": "Feel the Squeeze"
+  },
+  {
+   "id": "28",
+   "name": "Fool Me Once"
+  },
+  {
+   "id": "16",
+   "name": "Long Haul"
+  },
+  {
+   "id": "24",
+   "name": "Top Dog - Wins"
+  },
+  {
+   "id": "26",
+   "name": "Top Dog - Stolen Bases"
+  },
+  {
+   "id": "25",
+   "name": "Top Dog - Home Runs"
+  },
+  {
+   "id": "31",
+   "name": "Hardware Hunter"
+  },
+  {
+   "id": "17",
+   "name": "R.B.I. Royalty"
+  }
+ ]
+}

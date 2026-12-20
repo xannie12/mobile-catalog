@@ -1,0 +1,14 @@
+{
+ "name": "Madden NFL 17",
+ "source": "XCT.live 35-achievement Xbox One list; catalog (ElectronicArtsMobile.MaddenNFL17) supports only AchievementIds 1-2 = Antifreeze, BOOM. Ordered BOOM (3 tackle battles) first, iced field goal Antifreeze after.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "BOOM"
+  },
+  {
+   "id": "1",
+   "name": "Antifreeze"
+  }
+ ]
+}

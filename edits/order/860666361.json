@@ -1,0 +1,266 @@
+{
+ "name": "Plants vs. Zombies Garden Warfare",
+ "source": "XboxDB numbered 65-achievement list zipped to sorted catalog keys 11-55,57-76. Ordered first vanquishes/pots/rank, class feats and boasts, Garden Ops difficulties and bosses, level/rank progression, DLC modes (Gnome Bomb, Suburbination, Vanquish Confirmed, Taco Bandits), vanquish-100-each-class and Rank 50 last.",
+ "achievements": [
+  {
+   "id": "45",
+   "name": "Grow a Friend"
+  },
+  {
+   "id": "50",
+   "name": "I'm Lonely"
+  },
+  {
+   "id": "26",
+   "name": "Zombie Vanquished"
+  },
+  {
+   "id": "28",
+   "name": "Plant Vanquished"
+  },
+  {
+   "id": "51",
+   "name": "Getting Started"
+  },
+  {
+   "id": "44",
+   "name": "Cousins"
+  },
+  {
+   "id": "49",
+   "name": "Zombie Friends"
+  },
+  {
+   "id": "27",
+   "name": "Garden Weeder"
+  },
+  {
+   "id": "23",
+   "name": "No Teleporting Allowed"
+  },
+  {
+   "id": "16",
+   "name": "Sun Heals"
+  },
+  {
+   "id": "57",
+   "name": "Legionnaire of Doom"
+  },
+  {
+   "id": "68",
+   "name": "Laser Eyes"
+  },
+  {
+   "id": "15",
+   "name": "Garden Dioxide"
+  },
+  {
+   "id": "12",
+   "name": "Making Popcorn"
+  },
+  {
+   "id": "11",
+   "name": "Snaretastic"
+  },
+  {
+   "id": "13",
+   "name": "Split Pea Zombie Soup"
+  },
+  {
+   "id": "14",
+   "name": "Stuck on You"
+  },
+  {
+   "id": "17",
+   "name": "Offensive Line"
+  },
+  {
+   "id": "18",
+   "name": "The Astral Plane"
+  },
+  {
+   "id": "19",
+   "name": "Zombie Defense"
+  },
+  {
+   "id": "20",
+   "name": "Jackhammer Rush"
+  },
+  {
+   "id": "22",
+   "name": "Zombot Removal"
+  },
+  {
+   "id": "25",
+   "name": "Rocket Man"
+  },
+  {
+   "id": "24",
+   "name": "Plant Perfect"
+  },
+  {
+   "id": "38",
+   "name": "Striking First"
+  },
+  {
+   "id": "39",
+   "name": "The Healing Touch"
+  },
+  {
+   "id": "40",
+   "name": "Most Valuable Vanquisher"
+  },
+  {
+   "id": "41",
+   "name": "Hang in There"
+  },
+  {
+   "id": "42",
+   "name": "Streak Boaster"
+  },
+  {
+   "id": "43",
+   "name": "I Helped"
+  },
+  {
+   "id": "33",
+   "name": "Garden Normal"
+  },
+  {
+   "id": "34",
+   "name": "Boogie Your Brains Out"
+  },
+  {
+   "id": "35",
+   "name": "Gargantuan Task"
+  },
+  {
+   "id": "36",
+   "name": "Brain Freeze"
+  },
+  {
+   "id": "69",
+   "name": "Sunblock"
+  },
+  {
+   "id": "37",
+   "name": "Super Boss"
+  },
+  {
+   "id": "32",
+   "name": "Garden Hardcore"
+  },
+  {
+   "id": "31",
+   "name": "Garden Crazy"
+  },
+  {
+   "id": "46",
+   "name": "Crazy Dave Squad"
+  },
+  {
+   "id": "47",
+   "name": "Zomboss Recruit"
+  },
+  {
+   "id": "21",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "52",
+   "name": "Consume This"
+  },
+  {
+   "id": "53",
+   "name": "Consume This Too"
+  },
+  {
+   "id": "58",
+   "name": "Ahoy Matey"
+  },
+  {
+   "id": "67",
+   "name": "Zombie Backup"
+  },
+  {
+   "id": "59",
+   "name": "Gnome Bomber"
+  },
+  {
+   "id": "60",
+   "name": "Running of the Gnomes"
+  },
+  {
+   "id": "61",
+   "name": "Defuse the Situation"
+  },
+  {
+   "id": "62",
+   "name": "Drop That Gnome"
+  },
+  {
+   "id": "65",
+   "name": "The Last Second"
+  },
+  {
+   "id": "66",
+   "name": "Hole In One"
+  },
+  {
+   "id": "76",
+   "name": "No Nacho Taco for You!"
+  },
+  {
+   "id": "74",
+   "name": "Suburbination Domination"
+  },
+  {
+   "id": "75",
+   "name": "Lord of the Orb"
+  },
+  {
+   "id": "29",
+   "name": "Garden Tour"
+  },
+  {
+   "id": "30",
+   "name": "TVM Veteran"
+  },
+  {
+   "id": "63",
+   "name": "Garden Gnomer"
+  },
+  {
+   "id": "64",
+   "name": "Heave Ho"
+  },
+  {
+   "id": "70",
+   "name": "Treasure Hunt"
+  },
+  {
+   "id": "72",
+   "name": "Graveyard Shift"
+  },
+  {
+   "id": "73",
+   "name": "Vampire Hunter"
+  },
+  {
+   "id": "71",
+   "name": "Treasure Chest"
+  },
+  {
+   "id": "48",
+   "name": "Hunting Season"
+  },
+  {
+   "id": "54",
+   "name": "Weed Whacker"
+  },
+  {
+   "id": "55",
+   "name": "Going Strong"
+  }
+ ]
+}

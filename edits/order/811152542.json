@@ -1,0 +1,50 @@
+{
+ "name": "R.B.I. Baseball 17",
+ "source": "TrueAchievements 11-achievement list zipped to sorted catalog IDs 2,5,6,7,11,12,13,17,18,19,20. Natural order: grand slam and strikeout-side first, mercy and Hard feats, combined no-hitter, Top Dog season records, World Series, 1000 RBIs last.",
+ "achievements": [
+  {
+   "id": "12",
+   "name": "Slammin'"
+  },
+  {
+   "id": "5",
+   "name": "Line 'Em Up"
+  },
+  {
+   "id": "11",
+   "name": "Beatdown City"
+  },
+  {
+   "id": "7",
+   "name": "Crank It Up"
+  },
+  {
+   "id": "6",
+   "name": "Golden Goose Egg"
+  },
+  {
+   "id": "13",
+   "name": "Team Effort"
+  },
+  {
+   "id": "17",
+   "name": "Top Dog - Home Runs"
+  },
+  {
+   "id": "18",
+   "name": "Top Dog - Runs"
+  },
+  {
+   "id": "19",
+   "name": "Top Dog - Strikeouts"
+  },
+  {
+   "id": "20",
+   "name": "Finish Line"
+  },
+  {
+   "id": "2",
+   "name": "R.B.I Overlord"
+  }
+ ]
+}

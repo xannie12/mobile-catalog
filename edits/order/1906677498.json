@@ -1,0 +1,170 @@
+{
+ "name": "PAC-MAN MUSEUM+",
+ "source": "XboxDB numbered 41-achievement list matching catalog AchievementID 1-41; secret names from TrueAchievements (39 The Absolute Minimum, 41 More Fun For Everyone). Ordered launch/try all titles, first visitors and title-mission masters, BGM/visitor/coin/credit tiers, decoration and customize feats, Namco Points, all-title Pac-Master and 765 plays last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Welcome to PAC-MAN Museum+!"
+  },
+  {
+   "id": "2",
+   "name": "Novice Gamer"
+  },
+  {
+   "id": "3",
+   "name": "Experienced Gamer"
+  },
+  {
+   "id": "14",
+   "name": "First Customer"
+  },
+  {
+   "id": "22",
+   "name": "PAC-MAN Master"
+  },
+  {
+   "id": "23",
+   "name": "PAC-LAND Master"
+  },
+  {
+   "id": "24",
+   "name": "PAC-MANIA Master"
+  },
+  {
+   "id": "25",
+   "name": "PAC & PAL Master"
+  },
+  {
+   "id": "26",
+   "name": "PAC-MAN Arrangement CS Ver. Master"
+  },
+  {
+   "id": "27",
+   "name": "PAC-MAN Arrangement Arcade Ver. Master"
+  },
+  {
+   "id": "28",
+   "name": "PAC-MAN 256 Master"
+  },
+  {
+   "id": "29",
+   "name": "PAC-ATTACK Master"
+  },
+  {
+   "id": "30",
+   "name": "PAC Motos Master"
+  },
+  {
+   "id": "31",
+   "name": "PAC-IN-TIME Master"
+  },
+  {
+   "id": "32",
+   "name": "PAC 'N ROLL Master"
+  },
+  {
+   "id": "33",
+   "name": "SUPER PAC-MAN Master"
+  },
+  {
+   "id": "34",
+   "name": "PAC-MAN Battle Royale Master"
+  },
+  {
+   "id": "35",
+   "name": "PAC-MAN Championship Edition Master"
+  },
+  {
+   "id": "4",
+   "name": "BGM Lover"
+  },
+  {
+   "id": "15",
+   "name": "Drawing a Crowd"
+  },
+  {
+   "id": "17",
+   "name": "Jangle Jangle"
+  },
+  {
+   "id": "20",
+   "name": "Regular"
+  },
+  {
+   "id": "5",
+   "name": "BGM Superfan"
+  },
+  {
+   "id": "16",
+   "name": "Business is Booming"
+  },
+  {
+   "id": "18",
+   "name": "Coin Stash"
+  },
+  {
+   "id": "21",
+   "name": "Valued Customer"
+  },
+  {
+   "id": "7",
+   "name": "Decoration Aficionado"
+  },
+  {
+   "id": "10",
+   "name": "Balloon Artist"
+  },
+  {
+   "id": "11",
+   "name": "Penchant for Partition"
+  },
+  {
+   "id": "12",
+   "name": "Installation Contractor"
+  },
+  {
+   "id": "13",
+   "name": "Gasha Gasha"
+  },
+  {
+   "id": "37",
+   "name": "Coordinator"
+  },
+  {
+   "id": "38",
+   "name": "My Stomping Ground"
+  },
+  {
+   "id": "39",
+   "name": "The Absolute Minimum"
+  },
+  {
+   "id": "8",
+   "name": "Decoration Maniac"
+  },
+  {
+   "id": "40",
+   "name": "Namco Points"
+  },
+  {
+   "id": "6",
+   "name": "BGM Collector"
+  },
+  {
+   "id": "9",
+   "name": "Decoration Collector"
+  },
+  {
+   "id": "19",
+   "name": "Hoarder"
+  },
+  {
+   "id": "36",
+   "name": "Pac-Master"
+  },
+  {
+   "id": "41",
+   "name": "More Fun For Everyone"
+  }
+ ]
+}

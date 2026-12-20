@@ -1,0 +1,178 @@
+{
+ "name": "PROTOTYPE 2",
+ "source": "XCT.live exact-title list (title 1935747145, 43 achievements) zipped to catalog IDs 2-44; recipe AchievementName values confirm mapping. Natural order: story missions in sequence with early feats interleaved, combat/collectible feats by unlock rate, upgrade and lair/Blacknet completion, Road Rage and full upgrade, HARD completion last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "It's An Epidemic"
+  },
+  {
+   "id": "3",
+   "name": "I Want Some More"
+  },
+  {
+   "id": "4",
+   "name": "Religious Experience"
+  },
+  {
+   "id": "5",
+   "name": "This is a Knife"
+  },
+  {
+   "id": "16",
+   "name": "Just a Flesh Wound"
+  },
+  {
+   "id": "14",
+   "name": "Compulsive Eater"
+  },
+  {
+   "id": "7",
+   "name": "Project Closed"
+  },
+  {
+   "id": "6",
+   "name": "The Mad Scientist"
+  },
+  {
+   "id": "8",
+   "name": "Something to Live For"
+  },
+  {
+   "id": "9",
+   "name": "What a Bitch"
+  },
+  {
+   "id": "10",
+   "name": "Murder your Maker?"
+  },
+  {
+   "id": "42",
+   "name": "Wanted Man"
+  },
+  {
+   "id": "35",
+   "name": "Vitamin B-rains"
+  },
+  {
+   "id": "20",
+   "name": "Lair to Rest"
+  },
+  {
+   "id": "18",
+   "name": "Back Atcha!"
+  },
+  {
+   "id": "15",
+   "name": "Do the Evolution"
+  },
+  {
+   "id": "23",
+   "name": "Who Watches the Watchers?"
+  },
+  {
+   "id": "29",
+   "name": "Over-Equipped"
+  },
+  {
+   "id": "30",
+   "name": "The Best Offense"
+  },
+  {
+   "id": "31",
+   "name": "Arcade Action"
+  },
+  {
+   "id": "24",
+   "name": "Hard to Please"
+  },
+  {
+   "id": "41",
+   "name": "One by One"
+  },
+  {
+   "id": "36",
+   "name": "Eating Your Way to the Top"
+  },
+  {
+   "id": "26",
+   "name": "Cannonball!"
+  },
+  {
+   "id": "19",
+   "name": "Two for the Price of One"
+  },
+  {
+   "id": "33",
+   "name": "Anger Management"
+  },
+  {
+   "id": "32",
+   "name": "I Caught a Big One!"
+  },
+  {
+   "id": "27",
+   "name": "You're the Bomb"
+  },
+  {
+   "id": "40",
+   "name": "//BLACKNET Hacker"
+  },
+  {
+   "id": "38",
+   "name": "Icarus"
+  },
+  {
+   "id": "13",
+   "name": "Strike, You're Out."
+  },
+  {
+   "id": "17",
+   "name": "All Together Now"
+  },
+  {
+   "id": "37",
+   "name": "Finally Full"
+  },
+  {
+   "id": "21",
+   "name": "Hijack Be Nimble"
+  },
+  {
+   "id": "39",
+   "name": "Spindler's Search"
+  },
+  {
+   "id": "11",
+   "name": "Follow Your Nose"
+  },
+  {
+   "id": "12",
+   "name": "Up to No Good"
+  },
+  {
+   "id": "28",
+   "name": "Sic 'em!"
+  },
+  {
+   "id": "25",
+   "name": "The Floor is Lava"
+  },
+  {
+   "id": "34",
+   "name": "So Above It All"
+  },
+  {
+   "id": "22",
+   "name": "Road Rage"
+  },
+  {
+   "id": "43",
+   "name": "All Growed Up"
+  },
+  {
+   "id": "44",
+   "name": "Master Prototype"
+  }
+ ]
+}

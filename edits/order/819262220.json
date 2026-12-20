@@ -1,0 +1,146 @@
+{
+ "name": "MotoGP17",
+ "source": "TrueAchievements 35-achievement list in Xbox ID order (verified against MotoGP15 TA/XCT ID mapping) zipped to catalog ids 1-35, AchievementID property equals catalog id. Ordered Rider Career Rookies Cup/Moto3/Moto2/MotoGP wins and championships ascending, Pro Physics, distance tiers 250/500/750 km, Managerial Career sponsor/team/R&D and class championships ascending, split-screen and online race tiers last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Rookie"
+  },
+  {
+   "id": "15",
+   "name": "Beginner's Luck"
+  },
+  {
+   "id": "10",
+   "name": "A Good Start..."
+  },
+  {
+   "id": "13",
+   "name": "Exhibitionist"
+  },
+  {
+   "id": "31",
+   "name": "No Mistakes"
+  },
+  {
+   "id": "16",
+   "name": "Natural Talent"
+  },
+  {
+   "id": "30",
+   "name": "Living Legend"
+  },
+  {
+   "id": "12",
+   "name": "Try and Catch Me"
+  },
+  {
+   "id": "27",
+   "name": "From Rookie to Talent"
+  },
+  {
+   "id": "35",
+   "name": "Triumph"
+  },
+  {
+   "id": "28",
+   "name": "From Talent to Champion"
+  },
+  {
+   "id": "33",
+   "name": "From Champion to Legend"
+  },
+  {
+   "id": "11",
+   "name": "A Real Pro"
+  },
+  {
+   "id": "14",
+   "name": "A Sunday Outing"
+  },
+  {
+   "id": "29",
+   "name": "Trip Outdoors"
+  },
+  {
+   "id": "34",
+   "name": "Bike Holidays"
+  },
+  {
+   "id": "4",
+   "name": "The Manager"
+  },
+  {
+   "id": "5",
+   "name": "My Word is a Promise"
+  },
+  {
+   "id": "6",
+   "name": "Team Chemistry"
+  },
+  {
+   "id": "8",
+   "name": "Ready to Take Off"
+  },
+  {
+   "id": "24",
+   "name": "Born to Win"
+  },
+  {
+   "id": "25",
+   "name": "Champion Material"
+  },
+  {
+   "id": "22",
+   "name": "One Podium for Two"
+  },
+  {
+   "id": "26",
+   "name": "A Mammoth Weekend"
+  },
+  {
+   "id": "7",
+   "name": "Focus on Research"
+  },
+  {
+   "id": "23",
+   "name": "The Wonders of Technology"
+  },
+  {
+   "id": "20",
+   "name": "The Debut"
+  },
+  {
+   "id": "21",
+   "name": "The Promise"
+  },
+  {
+   "id": "32",
+   "name": "The Legend"
+  },
+  {
+   "id": "3",
+   "name": "Sofa Challenge"
+  },
+  {
+   "id": "1",
+   "name": "Newbie"
+  },
+  {
+   "id": "2",
+   "name": "When the Going Gets Tough"
+  },
+  {
+   "id": "17",
+   "name": "Online Champion"
+  },
+  {
+   "id": "18",
+   "name": "Online Expert"
+  },
+  {
+   "id": "19",
+   "name": "Online Veteran"
+  }
+ ]
+}

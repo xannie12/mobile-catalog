@@ -1,0 +1,122 @@
+{
+ "name": "PGA TOUR 2K21",
+ "source": "Catalog recipe events name each achievement directly (AChallengerAppears through BrandLoyalty); exact display names/descriptions verified against TrueAchievements 29-achievement list. Ordered practice and multiplayer rounds, shot feats, career event/rivalry/sponsor wins and named championships, earnings/handicap/FIR/GIR, sponsor max and last rival, FedExCup and Legend-difficulty par last.",
+ "achievements": [
+  {
+   "id": "16",
+   "name": "Nananana"
+  },
+  {
+   "id": "20",
+   "name": "Mixed Bag"
+  },
+  {
+   "id": "10",
+   "name": "Playing With Others"
+  },
+  {
+   "id": "8",
+   "name": "Invite Only"
+  },
+  {
+   "id": "9",
+   "name": "Playing For Stakes"
+  },
+  {
+   "id": "27",
+   "name": "Egg-cellent Match"
+  },
+  {
+   "id": "22",
+   "name": "Team Spirit"
+  },
+  {
+   "id": "6",
+   "name": "Ferret"
+  },
+  {
+   "id": "7",
+   "name": "Golden Ferret"
+  },
+  {
+   "id": "3",
+   "name": "Ace"
+  },
+  {
+   "id": "21",
+   "name": "Déjà Vu"
+  },
+  {
+   "id": "25",
+   "name": "I Have The Power"
+  },
+  {
+   "id": "17",
+   "name": "PGA TOUR event winner"
+  },
+  {
+   "id": "1",
+   "name": "A Challenger Appears"
+  },
+  {
+   "id": "18",
+   "name": "Reliable Contractor"
+  },
+  {
+   "id": "12",
+   "name": "Regent In The North"
+  },
+  {
+   "id": "14",
+   "name": "THE PLAYERS Champion"
+  },
+  {
+   "id": "4",
+   "name": "Blue Blooded"
+  },
+  {
+   "id": "15",
+   "name": "This Is Major"
+  },
+  {
+   "id": "2",
+   "name": "A Masterful Performance"
+  },
+  {
+   "id": "19",
+   "name": "Making a Living"
+  },
+  {
+   "id": "11",
+   "name": "Plus Ten"
+  },
+  {
+   "id": "13",
+   "name": "Scratch Golfer"
+  },
+  {
+   "id": "23",
+   "name": "FIR Collector"
+  },
+  {
+   "id": "24",
+   "name": "GIR Collector"
+  },
+  {
+   "id": "29",
+   "name": "Brand Loyalty"
+  },
+  {
+   "id": "28",
+   "name": "Top Dog"
+  },
+  {
+   "id": "5",
+   "name": "Express Delivery"
+  },
+  {
+   "id": "26",
+   "name": "True Legend"
+  }
+ ]
+}

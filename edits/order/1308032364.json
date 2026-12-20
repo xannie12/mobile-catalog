@@ -1,0 +1,54 @@
+{
+ "name": "Nova-111",
+ "source": "XboxDB numbered 12-achievement list zipped to catalog keys 1-12. Ordered combat feats as tools unlock, time-stop/wall grinds, all secrets and all 111 scientists, no-damage run last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Enemy Infighting"
+  },
+  {
+   "id": "2",
+   "name": "Bomb Diggity"
+  },
+  {
+   "id": "4",
+   "name": "Brojectile"
+  },
+  {
+   "id": "5",
+   "name": "To the Point"
+  },
+  {
+   "id": "6",
+   "name": "Laser Master 3000"
+  },
+  {
+   "id": "7",
+   "name": "Speed Racer"
+  },
+  {
+   "id": "12",
+   "name": "Stop, Hammer Time"
+  },
+  {
+   "id": "9",
+   "name": "Wall Grinder"
+  },
+  {
+   "id": "3",
+   "name": "Time for Science!"
+  },
+  {
+   "id": "10",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "11",
+   "name": "Science, Yo!"
+  },
+  {
+   "id": "8",
+   "name": "Immortal Technique"
+  }
+ ]
+}

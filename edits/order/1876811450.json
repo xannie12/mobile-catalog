@@ -1,0 +1,102 @@
+{
+ "name": "Penarium",
+ "source": "XboxDB numbered 24-achievement list matching catalog keys 1-24; secret names from TrueAchievements matched by gamerscore (4 Survivor of dragons, 7/8/9 arena completions, 21 Brainfreeze icicle death matching recipe event, 22/23 balloon/cauldron challenges). Ordered campaign challenges and arenas interleaved with death, barrel, coin and card tiers ascending, 1000 deaths last.",
+ "achievements": [
+  {
+   "id": "22",
+   "name": "Cheer up kiddo!"
+  },
+  {
+   "id": "23",
+   "name": "Lotion?"
+  },
+  {
+   "id": "7",
+   "name": "How it all started.."
+  },
+  {
+   "id": "1",
+   "name": "You have seen nothing yet.."
+  },
+  {
+   "id": "13",
+   "name": "Poor farmer boy.."
+  },
+  {
+   "id": "17",
+   "name": "Spare some change?"
+  },
+  {
+   "id": "2",
+   "name": "Smash them!"
+  },
+  {
+   "id": "3",
+   "name": "Smash some more!"
+  },
+  {
+   "id": "8",
+   "name": "The story unfolds.."
+  },
+  {
+   "id": "4",
+   "name": "Survivor of dragons"
+  },
+  {
+   "id": "24",
+   "name": "It's on like..."
+  },
+  {
+   "id": "9",
+   "name": "Dramatic conclusion.."
+  },
+  {
+   "id": "14",
+   "name": "This is getting awkward"
+  },
+  {
+   "id": "18",
+   "name": "Middle Classy"
+  },
+  {
+   "id": "10",
+   "name": "Booster"
+  },
+  {
+   "id": "5",
+   "name": "Keep on smashing!"
+  },
+  {
+   "id": "21",
+   "name": "Brainfreeze!"
+  },
+  {
+   "id": "19",
+   "name": "Coming up in the world.."
+  },
+  {
+   "id": "11",
+   "name": "Decker"
+  },
+  {
+   "id": "15",
+   "name": "I can't take this anymore.."
+  },
+  {
+   "id": "6",
+   "name": "Completely smashed!"
+  },
+  {
+   "id": "20",
+   "name": "All your coin are belong to me!"
+  },
+  {
+   "id": "12",
+   "name": "Collector"
+  },
+  {
+   "id": "16",
+   "name": "Death wish"
+  }
+ ]
+}

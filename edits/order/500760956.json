@@ -1,0 +1,98 @@
+{
+ "name": "OCCULTIC;NINE",
+ "source": "XCT/TrueAchievements numbered 23-achievement list zipped to sorted catalog keys 1-16,21-27 (recipe events Md01-Md22, Hero01 sequential). Ordered start/blog/story beats and endings, CG and MMM tiers ascending, blog grind, gallery completions, do-everything last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "カリスマアフィブロガー爆誕？"
+  },
+  {
+   "id": "2",
+   "name": "ネタノヒトカケ"
+  },
+  {
+   "id": "3",
+   "name": "ニートになるために"
+  },
+  {
+   "id": "5",
+   "name": "グラウンド・ゼロ"
+  },
+  {
+   "id": "6",
+   "name": "パラダイム・シフト"
+  },
+  {
+   "id": "10",
+   "name": "パラダイム・チェンジ"
+  },
+  {
+   "id": "7",
+   "name": "アルカナ・ドリーム"
+  },
+  {
+   "id": "8",
+   "name": "サモナー・ソウル"
+  },
+  {
+   "id": "9",
+   "name": "ムムー・スマイル"
+  },
+  {
+   "id": "11",
+   "name": "オカルティック・ナイン"
+  },
+  {
+   "id": "12",
+   "name": "ゴースト・ダブル"
+  },
+  {
+   "id": "13",
+   "name": "CG/25"
+  },
+  {
+   "id": "23",
+   "name": "はじめてのマママ"
+  },
+  {
+   "id": "14",
+   "name": "CG/50"
+  },
+  {
+   "id": "24",
+   "name": "にわか マママ"
+  },
+  {
+   "id": "15",
+   "name": "CG/75"
+  },
+  {
+   "id": "25",
+   "name": "マママ オタク"
+  },
+  {
+   "id": "4",
+   "name": "ニート神降臨！"
+  },
+  {
+   "id": "16",
+   "name": "CG/Complete"
+  },
+  {
+   "id": "26",
+   "name": "マママ マスター"
+  },
+  {
+   "id": "21",
+   "name": "SOUND/Complete"
+  },
+  {
+   "id": "22",
+   "name": "TIPS/Complete"
+  },
+  {
+   "id": "27",
+   "name": "眼クルメク世界ノ終ワリ。"
+  }
+ ]
+}

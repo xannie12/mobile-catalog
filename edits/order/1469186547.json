@@ -1,0 +1,194 @@
+{
+ "name": "Resident Evil 0",
+ "source": "XboxDB numbered 47-achievement list (secrets named via TrueAchievements canonical list, same order); catalog IDs 1-47 = list positions, confirmed by non-secret positions (S is for S.T.A.R.S. 6, Zero In 19, Fileophile 32) and recipe ACHIEVEMENT_* name-fragment tokens. Natural order: early combat feats, story areas and bosses in sequence, collectibles, Leech Hunter, Wesker Mode, challenge runs, Hard and S rank last.",
+ "achievements": [
+  {
+   "id": "19",
+   "name": "Zero In"
+  },
+  {
+   "id": "24",
+   "name": "Here I Come to Save the Day"
+  },
+  {
+   "id": "28",
+   "name": "Sit, Boy, Sit! Good Dog"
+  },
+  {
+   "id": "22",
+   "name": "This is How You Recycle"
+  },
+  {
+   "id": "23",
+   "name": "Fashion Plate"
+  },
+  {
+   "id": "12",
+   "name": "Taking the Sting Out"
+  },
+  {
+   "id": "1",
+   "name": "Train Complete"
+  },
+  {
+   "id": "39",
+   "name": "Calm the Zombie Nerves"
+  },
+  {
+   "id": "40",
+   "name": "I'm a Medic, Not a Bodybuilder"
+  },
+  {
+   "id": "13",
+   "name": "Centurion Disciplinarian"
+  },
+  {
+   "id": "29",
+   "name": "Custom to Bust 'Em"
+  },
+  {
+   "id": "30",
+   "name": "Green is the Color"
+  },
+  {
+   "id": "25",
+   "name": "Guns are Too Quick"
+  },
+  {
+   "id": "20",
+   "name": "Burned Alive"
+  },
+  {
+   "id": "21",
+   "name": "Dead, Dead, Deadski"
+  },
+  {
+   "id": "2",
+   "name": "Training Facility Complete"
+  },
+  {
+   "id": "31",
+   "name": "How 'Bout a Light, Bud?"
+  },
+  {
+   "id": "34",
+   "name": "I Have the Touch"
+  },
+  {
+   "id": "27",
+   "name": "Alley-oop!"
+  },
+  {
+   "id": "26",
+   "name": "Misdirected Hostility"
+  },
+  {
+   "id": "14",
+   "name": "Die, Devil Bird!"
+  },
+  {
+   "id": "37",
+   "name": "Winged Spawn of Satan"
+  },
+  {
+   "id": "41",
+   "name": "On Leather Wings"
+  },
+  {
+   "id": "3",
+   "name": "Laboratory Complete"
+  },
+  {
+   "id": "15",
+   "name": "Proto Tyrant Down"
+  },
+  {
+   "id": "4",
+   "name": "Factory Complete"
+  },
+  {
+   "id": "16",
+   "name": "Proto Tyrant Down Again"
+  },
+  {
+   "id": "5",
+   "name": "Treatment Plant Complete"
+  },
+  {
+   "id": "17",
+   "name": "Hey, Queenie! Feast on this!"
+  },
+  {
+   "id": "33",
+   "name": "Apprentice of Unlocking"
+  },
+  {
+   "id": "32",
+   "name": "Fileophile"
+  },
+  {
+   "id": "35",
+   "name": "Find Time to Combine"
+  },
+  {
+   "id": "18",
+   "name": "That's Officer Chambers to You"
+  },
+  {
+   "id": "42",
+   "name": "Trying Out New Things"
+  },
+  {
+   "id": "44",
+   "name": "Leech-Shaped Hole in my Heart"
+  },
+  {
+   "id": "45",
+   "name": "Who Needs Partners?"
+  },
+  {
+   "id": "43",
+   "name": "A Weird Interest in Leeches"
+  },
+  {
+   "id": "46",
+   "name": "Distracted from the Hunt"
+  },
+  {
+   "id": "38",
+   "name": "Welcome to Team Wesker"
+  },
+  {
+   "id": "47",
+   "name": "20/20 Vision"
+  },
+  {
+   "id": "8",
+   "name": "Who's Got the Herb?"
+  },
+  {
+   "id": "10",
+   "name": "Allergic to First Aid Spray"
+  },
+  {
+   "id": "36",
+   "name": "I Could Shoot, You Know"
+  },
+  {
+   "id": "11",
+   "name": "This is Serious Business"
+  },
+  {
+   "id": "9",
+   "name": "Save Your Prayers"
+  },
+  {
+   "id": "7",
+   "name": "From Zero to Hero"
+  },
+  {
+   "id": "6",
+   "name": "S is for S.T.A.R.S."
+  }
+ ]
+}

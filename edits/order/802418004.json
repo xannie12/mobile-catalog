@@ -1,0 +1,50 @@
+{
+ "name": "RESIDENT EVIL RESISTANCE",
+ "source": "XboxDB numbered 51-achievement list; catalog IDs 1-11 = list positions 1-11, confirmed by recipe tokens AwardLabRat (ID 9) and BlockedAchievement (ID 10). Natural order by unlock rate: Survivor tutorial, Blocked, Bye Bye Bye, Gotta Go Fast, Premature Annihilation, Boom Boom Boom, Ground Zero, camera gun, cough drop, both all-character feats last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Lab Rat"
+  },
+  {
+   "id": "10",
+   "name": "Blocked"
+  },
+  {
+   "id": "3",
+   "name": "Bye Bye Bye"
+  },
+  {
+   "id": "7",
+   "name": "Gotta Go Fast"
+  },
+  {
+   "id": "8",
+   "name": "Premature Annihilation"
+  },
+  {
+   "id": "11",
+   "name": "Gotta Get That Boom Boom Boom"
+  },
+  {
+   "id": "4",
+   "name": "Ground Zero"
+  },
+  {
+   "id": "5",
+   "name": "That's Not A Gun, This Is A Gun"
+  },
+  {
+   "id": "6",
+   "name": "Can I Offer You a Cough Drop?"
+  },
+  {
+   "id": "2",
+   "name": "You Cannot Escape From Death"
+  },
+  {
+   "id": "1",
+   "name": "Smells Like Team Spirit"
+  }
+ ]
+}

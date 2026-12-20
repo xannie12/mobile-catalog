@@ -1,0 +1,338 @@
+{
+ "name": "BioShock Infinite: The Complete Edition",
+ "source": "XCT.live exact title-ID list (xct.live/game/699731308) shows 83 achievements/1,760G = 80 main + 3 Legacy Edition Update (Dec 10, 2026: True Carnie, Brought a Sky-Hook to a Gun Fight, Columbian Tourist), matching catalog count 83 and Gamertag Nation's 83/1,760 split (80/1,670 main + 3/90 Legacy). Catalog recipe keys are exactly 16-98 with each recipe's Id property equal to its key, so XCT list position +15 = catalog ID (Legacy = 96/97/98, same order as Gamertag Nation's DLC list). Ordered by campaign progression (True Carnie/Lost Weekend at the Fairgrounds early), weapon/vigor/sky-line feats and collectibles after the story beats, Clash in the Clouds arenas, Burial at Sea Episodes 1-2 in story order, then full-playthrough conditions (Sky-Hook-only, Hard, 1999 Mode, Scavenger hunt last).",
+ "achievements": [
+  {
+   "id": "23",
+   "name": "Written in the Clouds"
+  },
+  {
+   "id": "96",
+   "name": "True Carnie"
+  },
+  {
+   "id": "20",
+   "name": "Lost Weekend"
+  },
+  {
+   "id": "24",
+   "name": "Welcome to Monument Island"
+  },
+  {
+   "id": "56",
+   "name": "Dress for Success"
+  },
+  {
+   "id": "17",
+   "name": "A Real Pistol"
+  },
+  {
+   "id": "22",
+   "name": "Industrial Accident"
+  },
+  {
+   "id": "25",
+   "name": "Shock Tactics"
+  },
+  {
+   "id": "26",
+   "name": "First Class Ticket"
+  },
+  {
+   "id": "44",
+   "name": "Vigorous Opposition"
+  },
+  {
+   "id": "51",
+   "name": "Hazard Pay"
+  },
+  {
+   "id": "52",
+   "name": "Bon Voyage"
+  },
+  {
+   "id": "54",
+   "name": "David & Goliath"
+  },
+  {
+   "id": "27",
+   "name": "Armed Revolt"
+  },
+  {
+   "id": "28",
+   "name": "Working Class Hero"
+  },
+  {
+   "id": "48",
+   "name": "Tear 'em a New One"
+  },
+  {
+   "id": "49",
+   "name": "Strange Bedfellows"
+  },
+  {
+   "id": "47",
+   "name": "Mind over Matter"
+  },
+  {
+   "id": "29",
+   "name": "Blood in the Streets"
+  },
+  {
+   "id": "55",
+   "name": "Heartbreaker"
+  },
+  {
+   "id": "30",
+   "name": "Higher Learning"
+  },
+  {
+   "id": "31",
+   "name": "The Bird or The Cage"
+  },
+  {
+   "id": "36",
+   "name": "Should Auld Acquaintance..."
+  },
+  {
+   "id": "32",
+   "name": "Tin Soldier"
+  },
+  {
+   "id": "33",
+   "name": "Saw the Elephant"
+  },
+  {
+   "id": "18",
+   "name": "Passionately Reciprocated"
+  },
+  {
+   "id": "19",
+   "name": "Street Sweeper"
+  },
+  {
+   "id": "37",
+   "name": "Big Game Hunter"
+  },
+  {
+   "id": "38",
+   "name": "Loose Cannon"
+  },
+  {
+   "id": "39",
+   "name": "On a Clear Day..."
+  },
+  {
+   "id": "40",
+   "name": "Here Little Piggy"
+  },
+  {
+   "id": "41",
+   "name": "Master of Pyrotechnics"
+  },
+  {
+   "id": "42",
+   "name": "Seasoned to Taste"
+  },
+  {
+   "id": "16",
+   "name": "Aerial Assassin"
+  },
+  {
+   "id": "21",
+   "name": "Bolt from the Blue"
+  },
+  {
+   "id": "50",
+   "name": "On the Fly"
+  },
+  {
+   "id": "53",
+   "name": "Skeet Shoot"
+  },
+  {
+   "id": "43",
+   "name": "Well Rounded"
+  },
+  {
+   "id": "45",
+   "name": "More for Your Money"
+  },
+  {
+   "id": "46",
+   "name": "Combination Shock"
+  },
+  {
+   "id": "57",
+   "name": "Kitted Out"
+  },
+  {
+   "id": "58",
+   "name": "Raising the Bar"
+  },
+  {
+   "id": "63",
+   "name": "Grand Largesse"
+  },
+  {
+   "id": "64",
+   "name": "Coins in the Cushion"
+  },
+  {
+   "id": "61",
+   "name": "The Roguish Type"
+  },
+  {
+   "id": "59",
+   "name": "Infused with Greatness"
+  },
+  {
+   "id": "60",
+   "name": "Sightseer"
+  },
+  {
+   "id": "62",
+   "name": "Eavesdropper"
+  },
+  {
+   "id": "98",
+   "name": "Columbian Tourist"
+  },
+  {
+   "id": "66",
+   "name": "Friendly Skies"
+  },
+  {
+   "id": "67",
+   "name": "Duke or Dimwit"
+  },
+  {
+   "id": "68",
+   "name": "Rooftop Ruffian"
+  },
+  {
+   "id": "69",
+   "name": "Hand of the Prophet"
+  },
+  {
+   "id": "72",
+   "name": "Rope-a-Dope"
+  },
+  {
+   "id": "74",
+   "name": "Missile Defense System"
+  },
+  {
+   "id": "73",
+   "name": "The Ol' One-Two"
+  },
+  {
+   "id": "71",
+   "name": "Sergeant-at-Arms"
+  },
+  {
+   "id": "70",
+   "name": "Museum Curator"
+  },
+  {
+   "id": "75",
+   "name": "Blue Ribbon Champ"
+  },
+  {
+   "id": "76",
+   "name": "Down in the Briney"
+  },
+  {
+   "id": "85",
+   "name": "Going Places"
+  },
+  {
+   "id": "80",
+   "name": "Confirmed Luddite"
+  },
+  {
+   "id": "83",
+   "name": "Break the Ice"
+  },
+  {
+   "id": "84",
+   "name": "Snowball Effect"
+  },
+  {
+   "id": "81",
+   "name": "Cook and Serve"
+  },
+  {
+   "id": "82",
+   "name": "Chain Reaction"
+  },
+  {
+   "id": "79",
+   "name": "Fully Equipped"
+  },
+  {
+   "id": "78",
+   "name": "Audio Enthusiast"
+  },
+  {
+   "id": "77",
+   "name": "Burial at Sea"
+  },
+  {
+   "id": "91",
+   "name": "Making Some Noise"
+  },
+  {
+   "id": "92",
+   "name": "Twofer"
+  },
+  {
+   "id": "94",
+   "name": "Dead Drop"
+  },
+  {
+   "id": "95",
+   "name": "Never Saw It Coming"
+  },
+  {
+   "id": "93",
+   "name": "Glutton for Punishment"
+  },
+  {
+   "id": "86",
+   "name": "Up and Running"
+  },
+  {
+   "id": "87",
+   "name": "Mein Hair"
+  },
+  {
+   "id": "89",
+   "name": "The Whole Story"
+  },
+  {
+   "id": "88",
+   "name": "Paid in Full"
+  },
+  {
+   "id": "90",
+   "name": "Taffer's Delight"
+  },
+  {
+   "id": "97",
+   "name": "Brought a Sky-Hook to a Gun Fight"
+  },
+  {
+   "id": "34",
+   "name": "Stone Cold Pinkerton"
+  },
+  {
+   "id": "35",
+   "name": "Auld Lang Syne"
+  },
+  {
+   "id": "65",
+   "name": "Scavenger hunt"
+  }
+ ]
+}

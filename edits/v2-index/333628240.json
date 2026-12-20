@@ -1,1 +1,23 @@
-{"name": "Quantum Break", "classification": "Supported", "count": 15, "revision": 23}
+{
+ "name": "Quantum Break",
+ "classification": "Supported",
+ "count": 15,
+ "revision": 23,
+ "order": [
+  "27",
+  "15",
+  "17",
+  "18",
+  "30",
+  "21",
+  "22",
+  "26",
+  "19",
+  "28",
+  "16",
+  "47",
+  "25",
+  "48",
+  "29"
+ ]
+}

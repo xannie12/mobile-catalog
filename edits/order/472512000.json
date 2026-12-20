@@ -1,0 +1,222 @@
+{
+ "name": "Resident Evil Revelations",
+ "source": "TrueAchievements Xbox One 55-achievement list in canonical order; catalog IDs 7-61 = list position + 6 with ID 44 (One for Each Minnesota Lake) unsupported. Recipe AchievementId values equal catalog IDs and thresholds confirm (ID 43 Top of My Game value 50, ID 61 Third Eye Open value 3). Natural order: campaign episodes and feats in sequence, difficulty/handprints/research, Raid Mode levels/stages/bonuses ascending, Infernal and no-death, Ghost Ship Chaos last.",
+ "achievements": [
+  {
+   "id": "18",
+   "name": "Researcher"
+  },
+  {
+   "id": "15",
+   "name": "First Victim"
+  },
+  {
+   "id": "23",
+   "name": "Bamboozle the Oozes"
+  },
+  {
+   "id": "29",
+   "name": "Dodge Master"
+  },
+  {
+   "id": "7",
+   "name": "We'll Find You, Jill"
+  },
+  {
+   "id": "22",
+   "name": "By the Crosshairs"
+  },
+  {
+   "id": "24",
+   "name": "Die Another Day"
+  },
+  {
+   "id": "8",
+   "name": "Get Us Out of Here!"
+  },
+  {
+   "id": "28",
+   "name": "The Pool Is Open"
+  },
+  {
+   "id": "30",
+   "name": "Angry Fist"
+  },
+  {
+   "id": "20",
+   "name": "B.O.W. Hunter"
+  },
+  {
+   "id": "16",
+   "name": "Traces of Tragedy"
+  },
+  {
+   "id": "25",
+   "name": "Triple Play"
+  },
+  {
+   "id": "9",
+   "name": "The Queen Zenobia"
+  },
+  {
+   "id": "26",
+   "name": "A Packaged Deal"
+  },
+  {
+   "id": "21",
+   "name": "Living on the Edge"
+  },
+  {
+   "id": "10",
+   "name": "The Storm is Gone"
+  },
+  {
+   "id": "27",
+   "name": "Rockets are for Losers"
+  },
+  {
+   "id": "11",
+   "name": "The Dark Forest"
+  },
+  {
+   "id": "12",
+   "name": "The Shores of Purgatory"
+  },
+  {
+   "id": "17",
+   "name": "Last Victim"
+  },
+  {
+   "id": "19",
+   "name": "Research Complete"
+  },
+  {
+   "id": "38",
+   "name": "On Your Way"
+  },
+  {
+   "id": "39",
+   "name": "Moving on Up"
+  },
+  {
+   "id": "50",
+   "name": "The Unbroken Thread"
+  },
+  {
+   "id": "52",
+   "name": "Three is the Magic Number"
+  },
+  {
+   "id": "40",
+   "name": "Reaching Higher"
+  },
+  {
+   "id": "53",
+   "name": "Bonus Enthusiast"
+  },
+  {
+   "id": "31",
+   "name": "First Circle Traveler"
+  },
+  {
+   "id": "46",
+   "name": "Dynamic Duo"
+  },
+  {
+   "id": "51",
+   "name": "Gutsy"
+  },
+  {
+   "id": "41",
+   "name": "Raising the Bar"
+  },
+  {
+   "id": "54",
+   "name": "Bonus Ace"
+  },
+  {
+   "id": "32",
+   "name": "Midland Traveler"
+  },
+  {
+   "id": "34",
+   "name": "First Circle Overseer"
+  },
+  {
+   "id": "47",
+   "name": "Legendary Find"
+  },
+  {
+   "id": "42",
+   "name": "Meteoric Rise"
+  },
+  {
+   "id": "55",
+   "name": "Bonus Legend"
+  },
+  {
+   "id": "33",
+   "name": "Seventh Circle Traveler"
+  },
+  {
+   "id": "35",
+   "name": "Midland Overseer"
+  },
+  {
+   "id": "36",
+   "name": "Seventh Circle Overseer"
+  },
+  {
+   "id": "37",
+   "name": "Beyond the Veil"
+  },
+  {
+   "id": "58",
+   "name": "Jumping At Shadows"
+  },
+  {
+   "id": "43",
+   "name": "Top of My Game"
+  },
+  {
+   "id": "59",
+   "name": "Turning Up The Heat"
+  },
+  {
+   "id": "49",
+   "name": "Shop 'til Ya Drop"
+  },
+  {
+   "id": "45",
+   "name": "That'll Leave a Mark"
+  },
+  {
+   "id": "60",
+   "name": "Apex Predator"
+  },
+  {
+   "id": "61",
+   "name": "Third Eye Open"
+  },
+  {
+   "id": "48",
+   "name": "Legends Are Made, Not Born"
+  },
+  {
+   "id": "56",
+   "name": "Bonus Demi-god"
+  },
+  {
+   "id": "13",
+   "name": "The Vestibule of Hell"
+  },
+  {
+   "id": "14",
+   "name": "Surviving Deep Darkness"
+  },
+  {
+   "id": "57",
+   "name": "Full Speed A-dead"
+  }
+ ]
+}

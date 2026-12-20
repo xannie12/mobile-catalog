@@ -1,0 +1,270 @@
+{
+ "name": "BioShock Remastered",
+ "source": "XCT.live exact title-ID list (xct.live/game/367004125) shows 66 achievements/1,290G = 63 main + 3 Legacy Edition Update (Dec 10, 2026), matching catalog count 66. Numbered XCT list zipped to sorted catalog recipe keys; zip verified against recipe event names (5=DefeatedSteinman, 15=CompletedWelcome, 16=audio-diary logs/Historian, 17=DefeatedPeach, 19=CompletedCohenMasterpiece, 20=KilledRyan, 24=RestoredForest, 27=NoGatherersHarvested/Little Sister Savior, 58=Gatherers count/Dealt with every Little Sister, 59=LuckyWinner, 60=ShockInWater/Toaster, 61=BrokeMindControl, 62=BecameBigDaddy, 63=Irony, 64=FoundCohensRoom, challenge-room keys 66-77, 79=Bio_TakeAPhoto/Valedictorian, 80=Bio_GameCompletedWithWrench, 81=Bio_CollectedNarrativeItem_0-15/Black Box Recovery). Ordered by campaign progression with hack/research/upgrade feats interleaved where first available, collectible and completion grinds before the finale, Challenge Rooms after the campaign, then full-playthrough conditions (wrench-only, Brass Balls, hardest difficulty last).",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "Completed Welcome"
+  },
+  {
+   "id": "60",
+   "name": "Toaster in the Tub"
+  },
+  {
+   "id": "46",
+   "name": "One Successful Hack"
+  },
+  {
+   "id": "47",
+   "name": "Hacked a Security Bot"
+  },
+  {
+   "id": "49",
+   "name": "Hacked a Turret"
+  },
+  {
+   "id": "50",
+   "name": "Hacked a Vending machine"
+  },
+  {
+   "id": "51",
+   "name": "Hacked a Safe"
+  },
+  {
+   "id": "48",
+   "name": "Hacked a Security Camera"
+  },
+  {
+   "id": "31",
+   "name": "Bought One Slot"
+  },
+  {
+   "id": "5",
+   "name": "Defeated Dr. Steinman"
+  },
+  {
+   "id": "25",
+   "name": "Upgraded a Weapon"
+  },
+  {
+   "id": "17",
+   "name": "Defeated Peach Wilkins"
+  },
+  {
+   "id": "78",
+   "name": "Researched a Splicer"
+  },
+  {
+   "id": "45",
+   "name": "Quality Research Photo"
+  },
+  {
+   "id": "24",
+   "name": "Restored the Forest"
+  },
+  {
+   "id": "53",
+   "name": "Basic Inventor"
+  },
+  {
+   "id": "29",
+   "name": "Maxed One Track"
+  },
+  {
+   "id": "19",
+   "name": "Completed Cohen's Masterpiece"
+  },
+  {
+   "id": "59",
+   "name": "Lucky Winner"
+  },
+  {
+   "id": "63",
+   "name": "Irony"
+  },
+  {
+   "id": "20",
+   "name": "Defeated Andrew Ryan"
+  },
+  {
+   "id": "64",
+   "name": "Found Cohen's Room"
+  },
+  {
+   "id": "61",
+   "name": "Broke Fontaine's Mind Control"
+  },
+  {
+   "id": "62",
+   "name": "Became a Big Daddy"
+  },
+  {
+   "id": "32",
+   "name": "One Fully Upgraded Weapon"
+  },
+  {
+   "id": "33",
+   "name": "Two Fully Upgraded Weapons"
+  },
+  {
+   "id": "34",
+   "name": "Three Fully Upgraded Weapons"
+  },
+  {
+   "id": "35",
+   "name": "Four Fully upgraded Weapons"
+  },
+  {
+   "id": "36",
+   "name": "Five Fully Upgraded Weapons"
+  },
+  {
+   "id": "21",
+   "name": "Weapon Specialist"
+  },
+  {
+   "id": "37",
+   "name": "Fully Researched Thug Splicer"
+  },
+  {
+   "id": "38",
+   "name": "Fully Researched Gun Splicer"
+  },
+  {
+   "id": "39",
+   "name": "Fully Researched Spider Splicer"
+  },
+  {
+   "id": "40",
+   "name": "Fully Researched Houdini Splicer"
+  },
+  {
+   "id": "41",
+   "name": "Fully Researched Nitro Splicer"
+  },
+  {
+   "id": "26",
+   "name": "Fully Researched Bouncer"
+  },
+  {
+   "id": "42",
+   "name": "Fully Researched Rosie"
+  },
+  {
+   "id": "43",
+   "name": "Fully Researched Little Sister"
+  },
+  {
+   "id": "22",
+   "name": "Prolific Photographer"
+  },
+  {
+   "id": "44",
+   "name": "Research PhD"
+  },
+  {
+   "id": "79",
+   "name": "Valedictorian"
+  },
+  {
+   "id": "30",
+   "name": "Maxed All Tracks"
+  },
+  {
+   "id": "52",
+   "name": "Skilled Hacker"
+  },
+  {
+   "id": "54",
+   "name": "Avid Inventor"
+  },
+  {
+   "id": "55",
+   "name": "Ammo Inventor"
+  },
+  {
+   "id": "56",
+   "name": "Tonic Collector"
+  },
+  {
+   "id": "16",
+   "name": "Historian"
+  },
+  {
+   "id": "81",
+   "name": "Black Box Recovery"
+  },
+  {
+   "id": "58",
+   "name": "Dealt with every Little Sister"
+  },
+  {
+   "id": "18",
+   "name": "Defeated Atlas"
+  },
+  {
+   "id": "27",
+   "name": "Little Sister Savior"
+  },
+  {
+   "id": "66",
+   "name": "“The ‘I’ in Team” - Rescuer"
+  },
+  {
+   "id": "68",
+   "name": "“The ‘I’ in Team” – Collector"
+  },
+  {
+   "id": "67",
+   "name": "“The ‘I’ in Team” – Expert"
+  },
+  {
+   "id": "69",
+   "name": "“The ‘I’ in Team” – Pacifist"
+  },
+  {
+   "id": "70",
+   "name": "“A Shocking Turn of Events” - Rescuer"
+  },
+  {
+   "id": "72",
+   "name": "“A Shocking Turn of Events” – Collector"
+  },
+  {
+   "id": "73",
+   "name": "“A Shocking Turn of Events” – Electrician"
+  },
+  {
+   "id": "71",
+   "name": "“A Shocking Turn of Events” – Expert"
+  },
+  {
+   "id": "74",
+   "name": "“Worlds of Hurt” - Rescuer"
+  },
+  {
+   "id": "76",
+   "name": "“Worlds of Hurt” – Collector"
+  },
+  {
+   "id": "75",
+   "name": "“Worlds of Hurt” – Expert"
+  },
+  {
+   "id": "77",
+   "name": "“Worlds of Hurt” – Tough Guy"
+  },
+  {
+   "id": "80",
+   "name": "Brought a Wrench to a Gun Fight"
+  },
+  {
+   "id": "65",
+   "name": "Brass Balls"
+  },
+  {
+   "id": "57",
+   "name": "Seriously Good At This"
+  }
+ ]
+}

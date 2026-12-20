@@ -1,0 +1,58 @@
+{
+ "name": "Nidhogg 2",
+ "source": "XboxDB numbered 13-achievement list zipped to sorted catalog keys 14-26; catalog recipe events name the secret entries (Bloodlust, Donkeyspace, Memories, Self Sacrifice). Ordered old-school/singleplayer feats and campaign completion, domination/no-arrow and speedrun, tournament, 100 online wins last.",
+ "achievements": [
+  {
+   "id": "21",
+   "name": "Old School"
+  },
+  {
+   "id": "14",
+   "name": "Bloodlust"
+  },
+  {
+   "id": "15",
+   "name": "Comeback Kid"
+  },
+  {
+   "id": "18",
+   "name": "Slow Played"
+  },
+  {
+   "id": "19",
+   "name": "Donkeyspace"
+  },
+  {
+   "id": "22",
+   "name": "Memories"
+  },
+  {
+   "id": "23",
+   "name": "Self Sacrifice"
+  },
+  {
+   "id": "26",
+   "name": "Flesh and Blood"
+  },
+  {
+   "id": "16",
+   "name": "Domination"
+  },
+  {
+   "id": "17",
+   "name": "Hogglike"
+  },
+  {
+   "id": "20",
+   "name": "Algorithms"
+  },
+  {
+   "id": "24",
+   "name": "GTD"
+  },
+  {
+   "id": "25",
+   "name": "Valkyrie"
+  }
+ ]
+}

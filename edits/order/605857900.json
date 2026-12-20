@@ -1,0 +1,46 @@
+{
+ "name": "Quiplash",
+ "source": "XCT.live exact-title list (title 605857900, 10 achievements) zipped to catalog IDs 1-10. Natural order: entering quips and winning battles first, quiplash and round sweep, jinx/8-player/audience feats, Schmitty response, Last Lash vote feat, Meatloaf Candy last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Give It The Fingers"
+  },
+  {
+   "id": "2",
+   "name": "Quip It Good"
+  },
+  {
+   "id": "6",
+   "name": "The Titular Achievement"
+  },
+  {
+   "id": "3",
+   "name": "Quipee-ki-yay!"
+  },
+  {
+   "id": "5",
+   "name": "Hi, Jinx!"
+  },
+  {
+   "id": "4",
+   "name": "Eighters Gonna Eight"
+  },
+  {
+   "id": "8",
+   "name": "Sitting Ovation"
+  },
+  {
+   "id": "9",
+   "name": "Quip Pro Quo"
+  },
+  {
+   "id": "7",
+   "name": "He Who Lashes Last..."
+  },
+  {
+   "id": "10",
+   "name": "Meatloaf Candy"
+  }
+ ]
+}

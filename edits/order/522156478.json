@@ -1,0 +1,74 @@
+{
+ "name": "Riddled Corpses EX",
+ "source": "XboxDB numbered 17-achievement list; catalog IDs 1-17 = list positions, confirmed by recipe ACH1-ACH17 tokens and named tokens for IDs 10-17 (Turrets/Full Cast/All The Way Up/Roasted/Tension/Nothing Special/First Death/Collector). Natural order: first death and roasted early, story stages in sequence with unlocks/collector interleaved, tension, Nothing special, Survivor, Arcade winner, All the way up last.",
+ "achievements": [
+  {
+   "id": "16",
+   "name": "First death"
+  },
+  {
+   "id": "13",
+   "name": "I like them roasted"
+  },
+  {
+   "id": "1",
+   "name": "Story Stage 1"
+  },
+  {
+   "id": "17",
+   "name": "Collector"
+  },
+  {
+   "id": "2",
+   "name": "Story Stage 2"
+  },
+  {
+   "id": "9",
+   "name": "MK 1000 ready"
+  },
+  {
+   "id": "10",
+   "name": "Turrets ready"
+  },
+  {
+   "id": "3",
+   "name": "Story Stage 3"
+  },
+  {
+   "id": "14",
+   "name": "Can you feel the tension?"
+  },
+  {
+   "id": "4",
+   "name": "Story Stage 4"
+  },
+  {
+   "id": "15",
+   "name": "Nothing special"
+  },
+  {
+   "id": "5",
+   "name": "Story Stage 5"
+  },
+  {
+   "id": "6",
+   "name": "Story completed!"
+  },
+  {
+   "id": "11",
+   "name": "Full cast"
+  },
+  {
+   "id": "8",
+   "name": "Survivor"
+  },
+  {
+   "id": "7",
+   "name": "Arcade winner"
+  },
+  {
+   "id": "12",
+   "name": "All the way up"
+  }
+ ]
+}

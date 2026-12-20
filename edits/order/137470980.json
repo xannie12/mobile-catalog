@@ -1,0 +1,70 @@
+{
+ "name": "R.B.I. Baseball 14",
+ "source": "XboxDB numbered 16-achievement list (secret position 12 = Old School per TrueAchievements) zipped to catalog IDs 1-16. Natural order by unlock rate: throw-away and single-game batting feats first, challenge/postseason progression, home-run/RBI/strikeout counters last.",
+ "achievements": [
+  {
+   "id": "12",
+   "name": "Old School"
+  },
+  {
+   "id": "9",
+   "name": "Batting Around"
+  },
+  {
+   "id": "10",
+   "name": "Eye on the Ball"
+  },
+  {
+   "id": "6",
+   "name": "Target Locked"
+  },
+  {
+   "id": "5",
+   "name": "Sandlot Pro"
+  },
+  {
+   "id": "8",
+   "name": "Top to Bottom"
+  },
+  {
+   "id": "1",
+   "name": "Worthy Challenger"
+  },
+  {
+   "id": "13",
+   "name": "Power and Precision"
+  },
+  {
+   "id": "14",
+   "name": "Slam Master"
+  },
+  {
+   "id": "3",
+   "name": "Mr. October"
+  },
+  {
+   "id": "4",
+   "name": "Sweep City"
+  },
+  {
+   "id": "11",
+   "name": "Perfection in the Work"
+  },
+  {
+   "id": "7",
+   "name": "Maximum Squeeze"
+  },
+  {
+   "id": "2",
+   "name": "Fully Threaded"
+  },
+  {
+   "id": "16",
+   "name": "Name of the Game"
+  },
+  {
+   "id": "15",
+   "name": "Strikeout King"
+  }
+ ]
+}

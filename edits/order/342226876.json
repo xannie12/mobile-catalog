@@ -1,0 +1,50 @@
+{
+ "name": "Roblox - Xbox",
+ "source": "TrueAchievements 11-achievement list mapped by recipe Award tokens: YouDidIt=Scout, Sampler=Explorer, WorldTraveler=Trailblazer, Pollster, DeepDiver=Marathon, OneNameManyFaces, 3/10/20DayRoll, StrengthInNumbers, FoursCompany. Natural order: first game and avatar, sampling/rating/marathon, social feats, Trailblazer, day-roll streaks ascending last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Scout"
+  },
+  {
+   "id": "7",
+   "name": "One Name, Many Faces"
+  },
+  {
+   "id": "3",
+   "name": "Explorer"
+  },
+  {
+   "id": "5",
+   "name": "Pollster"
+  },
+  {
+   "id": "6",
+   "name": "Marathon"
+  },
+  {
+   "id": "11",
+   "name": "Strength in Numbers"
+  },
+  {
+   "id": "12",
+   "name": "Four's Company"
+  },
+  {
+   "id": "4",
+   "name": "Trailblazer"
+  },
+  {
+   "id": "8",
+   "name": "3 Day Roll"
+  },
+  {
+   "id": "9",
+   "name": "10 Day Roll"
+  },
+  {
+   "id": "10",
+   "name": "20 Day Roll"
+  }
+ ]
+}

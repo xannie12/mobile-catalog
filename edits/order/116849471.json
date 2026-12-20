@@ -1,0 +1,198 @@
+{
+ "name": "Pro Evolution Soccer 2017",
+ "source": "XboxDB numbered 48-achievement list matching catalog keys 1-48 and recipe events. Ordered exhibition/versus/cup wins and match feats, skills training tiers, Become a Legend career/awards, Master League progression/titles/trebles/world, online/myClub divisions, Super Star streak last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Played Exhibition Match!"
+  },
+  {
+   "id": "10",
+   "name": "VERSUS (COM)"
+  },
+  {
+   "id": "11",
+   "name": "VERSUS (2 Players)"
+  },
+  {
+   "id": "12",
+   "name": "Won in UEFA Champions League"
+  },
+  {
+   "id": "13",
+   "name": "Won in UEFA Europa League"
+  },
+  {
+   "id": "14",
+   "name": "Won in AFC Champions League"
+  },
+  {
+   "id": "3",
+   "name": "Super-Sub"
+  },
+  {
+   "id": "6",
+   "name": "Phantom Striker"
+  },
+  {
+   "id": "2",
+   "name": "Possessive Streak"
+  },
+  {
+   "id": "8",
+   "name": "Final Twist"
+  },
+  {
+   "id": "1",
+   "name": "Comeback King"
+  },
+  {
+   "id": "4",
+   "name": "World Class"
+  },
+  {
+   "id": "5",
+   "name": "The Sniper"
+  },
+  {
+   "id": "7",
+   "name": "Impregnable Fort"
+  },
+  {
+   "id": "33",
+   "name": "Silver Collector: Basic"
+  },
+  {
+   "id": "34",
+   "name": "Silver Collector: Intermediate"
+  },
+  {
+   "id": "35",
+   "name": "Silver Collector: Advanced"
+  },
+  {
+   "id": "36",
+   "name": "Silver Collector: Expert"
+  },
+  {
+   "id": "15",
+   "name": "Pro Debut"
+  },
+  {
+   "id": "16",
+   "name": "Championship Winner"
+  },
+  {
+   "id": "17",
+   "name": "League's Best Eleven"
+  },
+  {
+   "id": "18",
+   "name": "Best European Soccer Player"
+  },
+  {
+   "id": "19",
+   "name": "Best S. American Soccer Player"
+  },
+  {
+   "id": "20",
+   "name": "Best Asian Soccer Player"
+  },
+  {
+   "id": "21",
+   "name": "World Player of the Year"
+  },
+  {
+   "id": "24",
+   "name": "My Favorite Players"
+  },
+  {
+   "id": "25",
+   "name": "A True Star"
+  },
+  {
+   "id": "22",
+   "name": "Won in Master League"
+  },
+  {
+   "id": "23",
+   "name": "To Pastures Anew"
+  },
+  {
+   "id": "26",
+   "name": "League Champions"
+  },
+  {
+   "id": "27",
+   "name": "European Treble Winners"
+  },
+  {
+   "id": "28",
+   "name": "Latin American Treble Winners"
+  },
+  {
+   "id": "29",
+   "name": "Asian Treble Winners"
+  },
+  {
+   "id": "30",
+   "name": "No. 1 Club"
+  },
+  {
+   "id": "31",
+   "name": "Leading the Nation"
+  },
+  {
+   "id": "32",
+   "name": "World Champions"
+  },
+  {
+   "id": "37",
+   "name": "Give Online a Try"
+  },
+  {
+   "id": "38",
+   "name": "Lobby Host"
+  },
+  {
+   "id": "42",
+   "name": "Team Play"
+  },
+  {
+   "id": "39",
+   "name": "First ONLINE DIVISIONS win"
+  },
+  {
+   "id": "40",
+   "name": "Promoted in ONLINE DIVISIONS"
+  },
+  {
+   "id": "41",
+   "name": "First Glory: Competition"
+  },
+  {
+   "id": "43",
+   "name": "myClub: First \"Divisions\" win"
+  },
+  {
+   "id": "44",
+   "name": "myClub: Promoted in Divisions"
+  },
+  {
+   "id": "45",
+   "name": "myClub: 1st Divisions (SIM) win"
+  },
+  {
+   "id": "46",
+   "name": "myClub: Divisions Promotion(SIM)"
+  },
+  {
+   "id": "47",
+   "name": "Training Match"
+  },
+  {
+   "id": "48",
+   "name": "Won 6 in a row in Super Star"
+  }
+ ]
+}

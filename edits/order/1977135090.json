@@ -1,0 +1,482 @@
+{
+ "name": "Minecraft for Nintendo Switch 2",
+ "source": "XCT.live Minecraft for Nintendo Switch 134-achievement list in Xbox ID order; catalog ids are a subset (missing 12,14,28,29,44,49,51,52,53,54,59,75,96,127,134). Recipe 1 ItemAcquired iron / recipe 2 MobKilled confirm id=list position. Ordered survival progression: inventory/wood/tools/furnace, food/farming, iron/diamonds/enchanting, animals, Nether, Wither/Beacon, End/elytra, then update-era feats (ocean, village/raid, bees, Netherite, caves, wild, trails, trials, pale garden, ghast, spear, sulfur) with Passing the Time last.",
+ "achievements": [
+  {
+   "id": "43",
+   "name": "Taking Inventory"
+  },
+  {
+   "id": "16",
+   "name": "Getting Wood"
+  },
+  {
+   "id": "4",
+   "name": "Benchmaking"
+  },
+  {
+   "id": "47",
+   "name": "Time to Mine!"
+  },
+  {
+   "id": "48",
+   "name": "Time to Strike!"
+  },
+  {
+   "id": "46",
+   "name": "Time to Farm!"
+  },
+  {
+   "id": "18",
+   "name": "Hot Topic"
+  },
+  {
+   "id": "15",
+   "name": "Getting an Upgrade"
+  },
+  {
+   "id": "30",
+   "name": "Monster Hunter"
+  },
+  {
+   "id": "8",
+   "name": "Cow Tipper"
+  },
+  {
+   "id": "34",
+   "name": "Pork Chop"
+  },
+  {
+   "id": "9",
+   "name": "Delicious Fish"
+  },
+  {
+   "id": "3",
+   "name": "Bake Bread"
+  },
+  {
+   "id": "17",
+   "name": "Have a Shearful Day"
+  },
+  {
+   "id": "38",
+   "name": "Repopulation"
+  },
+  {
+   "id": "37",
+   "name": "Renewable Energy"
+  },
+  {
+   "id": "64",
+   "name": "Super Fuel"
+  },
+  {
+   "id": "1",
+   "name": "Acquire Hardware"
+  },
+  {
+   "id": "22",
+   "name": "Iron Man"
+  },
+  {
+   "id": "11",
+   "name": "DIAMONDS!"
+  },
+  {
+   "id": "13",
+   "name": "Enchanter"
+  },
+  {
+   "id": "25",
+   "name": "Librarian"
+  },
+  {
+   "id": "26",
+   "name": "Lion Hunter"
+  },
+  {
+   "id": "24",
+   "name": "Leader of the Pack"
+  },
+  {
+   "id": "55",
+   "name": "Saddle Up"
+  },
+  {
+   "id": "56",
+   "name": "Artificial Selection"
+  },
+  {
+   "id": "5",
+   "name": "Body Guard"
+  },
+  {
+   "id": "23",
+   "name": "It's a Sign!"
+  },
+  {
+   "id": "35",
+   "name": "Pot Planter"
+  },
+  {
+   "id": "7",
+   "name": "Chestful of Cobblestone"
+  },
+  {
+   "id": "31",
+   "name": "On A Rail"
+  },
+  {
+   "id": "2",
+   "name": "Archer"
+  },
+  {
+   "id": "41",
+   "name": "Sniper Duel"
+  },
+  {
+   "id": "32",
+   "name": "Overkill"
+  },
+  {
+   "id": "21",
+   "name": "Iron Belly"
+  },
+  {
+   "id": "36",
+   "name": "Rainbow Collection"
+  },
+  {
+   "id": "45",
+   "name": "The Lie"
+  },
+  {
+   "id": "10",
+   "name": "Diamonds to you!"
+  },
+  {
+   "id": "20",
+   "name": "Into the Nether"
+  },
+  {
+   "id": "19",
+   "name": "Into Fire"
+  },
+  {
+   "id": "27",
+   "name": "Local Brewery"
+  },
+  {
+   "id": "39",
+   "name": "Return to Sender"
+  },
+  {
+   "id": "42",
+   "name": "Stayin' Frosty"
+  },
+  {
+   "id": "50",
+   "name": "Zombie Doctor"
+  },
+  {
+   "id": "73",
+   "name": "The Haggler"
+  },
+  {
+   "id": "40",
+   "name": "Smelt Everything!"
+  },
+  {
+   "id": "57",
+   "name": "Free Diver"
+  },
+  {
+   "id": "58",
+   "name": "Overpowered"
+  },
+  {
+   "id": "62",
+   "name": "Dry Spell"
+  },
+  {
+   "id": "61",
+   "name": "The Deep End"
+  },
+  {
+   "id": "60",
+   "name": "The Beginning?"
+  },
+  {
+   "id": "65",
+   "name": "The Beginning."
+  },
+  {
+   "id": "63",
+   "name": "The Beaconator"
+  },
+  {
+   "id": "66",
+   "name": "The End?"
+  },
+  {
+   "id": "67",
+   "name": "The End"
+  },
+  {
+   "id": "68",
+   "name": "Beam Me Up"
+  },
+  {
+   "id": "72",
+   "name": "You Need a Mint"
+  },
+  {
+   "id": "69",
+   "name": "The End... Again..."
+  },
+  {
+   "id": "70",
+   "name": "Great View From Up Here"
+  },
+  {
+   "id": "71",
+   "name": "Super Sonic"
+  },
+  {
+   "id": "6",
+   "name": "Camouflage"
+  },
+  {
+   "id": "74",
+   "name": "So I Got That Going for Me"
+  },
+  {
+   "id": "76",
+   "name": "Feeling Ill"
+  },
+  {
+   "id": "77",
+   "name": "Cheating Death"
+  },
+  {
+   "id": "78",
+   "name": "Organizational Wizard"
+  },
+  {
+   "id": "79",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "80",
+   "name": "Atlantis?"
+  },
+  {
+   "id": "83",
+   "name": "Ahoy!"
+  },
+  {
+   "id": "84",
+   "name": "I am a Marine Biologist"
+  },
+  {
+   "id": "85",
+   "name": "Me Gold!"
+  },
+  {
+   "id": "87",
+   "name": "Alternative Fuel"
+  },
+  {
+   "id": "88",
+   "name": "Do a Barrel Roll!"
+  },
+  {
+   "id": "89",
+   "name": "One Pickle, Two Pickle, Sea Pickle, Four"
+  },
+  {
+   "id": "91",
+   "name": "Echolocation"
+  },
+  {
+   "id": "90",
+   "name": "Moskstraumen"
+  },
+  {
+   "id": "81",
+   "name": "Sail the 7 Seas"
+  },
+  {
+   "id": "82",
+   "name": "Castaway"
+  },
+  {
+   "id": "86",
+   "name": "Sleep with the Fishes"
+  },
+  {
+   "id": "92",
+   "name": "Zoologist"
+  },
+  {
+   "id": "93",
+   "name": "Top of the World"
+  },
+  {
+   "id": "94",
+   "name": "Where have you been?"
+  },
+  {
+   "id": "95",
+   "name": "Fruit on the Loom"
+  },
+  {
+   "id": "97",
+   "name": "Kill the Beast!"
+  },
+  {
+   "id": "101",
+   "name": "Sound the Alarm!"
+  },
+  {
+   "id": "102",
+   "name": "I've got a bad feeling about this"
+  },
+  {
+   "id": "100",
+   "name": "We're being attacked!"
+  },
+  {
+   "id": "98",
+   "name": "Buy Low, Sell High"
+  },
+  {
+   "id": "99",
+   "name": "Disenchanted"
+  },
+  {
+   "id": "103",
+   "name": "Master Trader"
+  },
+  {
+   "id": "104",
+   "name": "Time for Stew"
+  },
+  {
+   "id": "105",
+   "name": "Bee our guest"
+  },
+  {
+   "id": "106",
+   "name": "Total Beelocation"
+  },
+  {
+   "id": "107",
+   "name": "Sticky Situation"
+  },
+  {
+   "id": "108",
+   "name": "Bullseye"
+  },
+  {
+   "id": "110",
+   "name": "Oooh, shiny!"
+  },
+  {
+   "id": "111",
+   "name": "Hot tourist destination"
+  },
+  {
+   "id": "109",
+   "name": "Cover me in debris"
+  },
+  {
+   "id": "112",
+   "name": "Wax on, Wax off"
+  },
+  {
+   "id": "113",
+   "name": "Whatever Floats Your Goat"
+  },
+  {
+   "id": "114",
+   "name": "The Healing Power of Friendship!"
+  },
+  {
+   "id": "115",
+   "name": "Feels Like Home"
+  },
+  {
+   "id": "116",
+   "name": "Sound of Music"
+  },
+  {
+   "id": "117",
+   "name": "Star trader"
+  },
+  {
+   "id": "118",
+   "name": "Caves and Cliffs"
+  },
+  {
+   "id": "119",
+   "name": "Sneak 100"
+  },
+  {
+   "id": "120",
+   "name": "It Spreads"
+  },
+  {
+   "id": "121",
+   "name": "Birthday Song"
+  },
+  {
+   "id": "122",
+   "name": "With Our Powers Combined!"
+  },
+  {
+   "id": "123",
+   "name": "Planting the past"
+  },
+  {
+   "id": "124",
+   "name": "Careful restoration"
+  },
+  {
+   "id": "125",
+   "name": "Smithing with style"
+  },
+  {
+   "id": "126",
+   "name": "Revaulting"
+  },
+  {
+   "id": "128",
+   "name": "Who Needs Rockets?"
+  },
+  {
+   "id": "129",
+   "name": "Over-Overkill"
+  },
+  {
+   "id": "130",
+   "name": "Heart Transplanter"
+  },
+  {
+   "id": "131",
+   "name": "Stay Hydrated!"
+  },
+  {
+   "id": "132",
+   "name": "Mob Kabob"
+  },
+  {
+   "id": "133",
+   "name": "Uh-oh."
+  },
+  {
+   "id": "33",
+   "name": "Passing the Time"
+  }
+ ]
+}

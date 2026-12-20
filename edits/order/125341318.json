@@ -1,0 +1,130 @@
+{
+ "name": "Night in the Woods",
+ "source": "TrueAchievements 31-achievement list; catalog recipe events fix ID mapping (1-4 Act1-4Complete = Welcome Back/What???/The End/Changing Of The Seasons, 5 AstralSecrets=Echoes, 29 FinishBirdlandQuest=Deep Hollow Hollerers, 22 ClockQuest=The Tooth, rest named events). Ordered story parts with missable scene feats, hangout/quest chains, musicians/stargazer/tooth epilogue, credits ending, all sketches last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Welcome Back!"
+  },
+  {
+   "id": "25",
+   "name": "You killed that poor roach."
+  },
+  {
+   "id": "24",
+   "name": "Crusty"
+  },
+  {
+   "id": "19",
+   "name": "Bass Ackwards"
+  },
+  {
+   "id": "20",
+   "name": "Maestro"
+  },
+  {
+   "id": "13",
+   "name": "~*~Demonpower~*~"
+  },
+  {
+   "id": "14",
+   "name": "Palecat"
+  },
+  {
+   "id": "10",
+   "name": "Mother Of Vermin"
+  },
+  {
+   "id": "11",
+   "name": "Miracle Rats"
+  },
+  {
+   "id": "23",
+   "name": "RABIES!"
+  },
+  {
+   "id": "7",
+   "name": "Let’sBeLegends"
+  },
+  {
+   "id": "26",
+   "name": "Accidentally Good Dinner"
+  },
+  {
+   "id": "27",
+   "name": "Knife Fight"
+  },
+  {
+   "id": "28",
+   "name": "Brainshot!"
+  },
+  {
+   "id": "2",
+   "name": "What???"
+  },
+  {
+   "id": "6",
+   "name": "Best Available Friend"
+  },
+  {
+   "id": "8",
+   "name": "He’s from somewhere."
+  },
+  {
+   "id": "9",
+   "name": "Horrorshow"
+  },
+  {
+   "id": "18",
+   "name": "Thryy Wyrd Tyyns"
+  },
+  {
+   "id": "21",
+   "name": "Jenny’s Field"
+  },
+  {
+   "id": "30",
+   "name": "Poets of Possum Springs"
+  },
+  {
+   "id": "12",
+   "name": "Dusk Stargazer"
+  },
+  {
+   "id": "29",
+   "name": "Deep Hollow Hollerers"
+  },
+  {
+   "id": "5",
+   "name": "Echoes"
+  },
+  {
+   "id": "3",
+   "name": "The End"
+  },
+  {
+   "id": "4",
+   "name": "Changing Of The Seasons"
+  },
+  {
+   "id": "16",
+   "name": "Hold Onto Anything"
+  },
+  {
+   "id": "17",
+   "name": "Make It Last"
+  },
+  {
+   "id": "22",
+   "name": "The Tooth"
+  },
+  {
+   "id": "15",
+   "name": "At The End Of Everything"
+  },
+  {
+   "id": "31",
+   "name": "Seriously?"
+  }
+ ]
+}

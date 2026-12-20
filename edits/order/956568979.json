@@ -1,0 +1,106 @@
+{
+ "name": "Need for Speed Rivals",
+ "source": "XboxDB numbered 25-achievement list zipped to sorted catalog keys 4-28. Ordered first bank, Racer/Cop rank tiers ascending with Heat/multiplier and buster feats, collector and pursuit-tech upgrades, Ford and friend feats, 500k bank, 100 Gold medals last.",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "First National"
+  },
+  {
+   "id": "15",
+   "name": "Racer Rank 5"
+  },
+  {
+   "id": "21",
+   "name": "Cop Rank 5"
+  },
+  {
+   "id": "16",
+   "name": "Racer Rank 10"
+  },
+  {
+   "id": "22",
+   "name": "Cop Rank 10"
+  },
+  {
+   "id": "6",
+   "name": "10 Heat"
+  },
+  {
+   "id": "7",
+   "name": "Multiplier"
+  },
+  {
+   "id": "9",
+   "name": "5 Buster"
+  },
+  {
+   "id": "10",
+   "name": "8 Buster"
+  },
+  {
+   "id": "17",
+   "name": "Racer Rank 20"
+  },
+  {
+   "id": "23",
+   "name": "Cop Rank 20"
+  },
+  {
+   "id": "11",
+   "name": "Lcnce n Rgstrtn pls"
+  },
+  {
+   "id": "27",
+   "name": "Deep Down, You Know You Want To"
+  },
+  {
+   "id": "28",
+   "name": "5, 4, 3, 2, Mach 1!"
+  },
+  {
+   "id": "18",
+   "name": "Racer Rank 40"
+  },
+  {
+   "id": "24",
+   "name": "Cop Rank 40"
+  },
+  {
+   "id": "20",
+   "name": "Professional Collector"
+  },
+  {
+   "id": "26",
+   "name": "Upgrade Master"
+  },
+  {
+   "id": "12",
+   "name": "Bust 50"
+  },
+  {
+   "id": "13",
+   "name": "Friendly Race"
+  },
+  {
+   "id": "14",
+   "name": "Buddy Bust"
+  },
+  {
+   "id": "8",
+   "name": "Bigger Points"
+  },
+  {
+   "id": "19",
+   "name": "Racer Rank 60"
+  },
+  {
+   "id": "25",
+   "name": "Cop Rank 60"
+  },
+  {
+   "id": "4",
+   "name": "Gold Master"
+  }
+ ]
+}

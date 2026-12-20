@@ -1,0 +1,46 @@
+{
+ "name": "PAC-MAN 256",
+ "source": "XboxDB numbered 10-achievement list matching catalog AchievementID 1-10. Ordered multiplayer and mission/score feats, fruit/ghost/dot cumulative counts, unlock and fully upgrade powerups, every powerup maxed last.",
+ "achievements": [
+  {
+   "id": "10",
+   "name": "Wakka Wakka"
+  },
+  {
+   "id": "7",
+   "name": "Mission Complete"
+  },
+  {
+   "id": "8",
+   "name": "Super 256"
+  },
+  {
+   "id": "9",
+   "name": "Multiplied Mayhem"
+  },
+  {
+   "id": "4",
+   "name": "Staying Healthy"
+  },
+  {
+   "id": "5",
+   "name": "Ghost Hunter"
+  },
+  {
+   "id": "6",
+   "name": "Dot Muncher"
+  },
+  {
+   "id": "1",
+   "name": "All Powered Up"
+  },
+  {
+   "id": "2",
+   "name": "Maximum Power"
+  },
+  {
+   "id": "3",
+   "name": "Game Over"
+  }
+ ]
+}

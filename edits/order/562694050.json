@@ -1,0 +1,82 @@
+{
+ "name": "R.B.I. Baseball 16",
+ "source": "TrueAchievements 19-achievement list zipped to catalog IDs 1-19. Natural order: single-game and online feats first, season streaks/saves/steals/complete games, Top Dog season records, postseason and World Series, 1000 RBIs last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Road Warrior"
+  },
+  {
+   "id": "15",
+   "name": "Stayin' Alive"
+  },
+  {
+   "id": "14",
+   "name": "Back-to-Back"
+  },
+  {
+   "id": "16",
+   "name": "Not Today, Partner"
+  },
+  {
+   "id": "13",
+   "name": "DH Debate"
+  },
+  {
+   "id": "12",
+   "name": "Eye on the Ball"
+  },
+  {
+   "id": "10",
+   "name": "Double Digits"
+  },
+  {
+   "id": "11",
+   "name": "Uncontainable"
+  },
+  {
+   "id": "5",
+   "name": "Aces All Around"
+  },
+  {
+   "id": "6",
+   "name": "Save One For Me!"
+  },
+  {
+   "id": "4",
+   "name": "Hot Streak"
+  },
+  {
+   "id": "8",
+   "name": "Speedster"
+  },
+  {
+   "id": "7",
+   "name": "Going the Distance"
+  },
+  {
+   "id": "17",
+   "name": "Top Dog - Home Runs"
+  },
+  {
+   "id": "18",
+   "name": "Top Dog - RBIs"
+  },
+  {
+   "id": "19",
+   "name": "Top Dog - Strikeouts"
+  },
+  {
+   "id": "3",
+   "name": "Movin' On"
+  },
+  {
+   "id": "2",
+   "name": "World Champions"
+  },
+  {
+   "id": "1",
+   "name": "R.B.I Machine"
+  }
+ ]
+}

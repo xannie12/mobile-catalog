@@ -1,0 +1,54 @@
+{
+ "name": "OlliOlli",
+ "source": "XboxDB numbered 12-achievement list zipped to catalog keys 1-12. Ordered amateur challenges, tricks/spin/combo feats, pro challenges and spots, golden boards, 1000 perfect landings/grinds, Rad Mode completion last.",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "Half Way There"
+  },
+  {
+   "id": "6",
+   "name": "Technical Master"
+  },
+  {
+   "id": "12",
+   "name": "Dizzy"
+  },
+  {
+   "id": "11",
+   "name": "Combododragon"
+  },
+  {
+   "id": "4",
+   "name": "Professionalism"
+  },
+  {
+   "id": "3",
+   "name": "Make your Mark"
+  },
+  {
+   "id": "9",
+   "name": "Hit the Spot"
+  },
+  {
+   "id": "10",
+   "name": "So Many Points"
+  },
+  {
+   "id": "2",
+   "name": "Explorer"
+  },
+  {
+   "id": "7",
+   "name": "Land Lover"
+  },
+  {
+   "id": "8",
+   "name": "Locked On"
+  },
+  {
+   "id": "1",
+   "name": "Totally Radical"
+  }
+ ]
+}

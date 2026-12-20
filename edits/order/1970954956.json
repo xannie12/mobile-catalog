@@ -1,0 +1,170 @@
+{
+ "name": "Rabbids Invasion : The Interactive TV Show",
+ "source": "TrueAchievements 41-achievement list zipped to catalog IDs 1-41; recipe EpisodeStart/TakePicture/EpisodeEnd events confirm opening mapping. Natural order: first episode/selfie and friends, zone selfies, race finish/win/margin feats, episode streaks and zone episodes, score feats, pose/object-hunt counters ascending, all races/episodes, records and ten-episode streak last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "3,2,1, Action!"
+  },
+  {
+   "id": "2",
+   "name": "First selfie!"
+  },
+  {
+   "id": "3",
+   "name": "Rabbid patience"
+  },
+  {
+   "id": "4",
+   "name": "First episode!"
+  },
+  {
+   "id": "5",
+   "name": "Two's company"
+  },
+  {
+   "id": "6",
+   "name": "Three's a crowd"
+  },
+  {
+   "id": "7",
+   "name": "Four's a party"
+  },
+  {
+   "id": "8",
+   "name": "Say UFO!"
+  },
+  {
+   "id": "9",
+   "name": "Say sticker!"
+  },
+  {
+   "id": "10",
+   "name": "Say X-Ray!"
+  },
+  {
+   "id": "11",
+   "name": "Say octopus!"
+  },
+  {
+   "id": "12",
+   "name": "Say vending machine!"
+  },
+  {
+   "id": "13",
+   "name": "Say chicken!"
+  },
+  {
+   "id": "14",
+   "name": "Up, up, and away"
+  },
+  {
+   "id": "15",
+   "name": "Fixed ideas"
+  },
+  {
+   "id": "16",
+   "name": "Finishing is what matters"
+  },
+  {
+   "id": "30",
+   "name": "Runner"
+  },
+  {
+   "id": "17",
+   "name": "Great run"
+  },
+  {
+   "id": "31",
+   "name": "Running alone"
+  },
+  {
+   "id": "18",
+   "name": "Play streak"
+  },
+  {
+   "id": "19",
+   "name": "Rabbid streak"
+  },
+  {
+   "id": "20",
+   "name": "Rabbid world!"
+  },
+  {
+   "id": "21",
+   "name": "Rabbid hundred"
+  },
+  {
+   "id": "22",
+   "name": "Tons of coins"
+  },
+  {
+   "id": "23",
+   "name": "Shared tons of coins"
+  },
+  {
+   "id": "24",
+   "name": "Rabbidly thirsty"
+  },
+  {
+   "id": "25",
+   "name": "Rabbidly tourist"
+  },
+  {
+   "id": "26",
+   "name": "Rabbidly natural"
+  },
+  {
+   "id": "27",
+   "name": "Rabbidly consumerist"
+  },
+  {
+   "id": "28",
+   "name": "Rabbidly curious"
+  },
+  {
+   "id": "29",
+   "name": "Rabbidly tanned"
+  },
+  {
+   "id": "32",
+   "name": "Tons of sweaty coins"
+  },
+  {
+   "id": "33",
+   "name": "Shared tons of sweaty coins"
+  },
+  {
+   "id": "34",
+   "name": "Flash statue"
+  },
+  {
+   "id": "35",
+   "name": "Rabbid eye"
+  },
+  {
+   "id": "36",
+   "name": "Hyper statue"
+  },
+  {
+   "id": "37",
+   "name": "Super Rabbid eye"
+  },
+  {
+   "id": "38",
+   "name": "Running Rabbid"
+  },
+  {
+   "id": "39",
+   "name": "Season complete"
+  },
+  {
+   "id": "40",
+   "name": "Record Rabbid"
+  },
+  {
+   "id": "41",
+   "name": "Raving streak"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "name": "RESIDENT EVIL REVELATIONS 2 (Episode One)",
+ "source": "XboxDB numbered 43-achievement list; catalog IDs 1-10 and 17 = list positions 1-10 and 17 (ID 17 recipe REPLACEID value 17; secret position 6 = Who Needs Fire? per TrueAchievements), confirmed by recipe tokens AwardKnifinAround (ID 9) and FudgeThemUpAchievement (ID 10). Natural order: Who Needs Fire and Line 'Em Up early, Episode One clear, Afflicted counter, BP, Revenant/knife/physical counters, Countdown, Invisible, all medals last.",
+ "achievements": [
+  {
+   "id": "6",
+   "name": "Who Needs Fire?"
+  },
+  {
+   "id": "17",
+   "name": "Line 'Em Up!"
+  },
+  {
+   "id": "1",
+   "name": "Three Women and a Barry"
+  },
+  {
+   "id": "7",
+   "name": "Cure for the Afflicted"
+  },
+  {
+   "id": "5",
+   "name": "Bounty Hunter"
+  },
+  {
+   "id": "8",
+   "name": "Revenant Reaper"
+  },
+  {
+   "id": "9",
+   "name": "Knifin' Around"
+  },
+  {
+   "id": "10",
+   "name": "Fudge Them Up!"
+  },
+  {
+   "id": "2",
+   "name": "\"Less Talking, More Walking\""
+  },
+  {
+   "id": "3",
+   "name": "\"Not Even Close to Easy\""
+  },
+  {
+   "id": "4",
+   "name": "Only Good Guys Win Medals"
+  }
+ ]
+}

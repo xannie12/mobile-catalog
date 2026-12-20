@@ -1,0 +1,150 @@
+{
+ "name": "MXGP3",
+ "source": "TrueAchievements 36-achievement list in Xbox ID order zipped to catalog ids 1-36. Ordered customization/fall/holeshot/rewind firsts, Career track wins in season order, MXGP contract and World Championship, no-fall/no-rewind/custom-team/10-holeshot/Pro Physics feats, distance tiers 50/150/300 km, all manufacturers, MXoN, 50 Grand Prix wins last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Such finesse!"
+  },
+  {
+   "id": "2",
+   "name": "Get back up"
+  },
+  {
+   "id": "3",
+   "name": "Holeshot!"
+  },
+  {
+   "id": "4",
+   "name": "D\u00e9j\u00e0 vu"
+  },
+  {
+   "id": "5",
+   "name": "Desert Marauder"
+  },
+  {
+   "id": "6",
+   "name": "The golden temple"
+  },
+  {
+   "id": "7",
+   "name": "The Flying Dutchman"
+  },
+  {
+   "id": "8",
+   "name": "Tango at Neuquen"
+  },
+  {
+   "id": "9",
+   "name": "El Mariachi"
+  },
+  {
+   "id": "10",
+   "name": "King of Kegums"
+  },
+  {
+   "id": "11",
+   "name": "Teutonic Master"
+  },
+  {
+   "id": "12",
+   "name": "Where eagles dare"
+  },
+  {
+   "id": "13",
+   "name": "Spanish royalty"
+  },
+  {
+   "id": "14",
+   "name": "Mind-blowing"
+  },
+  {
+   "id": "15",
+   "name": "Tea time"
+  },
+  {
+   "id": "16",
+   "name": "Battle of the titans"
+  },
+  {
+   "id": "17",
+   "name": "Conquering Loket"
+  },
+  {
+   "id": "18",
+   "name": "The swamp forest"
+  },
+  {
+   "id": "19",
+   "name": "The lion is free"
+  },
+  {
+   "id": "20",
+   "name": "In the land of the windmills"
+  },
+  {
+   "id": "21",
+   "name": "The whole package"
+  },
+  {
+   "id": "22",
+   "name": "Victory in the Old West"
+  },
+  {
+   "id": "34",
+   "name": "A natural talent"
+  },
+  {
+   "id": "36",
+   "name": "Undisputed champion"
+  },
+  {
+   "id": "23",
+   "name": "Perfect balance"
+  },
+  {
+   "id": "24",
+   "name": "No cheats!"
+  },
+  {
+   "id": "26",
+   "name": "Winning alliance"
+  },
+  {
+   "id": "27",
+   "name": "Eat my dust!"
+  },
+  {
+   "id": "25",
+   "name": "You're too pro"
+  },
+  {
+   "id": "30",
+   "name": "Rookie rider"
+  },
+  {
+   "id": "31",
+   "name": "Expert rider"
+  },
+  {
+   "id": "32",
+   "name": "Professional rider"
+  },
+  {
+   "id": "33",
+   "name": "My treasures"
+  },
+  {
+   "id": "28",
+   "name": "Green fire"
+  },
+  {
+   "id": "29",
+   "name": "The cock crows again"
+  },
+  {
+   "id": "35",
+   "name": "I'm unstoppable!"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "name": "Riptide GP2",
+ "source": "XboxDB numbered 23-achievement list; catalog IDs 1-23 = list positions, confirmed by recipe tokens (1Star/2Star/3StarCareer, HotLapper, Freestyler, Eliminator, Racer, freestyle point tiers, jet buyer tiers, Upgrader/MaxUpgrader, WinNoRider, EasterEgg, 200Jump, 10StuntUnlock, 20Level, Paint, SmashBridge). Natural order: first win/upgrade/paint early, stunt tiers and jet purchases ascending, career stars ascending, Champion last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "I Did It!"
+  },
+  {
+   "id": "15",
+   "name": "Mechanic"
+  },
+  {
+   "id": "22",
+   "name": "Call Me Picasso"
+  },
+  {
+   "id": "12",
+   "name": "My First Hydro Jet"
+  },
+  {
+   "id": "9",
+   "name": "Stunt Novice"
+  },
+  {
+   "id": "23",
+   "name": "Destructive Tendencies"
+  },
+  {
+   "id": "19",
+   "name": "Flying High"
+  },
+  {
+   "id": "10",
+   "name": "Stunt Expert"
+  },
+  {
+   "id": "13",
+   "name": "Enthusiast"
+  },
+  {
+   "id": "16",
+   "name": "Tricked Out"
+  },
+  {
+   "id": "17",
+   "name": "Still Counts"
+  },
+  {
+   "id": "20",
+   "name": "Freeky Stylie"
+  },
+  {
+   "id": "11",
+   "name": "Stunt Master"
+  },
+  {
+   "id": "18",
+   "name": "It's a Secret to Everybody"
+  },
+  {
+   "id": "21",
+   "name": "Seasoned Vet"
+  },
+  {
+   "id": "14",
+   "name": "Collector"
+  },
+  {
+   "id": "2",
+   "name": "Amateur"
+  },
+  {
+   "id": "7",
+   "name": "Aggressive Racer"
+  },
+  {
+   "id": "8",
+   "name": "Pro Racer"
+  },
+  {
+   "id": "5",
+   "name": "Speedy Racer"
+  },
+  {
+   "id": "6",
+   "name": "Tricky Racer"
+  },
+  {
+   "id": "3",
+   "name": "Professional"
+  },
+  {
+   "id": "4",
+   "name": "Champion"
+  }
+ ]
+}

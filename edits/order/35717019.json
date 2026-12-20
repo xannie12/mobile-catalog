@@ -1,0 +1,58 @@
+{
+ "name": "Oxenfree",
+ "source": "XboxDB numbered 13-achievement list zipped to catalog keys 1-13; secret names identified by gamerscore/rarity against TrueAchievements/guide lists (2 Thicker than Water 60G, 3 Strong Silent 100G, 9 Matchmaker, 10 You'd Just End Up Hating Each Other, 12 New Beginnings). Ordered friendly run (chasm, letters, anomalies, Matchmaker/New Beginnings, story), mean run (slap, keep apart, Firestarter, Thicker than Water), silent run last.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "It's A Me"
+  },
+  {
+   "id": "4",
+   "name": "Adler Letters, Pt. 1"
+  },
+  {
+   "id": "5",
+   "name": "Adler Letters, Pt. 2"
+  },
+  {
+   "id": "6",
+   "name": "Adler Letters, Pt. 3"
+  },
+  {
+   "id": "13",
+   "name": "Ghost Stories"
+  },
+  {
+   "id": "9",
+   "name": "Matchmaker"
+  },
+  {
+   "id": "12",
+   "name": "New Beginnings"
+  },
+  {
+   "id": "1",
+   "name": "\"This House is Clear\""
+  },
+  {
+   "id": "8",
+   "name": "Renjamin Spanklin"
+  },
+  {
+   "id": "10",
+   "name": "You'd Just End Up Hating Each Other"
+  },
+  {
+   "id": "7",
+   "name": "I'm the Firestarter"
+  },
+  {
+   "id": "2",
+   "name": "Thicker than Water"
+  },
+  {
+   "id": "3",
+   "name": "The Strong, Silent Type"
+  }
+ ]
+}

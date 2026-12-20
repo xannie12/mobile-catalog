@@ -1,0 +1,82 @@
+{
+ "name": "R.B.I. Baseball 15",
+ "source": "TrueAchievements 19-achievement list zipped to sorted catalog IDs 1,7-24. Natural order: local/single-game feats first, online feats, season RBI/All-Star and stadium tour, postseason sweep and World Series, 50 online wins and 1000 RBIs last.",
+ "achievements": [
+  {
+   "id": "7",
+   "name": "Couch Play"
+  },
+  {
+   "id": "1",
+   "name": "Thievery"
+  },
+  {
+   "id": "8",
+   "name": "Plunked"
+  },
+  {
+   "id": "9",
+   "name": "Punchout"
+  },
+  {
+   "id": "12",
+   "name": "Tater Time"
+  },
+  {
+   "id": "10",
+   "name": "Take a Seat"
+  },
+  {
+   "id": "11",
+   "name": "Classic Win"
+  },
+  {
+   "id": "19",
+   "name": "Walk Off"
+  },
+  {
+   "id": "13",
+   "name": "Salami"
+  },
+  {
+   "id": "18",
+   "name": "In Your Crawl Space"
+  },
+  {
+   "id": "17",
+   "name": "Home Run Flurry"
+  },
+  {
+   "id": "16",
+   "name": "Speed Merchant"
+  },
+  {
+   "id": "23",
+   "name": "R.B.I. Skills"
+  },
+  {
+   "id": "24",
+   "name": "Midsummer Classic"
+  },
+  {
+   "id": "20",
+   "name": "Grand Tour"
+  },
+  {
+   "id": "21",
+   "name": "Clean Sweep"
+  },
+  {
+   "id": "22",
+   "name": "World Champs"
+  },
+  {
+   "id": "14",
+   "name": "Online Ownage"
+  },
+  {
+   "id": "15",
+   "name": "R.B.I. Master"
+  }
+ ]
+}

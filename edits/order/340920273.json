@@ -1,0 +1,50 @@
+{
+ "name": "Overcooked",
+ "source": "XboxDB numbered 11-achievement list (secret names from TrueAchievements) zipped to sorted catalog keys 1-9,11,12; recipe events match (FedTheEverPeckish, StarCollected 90/60, horror/boat/space/hell/arctic/food-truck kitchens, versus, extinguish). Ordered intro, kitchen themes in campaign progression, versus, campaign completion, three stars everywhere last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Lettuce Begin"
+  },
+  {
+   "id": "12",
+   "name": "Overcooked"
+  },
+  {
+   "id": "5",
+   "name": "The Pieces I Ate (sorry)"
+  },
+  {
+   "id": "4",
+   "name": "Kitchen Nightmares"
+  },
+  {
+   "id": "9",
+   "name": "Meals on Wheels"
+  },
+  {
+   "id": "8",
+   "name": "Best Served Cold"
+  },
+  {
+   "id": "6",
+   "name": "Out of this world"
+  },
+  {
+   "id": "7",
+   "name": "Chef Flambe"
+  },
+  {
+   "id": "11",
+   "name": "Does not play well with others"
+  },
+  {
+   "id": "3",
+   "name": "Hero of Thyme"
+  },
+  {
+   "id": "2",
+   "name": "All the Trimmings"
+  }
+ ]
+}

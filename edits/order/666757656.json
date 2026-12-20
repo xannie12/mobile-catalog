@@ -1,0 +1,202 @@
+{
+ "name": "Rayman Legends",
+ "source": "XCT.live exact-title list (title 666757656, 50 achievements); catalog IDs 1-50 with ID 7 (Journey to the moon) unsupported, so ID = list position. Recipe events confirm (CageBroken, CollectibleCollectedTotal, LumsCollectedTotal, TurnipKill/Pulled, BadJoke, FlyingPunchKill, ToadFriendlyFire, RubberDucksKilled, KungFootGame, CupWon, FriendsScoresBeaten, AwesomenessLevelIncreased). Natural order: early feats and world paintings in sequence, Teensie/lock/invasion progression, Back to Origins and challenge cups, cup addicts and completion, 1M lums and competitor, Truly awesome last.",
+ "achievements": [
+  {
+   "id": "30",
+   "name": "Turnip combo"
+  },
+  {
+   "id": "22",
+   "name": "Perfect!"
+  },
+  {
+   "id": "1",
+   "name": "Barbara's Free!"
+  },
+  {
+   "id": "35",
+   "name": "Bad joke"
+  },
+  {
+   "id": "13",
+   "name": "Lucky!"
+  },
+  {
+   "id": "31",
+   "name": "Strike!"
+  },
+  {
+   "id": "2",
+   "name": "Rock that castle!"
+  },
+  {
+   "id": "28",
+   "name": "Nostalgia"
+  },
+  {
+   "id": "43",
+   "name": "Challenger!"
+  },
+  {
+   "id": "45",
+   "name": "First steps"
+  },
+  {
+   "id": "42",
+   "name": "Just kick it!"
+  },
+  {
+   "id": "3",
+   "name": "Orchestrate this!"
+  },
+  {
+   "id": "10",
+   "name": "Teensies' friend"
+  },
+  {
+   "id": "32",
+   "name": "Gardener"
+  },
+  {
+   "id": "36",
+   "name": "Shoot them up!"
+  },
+  {
+   "id": "21",
+   "name": "That was fast!"
+  },
+  {
+   "id": "4",
+   "name": "Mad world!"
+  },
+  {
+   "id": "5",
+   "name": "Splash!"
+  },
+  {
+   "id": "6",
+   "name": "Dragon Rider!"
+  },
+  {
+   "id": "9",
+   "name": "Princess savior!"
+  },
+  {
+   "id": "15",
+   "name": "We could be heroes"
+  },
+  {
+   "id": "20",
+   "name": "Invaders!"
+  },
+  {
+   "id": "23",
+   "name": "Swiped clean!"
+  },
+  {
+   "id": "8",
+   "name": "World Tour!"
+  },
+  {
+   "id": "11",
+   "name": "Teensies' hero"
+  },
+  {
+   "id": "19",
+   "name": "Master of the locks"
+  },
+  {
+   "id": "17",
+   "name": "They're so cute!"
+  },
+  {
+   "id": "33",
+   "name": "This ain't a platform!"
+  },
+  {
+   "id": "39",
+   "name": "Watch out!"
+  },
+  {
+   "id": "38",
+   "name": "Bouncing Island"
+  },
+  {
+   "id": "34",
+   "name": "Axe skater"
+  },
+  {
+   "id": "29",
+   "name": "Old school"
+  },
+  {
+   "id": "44",
+   "name": "Everywhere!"
+  },
+  {
+   "id": "46",
+   "name": "On the way to the top!"
+  },
+  {
+   "id": "47",
+   "name": "A true champion"
+  },
+  {
+   "id": "48",
+   "name": "I'm ahead!"
+  },
+  {
+   "id": "37",
+   "name": "Let him do the job"
+  },
+  {
+   "id": "41",
+   "name": "Rubber Ducks"
+  },
+  {
+   "id": "40",
+   "name": "Splinter Ray"
+  },
+  {
+   "id": "24",
+   "name": "Bronze Addict"
+  },
+  {
+   "id": "25",
+   "name": "Silver Addict"
+  },
+  {
+   "id": "26",
+   "name": "Gold Addict"
+  },
+  {
+   "id": "27",
+   "name": "Diamond Addict"
+  },
+  {
+   "id": "12",
+   "name": "The chosen one"
+  },
+  {
+   "id": "14",
+   "name": "Scratch me!"
+  },
+  {
+   "id": "18",
+   "name": "I just love them!"
+  },
+  {
+   "id": "16",
+   "name": "Sooo rich!"
+  },
+  {
+   "id": "49",
+   "name": "The competitor"
+  },
+  {
+   "id": "50",
+   "name": "Truly awesome!"
+  }
+ ]
+}

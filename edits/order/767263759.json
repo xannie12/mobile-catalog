@@ -1,0 +1,250 @@
+{
+ "name": "Rock Band 4",
+ "source": "XboxDB numbered 61-achievement list zipped to sorted catalog IDs (5-9,18-29,31-37,39-43,45-76); recipe events confirm the zip (StarsEarned, RockShopCashSpent, BonusSetsPlayedUpdated, CampaignFanShowcaseUnlocked, CampaignCompleted, RockShopAssetAwarded, SongStagePresenceEarned, PerfectDynamicFillPerformed, TripleAwesomeOnHarmony, PlayerFailed, XPLevelUpdate, InstrumentSkillUpdate). Natural order: calibration and first songs, career tour progression, skill/level tiers, Rockudrama and Rivals, disc-song mastery and Locked In last.",
+ "achievements": [
+  {
+   "id": "28",
+   "name": "Tune Up"
+  },
+  {
+   "id": "6",
+   "name": "Seeing Stars"
+  },
+  {
+   "id": "55",
+   "name": "Don't Even Need It"
+  },
+  {
+   "id": "32",
+   "name": "Duly Impressed"
+  },
+  {
+   "id": "27",
+   "name": "Gifted and Talented"
+  },
+  {
+   "id": "19",
+   "name": "Breaking Out"
+  },
+  {
+   "id": "24",
+   "name": "Local Favorite"
+  },
+  {
+   "id": "33",
+   "name": "Legend of Stage and Screen"
+  },
+  {
+   "id": "56",
+   "name": "Give It a Rest"
+  },
+  {
+   "id": "40",
+   "name": "Yeah, We Know That One"
+  },
+  {
+   "id": "41",
+   "name": "Thank You, Good Night"
+  },
+  {
+   "id": "35",
+   "name": "Off the Charts"
+  },
+  {
+   "id": "37",
+   "name": "Filling Out Nicely"
+  },
+  {
+   "id": "29",
+   "name": "Fast Learner"
+  },
+  {
+   "id": "58",
+   "name": "I Regret Nothing"
+  },
+  {
+   "id": "20",
+   "name": "Continental Drift"
+  },
+  {
+   "id": "70",
+   "name": "Setting the Bar"
+  },
+  {
+   "id": "5",
+   "name": "Well Played"
+  },
+  {
+   "id": "64",
+   "name": "Stage Presents"
+  },
+  {
+   "id": "43",
+   "name": "Just for Kicks"
+  },
+  {
+   "id": "65",
+   "name": "Wingin' It"
+  },
+  {
+   "id": "36",
+   "name": "One More Song"
+  },
+  {
+   "id": "60",
+   "name": "It's All for the Fans"
+  },
+  {
+   "id": "34",
+   "name": "Ol' Fancy Fingers McGranahan"
+  },
+  {
+   "id": "18",
+   "name": "Settle the Score"
+  },
+  {
+   "id": "48",
+   "name": "Overflowing Overdrive"
+  },
+  {
+   "id": "72",
+   "name": "Blistering Performance"
+  },
+  {
+   "id": "26",
+   "name": "Embrace Your Destiny"
+  },
+  {
+   "id": "66",
+   "name": "The Brutal Truth"
+  },
+  {
+   "id": "47",
+   "name": "In the Pocket"
+  },
+  {
+   "id": "31",
+   "name": "Smooth Cooperators"
+  },
+  {
+   "id": "25",
+   "name": "Popularity Contest"
+  },
+  {
+   "id": "63",
+   "name": "Serious Pipes"
+  },
+  {
+   "id": "49",
+   "name": "Rock Band Fan"
+  },
+  {
+   "id": "46",
+   "name": "Golden Opportunity"
+  },
+  {
+   "id": "45",
+   "name": "Leave Them Wanting More"
+  },
+  {
+   "id": "42",
+   "name": "Don't Shred on Me"
+  },
+  {
+   "id": "8",
+   "name": "Ultimate Fantasy"
+  },
+  {
+   "id": "21",
+   "name": "Tour of Booty"
+  },
+  {
+   "id": "62",
+   "name": "Set for Life"
+  },
+  {
+   "id": "39",
+   "name": "Pitch Session"
+  },
+  {
+   "id": "22",
+   "name": "No Bonus About It"
+  },
+  {
+   "id": "23",
+   "name": "Road Hard"
+  },
+  {
+   "id": "68",
+   "name": "Career-Minded"
+  },
+  {
+   "id": "7",
+   "name": "Case in Points"
+  },
+  {
+   "id": "74",
+   "name": "Crew's in Charge"
+  },
+  {
+   "id": "75",
+   "name": "All I Do Is Pin"
+  },
+  {
+   "id": "76",
+   "name": "Higher Ground"
+  },
+  {
+   "id": "69",
+   "name": "Mind Blown, No Doubt"
+  },
+  {
+   "id": "71",
+   "name": "Throne's Eye View"
+  },
+  {
+   "id": "73",
+   "name": "Untouchable"
+  },
+  {
+   "id": "67",
+   "name": "Seeing Red"
+  },
+  {
+   "id": "59",
+   "name": "I Told You I Hated This One"
+  },
+  {
+   "id": "54",
+   "name": "Creative Differences"
+  },
+  {
+   "id": "9",
+   "name": "Clothes to the Edge"
+  },
+  {
+   "id": "52",
+   "name": "Living Room Legend"
+  },
+  {
+   "id": "53",
+   "name": "All Tapped Out"
+  },
+  {
+   "id": "57",
+   "name": "Going Solo"
+  },
+  {
+   "id": "50",
+   "name": "Rock Band Master"
+  },
+  {
+   "id": "51",
+   "name": "Rock Band Immortal"
+  },
+  {
+   "id": "61",
+   "name": "Locked In"
+  }
+ ]
+}

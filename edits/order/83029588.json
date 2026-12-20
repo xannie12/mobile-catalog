@@ -1,0 +1,14 @@
+{
+ "name": "NBA LIVE 18: The One Edition",
+ "source": "TrueAchievements 29-achievement list; catalog contains only AchievementIds 1-2, the opening The One pair. Ordered create player, then complete any objective.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "The Journey Begins"
+  },
+  {
+   "id": "2",
+   "name": "Beginning to Understand"
+  }
+ ]
+}

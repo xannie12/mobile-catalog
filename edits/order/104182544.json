@@ -1,0 +1,166 @@
+{
+ "name": "Pro Evolution Soccer 2016",
+ "source": "Catalog recipe events name each achievement (ACH_FIRST_GLORY_EXHIBITION through ACH_WON_6_IN_A_ROW_IN_SUPER_STAR); exact display names verified against XboxDB/TrueAchievements 40-achievement list. Ordered exhibition/cup first wins, skills training tiers, Become a Legend career and awards, Master League progression/titles/trebles/world, online and myClub divisions, Super Star streak last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "First Glory: Exhibition"
+  },
+  {
+   "id": "2",
+   "name": "First Win: UEFA Champions League"
+  },
+  {
+   "id": "3",
+   "name": "First Win: UEFA Europa League"
+  },
+  {
+   "id": "4",
+   "name": "First Win: Copa Libertadores"
+  },
+  {
+   "id": "5",
+   "name": "First Win: Copa Sudamericana"
+  },
+  {
+   "id": "6",
+   "name": "First Win: AFC Champions League"
+  },
+  {
+   "id": "27",
+   "name": "Silver Collector: Basic"
+  },
+  {
+   "id": "28",
+   "name": "Silver Collector: Intermediate"
+  },
+  {
+   "id": "29",
+   "name": "Silver Collector: Advanced"
+  },
+  {
+   "id": "30",
+   "name": "Silver Collector: Expert"
+  },
+  {
+   "id": "7",
+   "name": "Pro Debut"
+  },
+  {
+   "id": "8",
+   "name": "League Champions"
+  },
+  {
+   "id": "9",
+   "name": "League's Best Eleven"
+  },
+  {
+   "id": "10",
+   "name": "Best European Soccer Player"
+  },
+  {
+   "id": "11",
+   "name": "Best S. American Soccer Player"
+  },
+  {
+   "id": "12",
+   "name": "Best Asian Soccer Player"
+  },
+  {
+   "id": "13",
+   "name": "World Player of the Year"
+  },
+  {
+   "id": "14",
+   "name": "First Glory: Master League"
+  },
+  {
+   "id": "15",
+   "name": "Promoted"
+  },
+  {
+   "id": "16",
+   "name": "To Pastures Anew"
+  },
+  {
+   "id": "17",
+   "name": "Champion Manager"
+  },
+  {
+   "id": "18",
+   "name": "Kings of Europe"
+  },
+  {
+   "id": "19",
+   "name": "Kings of Latin America"
+  },
+  {
+   "id": "20",
+   "name": "Ruler of Asia"
+  },
+  {
+   "id": "21",
+   "name": "European Treble Winners"
+  },
+  {
+   "id": "22",
+   "name": "Latin American Treble Winners"
+  },
+  {
+   "id": "23",
+   "name": "Asian Treble Winners"
+  },
+  {
+   "id": "24",
+   "name": "No. 1 Club"
+  },
+  {
+   "id": "25",
+   "name": "Leading the Nation"
+  },
+  {
+   "id": "26",
+   "name": "World Champions"
+  },
+  {
+   "id": "31",
+   "name": "Online Debutant"
+  },
+  {
+   "id": "32",
+   "name": "First ONLINE DIVISIONS win"
+  },
+  {
+   "id": "33",
+   "name": "Promoted in ONLINE DIVISIONS"
+  },
+  {
+   "id": "34",
+   "name": "First Glory: Competition"
+  },
+  {
+   "id": "35",
+   "name": "Best of the Bunch"
+  },
+  {
+   "id": "36",
+   "name": "myClub: First \"Divisions\" win"
+  },
+  {
+   "id": "37",
+   "name": "myClub: Promoted in Divisions"
+  },
+  {
+   "id": "38",
+   "name": "myClub: 1st Divisions (SIM) win"
+  },
+  {
+   "id": "39",
+   "name": "myClub: Divisions Promotion(SIM)"
+  },
+  {
+   "id": "40",
+   "name": "Won 6 in a row in Super Star"
+  }
+ ]
+}

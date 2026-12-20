@@ -1,0 +1,46 @@
+{
+ "name": "NBA 2K17 - The Prelude",
+ "source": "TrueAchievements 10-achievement list; catalog recipe events fix ID mapping (1 create player, 2 practice, 4 attribute upgrade=Off We Go, 5 college, 6 midnight game, 7 home debut, 8 future/draft, 9 Can't Do It Alone, 10 Represent). Ordered create/tutorial/customise/upgrade, college choice and games, Team USA, draft prep and future-plans ending.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "You've Got The Look"
+  },
+  {
+   "id": "2",
+   "name": "Practice???"
+  },
+  {
+   "id": "3",
+   "name": "The New Me"
+  },
+  {
+   "id": "4",
+   "name": "Off We Go"
+  },
+  {
+   "id": "5",
+   "name": "Higher Education"
+  },
+  {
+   "id": "6",
+   "name": "The Clock Strikes Midnight"
+  },
+  {
+   "id": "7",
+   "name": "Home Sweet Home"
+  },
+  {
+   "id": "10",
+   "name": "You Gotta Represent"
+  },
+  {
+   "id": "9",
+   "name": "Can't Do It Alone"
+  },
+  {
+   "id": "8",
+   "name": "The Future Is Bright"
+  }
+ ]
+}

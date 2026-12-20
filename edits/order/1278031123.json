@@ -1,0 +1,50 @@
+{
+ "name": "Resident Evil",
+ "source": "TrueAchievements/XCT canonical 44-achievement list; catalog holds IDs 1-11 matching list positions 1-11, confirmed by recipe tokens AwardHerbicide (ID 9) and WrittenWordisDeadAchievement (ID 10) and the same subset pattern as sibling BIOHAZARD RE:2 Z Version. Natural order: Chris story feats in sequence (Stone and Metal Object, Plant 42, Last Book Vol. 2, Lisa Trevor), then difficulty completions ascending, both-characters and knife-only, Invisible Enemy last.",
+ "achievements": [
+  {
+   "id": "8",
+   "name": "Not Just Any Object"
+  },
+  {
+   "id": "9",
+   "name": "Herbicide"
+  },
+  {
+   "id": "10",
+   "name": "Written Word is Dead"
+  },
+  {
+   "id": "11",
+   "name": "An End to a Poor Girl's Misery"
+  },
+  {
+   "id": "1",
+   "name": "Like Taking Candy from a Baby"
+  },
+  {
+   "id": "2",
+   "name": "Not in the Mood to Die"
+  },
+  {
+   "id": "3",
+   "name": "Take that, Zombies!"
+  },
+  {
+   "id": "4",
+   "name": "Oh, the Horror"
+  },
+  {
+   "id": "5",
+   "name": "We're in This Together"
+  },
+  {
+   "id": "6",
+   "name": "The Survival Horror"
+  },
+  {
+   "id": "7",
+   "name": "Ghost of a Chance"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "name": "Rise of Nations: Extended Edition",
+ "source": "XCT.live exact-title list (title 326835485, 38 achievements) zipped to catalog IDs 1-38; recipe StatsUpdate/AchievementsUpdate groups match counter vs win/campaign split. Natural order by unlock rate: early single-game feats, win-type and difficulty feats, campaigns, win counters ascending, lifetime grind counters last.",
+ "achievements": [
+  {
+   "id": "28",
+   "name": "Conqueror"
+  },
+  {
+   "id": "23",
+   "name": "Big Huge"
+  },
+  {
+   "id": "21",
+   "name": "Territory"
+  },
+  {
+   "id": "38",
+   "name": "Genius"
+  },
+  {
+   "id": "27",
+   "name": "Generous"
+  },
+  {
+   "id": "22",
+   "name": "Wonder"
+  },
+  {
+   "id": "26",
+   "name": "Ambassador"
+  },
+  {
+   "id": "29",
+   "name": "Armageddon"
+  },
+  {
+   "id": "19",
+   "name": "Knockout"
+  },
+  {
+   "id": "3",
+   "name": "Archaeologist"
+  },
+  {
+   "id": "7",
+   "name": "Economical Guru"
+  },
+  {
+   "id": "17",
+   "name": "Assassin"
+  },
+  {
+   "id": "24",
+   "name": "Student Of War"
+  },
+  {
+   "id": "25",
+   "name": "Master Of War"
+  },
+  {
+   "id": "31",
+   "name": "Supreme"
+  },
+  {
+   "id": "32",
+   "name": "Footsteps"
+  },
+  {
+   "id": "34",
+   "name": "New World"
+  },
+  {
+   "id": "35",
+   "name": "Thawed"
+  },
+  {
+   "id": "33",
+   "name": "Napoleon"
+  },
+  {
+   "id": "30",
+   "name": "Skilled"
+  },
+  {
+   "id": "18",
+   "name": "Science Nerd"
+  },
+  {
+   "id": "20",
+   "name": "Good Ear"
+  },
+  {
+   "id": "1",
+   "name": "Colonel"
+  },
+  {
+   "id": "4",
+   "name": "Brigadier"
+  },
+  {
+   "id": "5",
+   "name": "General"
+  },
+  {
+   "id": "6",
+   "name": "Field Marshal"
+  },
+  {
+   "id": "2",
+   "name": "Marco Polo"
+  },
+  {
+   "id": "36",
+   "name": "KGB Spymaster"
+  },
+  {
+   "id": "37",
+   "name": "CIA Spymaster"
+  },
+  {
+   "id": "8",
+   "name": "Tactical"
+  },
+  {
+   "id": "9",
+   "name": "Grand Architect"
+  },
+  {
+   "id": "15",
+   "name": "Decon"
+  },
+  {
+   "id": "14",
+   "name": "Air"
+  },
+  {
+   "id": "13",
+   "name": "Naval"
+  },
+  {
+   "id": "12",
+   "name": "Artillery"
+  },
+  {
+   "id": "16",
+   "name": "Sacrificer"
+  },
+  {
+   "id": "10",
+   "name": "Mass Infantry"
+  },
+  {
+   "id": "11",
+   "name": "Mass Cavalry"
+  }
+ ]
+}

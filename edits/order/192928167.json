@@ -1,0 +1,194 @@
+{
+ "name": "Rocksmith 2014",
+ "source": "XboxDB numbered 47-achievement list (4 secrets named via TrueAchievements: positions 8 Now That's Dedication, 20 Waking the Neighbors, 21 Matinee Performance, 22 Might Wanna Try Another Song, matching gamerscore/unlock rates); catalog IDs 2-48 = list position + 1. Natural order by unlock rate: soundcheck and early feats, gear/session/technique feats, mastery and Score Attack tiers, guitarcade 10M feats, missions grind last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Welcome to Rocksmith 2014"
+  },
+  {
+   "id": "3",
+   "name": "Nailed It"
+  },
+  {
+   "id": "14",
+   "name": "Marshall Gear"
+  },
+  {
+   "id": "47",
+   "name": "Not Your Favorite?"
+  },
+  {
+   "id": "48",
+   "name": "One More Song!"
+  },
+  {
+   "id": "9",
+   "name": "Now, That's Dedication"
+  },
+  {
+   "id": "8",
+   "name": "Rocksmith Is My Teacher"
+  },
+  {
+   "id": "6",
+   "name": "0.1% of the 10,000 Hour Rule"
+  },
+  {
+   "id": "44",
+   "name": "Ernie Ball's Long Streak Special"
+  },
+  {
+   "id": "4",
+   "name": "I Learned to Play a Song"
+  },
+  {
+   "id": "12",
+   "name": "I Know Chords"
+  },
+  {
+   "id": "15",
+   "name": "Orange Gear"
+  },
+  {
+   "id": "22",
+   "name": "Matinee Performance"
+  },
+  {
+   "id": "10",
+   "name": "I Know Guitar Techniques"
+  },
+  {
+   "id": "17",
+   "name": "Ready to Session"
+  },
+  {
+   "id": "21",
+   "name": "Waking the Neighbors"
+  },
+  {
+   "id": "40",
+   "name": "Perfect Game (Easy)"
+  },
+  {
+   "id": "16",
+   "name": "Eden Gear"
+  },
+  {
+   "id": "38",
+   "name": "Proved It\u2026"
+  },
+  {
+   "id": "41",
+   "name": "Perfect Game (Medium)"
+  },
+  {
+   "id": "42",
+   "name": "Perfect Game Hard"
+  },
+  {
+   "id": "19",
+   "name": "Jam-a-thon"
+  },
+  {
+   "id": "11",
+   "name": "I Know Bass Techniques"
+  },
+  {
+   "id": "18",
+   "name": "Epic Session"
+  },
+  {
+   "id": "13",
+   "name": "Try It, You Might Like It"
+  },
+  {
+   "id": "5",
+   "name": "I Learned to Play 10 Songs"
+  },
+  {
+   "id": "7",
+   "name": "0.25% of the 10,000 Hour Rule"
+  },
+  {
+   "id": "23",
+   "name": "Might Wanna Try Another Song!"
+  },
+  {
+   "id": "28",
+   "name": "Return of the Strings"
+  },
+  {
+   "id": "43",
+   "name": "Perfectly Perfect Game (Master)"
+  },
+  {
+   "id": "24",
+   "name": "Who Needs a Dog?"
+  },
+  {
+   "id": "34",
+   "name": "Getting Served"
+  },
+  {
+   "id": "36",
+   "name": "Destroyed Score Attack (Medium)"
+  },
+  {
+   "id": "37",
+   "name": "Demolished Score Attack (Hard)"
+  },
+  {
+   "id": "35",
+   "name": "Pwned Score Attack (Easy)"
+  },
+  {
+   "id": "45",
+   "name": "Mission 214"
+  },
+  {
+   "id": "20",
+   "name": "Playing the Field"
+  },
+  {
+   "id": "25",
+   "name": "Blowhole Surfers"
+  },
+  {
+   "id": "27",
+   "name": "Fellowship of the Strings"
+  },
+  {
+   "id": "26",
+   "name": "Thank God Your Safe"
+  },
+  {
+   "id": "31",
+   "name": "Bells but No Whistles"
+  },
+  {
+   "id": "29",
+   "name": "You're All Clear, Kid!"
+  },
+  {
+   "id": "33",
+   "name": "The Lost Arch"
+  },
+  {
+   "id": "32",
+   "name": "Pacific Coast Noteway"
+  },
+  {
+   "id": "30",
+   "name": "Note Track"
+  },
+  {
+   "id": "39",
+   "name": "\u2026and It Wasn't a Fluke"
+  },
+  {
+   "id": "46",
+   "name": "Hitting .500"
+  }
+ ]
+}

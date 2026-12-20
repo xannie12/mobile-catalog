@@ -1,0 +1,54 @@
+{
+ "name": "Pixel Piracy",
+ "source": "XboxDB numbered 12-achievement list matching catalog keys 1-12 and recipe events (legendary encounter/defeat, poop deck, sail, named crew, diapers, sails, all legendaries, crew size, kills, treasure, gold). Ordered sail/ship feats, crew growth, first legendary, treasure/gold/kill totals, 50 sails and all legendary ships last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Setting Sail"
+  },
+  {
+   "id": "3",
+   "name": "POOPdeck..."
+  },
+  {
+   "id": "6",
+   "name": "The Diaper Brotherhood"
+  },
+  {
+   "id": "9",
+   "name": "I'm a mighty pirate!"
+  },
+  {
+   "id": "5",
+   "name": "Meta!"
+  },
+  {
+   "id": "1",
+   "name": "LEGEN - Wait for it...."
+  },
+  {
+   "id": "2",
+   "name": "- DARY!"
+  },
+  {
+   "id": "11",
+   "name": "Treasure hunter"
+  },
+  {
+   "id": "12",
+   "name": "GOLDEN"
+  },
+  {
+   "id": "10",
+   "name": "I see dead pixels"
+  },
+  {
+   "id": "7",
+   "name": "Around the World"
+  },
+  {
+   "id": "8",
+   "name": "Beat the game... for now?"
+  }
+ ]
+}

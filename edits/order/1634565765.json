@@ -1,0 +1,14 @@
+{
+ "name": "NHL™ 94 REWIND",
+ "source": "XboxDB numbered list for the full 11-achievement game; catalog contains only AchievementIds 1-2. Ordered pull-goalie comeback win, then Stanley Cup win.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Strategic mastermind"
+  },
+  {
+   "id": "1",
+   "name": "My name in silver"
+  }
+ ]
+}

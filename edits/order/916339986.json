@@ -1,0 +1,110 @@
+{
+ "name": "Party Hard",
+ "source": "XboxDB numbered 26-achievement list zipped to sorted catalog keys 12-37; recipe SetAch events match each entry in sequence. Ordered start/cop escape/dance, kill-streak tiers and method feats, casino and level-style feats, campaign completion, 1000 kills/100 plays/100 deaths grinds, all achievements last.",
+ "achievements": [
+  {
+   "id": "12",
+   "name": "Start Party Hard"
+  },
+  {
+   "id": "37",
+   "name": "Catch me if you can"
+  },
+  {
+   "id": "28",
+   "name": "I'm sexy and I know it!"
+  },
+  {
+   "id": "18",
+   "name": "Murderer"
+  },
+  {
+   "id": "19",
+   "name": "Slayer"
+  },
+  {
+   "id": "20",
+   "name": "Hellhound"
+  },
+  {
+   "id": "23",
+   "name": "Hey, Stop!"
+  },
+  {
+   "id": "15",
+   "name": "Wait, It Will Be Fun"
+  },
+  {
+   "id": "16",
+   "name": "Garbage Collector"
+  },
+  {
+   "id": "17",
+   "name": "Engineer"
+  },
+  {
+   "id": "29",
+   "name": "Sweet dreams"
+  },
+  {
+   "id": "33",
+   "name": "Venomous rush"
+  },
+  {
+   "id": "32",
+   "name": "Rider on the storm"
+  },
+  {
+   "id": "30",
+   "name": "Jockey"
+  },
+  {
+   "id": "24",
+   "name": "Retribution"
+  },
+  {
+   "id": "26",
+   "name": "Loser"
+  },
+  {
+   "id": "31",
+   "name": "Runner"
+  },
+  {
+   "id": "36",
+   "name": "Ninja"
+  },
+  {
+   "id": "35",
+   "name": "Shadow master"
+  },
+  {
+   "id": "34",
+   "name": "Cunning"
+  },
+  {
+   "id": "21",
+   "name": "Chase breakers"
+  },
+  {
+   "id": "25",
+   "name": "Mmmaniac!"
+  },
+  {
+   "id": "14",
+   "name": "Butcher"
+  },
+  {
+   "id": "13",
+   "name": "Clubber"
+  },
+  {
+   "id": "22",
+   "name": "Unbowed"
+  },
+  {
+   "id": "27",
+   "name": "Lol, Really?"
+  }
+ ]
+}

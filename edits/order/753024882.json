@@ -1,0 +1,234 @@
+{
+ "name": "Red Faction Guerrilla Re-Mars-tered",
+ "source": "XboxDB numbered 57-achievement list zipped to catalog IDs 1-57 (recipes are generic UpdateAchievement events). Natural order: tutorial and sector liberation in sequence with Guerrilla Action tiers and campaign counters interleaved, Demons of the Badlands DLC, collectibles and Pro times, Wrecking Crew, multiplayer, Revolutionary and unlock-all last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Welcoming Committee"
+  },
+  {
+   "id": "3",
+   "name": "Martian Tea Party"
+  },
+  {
+   "id": "10",
+   "name": "Insurgent"
+  },
+  {
+   "id": "4",
+   "name": "Spread the Word"
+  },
+  {
+   "id": "20",
+   "name": "One Man Army"
+  },
+  {
+   "id": "24",
+   "name": "Tank Buster"
+  },
+  {
+   "id": "26",
+   "name": "Coming Down!"
+  },
+  {
+   "id": "14",
+   "name": "Clean and Righteous!"
+  },
+  {
+   "id": "5",
+   "name": "Death From Above"
+  },
+  {
+   "id": "25",
+   "name": "Best Friends Forever"
+  },
+  {
+   "id": "6",
+   "name": "Friendly Skies"
+  },
+  {
+   "id": "11",
+   "name": "Guerrilla"
+  },
+  {
+   "id": "7",
+   "name": "Don't Tread On Me"
+  },
+  {
+   "id": "23",
+   "name": "Power to the People"
+  },
+  {
+   "id": "8",
+   "name": "Coup D'etat"
+  },
+  {
+   "id": "9",
+   "name": "Red Dawn"
+  },
+  {
+   "id": "21",
+   "name": "Disaster Area"
+  },
+  {
+   "id": "12",
+   "name": "Freedom Fighter"
+  },
+  {
+   "id": "27",
+   "name": "Freed Space"
+  },
+  {
+   "id": "48",
+   "name": "Bound By Blood"
+  },
+  {
+   "id": "49",
+   "name": "Family Vengeance"
+  },
+  {
+   "id": "50",
+   "name": "A Greater Purpose"
+  },
+  {
+   "id": "55",
+   "name": "Purge the Valley"
+  },
+  {
+   "id": "54",
+   "name": "Structural Integrity"
+  },
+  {
+   "id": "53",
+   "name": "Mobile Bombs"
+  },
+  {
+   "id": "51",
+   "name": "Deliverance Defender"
+  },
+  {
+   "id": "45",
+   "name": "Party Time"
+  },
+  {
+   "id": "19",
+   "name": "Free Your Mind"
+  },
+  {
+   "id": "22",
+   "name": "Broken Supply Line"
+  },
+  {
+   "id": "17",
+   "name": "Lost Memories"
+  },
+  {
+   "id": "18",
+   "name": "Working the Land"
+  },
+  {
+   "id": "16",
+   "name": "Got Any Fingers Left?"
+  },
+  {
+   "id": "15",
+   "name": "Warp Speed"
+  },
+  {
+   "id": "52",
+   "name": "Tumbling Down"
+  },
+  {
+   "id": "56",
+   "name": "Ares' Bloodlust"
+  },
+  {
+   "id": "57",
+   "name": "The Power of One"
+  },
+  {
+   "id": "46",
+   "name": "Can't Get Enough"
+  },
+  {
+   "id": "47",
+   "name": "Wrecking Ball"
+  },
+  {
+   "id": "28",
+   "name": "Just the Beginning"
+  },
+  {
+   "id": "29",
+   "name": "Start of Something Special"
+  },
+  {
+   "id": "30",
+   "name": "Doing Your Part"
+  },
+  {
+   "id": "31",
+   "name": "Juggernaut"
+  },
+  {
+   "id": "32",
+   "name": "Doozer"
+  },
+  {
+   "id": "37",
+   "name": "Field Tested"
+  },
+  {
+   "id": "33",
+   "name": "Grab Some Popcorn"
+  },
+  {
+   "id": "34",
+   "name": "Try Anything Once"
+  },
+  {
+   "id": "40",
+   "name": "Experimenter"
+  },
+  {
+   "id": "35",
+   "name": "Check Your Map"
+  },
+  {
+   "id": "36",
+   "name": "Tools of the Trade"
+  },
+  {
+   "id": "41",
+   "name": "Detective"
+  },
+  {
+   "id": "44",
+   "name": "The High and Mighty"
+  },
+  {
+   "id": "42",
+   "name": "Mad Genius"
+  },
+  {
+   "id": "43",
+   "name": "Jack of all Trades"
+  },
+  {
+   "id": "38",
+   "name": "Battle Scarred"
+  },
+  {
+   "id": "13",
+   "name": "Revolutionary"
+  },
+  {
+   "id": "39",
+   "name": "Topher Would Be Proud"
+  },
+  {
+   "id": "1",
+   "name": "Red Faction Guerrilla Re-Mars-tered"
+  }
+ ]
+}

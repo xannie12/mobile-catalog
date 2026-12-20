@@ -1,0 +1,14 @@
+{
+ "name": "Madden NFL 15",
+ "source": "XCT.live 38-achievement Xbox One list; catalog (ElectronicArtsMobile.MaddenNFL15) supports only AchievementIds 1-2 = Seasoned Veteran, Ryan Tannehill Legacy Award. Ordered legacy score 40 first, then MUT Seasons win.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Ryan Tannehill Legacy Award"
+  },
+  {
+   "id": "1",
+   "name": "Seasoned Veteran"
+  }
+ ]
+}

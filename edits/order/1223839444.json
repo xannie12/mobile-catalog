@@ -1,0 +1,206 @@
+{
+ "name": "RIDE",
+ "source": "XboxDB numbered 50-achievement list zipped to catalog IDs 1-50 (recipes are generic AchievementUnlocked events). Natural order by World Tour progression and unlock rate: enter tour, early feats, brand purchases, ranking tiers ascending, Elite Trophies, Best in the World, online grind and 50-bike Collector last.",
+ "achievements": [
+  {
+   "id": "22",
+   "name": "This is Ride!"
+  },
+  {
+   "id": "31",
+   "name": "They used to call me McFly"
+  },
+  {
+   "id": "34",
+   "name": "Men at work"
+  },
+  {
+   "id": "40",
+   "name": "Personal touch"
+  },
+  {
+   "id": "23",
+   "name": "Starting from the bottom"
+  },
+  {
+   "id": "33",
+   "name": "A ghost has appeared"
+  },
+  {
+   "id": "32",
+   "name": "Try and get me"
+  },
+  {
+   "id": "30",
+   "name": "For the fans"
+  },
+  {
+   "id": "41",
+   "name": "Swag!"
+  },
+  {
+   "id": "5",
+   "name": "Bite my dust!"
+  },
+  {
+   "id": "35",
+   "name": "Admiring"
+  },
+  {
+   "id": "24",
+   "name": "Step by step"
+  },
+  {
+   "id": "12",
+   "name": "True red passion"
+  },
+  {
+   "id": "14",
+   "name": "I'm a Ninja not a turtle"
+  },
+  {
+   "id": "42",
+   "name": "Half you, half me"
+  },
+  {
+   "id": "16",
+   "name": "Italian Motorcycle Art"
+  },
+  {
+   "id": "20",
+   "name": "Rev up your heart"
+  },
+  {
+   "id": "17",
+   "name": "The Way of Life"
+  },
+  {
+   "id": "13",
+   "name": "The power of a dream"
+  },
+  {
+   "id": "15",
+   "name": "I'm ready to race"
+  },
+  {
+   "id": "11",
+   "name": "Ultimate riding machine"
+  },
+  {
+   "id": "9",
+   "name": "Be a racer"
+  },
+  {
+   "id": "6",
+   "name": "Against the clock"
+  },
+  {
+   "id": "25",
+   "name": "Top 100"
+  },
+  {
+   "id": "7",
+   "name": "Give way!"
+  },
+  {
+   "id": "4",
+   "name": "Tag Team"
+  },
+  {
+   "id": "37",
+   "name": "Just the beginning"
+  },
+  {
+   "id": "39",
+   "name": "The Aristocrat"
+  },
+  {
+   "id": "36",
+   "name": "One bike leads to another"
+  },
+  {
+   "id": "29",
+   "name": "Monocycle"
+  },
+  {
+   "id": "26",
+   "name": "Keep Going!"
+  },
+  {
+   "id": "27",
+   "name": "High Society"
+  },
+  {
+   "id": "28",
+   "name": "Top 10"
+  },
+  {
+   "id": "44",
+   "name": "Halfway"
+  },
+  {
+   "id": "38",
+   "name": "Spacious garage"
+  },
+  {
+   "id": "18",
+   "name": "British Pride"
+  },
+  {
+   "id": "8",
+   "name": "Durable"
+  },
+  {
+   "id": "1",
+   "name": "Connection"
+  },
+  {
+   "id": "10",
+   "name": "Handmade perfection"
+  },
+  {
+   "id": "3",
+   "name": "Friends will be friends"
+  },
+  {
+   "id": "21",
+   "name": "American Muscles"
+  },
+  {
+   "id": "19",
+   "name": "Electrifying"
+  },
+  {
+   "id": "50",
+   "name": "Moneybags"
+  },
+  {
+   "id": "45",
+   "name": "I've lost count"
+  },
+  {
+   "id": "47",
+   "name": "Last one, I swear!"
+  },
+  {
+   "id": "2",
+   "name": "Digital Championship"
+  },
+  {
+   "id": "49",
+   "name": "Best in the World"
+  },
+  {
+   "id": "48",
+   "name": "The world is yours"
+  },
+  {
+   "id": "46",
+   "name": "The Collector"
+  },
+  {
+   "id": "43",
+   "name": "It's better with friends"
+  }
+ ]
+}

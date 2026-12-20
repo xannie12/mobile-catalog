@@ -1,0 +1,146 @@
+{
+ "name": "Ride 2",
+ "source": "XboxDB numbered 35-achievement list zipped to catalog IDs 1-35 (recipes are generic AchievementUnlocked events). Natural order by World Tour progression and unlock rate: rewind/badge/distance early, event-type wins, championship and Best in the world, bike collection ascending, online and Ride Bonus grinds last.",
+ "achievements": [
+  {
+   "id": "35",
+   "name": "Time Traveler"
+  },
+  {
+   "id": "14",
+   "name": "You can call me..."
+  },
+  {
+   "id": "32",
+   "name": "Good start"
+  },
+  {
+   "id": "22",
+   "name": "Boosted"
+  },
+  {
+   "id": "17",
+   "name": "Try and catch me!"
+  },
+  {
+   "id": "13",
+   "name": "The longest track"
+  },
+  {
+   "id": "12",
+   "name": "Slippery victory"
+  },
+  {
+   "id": "33",
+   "name": "You can\u2019t stop me"
+  },
+  {
+   "id": "16",
+   "name": "On your toes"
+  },
+  {
+   "id": "4",
+   "name": "Supermoto Winner"
+  },
+  {
+   "id": "15",
+   "name": "Precarious balance"
+  },
+  {
+   "id": "7",
+   "name": "Lightning start"
+  },
+  {
+   "id": "8",
+   "name": "There\u2019s no time to lose!"
+  },
+  {
+   "id": "34",
+   "name": "It\u2019s a long road"
+  },
+  {
+   "id": "6",
+   "name": "Brothers"
+  },
+  {
+   "id": "9",
+   "name": "It's crowded here"
+  },
+  {
+   "id": "11",
+   "name": "Track Duel"
+  },
+  {
+   "id": "19",
+   "name": "Top or bottom?"
+  },
+  {
+   "id": "5",
+   "name": "No mistakes allowed"
+  },
+  {
+   "id": "23",
+   "name": "Try and beat this!"
+  },
+  {
+   "id": "29",
+   "name": "20 wheels"
+  },
+  {
+   "id": "10",
+   "name": "Durable"
+  },
+  {
+   "id": "28",
+   "name": "Championship completed"
+  },
+  {
+   "id": "27",
+   "name": "Best in the world"
+  },
+  {
+   "id": "20",
+   "name": "Team battle"
+  },
+  {
+   "id": "1",
+   "name": "Hello World!"
+  },
+  {
+   "id": "24",
+   "name": "Slightly better"
+  },
+  {
+   "id": "30",
+   "name": "50 wheels"
+  },
+  {
+   "id": "31",
+   "name": "100 wheels"
+  },
+  {
+   "id": "21",
+   "name": "Team number 1"
+  },
+  {
+   "id": "18",
+   "name": "See you tomorrow"
+  },
+  {
+   "id": "2",
+   "name": "Online Champion"
+  },
+  {
+   "id": "3",
+   "name": "Online Maestro"
+  },
+  {
+   "id": "25",
+   "name": "Decidedly better"
+  },
+  {
+   "id": "26",
+   "name": "The best"
+  }
+ ]
+}

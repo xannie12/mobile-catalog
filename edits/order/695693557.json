@@ -1,0 +1,102 @@
+{
+ "name": "Riptide GP: Renegade",
+ "source": "XboxDB numbered 24-achievement list zipped to catalog IDs 1-24 (recipes carry ACH_1-ACH_24/Ach01-Ach24 tokens matching position). Natural order by career progression and unlock rate: first-place event types, level tiers ascending, sidequest bosses, Avenger, all-events feats and Easter Bunny last.",
+ "achievements": [
+  {
+   "id": "19",
+   "name": "Racer"
+  },
+  {
+   "id": "11",
+   "name": "Rookie"
+  },
+  {
+   "id": "21",
+   "name": "Gatemaster"
+  },
+  {
+   "id": "22",
+   "name": "Survivor"
+  },
+  {
+   "id": "1",
+   "name": "Start the Hunt"
+  },
+  {
+   "id": "3",
+   "name": "Mechanic"
+  },
+  {
+   "id": "12",
+   "name": "Pro"
+  },
+  {
+   "id": "20",
+   "name": "Stunter"
+  },
+  {
+   "id": "23",
+   "name": "Champion"
+  },
+  {
+   "id": "13",
+   "name": "Veteran"
+  },
+  {
+   "id": "4",
+   "name": "Rogue Wave"
+  },
+  {
+   "id": "9",
+   "name": "Collector"
+  },
+  {
+   "id": "14",
+   "name": "Renegade"
+  },
+  {
+   "id": "8",
+   "name": "Hax0r"
+  },
+  {
+   "id": "16",
+   "name": "Reckless"
+  },
+  {
+   "id": "5",
+   "name": "Avenger"
+  },
+  {
+   "id": "24",
+   "name": "Five-O"
+  },
+  {
+   "id": "10",
+   "name": "Hoarder"
+  },
+  {
+   "id": "15",
+   "name": "Lumberjack"
+  },
+  {
+   "id": "18",
+   "name": "Vandal"
+  },
+  {
+   "id": "17",
+   "name": "Spy Master"
+  },
+  {
+   "id": "6",
+   "name": "Impressive"
+  },
+  {
+   "id": "7",
+   "name": "Elite"
+  },
+  {
+   "id": "2",
+   "name": "Easter Bunny"
+  }
+ ]
+}

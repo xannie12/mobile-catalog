@@ -1,0 +1,314 @@
+{
+ "name": "Rocket League\u00ae",
+ "source": "XboxDB numbered 77-achievement list; catalog ID 1 = Friendly and IDs 31-106 = list positions 2-77 (ID = position + 29), confirmed by recipe tokens naming nearly every achievement (KnowTheDrill, Tinkerer, SinglesClub, FeatherinYourRecap, HotShotPartTwo, MarcusVMasterChief, RocketGenocider, Buckminsterx10, ComingOnStrong, BestOfTheBunch, etc.). Natural order by unlock rate: first goal and mode wins, counters and customization, season/club/tournament feats, DLC arena feats and rarest last.",
+ "achievements": [
+  {
+   "id": "31",
+   "name": "First-Timer"
+  },
+  {
+   "id": "33",
+   "name": "Tinkerer"
+  },
+  {
+   "id": "36",
+   "name": "Triple-Threat"
+  },
+  {
+   "id": "42",
+   "name": "Clean Sheet"
+  },
+  {
+   "id": "38",
+   "name": "Pick-Me Up"
+  },
+  {
+   "id": "48",
+   "name": "Turbocharger"
+  },
+  {
+   "id": "47",
+   "name": "Wall-Crawler"
+  },
+  {
+   "id": "35",
+   "name": "Double Up"
+  },
+  {
+   "id": "41",
+   "name": "Winner"
+  },
+  {
+   "id": "49",
+   "name": "Traveler"
+  },
+  {
+   "id": "34",
+   "name": "Singles Club"
+  },
+  {
+   "id": "96",
+   "name": "Good Times"
+  },
+  {
+   "id": "51",
+   "name": "Minute to Win It"
+  },
+  {
+   "id": "53",
+   "name": "Helen's Pride"
+  },
+  {
+   "id": "52",
+   "name": "Pitch Veteran"
+  },
+  {
+   "id": "54",
+   "name": "Still A Show-Off"
+  },
+  {
+   "id": "59",
+   "name": "Barras Bravas"
+  },
+  {
+   "id": "37",
+   "name": "All Fours"
+  },
+  {
+   "id": "1",
+   "name": "Friendly"
+  },
+  {
+   "id": "46",
+   "name": "Nice Hat"
+  },
+  {
+   "id": "56",
+   "name": "Break Shot"
+  },
+  {
+   "id": "83",
+   "name": "Trifecta"
+  },
+  {
+   "id": "82",
+   "name": "GG"
+  },
+  {
+   "id": "71",
+   "name": "Battle-Car Collector"
+  },
+  {
+   "id": "50",
+   "name": "Grease Monkey"
+  },
+  {
+   "id": "57",
+   "name": "Drops in the Bucket"
+  },
+  {
+   "id": "100",
+   "name": "Coming On Strong"
+  },
+  {
+   "id": "32",
+   "name": "Know the Drill"
+  },
+  {
+   "id": "79",
+   "name": "Budding Artist"
+  },
+  {
+   "id": "60",
+   "name": "Super Victorious"
+  },
+  {
+   "id": "63",
+   "name": "Rider's Block"
+  },
+  {
+   "id": "72",
+   "name": "Far, Far Away..."
+  },
+  {
+   "id": "67",
+   "name": "Sky High"
+  },
+  {
+   "id": "84",
+   "name": "Infinite Power!"
+  },
+  {
+   "id": "44",
+   "name": "Throwback"
+  },
+  {
+   "id": "55",
+   "name": "Speed Demon"
+  },
+  {
+   "id": "95",
+   "name": "Storm Trooper"
+  },
+  {
+   "id": "73",
+   "name": "Stocked"
+  },
+  {
+   "id": "64",
+   "name": "The Streak"
+  },
+  {
+   "id": "91",
+   "name": "Brave the Elements"
+  },
+  {
+   "id": "99",
+   "name": "Rank Up"
+  },
+  {
+   "id": "101",
+   "name": "Join the Club!"
+  },
+  {
+   "id": "45",
+   "name": "Psycho-Master Exploder"
+  },
+  {
+   "id": "98",
+   "name": "Trade Secret"
+  },
+  {
+   "id": "43",
+   "name": "Hot Shot, Part Two"
+  },
+  {
+   "id": "40",
+   "name": "Perfect Start"
+  },
+  {
+   "id": "102",
+   "name": "Together is Better"
+  },
+  {
+   "id": "103",
+   "name": "New Challenger"
+  },
+  {
+   "id": "97",
+   "name": "New Profile Who This?"
+  },
+  {
+   "id": "80",
+   "name": "One Better"
+  },
+  {
+   "id": "66",
+   "name": "Drill Sergeant"
+  },
+  {
+   "id": "75",
+   "name": "Icing the Cake"
+  },
+  {
+   "id": "74",
+   "name": "Mad Scientist"
+  },
+  {
+   "id": "104",
+   "name": "People Person"
+  },
+  {
+   "id": "105",
+   "name": "Squad Goals"
+  },
+  {
+   "id": "39",
+   "name": "Feather in Your Recap"
+  },
+  {
+   "id": "106",
+   "name": "Best of the Bunch"
+  },
+  {
+   "id": "92",
+   "name": "Damage Control"
+  },
+  {
+   "id": "76",
+   "name": "Left Wing, Right Wing"
+  },
+  {
+   "id": "81",
+   "name": "Certifiable"
+  },
+  {
+   "id": "85",
+   "name": "Stopped Cold"
+  },
+  {
+   "id": "62",
+   "name": "Team Player"
+  },
+  {
+   "id": "93",
+   "name": "Full Course"
+  },
+  {
+   "id": "87",
+   "name": "Get Up, Mr. Bubbles!"
+  },
+  {
+   "id": "77",
+   "name": "Fast Break"
+  },
+  {
+   "id": "94",
+   "name": "Buckminster x10"
+  },
+  {
+   "id": "65",
+   "name": "Rocketeer"
+  },
+  {
+   "id": "78",
+   "name": "Buzzer Beater"
+  },
+  {
+   "id": "89",
+   "name": "Registered Voter"
+  },
+  {
+   "id": "70",
+   "name": "Champion"
+  },
+  {
+   "id": "86",
+   "name": "Sea Turtle"
+  },
+  {
+   "id": "90",
+   "name": "Metaverse"
+  },
+  {
+   "id": "58",
+   "name": "Battle of Heroes"
+  },
+  {
+   "id": "68",
+   "name": "Survival of the Fittest"
+  },
+  {
+   "id": "69",
+   "name": "Heartbreaker"
+  },
+  {
+   "id": "61",
+   "name": "SARPBC Forever"
+  },
+  {
+   "id": "88",
+   "name": "Rocket Genocider"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "name": "resident evil 4 (2005)",
+ "source": "XboxDB numbered 12-achievement list; catalog IDs 1-11 = list positions 1-11, confirmed by recipe tokens AwardWereGoingHome (ID 9) and AHeartofSteelAchievement (ID 10). Natural order: story bosses in sequence (Del Lago feat after El Gigante rescue order by chapter), Saddler, bottle caps, Professional clear last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "It Begins With a Ring"
+  },
+  {
+   "id": "3",
+   "name": "A Rock and a Hard Place"
+  },
+  {
+   "id": "2",
+   "name": "Do Not Shoot the Water!"
+  },
+  {
+   "id": "4",
+   "name": "Secure the Ballistics"
+  },
+  {
+   "id": "5",
+   "name": "A Bloodline Severed"
+  },
+  {
+   "id": "6",
+   "name": "A Terrifying Assassin"
+  },
+  {
+   "id": "7",
+   "name": "The Castellan Falls"
+  },
+  {
+   "id": "8",
+   "name": "The Ties That Bind"
+  },
+  {
+   "id": "9",
+   "name": "We're Going Home"
+  },
+  {
+   "id": "11",
+   "name": "What Are They Worth?"
+  },
+  {
+   "id": "10",
+   "name": "A Heart of Steel"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "name": "PUBG: BATTLEGROUNDS",
+ "source": "XboxDB numbered 37-achievement list zipped to sorted catalog IDs 15-40,62-72; recipe ACHIEVE004-036 tokens and Win/Kill/AirplaneJump event groups confirm mapping. Natural order by unlock rate with kill-tier chains ascending (Blood/Devil/Collateral, CQB/Marksman/Nade Novice-Expert-Master), wins and Top 10 feats interleaved, 1000-kill and rarest weapon feats last.",
+ "achievements": [
+  {
+   "id": "33",
+   "name": "Blood on My Hands"
+  },
+  {
+   "id": "32",
+   "name": "Devil Inside Me"
+  },
+  {
+   "id": "70",
+   "name": "You Complete Me"
+  },
+  {
+   "id": "20",
+   "name": "Pacifist"
+  },
+  {
+   "id": "66",
+   "name": "Guardian Angel"
+  },
+  {
+   "id": "72",
+   "name": "Health Junkie"
+  },
+  {
+   "id": "18",
+   "name": "Fantastic Four"
+  },
+  {
+   "id": "16",
+   "name": "Winner Winner Chicken Dinner!"
+  },
+  {
+   "id": "35",
+   "name": "Killing Spree"
+  },
+  {
+   "id": "64",
+   "name": "Airborne"
+  },
+  {
+   "id": "31",
+   "name": "Collateral Damage"
+  },
+  {
+   "id": "26",
+   "name": "Marksman Novice"
+  },
+  {
+   "id": "19",
+   "name": "Top 10"
+  },
+  {
+   "id": "17",
+   "name": "Dynamic Duo"
+  },
+  {
+   "id": "38",
+   "name": "First Blood"
+  },
+  {
+   "id": "23",
+   "name": "CQB Novice"
+  },
+  {
+   "id": "63",
+   "name": "Now You See Me, Now You Don't"
+  },
+  {
+   "id": "25",
+   "name": "Marksman Expert"
+  },
+  {
+   "id": "15",
+   "name": "Last Survivor"
+  },
+  {
+   "id": "22",
+   "name": "CQB Expert"
+  },
+  {
+   "id": "40",
+   "name": "First Come, First Served"
+  },
+  {
+   "id": "24",
+   "name": "Marksman Master"
+  },
+  {
+   "id": "67",
+   "name": "Ghost"
+  },
+  {
+   "id": "37",
+   "name": "Okay, Now I'm Ready"
+  },
+  {
+   "id": "30",
+   "name": "Long and Winding Road"
+  },
+  {
+   "id": "36",
+   "name": "Trigonometry Novice"
+  },
+  {
+   "id": "62",
+   "name": "Agent 48"
+  },
+  {
+   "id": "68",
+   "name": "Don't Pan Me Bro!"
+  },
+  {
+   "id": "71",
+   "name": "Cruising with the Enemy"
+  },
+  {
+   "id": "29",
+   "name": "Nade King Novice"
+  },
+  {
+   "id": "21",
+   "name": "CQB Master"
+  },
+  {
+   "id": "69",
+   "name": "Fast and Furious"
+  },
+  {
+   "id": "28",
+   "name": "Nade King Expert"
+  },
+  {
+   "id": "34",
+   "name": "The First Rule Is\u2026"
+  },
+  {
+   "id": "65",
+   "name": "Fury Road"
+  },
+  {
+   "id": "27",
+   "name": "Nade King Master"
+  },
+  {
+   "id": "39",
+   "name": "Shoot the Knee"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "name": "RESIDENT EVIL 7 biohazard",
+ "source": "Transferred from sibling BIOHAZARD 7 resident evil order file (298354887) by recipe code: Achievement_01-37 and Achievement_chp7_01-13 codes are identical at the same IDs; End of Zoe/Not a Hero codes shift by one (chp9_03-06 at IDs 60-63, chp8_01-02 at IDs 64-65), remapped accordingly. Natural order preserved from sibling: campaign progression, endings/difficulty, Banned Footage, End of Zoe, Not a Hero.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "She's Alive"
+  },
+  {
+   "id": "17",
+   "name": "A-ha!"
+  },
+  {
+   "id": "18",
+   "name": "Behind Closed Doors"
+  },
+  {
+   "id": "3",
+   "name": "Welcome to the Family, Son"
+  },
+  {
+   "id": "16",
+   "name": "Arms in the Air"
+  },
+  {
+   "id": "4",
+   "name": "You Ain't Gettin' Away"
+  },
+  {
+   "id": "20",
+   "name": "In the Bag"
+  },
+  {
+   "id": "21",
+   "name": "Nice Try"
+  },
+  {
+   "id": "30",
+   "name": "Duck If You Love Life"
+  },
+  {
+   "id": "5",
+   "name": "The Grave Will Out the Truth"
+  },
+  {
+   "id": "33",
+   "name": "Slash Slash, Slashity Slash!"
+  },
+  {
+   "id": "34",
+   "name": "Back Off, Mrs. B!"
+  },
+  {
+   "id": "6",
+   "name": "You Better Start Running"
+  },
+  {
+   "id": "35",
+   "name": "Fly Swatter"
+  },
+  {
+   "id": "19",
+   "name": "Master of Unlocking"
+  },
+  {
+   "id": "22",
+   "name": "He's Here, There, Everywhere!"
+  },
+  {
+   "id": "28",
+   "name": "Can't Catch Me"
+  },
+  {
+   "id": "29",
+   "name": "Out Before Dessert"
+  },
+  {
+   "id": "31",
+   "name": "Less is More"
+  },
+  {
+   "id": "32",
+   "name": "Things Got Personal"
+  },
+  {
+   "id": "36",
+   "name": "Open Your Eyes"
+  },
+  {
+   "id": "38",
+   "name": "That's a Spicy Meat-a-ball"
+  },
+  {
+   "id": "7",
+   "name": "Into the Depths"
+  },
+  {
+   "id": "24",
+   "name": "Pelicans in Your Pocket"
+  },
+  {
+   "id": "26",
+   "name": "The Devil Is in the Details"
+  },
+  {
+   "id": "27",
+   "name": "Be Kind, Please Rewind"
+  },
+  {
+   "id": "23",
+   "name": "Mr. Nowhere"
+  },
+  {
+   "id": "25",
+   "name": "Mad Pelicans"
+  },
+  {
+   "id": "8",
+   "name": "End of the Night"
+  },
+  {
+   "id": "9",
+   "name": "Just A Memory Now"
+  },
+  {
+   "id": "10",
+   "name": "Playing it Safe"
+  },
+  {
+   "id": "11",
+   "name": "The Nightmare's Finally Over"
+  },
+  {
+   "id": "13",
+   "name": "Just Get Me Outta Here"
+  },
+  {
+   "id": "14",
+   "name": "Resource Manager"
+  },
+  {
+   "id": "15",
+   "name": "Walk it Off"
+  },
+  {
+   "id": "37",
+   "name": "1st Place at the Science Fair"
+  },
+  {
+   "id": "12",
+   "name": "Who's Your Daddy Now?"
+  },
+  {
+   "id": "42",
+   "name": "Ethan Never Dies"
+  },
+  {
+   "id": "43",
+   "name": "Dead by Dawn?"
+  },
+  {
+   "id": "44",
+   "name": "Sleepless in Dulvey"
+  },
+  {
+   "id": "45",
+   "name": "Like Mama Used to Make"
+  },
+  {
+   "id": "46",
+   "name": "Ratcatcher"
+  },
+  {
+   "id": "47",
+   "name": "Eye in the Sky"
+  },
+  {
+   "id": "48",
+   "name": "Card Shark"
+  },
+  {
+   "id": "49",
+   "name": "You Gotta Know When To Hold 'Em"
+  },
+  {
+   "id": "50",
+   "name": "Butterfly Effect"
+  },
+  {
+   "id": "51",
+   "name": "One Instinct: Survival"
+  },
+  {
+   "id": "52",
+   "name": "Don't Keep the Man Waiting"
+  },
+  {
+   "id": "53",
+   "name": "Miracle Chef"
+  },
+  {
+   "id": "54",
+   "name": "Best Birthday Ever"
+  },
+  {
+   "id": "62",
+   "name": "Queensberry Rules"
+  },
+  {
+   "id": "63",
+   "name": "Swamp Warfare"
+  },
+  {
+   "id": "61",
+   "name": "Fastest Man in the Swamp"
+  },
+  {
+   "id": "57",
+   "name": "Promise Kept"
+  },
+  {
+   "id": "60",
+   "name": "The Only Guns You Need"
+  },
+  {
+   "id": "58",
+   "name": "King of the Swamp"
+  },
+  {
+   "id": "64",
+   "name": "Mission Accomplished"
+  },
+  {
+   "id": "65",
+   "name": "You're the Hero Now"
+  }
+ ]
+}

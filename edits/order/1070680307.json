@@ -1,0 +1,254 @@
+{
+ "name": "MudRunner",
+ "source": "XCT.live 62-achievement list for title 1070680307 (same list on Xbox One and Windows stacks) zipped to catalog ids 1-62. Ordered challenges first, early delivery/misc feats, then maps in game order (Bog, Island, Seashore, Crossing, Downhill, Deluge) with Explore/Settler pairs, map-specific and single-player restriction feats, Hardcore map completions in map order, co-op feats, 100 km grind, American Wilds/DLC feats last.",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "Climb a Hill"
+  },
+  {
+   "id": "8",
+   "name": "Crane Operator"
+  },
+  {
+   "id": "9",
+   "name": "Cross a River"
+  },
+  {
+   "id": "42",
+   "name": "Repair & Refuel"
+  },
+  {
+   "id": "13",
+   "name": "Delivery Mission"
+  },
+  {
+   "id": "54",
+   "name": "The Rig"
+  },
+  {
+   "id": "40",
+   "name": "Night Safari"
+  },
+  {
+   "id": "53",
+   "name": "The Expedition"
+  },
+  {
+   "id": "57",
+   "name": "Visit Grandma"
+  },
+  {
+   "id": "19",
+   "name": "Drive Carefully"
+  },
+  {
+   "id": "48",
+   "name": "Size Doesn't Matter"
+  },
+  {
+   "id": "50",
+   "name": "Stunt Driver"
+  },
+  {
+   "id": "49",
+   "name": "Student Driver"
+  },
+  {
+   "id": "35",
+   "name": "Lumberjack"
+  },
+  {
+   "id": "38",
+   "name": "Mushroomer"
+  },
+  {
+   "id": "28",
+   "name": "Farmer"
+  },
+  {
+   "id": "16",
+   "name": "Diver"
+  },
+  {
+   "id": "12",
+   "name": "David"
+  },
+  {
+   "id": "29",
+   "name": "Fisherman"
+  },
+  {
+   "id": "46",
+   "name": "Sisyphus"
+  },
+  {
+   "id": "58",
+   "name": "World Cruise"
+  },
+  {
+   "id": "55",
+   "name": "Trophy-raid"
+  },
+  {
+   "id": "27",
+   "name": "Explore The Bog"
+  },
+  {
+   "id": "52",
+   "name": "The Bog Settler"
+  },
+  {
+   "id": "25",
+   "name": "Explore Island"
+  },
+  {
+   "id": "34",
+   "name": "Island Settler"
+  },
+  {
+   "id": "26",
+   "name": "Explore Seashore"
+  },
+  {
+   "id": "45",
+   "name": "Seashore Settler"
+  },
+  {
+   "id": "22",
+   "name": "Explore Crossing"
+  },
+  {
+   "id": "11",
+   "name": "Crossing Settler"
+  },
+  {
+   "id": "24",
+   "name": "Explore Downhill"
+  },
+  {
+   "id": "18",
+   "name": "Downhill Settler"
+  },
+  {
+   "id": "23",
+   "name": "Explore Deluge"
+  },
+  {
+   "id": "15",
+   "name": "Deluge Settler"
+  },
+  {
+   "id": "6",
+   "name": "Climber"
+  },
+  {
+   "id": "1",
+   "name": "Anthropologist"
+  },
+  {
+   "id": "43",
+   "name": "Rescue Mission"
+  },
+  {
+   "id": "36",
+   "name": "Logger"
+  },
+  {
+   "id": "47",
+   "name": "Size Does Matter"
+  },
+  {
+   "id": "41",
+   "name": "Old Still Good"
+  },
+  {
+   "id": "4",
+   "name": "Carrier"
+  },
+  {
+   "id": "3",
+   "name": "Caravan"
+  },
+  {
+   "id": "21",
+   "name": "Eco-friendly"
+  },
+  {
+   "id": "56",
+   "name": "Unstoppable"
+  },
+  {
+   "id": "2",
+   "name": "Blind Navigation"
+  },
+  {
+   "id": "32",
+   "name": "I Have All I Need"
+  },
+  {
+   "id": "39",
+   "name": "My Only Love"
+  },
+  {
+   "id": "30",
+   "name": "Forester"
+  },
+  {
+   "id": "51",
+   "name": "The Bog"
+  },
+  {
+   "id": "33",
+   "name": "Island"
+  },
+  {
+   "id": "44",
+   "name": "Seashore"
+  },
+  {
+   "id": "10",
+   "name": "Crossing"
+  },
+  {
+   "id": "17",
+   "name": "Downhill"
+  },
+  {
+   "id": "14",
+   "name": "Deluge"
+  },
+  {
+   "id": "7",
+   "name": "Cooperation"
+  },
+  {
+   "id": "31",
+   "name": "Fuel Tanker"
+  },
+  {
+   "id": "37",
+   "name": "Mechanic"
+  },
+  {
+   "id": "20",
+   "name": "The Driver"
+  },
+  {
+   "id": "59",
+   "name": "Speed Racer"
+  },
+  {
+   "id": "60",
+   "name": "Beautiful Tan"
+  },
+  {
+   "id": "61",
+   "name": "Crane Operator II"
+  },
+  {
+   "id": "62",
+   "name": "Freight-Ex"
+  }
+ ]
+}

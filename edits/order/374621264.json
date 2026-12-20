@@ -1,0 +1,50 @@
+{
+ "name": "RESIDENT EVIL 2",
+ "source": "Sibling BIOHAZARD RE:2 Z Version order file (918284490): XCT exact-title list has 44 achievements and catalog holds IDs 1-11 matching list positions 1-11. Recipes are identical to the sibling title apart from title ID, including AwardBrokenUmbrella (ID 9) and TheBasicsofSurvivalAchievement (ID 10). Natural order transferred from sibling: story progression with early feats interleaved, both campaigns, Broken Umbrella last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Welcome to the City of the Dead"
+  },
+  {
+   "id": "10",
+   "name": "The Basics of Survival"
+  },
+  {
+   "id": "11",
+   "name": "Hip to Add Squares"
+  },
+  {
+   "id": "2",
+   "name": "Path to the Goddess"
+  },
+  {
+   "id": "3",
+   "name": "Never-Ending Rain"
+  },
+  {
+   "id": "4",
+   "name": "Hack Complete"
+  },
+  {
+   "id": "5",
+   "name": "Hide and Seek"
+  },
+  {
+   "id": "6",
+   "name": "A Great Need for a Shower"
+  },
+  {
+   "id": "7",
+   "name": "A Hero Emerges"
+  },
+  {
+   "id": "8",
+   "name": "A Heroine Emerges"
+  },
+  {
+   "id": "9",
+   "name": "Broken Umbrella"
+  }
+ ]
+}
