@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "revision": 44,
+ "revision": 45,
  "generatedUtc": "2026-12-18T23:04:20Z",
  "titles": {
   "2154930": {
-   "name": "",
+   "name": "Call of Duty\u00ae: Modern Warfare\u00ae Remastered",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -158,7 +158,7 @@
    ]
   },
   "15605529": {
-   "name": "",
+   "name": "ACA NEOGEO WORLD HEROES 2 JET",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -881,7 +881,7 @@
    ]
   },
   "53182103": {
-   "name": "",
+   "name": "ACA NEOGEO PLEASURE GOAL\uff1a 5 ON 5 MINI SOCCER",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -905,7 +905,7 @@
    ]
   },
   "53958575": {
-   "name": "",
+   "name": "ACA NEOGEO SHOCK TROOPERS 2nd Squad",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -929,7 +929,7 @@
    ]
   },
   "55549300": {
-   "name": "",
+   "name": "Axiom Verge",
    "classification": "Supported",
    "count": 29,
    "reason": null,
@@ -970,7 +970,7 @@
    ]
   },
   "57524562": {
-   "name": "",
+   "name": "ACA NEOGEO FATAL FURY 3",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -1032,7 +1032,7 @@
    ]
   },
   "58472989": {
-   "name": "",
+   "name": "Killer Instinct",
    "classification": "Partially supported",
    "count": 464,
    "reason": null,
@@ -1777,7 +1777,7 @@
    ]
   },
   "70786264": {
-   "name": "",
+   "name": "ACA NEOGEO METAL SLUG 5",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -1801,7 +1801,7 @@
    ]
   },
   "71300661": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS 2002",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -1922,7 +1922,7 @@
    ]
   },
   "80579825": {
-   "name": "",
+   "name": "Call of Duty: Black Ops III",
    "classification": "Supported",
    "count": 98,
    "reason": null,
@@ -2085,7 +2085,7 @@
    ]
   },
   "85494077": {
-   "name": "",
+   "name": "Microsoft Solitaire Collection",
    "classification": "Partially supported",
    "count": 73,
    "reason": null,
@@ -2766,7 +2766,7 @@
    ]
   },
   "102287491": {
-   "name": "",
+   "name": "Marvel's Avengers",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -2834,7 +2834,7 @@
    "reason": "This title's event data is too large for the mobile apps."
   },
   "103559008": {
-   "name": "",
+   "name": "ACA NEOGEO SENGOKU 3",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -2970,7 +2970,7 @@
    ]
   },
   "117254224": {
-   "name": "",
+   "name": "ACA NEOGEO ZED BLADE",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -2994,7 +2994,7 @@
    ]
   },
   "118523577": {
-   "name": "",
+   "name": "ACA NEOGEO PREHISTORIC ISLE 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -3415,7 +3415,7 @@
    ]
   },
   "133113455": {
-   "name": "",
+   "name": "Voodoo Vince: Remastered",
    "classification": "Supported",
    "count": 41,
    "reason": null,
@@ -3524,7 +3524,7 @@
    ]
   },
   "136671143": {
-   "name": "",
+   "name": "FINAL FANTASY XV MULTIPLAYER: COMRADES",
    "classification": "Supported",
    "count": 17,
    "reason": null,
@@ -3697,7 +3697,7 @@
    ]
   },
   "144389848": {
-   "name": "",
+   "name": "Destiny 2",
    "classification": "Supported",
    "count": 23,
    "reason": null,
@@ -4032,7 +4032,7 @@
    ]
   },
   "148376670": {
-   "name": "",
+   "name": "Minecraft: Story Mode - Season Two",
    "classification": "Supported",
    "count": 30,
    "reason": null,
@@ -4168,7 +4168,7 @@
    ]
   },
   "154672501": {
-   "name": "",
+   "name": "ACA NEOGEO MUTATION NATION",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -4231,7 +4231,7 @@
    ]
   },
   "159107312": {
-   "name": "",
+   "name": "ACA NEOGEO AERO FIGHTERS 3",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -4255,7 +4255,7 @@
    ]
   },
   "161766155": {
-   "name": "",
+   "name": "ACA NEOGEO ART OF FIGHTING 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -4403,7 +4403,7 @@
    ]
   },
   "173777692": {
-   "name": "",
+   "name": "Alto's Adventure",
    "classification": "Supported",
    "count": 20,
    "reason": null,
@@ -4435,7 +4435,7 @@
    ]
   },
   "174349332": {
-   "name": "",
+   "name": "ACA NEOGEO MAGICAL DROP III",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -4483,7 +4483,7 @@
    ]
   },
   "181110324": {
-   "name": "",
+   "name": "The Bunker",
    "classification": "Supported",
    "count": 28,
    "reason": null,
@@ -4684,7 +4684,7 @@
    ]
   },
   "195304463": {
-   "name": "",
+   "name": "ACA NEOGEO PUZZLED",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -4751,7 +4751,7 @@
    ]
   },
   "199746733": {
-   "name": "",
+   "name": "Conan Exiles",
    "classification": "Supported",
    "count": 36,
    "reason": null,
@@ -4799,7 +4799,7 @@
    ]
   },
   "199875921": {
-   "name": "",
+   "name": "The Escapists: The Walking Dead",
    "classification": "Partially supported",
    "count": 19,
    "reason": null,
@@ -4830,7 +4830,7 @@
    ]
   },
   "200732952": {
-   "name": "",
+   "name": "Project CARS 2",
    "classification": "Supported",
    "count": 47,
    "reason": null,
@@ -4889,7 +4889,7 @@
    ]
   },
   "205568590": {
-   "name": "",
+   "name": "ACA NEOGEO FATAL FURY 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -4938,7 +4938,7 @@
    ]
   },
   "209206780": {
-   "name": "",
+   "name": "ACA NEOGEO SPIN MASTER",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -4962,7 +4962,7 @@
    ]
   },
   "212246852": {
-   "name": "",
+   "name": "Furi",
    "classification": "Supported",
    "count": 34,
    "reason": null,
@@ -5008,7 +5008,7 @@
    ]
   },
   "213848957": {
-   "name": "",
+   "name": "ACA NEOGEO KIZUNA ENCOUNTER",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -5051,7 +5051,7 @@
    ]
   },
   "217258585": {
-   "name": "",
+   "name": "Killing Floor 2",
    "classification": "Supported",
    "count": 65,
    "reason": null,
@@ -5265,7 +5265,7 @@
    ]
   },
   "226038481": {
-   "name": "",
+   "name": "ACA NEOGEO BLUE'S JOURNEY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -5289,7 +5289,7 @@
    ]
   },
   "226054795": {
-   "name": "",
+   "name": "MONSTER HUNTER: WORLD\u2122",
    "classification": "Testing",
    "count": 98,
    "reason": null,
@@ -5577,7 +5577,7 @@
    ]
   },
   "234402163": {
-   "name": "",
+   "name": "ACA NEOGEO RAGNAGARD",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -5676,7 +5676,7 @@
    ]
   },
   "241082371": {
-   "name": "",
+   "name": "ACA NEOGEO SAMURAI SHODOWN",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -5757,7 +5757,7 @@
    ]
   },
   "242573625": {
-   "name": "",
+   "name": "ACA NEOGEO CROSSED SWORDS",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -5781,7 +5781,7 @@
    ]
   },
   "243517096": {
-   "name": "",
+   "name": "ACA NEOGEO ALPHA MISSION II",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -6243,7 +6243,7 @@
    ]
   },
   "254946653": {
-   "name": "",
+   "name": "ACA NEOGEO FATAL FURY SPECIAL",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -6300,7 +6300,7 @@
    ]
   },
   "256509266": {
-   "name": "",
+   "name": "ACA NEOGEO ART OF FIGHTING",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -6324,7 +6324,7 @@
    ]
   },
   "256748826": {
-   "name": "",
+   "name": "Spheroids",
    "classification": "Supported",
    "count": 16,
    "reason": null,
@@ -6398,7 +6398,7 @@
    ]
   },
   "261362691": {
-   "name": "",
+   "name": "ACA NEOGEO OVER TOP",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -6543,7 +6543,7 @@
    ]
   },
   "267248679": {
-   "name": "",
+   "name": "Phantom Dust",
    "classification": "Partially supported",
    "count": 45,
    "reason": null,
@@ -6600,7 +6600,7 @@
    ]
   },
   "267695549": {
-   "name": "",
+   "name": "Fortnite",
    "classification": "Supported",
    "count": 45,
    "reason": null,
@@ -7054,7 +7054,7 @@
    ]
   },
   "297019183": {
-   "name": "",
+   "name": "ACA NEOGEO ROBO ARMY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -7078,7 +7078,7 @@
    ]
   },
   "298354887": {
-   "name": "",
+   "name": "BIOHAZARD 7 resident evil \u30b0\u30ed\u30c6\u30b9\u30afVer.",
    "classification": "Supported",
    "count": 58,
    "reason": null,
@@ -7176,7 +7176,7 @@
    ]
   },
   "300527443": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '94",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -7260,7 +7260,7 @@
    "size": 475145
   },
   "304633817": {
-   "name": "",
+   "name": "ACA NEOGEO METAL SLUG 4",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -7372,7 +7372,7 @@
    ]
   },
   "309144982": {
-   "name": "",
+   "name": "ACA NEOGEO ZUPAPA!",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -7458,7 +7458,7 @@
    ]
   },
   "311788161": {
-   "name": "",
+   "name": "ACA NEOGEO RIDING HERO",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -7482,7 +7482,7 @@
    ]
   },
   "312881568": {
-   "name": "",
+   "name": "Human Fall Flat",
    "classification": "Supported",
    "count": 120,
    "reason": null,
@@ -7614,7 +7614,7 @@
    ]
   },
   "317593469": {
-   "name": "",
+   "name": "ACA NEOGEO THE ULTIMATE 11: SNK FOOTBALL CHAMPIONSHIP",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -7638,7 +7638,7 @@
    ]
   },
   "320447882": {
-   "name": "",
+   "name": "ACA NEOGEO SOCCER BRAWL",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -7818,7 +7818,7 @@
    ]
   },
   "328764378": {
-   "name": "",
+   "name": "ACA NEOGEO GALAXY FIGHT: UNIVERSAL WARRIORS",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -7869,7 +7869,7 @@
    ]
   },
   "333693662": {
-   "name": "",
+   "name": "The Walking Dead: A New Frontier",
    "classification": "Supported",
    "count": 30,
    "reason": null,
@@ -8180,7 +8180,7 @@
    ]
   },
   "347840480": {
-   "name": "",
+   "name": "ACA NEOGEO SUPER SIDEKICKS 3 : THE NEXT GLORY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -8258,7 +8258,7 @@
    ]
   },
   "349397095": {
-   "name": "",
+   "name": "Train Simulator World",
    "classification": "Partially supported",
    "count": 17,
    "reason": null,
@@ -8334,7 +8334,7 @@
    ]
   },
   "351450132": {
-   "name": "",
+   "name": "Rocket Riot (Windows)",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -8358,7 +8358,7 @@
    ]
   },
   "356219446": {
-   "name": "",
+   "name": "ACA NEOGEO REAL BOUT FATAL FURY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -8382,7 +8382,7 @@
    ]
   },
   "360551610": {
-   "name": "",
+   "name": "Batman: The Enemy Within - The Telltale Series",
    "classification": "Supported",
    "count": 30,
    "reason": null,
@@ -9157,7 +9157,7 @@
    ]
   },
   "390641336": {
-   "name": "",
+   "name": "ACA NEOGEO METAL SLUG",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -9206,7 +9206,7 @@
    ]
   },
   "398132983": {
-   "name": "",
+   "name": "ACA NEOGEO METAL SLUG 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -9230,7 +9230,7 @@
    ]
   },
   "398726065": {
-   "name": "",
+   "name": "ACA NEOGEO NINJA COMBAT",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -9254,7 +9254,7 @@
    ]
   },
   "401515813": {
-   "name": "",
+   "name": "Enter The Gungeon",
    "classification": "Supported",
    "count": 54,
    "reason": null,
@@ -9750,7 +9750,7 @@
    ]
   },
   "413691677": {
-   "name": "",
+   "name": "ACA NEOGEO CYBER-LIP",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -9774,7 +9774,7 @@
    ]
   },
   "414115213": {
-   "name": "",
+   "name": "ACA NEOGEO REAL BOUT FATAL FURY 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -9915,7 +9915,7 @@
    ]
   },
   "417991280": {
-   "name": "",
+   "name": "ACA NEOGEO NINJA MASTER'S",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -9939,7 +9939,7 @@
    ]
   },
   "418426882": {
-   "name": "",
+   "name": "ACA NEOGEO REAL BOUT FATAL FURY SPECIAL",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -9977,7 +9977,7 @@
    ]
   },
   "419725624": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '97",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -10001,7 +10001,7 @@
    ]
   },
   "420401391": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS 2000",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -10079,7 +10079,7 @@
    ]
   },
   "426534329": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '96",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -10103,7 +10103,7 @@
    ]
   },
   "428977306": {
-   "name": "",
+   "name": "ACA NEOGEO SAMURAI SHODOWN V SPECIAL",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -10249,7 +10249,7 @@
    ]
   },
   "432277292": {
-   "name": "",
+   "name": "6180 the moon",
    "classification": "Supported",
    "count": 16,
    "reason": null,
@@ -10333,7 +10333,7 @@
    ]
   },
   "434412541": {
-   "name": "",
+   "name": "Rise of the Tomb Raider",
    "classification": "Supported",
    "count": 124,
    "reason": null,
@@ -10343,7 +10343,7 @@
    "size": 65133
   },
   "436482050": {
-   "name": "",
+   "name": "ACA NEOGEO WAKU WAKU 7",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -10522,7 +10522,7 @@
    ]
   },
   "442527816": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS 2001",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -10546,7 +10546,7 @@
    ]
   },
   "442683589": {
-   "name": "",
+   "name": "ACA NEOGEO LAST RESORT",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -10570,7 +10570,7 @@
    ]
   },
   "444344386": {
-   "name": "",
+   "name": "ACA NEOGEO BLAZING STAR",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -10881,7 +10881,7 @@
    ]
   },
   "453395486": {
-   "name": "",
+   "name": "Ultimate Chicken Horse",
    "classification": "Supported",
    "count": 31,
    "reason": null,
@@ -10986,7 +10986,7 @@
    ]
   },
   "456990021": {
-   "name": "",
+   "name": "Gimme Five",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -11303,7 +11303,7 @@
    ]
   },
   "474481668": {
-   "name": "",
+   "name": "ACA NEOGEO NINJA COMMANDO",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -11363,7 +11363,7 @@
    ]
   },
   "483384785": {
-   "name": "",
+   "name": "ACA NEOGEO PUZZLE BOBBLE 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -11387,7 +11387,7 @@
    ]
   },
   "483389840": {
-   "name": "",
+   "name": "ACA NEOGEO STRIKERS 1945 PLUS",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -11433,7 +11433,7 @@
    ]
   },
   "487401027": {
-   "name": "",
+   "name": "ACA NEOGEO SAMURAI SHODOWN III",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -11555,7 +11555,7 @@
    ]
   },
   "498311847": {
-   "name": "",
+   "name": "Fire: Ungh's Quest",
    "classification": "Supported",
    "count": 27,
    "reason": null,
@@ -11594,7 +11594,7 @@
    ]
   },
   "499338555": {
-   "name": "",
+   "name": "ACA NEOGEO SUPER SIDEKICKS 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -11879,7 +11879,7 @@
    ]
   },
   "511809777": {
-   "name": "",
+   "name": "ACA NEOGEO NAM-1975",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -11903,7 +11903,7 @@
    ]
   },
   "513025136": {
-   "name": "",
+   "name": "The Wolf Among Us - A Telltale Games Series",
    "classification": "Supported",
    "count": 35,
    "reason": null,
@@ -12236,7 +12236,7 @@
    ]
   },
   "515050978": {
-   "name": "",
+   "name": "Rare Replay",
    "classification": "Partially supported",
    "count": 200,
    "reason": null,
@@ -12539,7 +12539,7 @@
    ]
   },
   "520926262": {
-   "name": "",
+   "name": "ACA NEOGEO AGGRESSORS OF DARK KOMBAT",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -13013,7 +13013,7 @@
    ]
   },
   "530599647": {
-   "name": "",
+   "name": "Homefront\u00ae: The Revolution",
    "classification": "Partially supported",
    "count": 74,
    "reason": null,
@@ -13099,7 +13099,7 @@
    ]
   },
   "534004979": {
-   "name": "",
+   "name": "Microsoft Ultimate Word Games",
    "classification": "Supported",
    "count": 38,
    "reason": null,
@@ -13181,7 +13181,7 @@
    ]
   },
   "537999743": {
-   "name": "",
+   "name": "ACA NEOGEO STREET HOOP",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -13489,7 +13489,7 @@
    ]
   },
   "547436161": {
-   "name": "",
+   "name": "Atari Flashback Classics Vol. 2",
    "classification": "Supported",
    "count": 24,
    "reason": null,
@@ -13641,7 +13641,7 @@
    ]
   },
   "551470178": {
-   "name": "",
+   "name": "ACA NEOGEO TOP PLAYERS GOLF",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -13837,7 +13837,7 @@
    ]
   },
   "552749870": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '98",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -13974,7 +13974,7 @@
    ]
   },
   "558708272": {
-   "name": "",
+   "name": "ACA NEOGEO SENGOKU",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -14087,7 +14087,7 @@
    ]
   },
   "558961534": {
-   "name": "",
+   "name": "ACA NEOGEO STAKES WINNER",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -14111,7 +14111,7 @@
    ]
   },
   "559544937": {
-   "name": "",
+   "name": "Ori and the Blind Forest: Definitive Edition",
    "classification": "Supported",
    "count": 57,
    "reason": null,
@@ -14343,7 +14343,7 @@
    ]
   },
   "568182861": {
-   "name": "",
+   "name": "Astroneer",
    "classification": "Supported",
    "count": 57,
    "reason": null,
@@ -14414,7 +14414,7 @@
    ]
   },
   "572033429": {
-   "name": "",
+   "name": "The Walking Dead: Michonne",
    "classification": "Supported",
    "count": 21,
    "reason": null,
@@ -14447,7 +14447,7 @@
    ]
   },
   "572054432": {
-   "name": "",
+   "name": "Project CARS 3",
    "classification": "Supported",
    "count": 61,
    "reason": null,
@@ -14657,7 +14657,7 @@
    ]
   },
   "573865743": {
-   "name": "",
+   "name": "ACA NEOGEO SENGOKU 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -14857,7 +14857,7 @@
    ]
   },
   "595091631": {
-   "name": "",
+   "name": "Snake Pass",
    "classification": "Supported",
    "count": 34,
    "reason": null,
@@ -15165,7 +15165,7 @@
    ]
   },
   "605012161": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '95",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -15211,7 +15211,7 @@
    ]
   },
   "606152324": {
-   "name": "",
+   "name": "GWENT: The Witcher Card Game",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -15335,7 +15335,7 @@
    ]
   },
   "608710317": {
-   "name": "",
+   "name": "ACA NEOGEO PULSTAR",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -15430,7 +15430,7 @@
    ]
   },
   "610645839": {
-   "name": "",
+   "name": "ACA NEOGEO TWINKLE STAR SPRITES",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -15512,7 +15512,7 @@
    ]
   },
   "623325843": {
-   "name": "",
+   "name": "Cuphead",
    "classification": "Supported",
    "count": 42,
    "reason": null,
@@ -15566,7 +15566,7 @@
    ]
   },
   "625867999": {
-   "name": "",
+   "name": "ACA NEOGEO SHOCK TROOPERS",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -15749,7 +15749,7 @@
    ]
   },
   "634582679": {
-   "name": "",
+   "name": "ACA NEOGEO KING OF THE MONSTERS 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -15883,7 +15883,7 @@
    ]
   },
   "641616197": {
-   "name": "",
+   "name": "ACA NEOGEO GHOST PILOTS",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -15993,7 +15993,7 @@
    ]
   },
   "649881449": {
-   "name": "",
+   "name": "Call of Duty\u00ae: Modern Warfare\u00ae Remastered",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -16082,7 +16082,7 @@
    ]
   },
   "650424753": {
-   "name": "",
+   "name": "ACA NEOGEO THE LAST BLADE 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -16106,7 +16106,7 @@
    ]
   },
   "651668093": {
-   "name": "",
+   "name": "RESIDENT EVIL 7 biohazard",
    "classification": "Supported",
    "count": 58,
    "reason": null,
@@ -16197,7 +16197,7 @@
    ]
   },
   "662536568": {
-   "name": "",
+   "name": "ACA NEOGEO WORLD HEROES",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -16282,7 +16282,7 @@
    ]
   },
   "667599199": {
-   "name": "",
+   "name": "ACA NEOGEO BASEBALL STARS PROFESSIONAL",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -16486,7 +16486,7 @@
    ]
   },
   "682562723": {
-   "name": "",
+   "name": "Halo: Spartan Assault",
    "classification": "Partially supported",
    "count": 29,
    "reason": null,
@@ -16527,7 +16527,7 @@
    ]
   },
   "686748290": {
-   "name": "",
+   "name": "Atari Flashback Classics Vol. 1",
    "classification": "Supported",
    "count": 24,
    "reason": null,
@@ -16563,7 +16563,7 @@
    ]
   },
   "690285705": {
-   "name": "",
+   "name": "The Long Dark",
    "classification": "Supported",
    "count": 75,
    "reason": null,
@@ -17332,7 +17332,7 @@
    ]
   },
   "716586524": {
-   "name": "",
+   "name": "ACA NEOGEO SAVAGE REIGN",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -17356,7 +17356,7 @@
    ]
   },
   "716607571": {
-   "name": "",
+   "name": "ACA NEOGEO SAMURAI SHODOWN V",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -17649,7 +17649,7 @@
    ]
   },
   "729334030": {
-   "name": "",
+   "name": "ACA NEOGEO STAKES WINNER 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -17673,7 +17673,7 @@
    ]
   },
   "731026222": {
-   "name": "",
+   "name": "ACA NEOGEO METAL SLUG X",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -17697,7 +17697,7 @@
    ]
   },
   "732054872": {
-   "name": "",
+   "name": "ACA NEOGEO BIG TOURNAMENT GOLF",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -17721,7 +17721,7 @@
    ]
   },
   "742489013": {
-   "name": "",
+   "name": "ACA NEOGEO LEAGUE BOWLING",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -17745,7 +17745,7 @@
    ]
   },
   "743775769": {
-   "name": "",
+   "name": "ACA NEOGEO TOP HUNTER RODDY & CATHY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -17769,7 +17769,7 @@
    ]
   },
   "748474487": {
-   "name": "",
+   "name": "Cities: Skylines - Windows 10 Edition",
    "classification": "Supported",
    "count": 122,
    "reason": null,
@@ -18117,7 +18117,7 @@
    ]
   },
   "754791096": {
-   "name": "",
+   "name": "Call of Duty\u00ae: Infinite Warfare",
    "classification": "Supported",
    "count": 88,
    "reason": null,
@@ -18352,7 +18352,7 @@
    ]
   },
   "766737132": {
-   "name": "",
+   "name": "Halo 5: Forge",
    "classification": "Supported",
    "count": 25,
    "reason": null,
@@ -18631,7 +18631,7 @@
    ]
   },
   "780447366": {
-   "name": "",
+   "name": "ACA NEOGEO 2020 SUPER BASEBALL",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -18800,7 +18800,7 @@
    ]
   },
   "793248549": {
-   "name": "",
+   "name": "ACA NEOGEO BURNING FIGHT",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -19003,7 +19003,7 @@
    ]
   },
   "796798669": {
-   "name": "",
+   "name": "Call of Duty\u00ae: Infinite Warfare",
    "classification": "Supported",
    "count": 0,
    "reason": "This edition needs its desktop routing/mapping guard ported before mobile event actions can be enabled."
@@ -19465,7 +19465,7 @@
    ]
   },
   "826545257": {
-   "name": "",
+   "name": "Tomb Raider: Definitive Edition",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -19527,7 +19527,7 @@
    ]
   },
   "826772592": {
-   "name": "",
+   "name": "ACA NEOGEO THRASH RALLY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -19654,7 +19654,7 @@
    ]
   },
   "831464817": {
-   "name": "",
+   "name": "The Walking Dead: Season 1",
    "classification": "Supported",
    "count": 48,
    "reason": null,
@@ -19714,7 +19714,7 @@
    ]
   },
   "832603893": {
-   "name": "",
+   "name": "ACA NEOGEO FOOTBALL FRENZY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -19738,7 +19738,7 @@
    ]
   },
   "832828665": {
-   "name": "",
+   "name": "Batman: The Telltale Series",
    "classification": "Supported",
    "count": 30,
    "reason": null,
@@ -19908,7 +19908,7 @@
    ]
   },
   "834096794": {
-   "name": "",
+   "name": "ACA NEOGEO SAMURAI SHODOWN IV",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -19932,7 +19932,7 @@
    ]
   },
   "835935489": {
-   "name": "",
+   "name": "ACA NEOGEO MAGICAL DROP II",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -20047,7 +20047,7 @@
    ]
   },
   "849609009": {
-   "name": "",
+   "name": "Minecraft: Story Mode - A Telltale Games Series",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -20180,7 +20180,7 @@
    ]
   },
   "852431422": {
-   "name": "",
+   "name": "ReCore",
    "classification": "Supported",
    "count": 74,
    "reason": null,
@@ -20518,7 +20518,7 @@
    ]
   },
   "869284932": {
-   "name": "",
+   "name": "T-Kara Puzzles",
    "classification": "Supported",
    "count": 15,
    "reason": null,
@@ -20690,7 +20690,7 @@
    ]
   },
   "882816773": {
-   "name": "",
+   "name": "Animated Puzzles Star",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -20714,7 +20714,7 @@
    ]
   },
   "885488152": {
-   "name": "",
+   "name": "INSIDE",
    "classification": "Supported",
    "count": 14,
    "reason": null,
@@ -20853,7 +20853,7 @@
    ]
   },
   "887831702": {
-   "name": "",
+   "name": "ACA NEOGEO KARNOV'S REVENGE",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -20940,7 +20940,7 @@
    ]
   },
   "891310449": {
-   "name": "",
+   "name": "Cosmo Run",
    "classification": "Supported",
    "count": 22,
    "reason": null,
@@ -21013,7 +21013,7 @@
    ]
   },
   "895307472": {
-   "name": "",
+   "name": "ACA NEOGEO PUZZLE BOBBLE",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -21037,7 +21037,7 @@
    ]
   },
   "896928775": {
-   "name": "",
+   "name": "Minecraft for Windows",
    "classification": "Partially supported",
    "count": 137,
    "reason": null,
@@ -21047,7 +21047,7 @@
    "size": 392620
   },
   "897067440": {
-   "name": "",
+   "name": "Age of Empires: Definitive Edition",
    "classification": "Supported",
    "count": 44,
    "reason": null,
@@ -21463,7 +21463,7 @@
    ]
   },
   "922226657": {
-   "name": "",
+   "name": "Wasteland 2: Director's Cut",
    "classification": "Supported",
    "count": 46,
    "reason": null,
@@ -21521,7 +21521,7 @@
    ]
   },
   "922642042": {
-   "name": "",
+   "name": "ACA NEOGEO SAMURAI SHODOWN II",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -21545,7 +21545,7 @@
    ]
   },
   "923363413": {
-   "name": "",
+   "name": "'n Verlore Verstand",
    "classification": "Supported",
    "count": 51,
    "reason": null,
@@ -21608,7 +21608,7 @@
    ]
   },
   "927474846": {
-   "name": "",
+   "name": "Firewatch",
    "classification": "Supported",
    "count": 10,
    "reason": null,
@@ -21684,7 +21684,7 @@
    ]
   },
   "930893366": {
-   "name": "",
+   "name": "Late Shift",
    "classification": "Supported",
    "count": 20,
    "reason": null,
@@ -21716,7 +21716,7 @@
    ]
   },
   "931272630": {
-   "name": "",
+   "name": "ACA NEOGEO THE LAST BLADE",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -21740,7 +21740,7 @@
    ]
   },
   "934133999": {
-   "name": "",
+   "name": "ACA NEOGEO GAROU: MARK OF THE WOLVES",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -22205,7 +22205,7 @@
    ]
   },
   "955101050": {
-   "name": "",
+   "name": "ACA NEOGEO BASEBALL STARS 2",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -22266,7 +22266,7 @@
    ]
   },
   "958591661": {
-   "name": "",
+   "name": "ACA NEOGEO POWER SPIKES II",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -22290,7 +22290,7 @@
    ]
   },
   "959969019": {
-   "name": "",
+   "name": "ACA NEOGEO THE SUPER SPY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -22395,7 +22395,7 @@
    ]
   },
   "968268482": {
-   "name": "",
+   "name": "Atari Flashback Classics Vol. 3",
    "classification": "Supported",
    "count": 20,
    "reason": null,
@@ -22587,7 +22587,7 @@
    ]
   },
   "974586226": {
-   "name": "",
+   "name": "We Happy Few",
    "classification": "Supported",
    "count": 70,
    "reason": null,
@@ -22669,7 +22669,7 @@
    ]
   },
   "974778520": {
-   "name": "",
+   "name": "ACA NEOGEO SUPER SIDEKICKS",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -22693,7 +22693,7 @@
    ]
   },
   "974917521": {
-   "name": "",
+   "name": "Train Sim World\u00ae 2020",
    "classification": "Partially supported",
    "count": 187,
    "reason": null,
@@ -23044,7 +23044,7 @@
    ]
   },
   "979032440": {
-   "name": "",
+   "name": "Supermarket Shriek",
    "classification": "Supported",
    "count": 42,
    "reason": null,
@@ -23155,7 +23155,7 @@
    ]
   },
   "981972052": {
-   "name": "",
+   "name": "Forza Motorsport 6: Apex",
    "classification": "Supported",
    "count": 24,
    "reason": null,
@@ -23191,7 +23191,7 @@
    ]
   },
   "983730484": {
-   "name": "",
+   "name": "ARK: Survival Evolved",
    "classification": "Supported",
    "count": 33,
    "reason": null,
@@ -23236,7 +23236,7 @@
    ]
   },
   "983906598": {
-   "name": "",
+   "name": "ACA NEOGEO THE KING OF FIGHTERS '99",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -23260,7 +23260,7 @@
    ]
   },
   "983914761": {
-   "name": "",
+   "name": "ACA NEOGEO METAL SLUG 3",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -23676,7 +23676,7 @@
    ]
   },
   "1015066519": {
-   "name": "",
+   "name": "The Walking Dead: Season 2",
    "classification": "Supported",
    "count": 40,
    "reason": null,
@@ -23728,7 +23728,7 @@
    ]
   },
   "1015340672": {
-   "name": "",
+   "name": "Thimbleweed Park",
    "classification": "Supported",
    "count": 33,
    "reason": null,
@@ -23773,7 +23773,7 @@
    ]
   },
   "1017462859": {
-   "name": "",
+   "name": "Dex",
    "classification": "Supported",
    "count": 32,
    "reason": null,
@@ -23817,7 +23817,7 @@
    ]
   },
   "1019460860": {
-   "name": "",
+   "name": "DRAGON BALL XENOVERSE 2",
    "classification": "Supported",
    "count": 49,
    "reason": null,
@@ -23878,7 +23878,7 @@
    ]
   },
   "1019936697": {
-   "name": "",
+   "name": "#IDARB",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -23930,7 +23930,7 @@
    ]
   },
   "1026198597": {
-   "name": "",
+   "name": "ACA NEOGEO MAGICIAN LORD",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -24003,7 +24003,7 @@
    ]
   },
   "1028912261": {
-   "name": "",
+   "name": "ACA NEOGEO Money Puzzle Exchanger",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -24069,7 +24069,7 @@
    ]
   },
   "1029263181": {
-   "name": "",
+   "name": "ACA NEOGEO 3 COUNT BOUT",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -24093,7 +24093,7 @@
    ]
   },
   "1029347426": {
-   "name": "",
+   "name": "ACA NEOGEO FATAL FURY",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -24178,7 +24178,7 @@
    ]
   },
   "1030018025": {
-   "name": "",
+   "name": "Halo Wars: Definitive Edition (PC)",
    "classification": "Supported",
    "count": 69,
    "reason": null,
@@ -24259,7 +24259,7 @@
    ]
   },
   "1032108691": {
-   "name": "",
+   "name": "ACA NEOGEO Gururin",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -24373,7 +24373,7 @@
    ]
   },
   "1033937373": {
-   "name": "",
+   "name": "Don't Starve Together: Console Edition",
    "classification": "Supported",
    "count": 36,
    "reason": null,
@@ -24489,7 +24489,7 @@
    ]
   },
   "1041197334": {
-   "name": "",
+   "name": "Marvel's Guardians of the Galaxy: The Telltale Series",
    "classification": "Supported",
    "count": 30,
    "reason": null,
@@ -24947,7 +24947,7 @@
    ]
   },
   "1052909776": {
-   "name": "",
+   "name": "ACA NEOGEO ART OF FIGHTING 3",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -25095,7 +25095,7 @@
    ]
   },
   "1070225934": {
-   "name": "",
+   "name": "ACA NEOGEO KING OF THE MONSTERS",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -25193,7 +25193,7 @@
    ]
   },
   "1072246689": {
-   "name": "",
+   "name": "ACA NEOGEO WORLD HEROES PERFECT",
    "classification": "Supported",
    "count": 12,
    "reason": null,
@@ -25217,7 +25217,7 @@
    ]
   },
   "1074352212": {
-   "name": "",
+   "name": "Shovel Knight: Treasure Trove",
    "classification": "Supported",
    "count": 85,
    "reason": null,
@@ -26735,7 +26735,7 @@
    ]
   },
   "1256782258": {
-   "name": "",
+   "name": "Fallout 4",
    "classification": "Supported",
    "count": 84,
    "reason": null,
@@ -27228,7 +27228,7 @@
    ]
   },
   "1289871275": {
-   "name": "",
+   "name": "Forza Horizon 3",
    "classification": "Supported",
    "count": 134,
    "reason": null,
@@ -29745,7 +29745,7 @@
    ]
   },
   "1627819535": {
-   "name": "",
+   "name": "Dishonored\u00ae Definitive Edition (PC)",
    "classification": "Supported",
    "count": 78,
    "reason": null,
@@ -30097,7 +30097,7 @@
    "size": 25526
   },
   "1653696130": {
-   "name": "",
+   "name": "Microsoft Mahjong",
    "classification": "Supported",
    "count": 40,
    "reason": null,
@@ -30229,7 +30229,7 @@
    ]
   },
   "1663711933": {
-   "name": "",
+   "name": "FINAL FANTASY XVI",
    "classification": "Supported",
    "count": 1,
    "reason": null,
@@ -30288,7 +30288,7 @@
    ]
   },
   "1667928394": {
-   "name": "",
+   "name": "Halo Wars 2",
    "classification": "Supported",
    "count": 123,
    "reason": null,
@@ -30480,7 +30480,7 @@
    ]
   },
   "1669996905": {
-   "name": "",
+   "name": "Train Sim World\u00ae 3",
    "classification": "Partially supported",
    "count": 212,
    "reason": null,
@@ -30805,7 +30805,7 @@
    ]
   },
   "1677025209": {
-   "name": "",
+   "name": "Wolfenstein: The New Order (PC)",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -30998,7 +30998,7 @@
    ]
   },
   "1686524250": {
-   "name": "",
+   "name": "Train Sim World\u00ae 4",
    "classification": "Supported",
    "count": 260,
    "reason": null,
@@ -31270,7 +31270,7 @@
    ]
   },
   "1688839217": {
-   "name": "",
+   "name": "The Elder Scrolls V: Skyrim Special Edition (PC)",
    "classification": "Supported",
    "count": 75,
    "reason": null,
@@ -31612,7 +31612,7 @@
    ]
   },
   "1696012554": {
-   "name": "",
+   "name": "Goat Simulator (Windows)",
    "classification": "Supported",
    "count": 85,
    "reason": null,
@@ -31830,7 +31830,7 @@
    ]
   },
   "1724764656": {
-   "name": "",
+   "name": "Call of Duty: Ghosts (Windows)",
    "classification": "Supported",
    "count": 91,
    "reason": null,
@@ -32109,7 +32109,7 @@
    ]
   },
   "1739947436": {
-   "name": "",
+   "name": "Minecraft for Android",
    "classification": "Partially supported",
    "count": 119,
    "reason": null,
@@ -32119,7 +32119,7 @@
    "size": 184851
   },
   "1741728886": {
-   "name": "",
+   "name": "Arcade Paradise",
    "classification": "Supported",
    "count": 54,
    "reason": null,
@@ -32777,7 +32777,7 @@
    ]
   },
   "1763742865": {
-   "name": "",
+   "name": "Train Sim World\u00ae 2",
    "classification": "Partially supported",
    "count": 431,
    "reason": null,
@@ -33271,7 +33271,7 @@
    ]
   },
   "1766089184": {
-   "name": "",
+   "name": "GoldenEye 007",
    "classification": "Supported",
    "count": 49,
    "reason": null,
@@ -33421,7 +33421,7 @@
    ]
   },
   "1787967632": {
-   "name": "",
+   "name": "\u30d6\u30ea\u30c3\u30b8\u30b3\u30f3\u30b9\u30c8\u30e9\u30af\u30bf\u30fc\uff1a\u30a6\u30a9\u30fc\u30ad\u30f3\u30b0\u30fb\u30c7\u30c3\u30c9",
    "classification": "Supported",
    "count": 13,
    "reason": null,
@@ -33446,7 +33446,7 @@
    ]
   },
   "1790921256": {
-   "name": "",
+   "name": "The Evil Within\u00ae 2 (PC)",
    "classification": "Supported",
    "count": 51,
    "reason": null,
@@ -33681,7 +33681,7 @@
    ]
   },
   "1805483741": {
-   "name": "",
+   "name": "Dishonored\u00ae: Death of the Outsider\u2122 (PC)",
    "classification": "Supported",
    "count": 30,
    "reason": null,
@@ -34168,7 +34168,7 @@
    ]
   },
   "1835298427": {
-   "name": "",
+   "name": "Minecraft for Apple TV",
    "classification": "Partially supported",
    "count": 119,
    "reason": null,
@@ -34854,7 +34854,7 @@
    ]
   },
   "1857859131": {
-   "name": "",
+   "name": "Lara Croft and the Temple of Osiris",
    "classification": "Supported",
    "count": 40,
    "reason": null,
@@ -35473,7 +35473,7 @@
    ]
   },
   "1907381044": {
-   "name": "",
+   "name": "Project Cars",
    "classification": "Supported",
    "count": 45,
    "reason": null,
@@ -35530,7 +35530,7 @@
    ]
   },
   "1909043648": {
-   "name": "",
+   "name": "Minecraft for Gear VR",
    "classification": "Supported",
    "count": 92,
    "reason": null,
@@ -35644,7 +35644,7 @@
    "size": 25526
   },
   "1909396590": {
-   "name": "",
+   "name": "Wolfenstein: The Old Blood (PC)",
    "classification": "Supported",
    "count": 50,
    "reason": null,
@@ -35955,7 +35955,7 @@
    ]
   },
   "1935604508": {
-   "name": "",
+   "name": "Train Sim World\u00ae 5: Free Starter Pack",
    "classification": "Partially supported",
    "count": 84,
    "reason": null,
@@ -36106,7 +36106,7 @@
    ]
   },
   "1936671821": {
-   "name": "",
+   "name": "CODE VEIN",
    "classification": "Supported",
    "count": 43,
    "reason": null,
@@ -36463,7 +36463,7 @@
    ]
   },
   "1944307183": {
-   "name": "",
+   "name": "Minecraft for Kindle Fire",
    "classification": "Partially supported",
    "count": 119,
    "reason": null,
@@ -36473,7 +36473,7 @@
    "size": 184851
   },
   "1945255835": {
-   "name": "",
+   "name": "Bunny Factory",
    "classification": "Supported",
    "count": 37,
    "reason": null,
@@ -36686,7 +36686,7 @@
    ]
   },
   "1955779192": {
-   "name": "",
+   "name": "MechWarrior 5: Clans",
    "classification": "Supported",
    "count": 66,
    "reason": null,
@@ -37762,7 +37762,7 @@
    ]
   },
   "1999574456": {
-   "name": "",
+   "name": "Forza Motorsport 7",
    "classification": "Partially supported",
    "count": 62,
    "reason": null,
@@ -38175,7 +38175,7 @@
    ]
   },
   "2019181131": {
-   "name": "",
+   "name": "Wasteland 2: Director's Cut",
    "classification": "Supported",
    "count": 46,
    "reason": null,
@@ -38419,7 +38419,7 @@
    ]
   },
   "2029804115": {
-   "name": "",
+   "name": "Bunny Parking",
    "classification": "Supported",
    "count": 72,
    "reason": null,
@@ -38503,7 +38503,7 @@
    ]
   },
   "2030417191": {
-   "name": "",
+   "name": "Bridge Constructor: The Walking Dead",
    "classification": "Supported",
    "count": 13,
    "reason": null,
@@ -39019,7 +39019,7 @@
    ]
   },
   "2061746629": {
-   "name": "",
+   "name": "Don't Starve: Giant Edition",
    "classification": "Supported",
    "count": 10,
    "reason": null,
@@ -39130,7 +39130,7 @@
    ]
   },
   "2063484815": {
-   "name": "",
+   "name": "Train Sim World\u00ae 6: Free Starter Pack",
    "classification": "Partially supported",
    "count": 19,
    "reason": null,
@@ -39376,7 +39376,7 @@
    ]
   },
   "2076385443": {
-   "name": "",
+   "name": "Train Sim World\u00ae 2020",
    "classification": "Partially supported",
    "count": 142,
    "reason": null,
@@ -39644,7 +39644,7 @@
    ]
   },
   "2095867988": {
-   "name": "",
+   "name": "The Evil Within (PC)",
    "classification": "Supported",
    "count": 71,
    "reason": null,
@@ -39737,7 +39737,7 @@
    "size": 25530
   },
   "2109344129": {
-   "name": "",
+   "name": "FINAL FANTASY XV WINDOWS EDITION",
    "classification": "Supported",
    "count": 97,
    "reason": null,
@@ -40190,7 +40190,7 @@
    ]
   },
   "2130778777": {
-   "name": "",
+   "name": "Train Sim World 7",
    "classification": "Partially supported",
    "count": 19,
    "reason": null,
@@ -40519,7 +40519,7 @@
    ]
   },
   "2146688994": {
-   "name": "",
+   "name": "Fallout 4 (PC)",
    "classification": "Supported",
    "count": 84,
    "reason": null,

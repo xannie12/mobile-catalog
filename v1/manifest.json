@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 44,
+  "revision": 45,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -909,10 +909,10 @@
     },
     "1686524250": {
       "name": "Train Sim World\u00ae 4",
-      "path": "titles/1686524250.279784c45bd3.json",
+      "path": "titles/1686524250.d4740eee2eee.json",
       "revision": 2,
-      "sha256": "279784c45bd3597c420c931f04e59de37330acffab3d63cb2eaba810584df8e1",
-      "size": 2977
+      "sha256": "d4740eee2eeecc6097714008d9601e01ba0c8897dd06b3678bdbf9d312d03fe6",
+      "size": 2957
     },
     "1688839217": {
       "name": "The Elder Scrolls V: Skyrim Special Edition (PC)",
@@ -1112,10 +1112,10 @@
     },
     "181110324": {
       "name": "The Bunker",
-      "path": "titles/181110324.319bc0f1c972.json",
+      "path": "titles/181110324.d0b87240c171.json",
       "revision": 2,
-      "sha256": "319bc0f1c972431b37b300ead7debf09b808e95373a23c6290f2f0e8879d72eb",
-      "size": 5615
+      "sha256": "d0b87240c1712854ae204d572c73311649dd8ab9e9ce62cd1f33a27d397c8b20",
+      "size": 5583
     },
     "1813362885": {
       "name": "FIFA 14",
@@ -1763,10 +1763,10 @@
     },
     "240091546": {
       "name": "SUPERHOT",
-      "path": "titles/240091546.7c0471be0abe.json",
+      "path": "titles/240091546.27c2bbd24c27.json",
       "revision": 2,
-      "sha256": "7c0471be0abe503a4df6b0816bb471de068f112adb94c469016430c30b69e828",
-      "size": 4067
+      "sha256": "27c2bbd24c27b4a2910247d2a209e2d2220abdcf1e9ead818cbd0ba7a1cfbc0e",
+      "size": 3545
     },
     "241082371": {
       "name": "ACA NEOGEO SAMURAI SHODOWN",
@@ -1854,10 +1854,10 @@
     },
     "256748826": {
       "name": "Spheroids",
-      "path": "titles/256748826.a563c1440bc8.json",
+      "path": "titles/256748826.ab04fcee2bbc.json",
       "revision": 14,
-      "sha256": "a563c1440bc8fc6c7212ebbaaff4c34972e07aaf792e48fa8e2050baf7d82f0e",
-      "size": 10553
+      "sha256": "ab04fcee2bbc66c08fae13b3ad62e25dd54533f3e4ef5f96c4ae7317968223c2",
+      "size": 10530
     },
     "259480539": {
       "name": "Just Dance 2015 (second title ID)",
@@ -3331,10 +3331,10 @@
     },
     "750338097": {
       "name": "Fable Fortune",
-      "path": "titles/750338097.71d4c655feec.json",
+      "path": "titles/750338097.add9c80facd0.json",
       "revision": 2,
-      "sha256": "71d4c655feec369a4b47ce925af932934657f0a9415c917a5f0889a77eb63397",
-      "size": 6904
+      "sha256": "add9c80facd07d8bf82551b45a5d84e9412ccc20ee0523f1b6fb4d89ea0bea20",
+      "size": 6868
     },
     "753024882": {
       "name": "Red Faction Guerrilla Re-Mars-tered",
