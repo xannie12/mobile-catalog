@@ -1,0 +1,174 @@
+{
+ "name": "Kyub",
+ "source": "XboxDB/GameFAQs 42-achievement list (secret names via GameFAQs/TrueAchievements) zipped in list order to sorted catalog recipe IDs; recipe stats confirm mapping (stars 50/100/all, gold 40/120/162, silver 80/162, 1000 deaths, 250 pots, Trolled events). Ordered by first level and level feats, season clears in progression order, counters/medals ascending, Death Land, Hard Mode seasons and Pro feats, all-medal/star/skin cleanup last.",
+ "achievements": [
+  {
+   "id": "21",
+   "name": "First Step"
+  },
+  {
+   "id": "39",
+   "name": "Master of the Elements"
+  },
+  {
+   "id": "46",
+   "name": "Master of the Magnetic Cube"
+  },
+  {
+   "id": "49",
+   "name": "Torticollis"
+  },
+  {
+   "id": "41",
+   "name": "Dark Side Master"
+  },
+  {
+   "id": "26",
+   "name": "Summertime"
+  },
+  {
+   "id": "27",
+   "name": "Red Leaves"
+  },
+  {
+   "id": "28",
+   "name": "Snowflake"
+  },
+  {
+   "id": "29",
+   "name": "Spring’ Sprout"
+  },
+  {
+   "id": "30",
+   "name": "Master of Seasons"
+  },
+  {
+   "id": "42",
+   "name": "Destroyer"
+  },
+  {
+   "id": "40",
+   "name": "Constellation"
+  },
+  {
+   "id": "47",
+   "name": "Olympic Team"
+  },
+  {
+   "id": "45",
+   "name": "Good Challenger"
+  },
+  {
+   "id": "43",
+   "name": "Galaxy"
+  },
+  {
+   "id": "44",
+   "name": "God of the Stadium"
+  },
+  {
+   "id": "50",
+   "name": "Trekker"
+  },
+  {
+   "id": "35",
+   "name": "Hard Boiled"
+  },
+  {
+   "id": "22",
+   "name": "Pretty Woman"
+  },
+  {
+   "id": "38",
+   "name": "Call me Legend"
+  },
+  {
+   "id": "59",
+   "name": "A New Collection"
+  },
+  {
+   "id": "61",
+   "name": "Close your Eyes"
+  },
+  {
+   "id": "64",
+   "name": "Fragile Goods"
+  },
+  {
+   "id": "66",
+   "name": "Half Way"
+  },
+  {
+   "id": "67",
+   "name": "Stronger than Death"
+  },
+  {
+   "id": "60",
+   "name": "Black Friday"
+  },
+  {
+   "id": "65",
+   "name": "Greed of Green"
+  },
+  {
+   "id": "75",
+   "name": "Wet as Tears"
+  },
+  {
+   "id": "76",
+   "name": "Hot as Fever"
+  },
+  {
+   "id": "72",
+   "name": "Sad as Illness"
+  },
+  {
+   "id": "69",
+   "name": "Cold as Death"
+  },
+  {
+   "id": "70",
+   "name": "Eternal Return"
+  },
+  {
+   "id": "71",
+   "name": "Just one more"
+  },
+  {
+   "id": "73",
+   "name": "Trolled 1"
+  },
+  {
+   "id": "74",
+   "name": "Trolled 2"
+  },
+  {
+   "id": "68",
+   "name": "Above, it's the Sun"
+  },
+  {
+   "id": "48",
+   "name": "Super Challenger"
+  },
+  {
+   "id": "51",
+   "name": "Universe"
+  },
+  {
+   "id": "23",
+   "name": "Fashion Victim"
+  },
+  {
+   "id": "31",
+   "name": "The Collector"
+  },
+  {
+   "id": "62",
+   "name": "Defend your Title"
+  },
+  {
+   "id": "63",
+   "name": "Eternal Champion"
+  }
+ ]
+}

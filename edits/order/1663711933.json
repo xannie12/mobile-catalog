@@ -1,0 +1,10 @@
+{
+ "name": "FINAL FANTASY XVI",
+ "source": "Title ID 1663711933 identified as FINAL FANTASY XVI (XCT.live/PlayTracker platform ID); catalog contains only achievement ID 1 (recipe TrophyId 1), which is list position 1 'The Chronicler' in the 69-achievement Xbox list (TrueAchievements/XCT). Single supported achievement, trivially first/last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "The Chronicler"
+  }
+ ]
+}

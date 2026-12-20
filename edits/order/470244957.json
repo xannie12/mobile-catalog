@@ -1,0 +1,186 @@
+{
+ "name": "LEGO Marvel Super Heroes",
+ "source": "XboxDB 45-achievement list zipped in list order to sorted catalog recipe IDs (count matches catalog). Ordered by story levels 1-15, hub/character feats and bonus level, counters, character-set collections, Stan Lee rescues, True Believers, stud total, 100% last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Sand Central Station"
+  },
+  {
+   "id": "2",
+   "name": "Times Square Off"
+  },
+  {
+   "id": "3",
+   "name": "Exploratory Laboratory"
+  },
+  {
+   "id": "4",
+   "name": "Rock up at the Lock up"
+  },
+  {
+   "id": "5",
+   "name": "Rebooted, Resuited"
+  },
+  {
+   "id": "6",
+   "name": "Red Head Detention"
+  },
+  {
+   "id": "7",
+   "name": "Bifrosty Reception"
+  },
+  {
+   "id": "8",
+   "name": "Juggernauts and Crosses"
+  },
+  {
+   "id": "9",
+   "name": "Doctor in the House"
+  },
+  {
+   "id": "10",
+   "name": "That Sinking Feeling"
+  },
+  {
+   "id": "11",
+   "name": "Taking Liberties"
+  },
+  {
+   "id": "12",
+   "name": "Rapturous Rise"
+  },
+  {
+   "id": "13",
+   "name": "Magnetic Personality"
+  },
+  {
+   "id": "14",
+   "name": "A Doom with a View"
+  },
+  {
+   "id": "15",
+   "name": "The Good, the Bad and the Hungry"
+  },
+  {
+   "id": "16",
+   "name": "Falling... with Style"
+  },
+  {
+   "id": "25",
+   "name": "This Is fantastic!"
+  },
+  {
+   "id": "44",
+   "name": "Can't Hurt Me Bub"
+  },
+  {
+   "id": "45",
+   "name": "Cosplay"
+  },
+  {
+   "id": "34",
+   "name": "The Toast of Croydon"
+  },
+  {
+   "id": "19",
+   "name": "Don't I Know You?"
+  },
+  {
+   "id": "33",
+   "name": "Post-Credit Party"
+  },
+  {
+   "id": "36",
+   "name": "Welcome to Level 7"
+  },
+  {
+   "id": "37",
+   "name": "It's Me Time!"
+  },
+  {
+   "id": "38",
+   "name": "Bad Luck?"
+  },
+  {
+   "id": "47",
+   "name": "Really?"
+  },
+  {
+   "id": "21",
+   "name": "Road Rage"
+  },
+  {
+   "id": "22",
+   "name": "It's Clobberin' Time!"
+  },
+  {
+   "id": "23",
+   "name": "I'm Always Angry!"
+  },
+  {
+   "id": "41",
+   "name": "Fastball Special"
+  },
+  {
+   "id": "35",
+   "name": "Puny God"
+  },
+  {
+   "id": "42",
+   "name": "Menace of Magneto"
+  },
+  {
+   "id": "43",
+   "name": "Alter Ego"
+  },
+  {
+   "id": "31",
+   "name": "I Am Iron Man"
+  },
+  {
+   "id": "27",
+   "name": "Avengers Assembled"
+  },
+  {
+   "id": "28",
+   "name": "Sinister Six"
+  },
+  {
+   "id": "29",
+   "name": "To Me, My X-Men"
+  },
+  {
+   "id": "30",
+   "name": "Brotherhood"
+  },
+  {
+   "id": "39",
+   "name": "Zoo Believer"
+  },
+  {
+   "id": "40",
+   "name": "Guardians of the Galaxy"
+  },
+  {
+   "id": "20",
+   "name": "Stan-tastic"
+  },
+  {
+   "id": "32",
+   "name": "Stan's Soapbox"
+  },
+  {
+   "id": "46",
+   "name": "Ultimate True Believer"
+  },
+  {
+   "id": "24",
+   "name": "Billionaire Philanthropist"
+  },
+  {
+   "id": "26",
+   "name": "You Win a No-Prize!"
+  }
+ ]
+}

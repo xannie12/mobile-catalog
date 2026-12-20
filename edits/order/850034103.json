@@ -1,0 +1,126 @@
+{
+ "name": "Killer Instinct 2 Classic",
+ "source": "XboxDB 30-achievement list zipped in list order to sorted catalog IDs 11-23,25-41; recipe events EvAchLikeRidingABike through EvAchUnstoppable confirm mapping. Ordered first Ultra/finisher, Gargos clears per character and all-character, 40 AI wins per character, arena/No-Mercy-every/Ultra-every/endings, 400 credits, 20-win streak and one-credit Gargos last.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "Like Riding a Bike"
+  },
+  {
+   "id": "12",
+   "name": "What a Mess"
+  },
+  {
+   "id": "25",
+   "name": "Matter over Magic"
+  },
+  {
+   "id": "26",
+   "name": "Undisputed"
+  },
+  {
+   "id": "27",
+   "name": "Fire Cat Food"
+  },
+  {
+   "id": "28",
+   "name": "Second Time's the Charm"
+  },
+  {
+   "id": "29",
+   "name": "Extra-Terrestrial Extermination"
+  },
+  {
+   "id": "30",
+   "name": "Slayer of Beasts"
+  },
+  {
+   "id": "31",
+   "name": "Can't Kill What's Dead"
+  },
+  {
+   "id": "32",
+   "name": "A Guardian's Duty"
+  },
+  {
+   "id": "33",
+   "name": "A Dog Eat Beast World"
+  },
+  {
+   "id": "34",
+   "name": "Master Huntress"
+  },
+  {
+   "id": "35",
+   "name": "Rewriting the Past"
+  },
+  {
+   "id": "14",
+   "name": "Automated Slaughter"
+  },
+  {
+   "id": "15",
+   "name": "Flawless Technique"
+  },
+  {
+   "id": "16",
+   "name": "Death by 1000 Strikes"
+  },
+  {
+   "id": "17",
+   "name": "Victory through Discipline"
+  },
+  {
+   "id": "18",
+   "name": "Truly Abominable"
+  },
+  {
+   "id": "19",
+   "name": "Bloody Conquest"
+  },
+  {
+   "id": "20",
+   "name": "Timeless Devastation"
+  },
+  {
+   "id": "21",
+   "name": "You Know Kung Fu"
+  },
+  {
+   "id": "22",
+   "name": "Savage Determination"
+  },
+  {
+   "id": "23",
+   "name": "Regal Might"
+  },
+  {
+   "id": "40",
+   "name": "Global Competitor"
+  },
+  {
+   "id": "37",
+   "name": "No Quarter"
+  },
+  {
+   "id": "38",
+   "name": "True Survivor"
+  },
+  {
+   "id": "39",
+   "name": "Broken Record"
+  },
+  {
+   "id": "13",
+   "name": "Just One More!"
+  },
+  {
+   "id": "41",
+   "name": "Unstoppable"
+  },
+  {
+   "id": "36",
+   "name": "Thrifty"
+  }
+ ]
+}

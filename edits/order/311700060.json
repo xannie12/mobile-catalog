@@ -1,0 +1,206 @@
+{
+ "name": "Hitchhiker",
+ "source": "TrueAchievements full 50-achievement list (19 base + 31 DLC) zipped to catalog IDs 1-9,11-52 (recipe events confirm: 2=CreditsWatched, 8=PlayerHitByambulance, 9=LevelFailed, then challenge/train/helicopter/POI/weather blocks). Ordered tutorials and first mission, credits, mission/level milestones with driving feats, challenges, city/old-town expansions, train/helicopter/points of interest, day/night/weather, character missions, then 50-mission/100-vehicle/u-turn/boost grinds last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Training Wheels"
+  },
+  {
+   "id": "16",
+   "name": "Rookie"
+  },
+  {
+   "id": "2",
+   "name": "Appreciation"
+  },
+  {
+   "id": "18",
+   "name": "Tour Guide"
+  },
+  {
+   "id": "6",
+   "name": "Impatient"
+  },
+  {
+   "id": "14",
+   "name": "Road Rage"
+  },
+  {
+   "id": "12",
+   "name": "Perfection"
+  },
+  {
+   "id": "13",
+   "name": "Resourceful"
+  },
+  {
+   "id": "17",
+   "name": "Sit In The back"
+  },
+  {
+   "id": "7",
+   "name": "In The Nick Of Time"
+  },
+  {
+   "id": "9",
+   "name": "No Cigar"
+  },
+  {
+   "id": "8",
+   "name": "Ironic"
+  },
+  {
+   "id": "21",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "23",
+   "name": "How Hard Can It Be?"
+  },
+  {
+   "id": "22",
+   "name": "Challenge Master"
+  },
+  {
+   "id": "25",
+   "name": "Nothing But Time"
+  },
+  {
+   "id": "24",
+   "name": "Helping Hand"
+  },
+  {
+   "id": "26",
+   "name": "Bridge over troubled water"
+  },
+  {
+   "id": "33",
+   "name": "Old But New"
+  },
+  {
+   "id": "32",
+   "name": "Sightseeing"
+  },
+  {
+   "id": "30",
+   "name": "Full Seam Ahead"
+  },
+  {
+   "id": "31",
+   "name": "I Can See My House From Here"
+  },
+  {
+   "id": "29",
+   "name": "Safety First"
+  },
+  {
+   "id": "27",
+   "name": "Power Hungry"
+  },
+  {
+   "id": "34",
+   "name": "Freight Hopping"
+  },
+  {
+   "id": "35",
+   "name": "Chasing Time"
+  },
+  {
+   "id": "36",
+   "name": "Top Of The Class"
+  },
+  {
+   "id": "38",
+   "name": "Holy Trinity"
+  },
+  {
+   "id": "37",
+   "name": "All Seeing"
+  },
+  {
+   "id": "39",
+   "name": "Walk In The Park"
+  },
+  {
+   "id": "40",
+   "name": "What The Duck"
+  },
+  {
+   "id": "41",
+   "name": "Day Lark"
+  },
+  {
+   "id": "42",
+   "name": "Night Owl"
+  },
+  {
+   "id": "46",
+   "name": "Singing In The Rain"
+  },
+  {
+   "id": "47",
+   "name": "Double Or Nothing"
+  },
+  {
+   "id": "48",
+   "name": "Show Me The Money"
+  },
+  {
+   "id": "49",
+   "name": "Speed Demon"
+  },
+  {
+   "id": "50",
+   "name": "Train Spotting"
+  },
+  {
+   "id": "51",
+   "name": "Diamond Geezer"
+  },
+  {
+   "id": "52",
+   "name": "Patience Of A Saint"
+  },
+  {
+   "id": "43",
+   "name": "Burning The Midnight Oil"
+  },
+  {
+   "id": "44",
+   "name": "No Fear"
+  },
+  {
+   "id": "45",
+   "name": "Back To The Future"
+  },
+  {
+   "id": "19",
+   "name": "Trainee"
+  },
+  {
+   "id": "3",
+   "name": "City Lover"
+  },
+  {
+   "id": "4",
+   "name": "Experienced"
+  },
+  {
+   "id": "5",
+   "name": "Hitchhiker"
+  },
+  {
+   "id": "20",
+   "name": "Well Traveled"
+  },
+  {
+   "id": "11",
+   "name": "Not That Way!"
+  },
+  {
+   "id": "15",
+   "name": "Rocket Man"
+  }
+ ]
+}

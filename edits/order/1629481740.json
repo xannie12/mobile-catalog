@@ -1,0 +1,290 @@
+{
+ "name": "Endless Legend",
+ "source": "Questly Xbox 71-achievement numbered list; catalog keys 1-71 with event names matching list order. Ordered tutorial/early empire feats, first win and victory types, each faction win with its faction feat, city output/Empire Plan, faction quest and diplomacy/multiplayer, difficulty ladder, cumulative turn/quest/village/Dust/kill grinds and all faction quests last.",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "Boot Camp"
+  },
+  {
+   "id": "1",
+   "name": "Toe in the Water"
+  },
+  {
+   "id": "71",
+   "name": "Cities Builder"
+  },
+  {
+   "id": "48",
+   "name": "Pheidippides"
+  },
+  {
+   "id": "44",
+   "name": "Urban Sprawl"
+  },
+  {
+   "id": "35",
+   "name": "Making Friends"
+  },
+  {
+   "id": "42",
+   "name": "Stimulated"
+  },
+  {
+   "id": "39",
+   "name": "What's Mined is Mine"
+  },
+  {
+   "id": "43",
+   "name": "Squirreling Away"
+  },
+  {
+   "id": "45",
+   "name": "Real Estate Mogul"
+  },
+  {
+   "id": "51",
+   "name": "All Roads Lead to Me"
+  },
+  {
+   "id": "52",
+   "name": "A Byte of Barons"
+  },
+  {
+   "id": "4",
+   "name": "Cruise Control"
+  },
+  {
+   "id": "12",
+   "name": "Bigger Is Better"
+  },
+  {
+   "id": "13",
+   "name": "Maybe It Does Buy Happiness"
+  },
+  {
+   "id": "14",
+   "name": "Diplomanic"
+  },
+  {
+   "id": "15",
+   "name": "Dice with the Universe"
+  },
+  {
+   "id": "16",
+   "name": "Numbers. They Don't Lie."
+  },
+  {
+   "id": "17",
+   "name": "Mwa ha ha ha haaa!"
+  },
+  {
+   "id": "18",
+   "name": "I Am the Eternal End"
+  },
+  {
+   "id": "19",
+   "name": "Gaze Upon It and Tremble!"
+  },
+  {
+   "id": "69",
+   "name": "Loremeister"
+  },
+  {
+   "id": "23",
+   "name": "Share This!"
+  },
+  {
+   "id": "64",
+   "name": "Float Like a Butterfly"
+  },
+  {
+   "id": "21",
+   "name": "Un-Broken"
+  },
+  {
+   "id": "58",
+   "name": "The Not So Broken Lords"
+  },
+  {
+   "id": "22",
+   "name": "No Pain, no Gain"
+  },
+  {
+   "id": "57",
+   "name": "Landscaping"
+  },
+  {
+   "id": "24",
+   "name": "(Belch!)"
+  },
+  {
+   "id": "61",
+   "name": "Battlefield Buffet"
+  },
+  {
+   "id": "25",
+   "name": "Ka-ching!"
+  },
+  {
+   "id": "62",
+   "name": "Internal (and External) Revenue Service"
+  },
+  {
+   "id": "26",
+   "name": "So Outta Here"
+  },
+  {
+   "id": "63",
+   "name": "Here Comes the Cavalry"
+  },
+  {
+   "id": "27",
+   "name": "Diplomeisters"
+  },
+  {
+   "id": "68",
+   "name": "Dungeons & Drakken"
+  },
+  {
+   "id": "60",
+   "name": "Fighting for Peace"
+  },
+  {
+   "id": "28",
+   "name": "The End is Nigh"
+  },
+  {
+   "id": "59",
+   "name": "I <3 Minions"
+  },
+  {
+   "id": "30",
+   "name": "Cash Cow"
+  },
+  {
+   "id": "31",
+   "name": "Harvester"
+  },
+  {
+   "id": "32",
+   "name": "Labs and Fabs"
+  },
+  {
+   "id": "33",
+   "name": "Massively Mass Production"
+  },
+  {
+   "id": "34",
+   "name": "Corridors of Power"
+  },
+  {
+   "id": "29",
+   "name": "Maxed Out"
+  },
+  {
+   "id": "40",
+   "name": "Just in Case"
+  },
+  {
+   "id": "41",
+   "name": "Guinea Pig"
+  },
+  {
+   "id": "53",
+   "name": "Endless Leveling"
+  },
+  {
+   "id": "37",
+   "name": "Epilogue"
+  },
+  {
+   "id": "67",
+   "name": "BFFs"
+  },
+  {
+   "id": "10",
+   "name": "Press the Flesh"
+  },
+  {
+   "id": "11",
+   "name": "Cage Match"
+  },
+  {
+   "id": "70",
+   "name": "United Empires"
+  },
+  {
+   "id": "5",
+   "name": "Asleep at the Wheel"
+  },
+  {
+   "id": "6",
+   "name": "Just Warming Up"
+  },
+  {
+   "id": "7",
+   "name": "Strove, Sought, Found, Did Not Yield"
+  },
+  {
+   "id": "8",
+   "name": "Barely Broke a Sweat"
+  },
+  {
+   "id": "9",
+   "name": "Piece of (True) Cake"
+  },
+  {
+   "id": "46",
+   "name": "Fast Start"
+  },
+  {
+   "id": "47",
+   "name": "Quick Out of the Blocks"
+  },
+  {
+   "id": "2",
+   "name": "Heroic Patience"
+  },
+  {
+   "id": "36",
+   "name": "Helping Hand"
+  },
+  {
+   "id": "49",
+   "name": "Resistance Is Useless"
+  },
+  {
+   "id": "50",
+   "name": "Me and Croesus"
+  },
+  {
+   "id": "54",
+   "name": "Scourge of Auriga"
+  },
+  {
+   "id": "55",
+   "name": "Madder than Max"
+  },
+  {
+   "id": "56",
+   "name": "Who, Me?"
+  },
+  {
+   "id": "66",
+   "name": "Way Better Than Napoleon"
+  },
+  {
+   "id": "65",
+   "name": "Endless Day"
+  },
+  {
+   "id": "38",
+   "name": "Know Thy Enemy"
+  },
+  {
+   "id": "3",
+   "name": "Endless Gamer"
+  }
+ ]
+}

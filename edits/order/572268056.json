@@ -1,0 +1,94 @@
+{
+ "name": "Little Nightmares",
+ "source": "XboxDB/Questly 22-achievement list (7 secret names from Questly, positions, gamerscore and rarity matching XboxDB) zipped in list order to catalog recipe IDs 1-22; recipe events confirm LittleLostThings, KitchenHand, HighlySprung and LightUpYourLife. Ordered by Prison feat and chapter, Lair and piano, Kitchen Hand and Kitchen, Rascal, Guest Area, Lady's Quarters, lanterns, all Nomes, Hard to the Core speedrun, then Secrets of the Maw DLC in list order.",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Highly Sprung"
+  },
+  {
+   "id": "6",
+   "name": "The Prison"
+  },
+  {
+   "id": "11",
+   "name": "Elusive"
+  },
+  {
+   "id": "7",
+   "name": "The Lair"
+  },
+  {
+   "id": "12",
+   "name": "Six's Song"
+  },
+  {
+   "id": "2",
+   "name": "Kitchen Hand"
+  },
+  {
+   "id": "8",
+   "name": "The Kitchen"
+  },
+  {
+   "id": "4",
+   "name": "Rascal"
+  },
+  {
+   "id": "9",
+   "name": "The Guest Area"
+  },
+  {
+   "id": "10",
+   "name": "The Lady's Quarters"
+  },
+  {
+   "id": "5",
+   "name": "Light Up Your life"
+  },
+  {
+   "id": "1",
+   "name": "Little Lost Things"
+  },
+  {
+   "id": "13",
+   "name": "Hard to the Core"
+  },
+  {
+   "id": "14",
+   "name": "So Close"
+  },
+  {
+   "id": "15",
+   "name": "Not Alone"
+  },
+  {
+   "id": "16",
+   "name": "Fun and Games Ahead"
+  },
+  {
+   "id": "17",
+   "name": "End in Sight"
+  },
+  {
+   "id": "18",
+   "name": "Is Anybody Out There?"
+  },
+  {
+   "id": "19",
+   "name": "Ashes in The Maw"
+  },
+  {
+   "id": "20",
+   "name": "Ashes to Ashes"
+  },
+  {
+   "id": "21",
+   "name": "We'll Meet Again"
+  },
+  {
+   "id": "22",
+   "name": "I'm Losing You"
+  }
+ ]
+}

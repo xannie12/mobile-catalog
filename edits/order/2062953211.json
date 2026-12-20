@@ -1,0 +1,314 @@
+{
+ "name": "Endless Space 2 - Deluxe Edition",
+ "source": "XboxDB 77-achievement numbered list; catalog keys 1-77 with event names matching list order. Ordered early turns/Academy/hero/agreements and first win, system outputs and exploration, each faction lore quest with its faction win and feats, Academy quest endings, victory types, full tech quadrants, difficulty ladder, cumulative hero/Dust/turn grinds last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Ad Astra!"
+  },
+  {
+   "id": "13",
+   "name": "Back to School"
+  },
+  {
+   "id": "1",
+   "name": "Getting Schooled"
+  },
+  {
+   "id": "4",
+   "name": "Friends With Benefits"
+  },
+  {
+   "id": "9",
+   "name": "Baby Steps"
+  },
+  {
+   "id": "3",
+   "name": "Labs and Fabs"
+  },
+  {
+   "id": "5",
+   "name": "Massively Massive Mass Production"
+  },
+  {
+   "id": "7",
+   "name": "Harvester"
+  },
+  {
+   "id": "8",
+   "name": "Cash Cow"
+  },
+  {
+   "id": "6",
+   "name": "Corridors of Power"
+  },
+  {
+   "id": "19",
+   "name": "We Hit Pay Dust!"
+  },
+  {
+   "id": "22",
+   "name": "Strategically Loaded"
+  },
+  {
+   "id": "26",
+   "name": "Vive la Révolution !"
+  },
+  {
+   "id": "36",
+   "name": "Home Is Where the Heart Is"
+  },
+  {
+   "id": "31",
+   "name": "The Final Frontier"
+  },
+  {
+   "id": "49",
+   "name": "Aurigan Trail"
+  },
+  {
+   "id": "10",
+   "name": "Absolute Power"
+  },
+  {
+   "id": "46",
+   "name": "Whatever the Cost, Whatever the Effort"
+  },
+  {
+   "id": "68",
+   "name": "By Your Command"
+  },
+  {
+   "id": "67",
+   "name": "The Empire's Death Star"
+  },
+  {
+   "id": "11",
+   "name": "The Cake Was Delicious"
+  },
+  {
+   "id": "50",
+   "name": "They Have Always Been First"
+  },
+  {
+   "id": "21",
+   "name": "Sophon'd Of Science"
+  },
+  {
+   "id": "57",
+   "name": "Yin and Yang"
+  },
+  {
+   "id": "12",
+   "name": "Branching Out"
+  },
+  {
+   "id": "52",
+   "name": "It Will Not End with Fire"
+  },
+  {
+   "id": "62",
+   "name": "Galaxy2Gether"
+  },
+  {
+   "id": "63",
+   "name": "Tree Huggers"
+  },
+  {
+   "id": "41",
+   "name": "The Root of the Problem"
+  },
+  {
+   "id": "14",
+   "name": "What If There Is No Tomorrow?"
+  },
+  {
+   "id": "54",
+   "name": "Order and Balance"
+  },
+  {
+   "id": "61",
+   "name": "Through the Looking Glass"
+  },
+  {
+   "id": "70",
+   "name": "88 MPH!!!"
+  },
+  {
+   "id": "15",
+   "name": "Don’t Ever Take Sides Against the Family Again"
+  },
+  {
+   "id": "56",
+   "name": "I Know the Families"
+  },
+  {
+   "id": "65",
+   "name": "Buying Elections"
+  },
+  {
+   "id": "72",
+   "name": "Dust. Powerful Stuff."
+  },
+  {
+   "id": "16",
+   "name": "Virtually Endless"
+  },
+  {
+   "id": "60",
+   "name": "Still Hungry"
+  },
+  {
+   "id": "69",
+   "name": "The Eighth Plague"
+  },
+  {
+   "id": "17",
+   "name": "The Other Clone Wars"
+  },
+  {
+   "id": "58",
+   "name": "They Saw Madness - I Found Genius"
+  },
+  {
+   "id": "53",
+   "name": "All for One…"
+  },
+  {
+   "id": "71",
+   "name": "There Can Be Only Me"
+  },
+  {
+   "id": "18",
+   "name": "Am I My Brother's Keeper?"
+  },
+  {
+   "id": "59",
+   "name": "We Will See The Heretic Drown in His Blasphemies"
+  },
+  {
+   "id": "37",
+   "name": "By Our Grace You Were Elevated"
+  },
+  {
+   "id": "66",
+   "name": "Endleus Vult!"
+  },
+  {
+   "id": "47",
+   "name": "Sins of the Fathers"
+  },
+  {
+   "id": "48",
+   "name": "Ctrl + Alt + Delete"
+  },
+  {
+   "id": "32",
+   "name": "Maybe It Does Buy Happiness"
+  },
+  {
+   "id": "34",
+   "name": "Dice with the Universe"
+  },
+  {
+   "id": "38",
+   "name": "Numbers. They Don't Lie."
+  },
+  {
+   "id": "39",
+   "name": "Feel the Glory"
+  },
+  {
+   "id": "33",
+   "name": "The Unstoppable Force"
+  },
+  {
+   "id": "35",
+   "name": "Bow Before Me!"
+  },
+  {
+   "id": "42",
+   "name": "I Am the Eternal End"
+  },
+  {
+   "id": "40",
+   "name": "I Smell Burning Redsang"
+  },
+  {
+   "id": "64",
+   "name": "I'll Bite Your Legs Off!"
+  },
+  {
+   "id": "43",
+   "name": "Et Tu, Brute?"
+  },
+  {
+   "id": "55",
+   "name": "I Did It My Way!"
+  },
+  {
+   "id": "27",
+   "name": "Brains Over Brawn"
+  },
+  {
+   "id": "28",
+   "name": "Cornering the Market"
+  },
+  {
+   "id": "29",
+   "name": "The Art of War"
+  },
+  {
+   "id": "30",
+   "name": "Stellar Utopia"
+  },
+  {
+   "id": "23",
+   "name": "Training Wheels"
+  },
+  {
+   "id": "24",
+   "name": "Just Warming Up"
+  },
+  {
+   "id": "51",
+   "name": "Strove, Sought, Found, Did Not Yield"
+  },
+  {
+   "id": "74",
+   "name": "Barely Broke a Sweat"
+  },
+  {
+   "id": "75",
+   "name": "Piece of (True) Cake"
+  },
+  {
+   "id": "76",
+   "name": "The Learner Is Now the Master"
+  },
+  {
+   "id": "20",
+   "name": "Graduation Day"
+  },
+  {
+   "id": "25",
+   "name": "A Small Loan of a Million Dust"
+  },
+  {
+   "id": "44",
+   "name": "Heroic Patience"
+  },
+  {
+   "id": "45",
+   "name": "Scrooge McDust"
+  },
+  {
+   "id": "73",
+   "name": "King Midust"
+  },
+  {
+   "id": "77",
+   "name": "Endless Gamer"
+  }
+ ]
+}

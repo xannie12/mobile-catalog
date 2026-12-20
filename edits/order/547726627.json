@@ -1,0 +1,106 @@
+{
+ "name": "Handball 16",
+ "source": "XboxDB/TrueAchievements full 25-achievement list zipped to catalog IDs 1-25 (recipe ACH_ codes confirm each in order). Ordered first match/career/win, first interception/foul/7-metre feats, passing and tactic match feats, draw/comeback/wire-to-wire/fair-play results, spin shot, 5-goal run, blocks/interceptions, crushing win, first season and season win, challenges, skill maxing and 4-star recruitment last.",
+ "achievements": [
+  {
+   "id": "10",
+   "name": "Welcome to the match!"
+  },
+  {
+   "id": "8",
+   "name": "Professional calling"
+  },
+  {
+   "id": "9",
+   "name": "First victory"
+  },
+  {
+   "id": "7",
+   "name": "What's yours is mine!"
+  },
+  {
+   "id": "6",
+   "name": "Not nice!"
+  },
+  {
+   "id": "2",
+   "name": "Reflexes!"
+  },
+  {
+   "id": "3",
+   "name": "Psychological warfare"
+  },
+  {
+   "id": "1",
+   "name": "Team spirit"
+  },
+  {
+   "id": "11",
+   "name": "Strategists"
+  },
+  {
+   "id": "5",
+   "name": "Neither winner nor loser"
+  },
+  {
+   "id": "19",
+   "name": "Spectacular come-back"
+  },
+  {
+   "id": "18",
+   "name": "Invincible"
+  },
+  {
+   "id": "20",
+   "name": "Fair play"
+  },
+  {
+   "id": "4",
+   "name": "Shoot like a pro"
+  },
+  {
+   "id": "15",
+   "name": "Unstoppable"
+  },
+  {
+   "id": "13",
+   "name": "The Wall"
+  },
+  {
+   "id": "12",
+   "name": "Theft"
+  },
+  {
+   "id": "21",
+   "name": "Crushing victory"
+  },
+  {
+   "id": "14",
+   "name": "I'm no longer a rookie"
+  },
+  {
+   "id": "23",
+   "name": "Gold medal"
+  },
+  {
+   "id": "22",
+   "name": "The thrill of the challenge"
+  },
+  {
+   "id": "17",
+   "name": "Surge"
+  },
+  {
+   "id": "16",
+   "name": "Almost a master"
+  },
+  {
+   "id": "24",
+   "name": "Celebrity"
+  },
+  {
+   "id": "25",
+   "name": "Best player in the world"
+  }
+ ]
+}

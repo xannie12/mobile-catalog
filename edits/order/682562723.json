@@ -1,0 +1,122 @@
+{
+ "name": "Halo: Spartan Assault",
+ "source": "TrueAchievements 30 list minus Extermination (catalog has 29); ID mapping verified by catalog recipe event names (Escort Service=6, Nowhere to Hide=7, Never Knew What Hit Them=8, Brute Force=9, Foot Soldier=10, Skull Combo=18, Vidmaster=19, Silvertip=22, Vidmaster 2.0=23, Immune=30, Company of Strangers=38 coop-partners, Enemy of my Friend=44) and TA canonical sequence for the rest. Reordered operations A-F with mission feats, stars/medals/weapons, co-op, completion grinds and Vidmaster challenges last.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "Recruit"
+  },
+  {
+   "id": "1",
+   "name": "Overrun"
+  },
+  {
+   "id": "6",
+   "name": "Escort Service"
+  },
+  {
+   "id": "2",
+   "name": "Switched On"
+  },
+  {
+   "id": "7",
+   "name": "Nowhere to Hide"
+  },
+  {
+   "id": "12",
+   "name": "Prodigy"
+  },
+  {
+   "id": "3",
+   "name": "Switched Off"
+  },
+  {
+   "id": "8",
+   "name": "Never Knew What Hit Them"
+  },
+  {
+   "id": "4",
+   "name": "Evacuated"
+  },
+  {
+   "id": "9",
+   "name": "Brute Force"
+  },
+  {
+   "id": "5",
+   "name": "Terminated"
+  },
+  {
+   "id": "10",
+   "name": "Foot Soldier"
+  },
+  {
+   "id": "16",
+   "name": "Weapon of Choice"
+  },
+  {
+   "id": "17",
+   "name": "Powered by MJOLNIR"
+  },
+  {
+   "id": "18",
+   "name": "Skull Combo"
+  },
+  {
+   "id": "21",
+   "name": "Archeology"
+  },
+  {
+   "id": "22",
+   "name": "Silvertip"
+  },
+  {
+   "id": "25",
+   "name": "Flooded"
+  },
+  {
+   "id": "30",
+   "name": "Immune"
+  },
+  {
+   "id": "38",
+   "name": "The Company of Strangers"
+  },
+  {
+   "id": "15",
+   "name": "Distinguished Service"
+  },
+  {
+   "id": "20",
+   "name": "Extra Credit"
+  },
+  {
+   "id": "14",
+   "name": "Pension Plan"
+  },
+  {
+   "id": "13",
+   "name": "117"
+  },
+  {
+   "id": "27",
+   "name": "Dynamic Duo"
+  },
+  {
+   "id": "26",
+   "name": "Overachiever"
+  },
+  {
+   "id": "44",
+   "name": "The Enemy of my Friend"
+  },
+  {
+   "id": "19",
+   "name": "Vidmaster Challenge"
+  },
+  {
+   "id": "23",
+   "name": "Vidmaster Challenge 2.0"
+  }
+ ]
+}

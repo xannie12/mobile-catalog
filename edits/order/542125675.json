@@ -1,0 +1,58 @@
+{
+ "name": "GyroShooter VR",
+ "source": "TrueAchievements full 13-achievement list zipped to catalog IDs 1-13 (recipe events confirm each: AchEventAcBall through AchEventChGoal); TA walkthrough route Arcade, Challenge, Planet, MinusZero last. Ordered red-ball then 1,000-ball Arcade, Challenge frog and goal, Planet moon/UFO/frog/group/clear/1,000 enemies, MinusZero clear and 1,000 targets, return-after-a-break last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "[AC] Aim the red ball"
+  },
+  {
+   "id": "1",
+   "name": "[AC] Aim the ball"
+  },
+  {
+   "id": "12",
+   "name": "[Challenng] Space frog"
+  },
+  {
+   "id": "13",
+   "name": "[Challenge] Reach the goal"
+  },
+  {
+   "id": "9",
+   "name": "[Planet] Moon"
+  },
+  {
+   "id": "8",
+   "name": "[Planet] UFO"
+  },
+  {
+   "id": "7",
+   "name": "[Planet] Space frog"
+  },
+  {
+   "id": "6",
+   "name": "[Planet] Nice!"
+  },
+  {
+   "id": "5",
+   "name": "[Planet] THE END"
+  },
+  {
+   "id": "3",
+   "name": "[Plane] Aim the enemies"
+  },
+  {
+   "id": "10",
+   "name": "[MZ] Clear"
+  },
+  {
+   "id": "4",
+   "name": "[MZ] Aim the target"
+  },
+  {
+   "id": "11",
+   "name": "Long Time No See"
+  }
+ ]
+}

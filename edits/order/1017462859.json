@@ -1,0 +1,134 @@
+{
+ "name": "Dex",
+ "source": "Title ID 1017462859 identified as Dex (catalog payload package BadLandPublishing.8a4c4be2-3bff-4df1-ae20-19b777aa); TrueAchievements/XboxDB 32-achievement list zipped to sorted catalog IDs 1-6,8-33 (missing ID 7 is the duplicate 'The tranquil' slot in the full 33-slot list, cf. GameFAQs). Ordered by natural route: early dialogue/combat feats and level 5, Taijo/Aphrodite side quests (New circle, Shen, Aphrodite safe, professionals), cumulative feats, TruBody/Soto/lovers, level 10, implants and laser gun, BiofarmTech original receptionist, war machine then Eclipse safe and Narrow Escape, second old-acquaintance fight, GSV-2 keycard trio in walkthrough order Crash/Mitchell/Ellie, skill/software/level-15 and Hank collection grinds, Armagear hacker, new receptionist cleanup, game completion last.",
+ "achievements": [
+  {
+   "id": "17",
+   "name": "Silver-tongued"
+  },
+  {
+   "id": "16",
+   "name": "Sniper"
+  },
+  {
+   "id": "20",
+   "name": "Thug"
+  },
+  {
+   "id": "3",
+   "name": "New circle"
+  },
+  {
+   "id": "5",
+   "name": "Back to the kitchen"
+  },
+  {
+   "id": "28",
+   "name": "Gods of Beauty"
+  },
+  {
+   "id": "8",
+   "name": "Tricks of the trade"
+  },
+  {
+   "id": "32",
+   "name": "Ready-Set-Energo!"
+  },
+  {
+   "id": "33",
+   "name": "Elevator pitch"
+  },
+  {
+   "id": "18",
+   "name": "Lock, stock and barrel"
+  },
+  {
+   "id": "15",
+   "name": "Assassin"
+  },
+  {
+   "id": "19",
+   "name": "Anti-terrorist"
+  },
+  {
+   "id": "6",
+   "name": "The tranquil"
+  },
+  {
+   "id": "10",
+   "name": "Happy ending"
+  },
+  {
+   "id": "21",
+   "name": "Mercenary"
+  },
+  {
+   "id": "24",
+   "name": "Cyborg"
+  },
+  {
+   "id": "23",
+   "name": "Light 'em up"
+  },
+  {
+   "id": "31",
+   "name": "Haven't you been busy?"
+  },
+  {
+   "id": "9",
+   "name": "Bad Cop, Cyber Cop"
+  },
+  {
+   "id": "29",
+   "name": "From Prague with love"
+  },
+  {
+   "id": "4",
+   "name": "Hackers and children first"
+  },
+  {
+   "id": "11",
+   "name": "Twice beaten, twice shy"
+  },
+  {
+   "id": "14",
+   "name": "Papers please!"
+  },
+  {
+   "id": "12",
+   "name": "PTSD"
+  },
+  {
+   "id": "13",
+   "name": "Farewell-we-miss-you"
+  },
+  {
+   "id": "25",
+   "name": "Professional"
+  },
+  {
+   "id": "26",
+   "name": "Software Engineer"
+  },
+  {
+   "id": "22",
+   "name": "Runner"
+  },
+  {
+   "id": "27",
+   "name": "Collector"
+  },
+  {
+   "id": "2",
+   "name": "I am invincible!"
+  },
+  {
+   "id": "30",
+   "name": "Out with the old"
+  },
+  {
+   "id": "1",
+   "name": "Dex"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "EA SPORTS™ NBA LIVE 16",
+ "source": "XboxDB numbered list for the full game (33 shown of 34 listed); catalog contains only AchievementIds 1-2. Ordered complete an Ultimate Team game, then complete one with a short-term player.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "One Small Step..."
+  },
+  {
+   "id": "2",
+   "name": "Tactical Signing"
+  }
+ ]
+}

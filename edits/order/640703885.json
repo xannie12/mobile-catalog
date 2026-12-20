@@ -1,0 +1,266 @@
+{
+ "name": "LEGO Marvel's Avengers",
+ "source": "XboxDB 65-achievement list zipped in list order to catalog recipe IDs 1-65 (count matches catalog). Ordered by early feats and story levels in list order, custom character and hub/party feats, crimes and hub locations, character-set feats, Minikit comics and Red Bricks, 100% fountain, then DLC level packs in list order with Minikit and True Avenger variants.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Struck Off The List"
+  },
+  {
+   "id": "16",
+   "name": "Always Angry"
+  },
+  {
+   "id": "17",
+   "name": "True Avenger"
+  },
+  {
+   "id": "2",
+   "name": "A Loki Entrance"
+  },
+  {
+   "id": "3",
+   "name": "Rail Hydra"
+  },
+  {
+   "id": "4",
+   "name": "Shakespeare in the Park"
+  },
+  {
+   "id": "5",
+   "name": "Helicarrier Havoc"
+  },
+  {
+   "id": "6",
+   "name": "Avengers Assemble"
+  },
+  {
+   "id": "7",
+   "name": "Earth's Mightiest"
+  },
+  {
+   "id": "8",
+   "name": "Lack of Insight"
+  },
+  {
+   "id": "9",
+   "name": "Ready, A.I.M., Fire"
+  },
+  {
+   "id": "10",
+   "name": "Lost in the Aether"
+  },
+  {
+   "id": "11",
+   "name": "No Strings On Me"
+  },
+  {
+   "id": "12",
+   "name": "Anger Management"
+  },
+  {
+   "id": "13",
+   "name": "Korea Prospects"
+  },
+  {
+   "id": "14",
+   "name": "Rise of Ultron"
+  },
+  {
+   "id": "15",
+   "name": "Ultron Undone"
+  },
+  {
+   "id": "29",
+   "name": "Create a Super Hero"
+  },
+  {
+   "id": "40",
+   "name": "Be Worthy"
+  },
+  {
+   "id": "23",
+   "name": "Born Yesterday"
+  },
+  {
+   "id": "32",
+   "name": "Fast and the Fury Us"
+  },
+  {
+   "id": "34",
+   "name": "A Magical Place"
+  },
+  {
+   "id": "22",
+   "name": "A Startling Metamorphosis"
+  },
+  {
+   "id": "18",
+   "name": "You Asked For It"
+  },
+  {
+   "id": "28",
+   "name": "Globe Trotter"
+  },
+  {
+   "id": "20",
+   "name": "On Your Left"
+  },
+  {
+   "id": "21",
+   "name": "Warriors Three"
+  },
+  {
+   "id": "25",
+   "name": "A Funny Thing Happened"
+  },
+  {
+   "id": "27",
+   "name": "Beyond"
+  },
+  {
+   "id": "31",
+   "name": "We're Connected"
+  },
+  {
+   "id": "30",
+   "name": "Giant-Sized MARVEL"
+  },
+  {
+   "id": "24",
+   "name": "House Party Protocol"
+  },
+  {
+   "id": "26",
+   "name": "Young Avengers"
+  },
+  {
+   "id": "35",
+   "name": "Stiff Upper Lip"
+  },
+  {
+   "id": "36",
+   "name": "Over the Moon"
+  },
+  {
+   "id": "37",
+   "name": "Defenders"
+  },
+  {
+   "id": "33",
+   "name": "I Am Iron Stan"
+  },
+  {
+   "id": "38",
+   "name": "Perfect Pannapictagraphist"
+  },
+  {
+   "id": "39",
+   "name": "Going Knowhere"
+  },
+  {
+   "id": "19",
+   "name": "I'll Do It Myself"
+  },
+  {
+   "id": "41",
+   "name": "A Sticky Situation"
+  },
+  {
+   "id": "42",
+   "name": "Meet The Masters of Evil"
+  },
+  {
+   "id": "43",
+   "name": "Worthy of a True Zemo"
+  },
+  {
+   "id": "44",
+   "name": "Didn't Odin Banish You Two?"
+  },
+  {
+   "id": "45",
+   "name": "The Black Knight Lives Again!"
+  },
+  {
+   "id": "46",
+   "name": "The Enemy Within"
+  },
+  {
+   "id": "47",
+   "name": "Earth's Mightiest Hero"
+  },
+  {
+   "id": "48",
+   "name": "Carol Corps Candidate"
+  },
+  {
+   "id": "49",
+   "name": "Tic Team-Up"
+  },
+  {
+   "id": "50",
+   "name": "Skycycle Style"
+  },
+  {
+   "id": "51",
+   "name": "Strange Tales"
+  },
+  {
+   "id": "52",
+   "name": "Master of the Mystic Arts"
+  },
+  {
+   "id": "53",
+   "name": "Sorcerer Supreme"
+  },
+  {
+   "id": "54",
+   "name": "Danger from the Dark Dimension"
+  },
+  {
+   "id": "55",
+   "name": "Voodoo Chilled"
+  },
+  {
+   "id": "56",
+   "name": "Who is the Black Panther?"
+  },
+  {
+   "id": "57",
+   "name": "The Most Dangerous Man Alive"
+  },
+  {
+   "id": "58",
+   "name": "King of Wakanda"
+  },
+  {
+   "id": "59",
+   "name": "Quick as a Cat"
+  },
+  {
+   "id": "60",
+   "name": "Panther's Rage"
+  },
+  {
+   "id": "61",
+   "name": "Afterlife Ambush"
+  },
+  {
+   "id": "62",
+   "name": "A Part Of Something Bigger"
+  },
+  {
+   "id": "63",
+   "name": "We Are Not 'Agents of Nothing'!"
+  },
+  {
+   "id": "64",
+   "name": "I'm Engineering, She's Bio-chem"
+  },
+  {
+   "id": "65",
+   "name": "Just Need You To Drive The Bus"
+  }
+ ]
+}

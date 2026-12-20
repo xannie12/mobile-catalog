@@ -1,0 +1,70 @@
+{
+ "name": "King Oddball",
+ "source": "XboxDB 16-achievement list zipped in list order to catalog IDs 1-16. Ordered by natural route: early level feats (head shot, four-for-one, one-rock), six-pack/headache/more-than-perfect, Grenade/Stash worlds and world-ender/kingslayer, thousand counters, Golden Five and all One Rock levels, Secret Moustache World, Hall of Diamonds last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Head Shot!"
+  },
+  {
+   "id": "6",
+   "name": "Four for One"
+  },
+  {
+   "id": "1",
+   "name": "All Birds With One Stone"
+  },
+  {
+   "id": "7",
+   "name": "Six Pack"
+  },
+  {
+   "id": "3",
+   "name": "Headache"
+  },
+  {
+   "id": "8",
+   "name": "More Than Perfect!"
+  },
+  {
+   "id": "13",
+   "name": "Grenadier"
+  },
+  {
+   "id": "14",
+   "name": "Stash of 'Stache"
+  },
+  {
+   "id": "10",
+   "name": "World Ender"
+  },
+  {
+   "id": "11",
+   "name": "Kingslayer"
+  },
+  {
+   "id": "4",
+   "name": "Destroyer of a Thousand"
+  },
+  {
+   "id": "5",
+   "name": "Thousand Throws"
+  },
+  {
+   "id": "9",
+   "name": "Golden Five"
+  },
+  {
+   "id": "12",
+   "name": "You Rock!"
+  },
+  {
+   "id": "15",
+   "name": "Secret Moustache World"
+  },
+  {
+   "id": "16",
+   "name": "Full of Diamonds"
+  }
+ ]
+}

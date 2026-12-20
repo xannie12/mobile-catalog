@@ -1,0 +1,302 @@
+{
+ "name": "Injustice 2",
+ "source": "TrueAchievements full 74 list (62 base + 12 DLC) zipped to sorted catalog IDs 4-77; ordered training/story, guild/Multiverse/gear, character feats, arena feats, DLC characters in pack order, online/KotH and level-20-all-characters grind last.",
+ "achievements": [
+  {
+   "id": "76",
+   "name": "Push Yourself Harder"
+  },
+  {
+   "id": "14",
+   "name": "Half Way There"
+  },
+  {
+   "id": "15",
+   "name": "Who's Next?"
+  },
+  {
+   "id": "16",
+   "name": "I'll Do It Again"
+  },
+  {
+   "id": "21",
+   "name": "I Have Friends Now"
+  },
+  {
+   "id": "19",
+   "name": "Event-full"
+  },
+  {
+   "id": "20",
+   "name": "Pulling Overtime"
+  },
+  {
+   "id": "22",
+   "name": "So Many Presents"
+  },
+  {
+   "id": "54",
+   "name": "There's My Pants"
+  },
+  {
+   "id": "55",
+   "name": "What To Wear?"
+  },
+  {
+   "id": "56",
+   "name": "Hipster"
+  },
+  {
+   "id": "57",
+   "name": "Garage Sale"
+  },
+  {
+   "id": "77",
+   "name": "Growing Stronger"
+  },
+  {
+   "id": "59",
+   "name": "Feel The Power"
+  },
+  {
+   "id": "58",
+   "name": "Overlord"
+  },
+  {
+   "id": "53",
+   "name": "Spoiler Alert"
+  },
+  {
+   "id": "23",
+   "name": "Feeling Super"
+  },
+  {
+   "id": "24",
+   "name": "OUTTA NOWHERE!!!!!!"
+  },
+  {
+   "id": "25",
+   "name": "When Canaries Cry"
+  },
+  {
+   "id": "26",
+   "name": "Cat Fight"
+  },
+  {
+   "id": "27",
+   "name": "Deadly Nightshade"
+  },
+  {
+   "id": "28",
+   "name": "Claw Your Eyes Out"
+  },
+  {
+   "id": "29",
+   "name": "Rage Consumes You"
+  },
+  {
+   "id": "30",
+   "name": "Earth To Earth"
+  },
+  {
+   "id": "31",
+   "name": "I Never Miss"
+  },
+  {
+   "id": "32",
+   "name": "Daddy Issues"
+  },
+  {
+   "id": "33",
+   "name": "Fish Food"
+  },
+  {
+   "id": "34",
+   "name": "One Step Ahead"
+  },
+  {
+   "id": "35",
+   "name": "I Didn't Do It"
+  },
+  {
+   "id": "36",
+   "name": "FROSTY!!!"
+  },
+  {
+   "id": "37",
+   "name": "History Lesson"
+  },
+  {
+   "id": "38",
+   "name": "Quit Hitting Yourself"
+  },
+  {
+   "id": "39",
+   "name": "The Scarab Made Me Do It"
+  },
+  {
+   "id": "40",
+   "name": "It's Electric"
+  },
+  {
+   "id": "41",
+   "name": "No Longer Friends"
+  },
+  {
+   "id": "42",
+   "name": "Fire And Ice"
+  },
+  {
+   "id": "43",
+   "name": "Lovers Quarrel"
+  },
+  {
+   "id": "44",
+   "name": "I HOPE You Survive"
+  },
+  {
+   "id": "45",
+   "name": "I Love You, I Hate You"
+  },
+  {
+   "id": "46",
+   "name": "Why Aren't You Laughing?"
+  },
+  {
+   "id": "47",
+   "name": "Make A Wish"
+  },
+  {
+   "id": "48",
+   "name": "The Last Kryptonian"
+  },
+  {
+   "id": "49",
+   "name": "Skill Gap"
+  },
+  {
+   "id": "50",
+   "name": "Hippolyta's Blessing"
+  },
+  {
+   "id": "51",
+   "name": "Amu-Let Me Out"
+  },
+  {
+   "id": "4",
+   "name": "Catch The 4:30 To Metropolis"
+  },
+  {
+   "id": "5",
+   "name": "It's Showtime"
+  },
+  {
+   "id": "6",
+   "name": "Going Ape"
+  },
+  {
+   "id": "7",
+   "name": "Doctor Fate-Ality"
+  },
+  {
+   "id": "11",
+   "name": "Stay Down"
+  },
+  {
+   "id": "12",
+   "name": "Killer Croc"
+  },
+  {
+   "id": "13",
+   "name": "Would You Like Some Crumpets With That?"
+  },
+  {
+   "id": "52",
+   "name": "Untouchable"
+  },
+  {
+   "id": "63",
+   "name": "Back To Where You Belong"
+  },
+  {
+   "id": "64",
+   "name": "Heathens"
+  },
+  {
+   "id": "65",
+   "name": "This Is Why I Can't Have Nice Things"
+  },
+  {
+   "id": "66",
+   "name": "My Minions"
+  },
+  {
+   "id": "67",
+   "name": "Stay Free"
+  },
+  {
+   "id": "68",
+   "name": "Killer Klones"
+  },
+  {
+   "id": "69",
+   "name": "Don't Get Caught Up in the Starfire"
+  },
+  {
+   "id": "70",
+   "name": "Deep Fried"
+  },
+  {
+   "id": "71",
+   "name": "Kidd Thunder"
+  },
+  {
+   "id": "72",
+   "name": "Welcome to Hell"
+  },
+  {
+   "id": "73",
+   "name": "Small but Mighty"
+  },
+  {
+   "id": "74",
+   "name": "Demon Inside"
+  },
+  {
+   "id": "75",
+   "name": "Turtle Time"
+  },
+  {
+   "id": "17",
+   "name": "I Voted"
+  },
+  {
+   "id": "18",
+   "name": "Off With His Head"
+  },
+  {
+   "id": "62",
+   "name": "Be Pre-Paired"
+  },
+  {
+   "id": "8",
+   "name": "Winning Is Fun"
+  },
+  {
+   "id": "9",
+   "name": "Don't Stop Me Now"
+  },
+  {
+   "id": "10",
+   "name": "A Real Contender"
+  },
+  {
+   "id": "61",
+   "name": "Only A Real Master"
+  },
+  {
+   "id": "60",
+   "name": "Master Of All Trades"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "name": "Iron Harvest Complete Edition",
+ "source": "XboxDB full 35 list in ID order (IDs 1-35, first 29 match Windows list); ordered campaign factions incl. Usonia/Rusviet Revolution and match feats before cumulative grinds, 500 matches last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Special Forces"
+  },
+  {
+   "id": "28",
+   "name": "The Best of the Best"
+  },
+  {
+   "id": "13",
+   "name": "On Your Feet!"
+  },
+  {
+   "id": "14",
+   "name": "No Rest for the Weary"
+  },
+  {
+   "id": "27",
+   "name": "Taking Flight"
+  },
+  {
+   "id": "2",
+   "name": "Iron Giant"
+  },
+  {
+   "id": "31",
+   "name": "The Price Paid"
+  },
+  {
+   "id": "32",
+   "name": "The Shadow Revealed"
+  },
+  {
+   "id": "33",
+   "name": "The War Delayed"
+  },
+  {
+   "id": "35",
+   "name": "The Eagle or the Vulture?"
+  },
+  {
+   "id": "34",
+   "name": "A Nation United?"
+  },
+  {
+   "id": "30",
+   "name": "The Story Continues"
+  },
+  {
+   "id": "3",
+   "name": "Welcome to the Front"
+  },
+  {
+   "id": "4",
+   "name": "Brute Force"
+  },
+  {
+   "id": "5",
+   "name": "Strategic Superiority"
+  },
+  {
+   "id": "24",
+   "name": "Total Victory"
+  },
+  {
+   "id": "25",
+   "name": "No Guts, No Glory"
+  },
+  {
+   "id": "26",
+   "name": "Par Avion"
+  },
+  {
+   "id": "29",
+   "name": "A New Contender"
+  },
+  {
+   "id": "6",
+   "name": "Clay of the Modern Age"
+  },
+  {
+   "id": "7",
+   "name": "Lifeblood of the Modern Age"
+  },
+  {
+   "id": "19",
+   "name": "Master Builder"
+  },
+  {
+   "id": "15",
+   "name": "Bunker Buster"
+  },
+  {
+   "id": "8",
+   "name": "A Fate Worse Than Most"
+  },
+  {
+   "id": "12",
+   "name": "No Man Left Behind"
+  },
+  {
+   "id": "18",
+   "name": "War is Always Hungry"
+  },
+  {
+   "id": "22",
+   "name": "Spoils of War"
+  },
+  {
+   "id": "20",
+   "name": "Giant Slayer"
+  },
+  {
+   "id": "21",
+   "name": "Only Victims in War"
+  },
+  {
+   "id": "9",
+   "name": "The Iron Harvest"
+  },
+  {
+   "id": "10",
+   "name": "Tools of the Trade"
+  },
+  {
+   "id": "11",
+   "name": "We Have Reserves"
+  },
+  {
+   "id": "16",
+   "name": "Mechanized Warfare"
+  },
+  {
+   "id": "23",
+   "name": "Seasoned Veteran"
+  },
+  {
+   "id": "17",
+   "name": "Steadfast"
+  }
+ ]
+}

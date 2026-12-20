@@ -1,0 +1,118 @@
+{
+ "name": "EA SPORTS™ Madden NFL 26",
+ "source": "XboxDB 28-achievement numbered list; catalog AchievementId properties are a permutation of 1-28 mapping list numbers to catalog keys 41-68. Ordered single-game feats, Franchise (fantasy draft/relocate/draft traits to contracts, ROTY/MVP, season rushing/passing records, online league win to Super Bowl), max-level Avatar at all five positions last.",
+ "achievements": [
+  {
+   "id": "64",
+   "name": "A Buck Fiddy"
+  },
+  {
+   "id": "43",
+   "name": "Three the hard way"
+  },
+  {
+   "id": "47",
+   "name": "Paper or plastic"
+  },
+  {
+   "id": "63",
+   "name": "Down but not out"
+  },
+  {
+   "id": "56",
+   "name": "Flawless Victory"
+  },
+  {
+   "id": "55",
+   "name": "Hit for the cycle"
+  },
+  {
+   "id": "59",
+   "name": "Teach him how to stunt"
+  },
+  {
+   "id": "48",
+   "name": "G14 classified"
+  },
+  {
+   "id": "67",
+   "name": "Guessed it"
+  },
+  {
+   "id": "65",
+   "name": "Saw It Coming"
+  },
+  {
+   "id": "66",
+   "name": "Primetime"
+  },
+  {
+   "id": "53",
+   "name": "Roster Reshuffle"
+  },
+  {
+   "id": "62",
+   "name": "Change of Scenery"
+  },
+  {
+   "id": "51",
+   "name": "Stud Finder"
+  },
+  {
+   "id": "50",
+   "name": "Future of the Franchise"
+  },
+  {
+   "id": "54",
+   "name": "Dealmaker"
+  },
+  {
+   "id": "52",
+   "name": "Big Spender"
+  },
+  {
+   "id": "60",
+   "name": "ROTY"
+  },
+  {
+   "id": "42",
+   "name": "MVP"
+  },
+  {
+   "id": "44",
+   "name": "Rushing record breaker"
+  },
+  {
+   "id": "46",
+   "name": "Passing record breaker"
+  },
+  {
+   "id": "41",
+   "name": "Head-to-Head"
+  },
+  {
+   "id": "49",
+   "name": "Bragging Rights"
+  },
+  {
+   "id": "61",
+   "name": "Pocket Ace"
+  },
+  {
+   "id": "68",
+   "name": "Gain Train"
+  },
+  {
+   "id": "45",
+   "name": "Ol' Reliable"
+  },
+  {
+   "id": "58",
+   "name": "Lockdown Leader"
+  },
+  {
+   "id": "57",
+   "name": "The Fortress"
+  }
+ ]
+}

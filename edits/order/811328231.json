@@ -1,0 +1,94 @@
+{
+ "name": "Handball 17",
+ "source": "TrueAchievements full 22-achievement list zipped to catalog IDs 1-22 (recipe ACH_ codes confirm each in order). Ordered first match/career/win, first interception and 7-metre feats, passing, draw/comeback/wire-to-wire, spin shot, 5-goal run, blocks/interceptions, crushing win, first season and season win, challenges, skill maxing and 4-star recruitment last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Welcome to the match!"
+  },
+  {
+   "id": "7",
+   "name": "Professional calling"
+  },
+  {
+   "id": "8",
+   "name": "First victory"
+  },
+  {
+   "id": "6",
+   "name": "What's yours is mine!"
+  },
+  {
+   "id": "2",
+   "name": "Reflexes!"
+  },
+  {
+   "id": "3",
+   "name": "Psychological warfare"
+  },
+  {
+   "id": "1",
+   "name": "Team spirit"
+  },
+  {
+   "id": "5",
+   "name": "Neither winner nor loser"
+  },
+  {
+   "id": "17",
+   "name": "Spectacular come-back"
+  },
+  {
+   "id": "16",
+   "name": "Invincible"
+  },
+  {
+   "id": "4",
+   "name": "Shoot like a pro"
+  },
+  {
+   "id": "13",
+   "name": "Unstoppable"
+  },
+  {
+   "id": "11",
+   "name": "The Wall"
+  },
+  {
+   "id": "10",
+   "name": "Theft"
+  },
+  {
+   "id": "18",
+   "name": "Crushing victory"
+  },
+  {
+   "id": "12",
+   "name": "I'm no longer a rookie"
+  },
+  {
+   "id": "20",
+   "name": "Gold medal"
+  },
+  {
+   "id": "19",
+   "name": "The thrill of the challenge"
+  },
+  {
+   "id": "14",
+   "name": "Surge"
+  },
+  {
+   "id": "15",
+   "name": "Almost a master"
+  },
+  {
+   "id": "21",
+   "name": "Celebrity"
+  },
+  {
+   "id": "22",
+   "name": "Best player in the world"
+  }
+ ]
+}

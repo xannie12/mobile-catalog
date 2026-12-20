@@ -1,0 +1,266 @@
+{
+ "name": "Just Cause 3",
+ "source": "TrueAchievements 66 list minus You're Outta Here! (catalog has 65); ID mapping from catalog recipe event names (Ach_pacifist=6, Ach_rocket_man=8, DLC1/DLC2/DLC3 blocks 54-72, etc.) and TA canonical sequence for gear/story slots. Reordered story missions and liberation in progression, chaos tiers, collectibles/challenges/MODs, DLC expansions in release order, 100% last.",
+ "achievements": [
+  {
+   "id": "37",
+   "name": "Enjoy Your Homecoming"
+  },
+  {
+   "id": "1",
+   "name": "(Just) Causin' Chaos"
+  },
+  {
+   "id": "51",
+   "name": "First Encounter"
+  },
+  {
+   "id": "30",
+   "name": "Vive la Revolution"
+  },
+  {
+   "id": "32",
+   "name": "Baker's Dozen"
+  },
+  {
+   "id": "38",
+   "name": "What a Disaster"
+  },
+  {
+   "id": "48",
+   "name": "MOD Initiate"
+  },
+  {
+   "id": "15",
+   "name": "Getting it in Gear"
+  },
+  {
+   "id": "16",
+   "name": "You've Got Gear"
+  },
+  {
+   "id": "19",
+   "name": "Earth, Wind and Sea"
+  },
+  {
+   "id": "8",
+   "name": "My Little Rocket Man"
+  },
+  {
+   "id": "31",
+   "name": "Take That, You Pipeline Jerks"
+  },
+  {
+   "id": "34",
+   "name": "Hope Springs Eternal"
+  },
+  {
+   "id": "2",
+   "name": "Chaos is My Middle Name"
+  },
+  {
+   "id": "39",
+   "name": "The Power of Bavarium"
+  },
+  {
+   "id": "33",
+   "name": "Taming the Dracon"
+  },
+  {
+   "id": "40",
+   "name": "These Mines are the Pits"
+  },
+  {
+   "id": "41",
+   "name": "F!#& YOU, MISSILE"
+  },
+  {
+   "id": "42",
+   "name": "Finally on the Offensive"
+  },
+  {
+   "id": "35",
+   "name": "Heart of Stone"
+  },
+  {
+   "id": "43",
+   "name": "Mistakes and Triumphs"
+  },
+  {
+   "id": "44",
+   "name": "Son of Medici"
+  },
+  {
+   "id": "27",
+   "name": "Top of the World"
+  },
+  {
+   "id": "21",
+   "name": "Tomb Raider"
+  },
+  {
+   "id": "22",
+   "name": "Remember the Fallen"
+  },
+  {
+   "id": "23",
+   "name": "Diary of the Madman"
+  },
+  {
+   "id": "24",
+   "name": "Old School Cool"
+  },
+  {
+   "id": "25",
+   "name": "Consummate Daredevil"
+  },
+  {
+   "id": "52",
+   "name": "Supply and Demand"
+  },
+  {
+   "id": "53",
+   "name": "Three Holy Hideaways"
+  },
+  {
+   "id": "47",
+   "name": "Forgive Me, Father..."
+  },
+  {
+   "id": "6",
+   "name": "...Without Bullets!"
+  },
+  {
+   "id": "11",
+   "name": "This was Supposed to be a Western"
+  },
+  {
+   "id": "14",
+   "name": "Bragging Rights"
+  },
+  {
+   "id": "28",
+   "name": "Anything You Can Do..."
+  },
+  {
+   "id": "46",
+   "name": "Can't Touch This"
+  },
+  {
+   "id": "17",
+   "name": "A Real Gear-Getter"
+  },
+  {
+   "id": "49",
+   "name": "MOD Specialist"
+  },
+  {
+   "id": "50",
+   "name": "MOD Tinkerer"
+  },
+  {
+   "id": "20",
+   "name": "Caught 'Em All!"
+  },
+  {
+   "id": "36",
+   "name": "Unlocked and Fully Loaded"
+  },
+  {
+   "id": "3",
+   "name": "Chaos Millionaire"
+  },
+  {
+   "id": "26",
+   "name": "No Stone Unturned"
+  },
+  {
+   "id": "29",
+   "name": "Feat Fetish"
+  },
+  {
+   "id": "18",
+   "name": "All the Gears"
+  },
+  {
+   "id": "54",
+   "name": "Like a Fish... in the Air!"
+  },
+  {
+   "id": "55",
+   "name": "Look at the Sly Fox"
+  },
+  {
+   "id": "57",
+   "name": "Break a Leg!"
+  },
+  {
+   "id": "58",
+   "name": "Stock-Keeping"
+  },
+  {
+   "id": "56",
+   "name": "My Name is Eden"
+  },
+  {
+   "id": "59",
+   "name": "Quite the Connoisseur"
+  },
+  {
+   "id": "60",
+   "name": "A True Master"
+  },
+  {
+   "id": "64",
+   "name": "One Mech of a Ride"
+  },
+  {
+   "id": "65",
+   "name": "Free Birds"
+  },
+  {
+   "id": "66",
+   "name": "This Is Not A Fireball"
+  },
+  {
+   "id": "61",
+   "name": "In the Heart of Darkness"
+  },
+  {
+   "id": "62",
+   "name": "Certified eDEN Mech Operator"
+  },
+  {
+   "id": "63",
+   "name": "eDEN Employee of the Year"
+  },
+  {
+   "id": "70",
+   "name": "I Should Buy A Boat"
+  },
+  {
+   "id": "71",
+   "name": "Lightning Bolt!"
+  },
+  {
+   "id": "72",
+   "name": "Staying Power"
+  },
+  {
+   "id": "68",
+   "name": "Loochador Master"
+  },
+  {
+   "id": "69",
+   "name": "The Flying Medician"
+  },
+  {
+   "id": "67",
+   "name": "One Last Score"
+  },
+  {
+   "id": "45",
+   "name": "Winner Takes All, Again"
+  }
+ ]
+}

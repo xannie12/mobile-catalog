@@ -1,0 +1,162 @@
+{
+ "name": "LEGO The Hobbit",
+ "source": "XboxDB 39-achievement list zipped in list order to catalog recipe IDs 1-39 (count matches catalog). Ordered by story levels in list order, co-op/loot/build/custom/Beorn feats, bonus level and counters, quests/schematics/treasure/Minikits/Mithril Bricks/characters, forged treasure sets and Buddy-Up combinations, Master Burglar titles, stud total, 100% last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "A city turned to ash"
+  },
+  {
+   "id": "2",
+   "name": "In a hole in the ground..."
+  },
+  {
+   "id": "3",
+   "name": "Slunk back from whence he came"
+  },
+  {
+   "id": "4",
+   "name": "... And be stone to you!"
+  },
+  {
+   "id": "5",
+   "name": "More of a letter-opener, really!"
+  },
+  {
+   "id": "6",
+   "name": "More than a thunderstorm!"
+  },
+  {
+   "id": "7",
+   "name": "That'll do it…"
+  },
+  {
+   "id": "8",
+   "name": "I believe the worst is behind us"
+  },
+  {
+   "id": "9",
+   "name": "What do you need?"
+  },
+  {
+   "id": "10",
+   "name": "Attercop! Attercop!"
+  },
+  {
+   "id": "11",
+   "name": "Escaped the dungeons of the King"
+  },
+  {
+   "id": "12",
+   "name": "The Mountain-king's return"
+  },
+  {
+   "id": "13",
+   "name": "He is summoning his servants"
+  },
+  {
+   "id": "14",
+   "name": "It's undoubtedly a trap"
+  },
+  {
+   "id": "15",
+   "name": "Time to earn your reward"
+  },
+  {
+   "id": "16",
+   "name": "Think furnace, with wings"
+  },
+  {
+   "id": "35",
+   "name": "Someone to share in an adventure"
+  },
+  {
+   "id": "27",
+   "name": "Hardly burglar material"
+  },
+  {
+   "id": "34",
+   "name": "Master Builder"
+  },
+  {
+   "id": "39",
+   "name": "Who is this horrid creature?"
+  },
+  {
+   "id": "38",
+   "name": "Beorn Again"
+  },
+  {
+   "id": "25",
+   "name": "Stone Giant Stomp"
+  },
+  {
+   "id": "28",
+   "name": "Wealth lies in the Earth"
+  },
+  {
+   "id": "29",
+   "name": "Bro's before Gold"
+  },
+  {
+   "id": "31",
+   "name": "Conjurer of Cheap Tricks"
+  },
+  {
+   "id": "17",
+   "name": "Ever \"The People's Champion\""
+  },
+  {
+   "id": "19",
+   "name": "Labouring in the villages of Men"
+  },
+  {
+   "id": "20",
+   "name": "Doilies and your mother's dishes"
+  },
+  {
+   "id": "37",
+   "name": "Our Long Forgotten Gold"
+  },
+  {
+   "id": "18",
+   "name": "The greed of Dwarves"
+  },
+  {
+   "id": "36",
+   "name": "Quite a merry gathering"
+  },
+  {
+   "id": "21",
+   "name": "Objects of great beauty"
+  },
+  {
+   "id": "32",
+   "name": "Lord of the Prance"
+  },
+  {
+   "id": "33",
+   "name": "Dawn of the Mushroom King"
+  },
+  {
+   "id": "22",
+   "name": "Unequalled skill of the Dwarves"
+  },
+  {
+   "id": "30",
+   "name": "Team Building"
+  },
+  {
+   "id": "24",
+   "name": "That's why we need a burglar!"
+  },
+  {
+   "id": "23",
+   "name": "The Unassessably Wealthy"
+  },
+  {
+   "id": "26",
+   "name": "To Be Continued..."
+  }
+ ]
+}

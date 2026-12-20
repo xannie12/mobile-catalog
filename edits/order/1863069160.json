@@ -1,0 +1,198 @@
+{
+ "name": "Grindstone",
+ "source": "XboxDB 49-achievement numbered list; catalog keys 1-48 cover list #1-48, excluding #49 Completionist (unlock all other achievements), secret #11 named via Questly. Ordered first level/chain and inn feats, grind modes, bosses in mountain order with resource collection, hideouts/snacks, later bosses and Jjary, Slob/Jerk and grindstone/creep totals, gear-set level completions, 10000 creeps last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "The Journey Begins"
+  },
+  {
+   "id": "13",
+   "name": "Quinceañera Time"
+  },
+  {
+   "id": "24",
+   "name": "There is No Escape"
+  },
+  {
+   "id": "23",
+   "name": "Death Defied"
+  },
+  {
+   "id": "26",
+   "name": "Pardon my Slob"
+  },
+  {
+   "id": "5",
+   "name": "Survive the Bombsequences"
+  },
+  {
+   "id": "19",
+   "name": "Royal Flush"
+  },
+  {
+   "id": "21",
+   "name": "Killed 20 Jerks"
+  },
+  {
+   "id": "18",
+   "name": "Fortunate Soul"
+  },
+  {
+   "id": "17",
+   "name": "That Was Quick"
+  },
+  {
+   "id": "16",
+   "name": "Don't Get Too Greedy"
+  },
+  {
+   "id": "6",
+   "name": "Humerus Achievement"
+  },
+  {
+   "id": "28",
+   "name": "Timber!"
+  },
+  {
+   "id": "27",
+   "name": "Jerk-Slayer"
+  },
+  {
+   "id": "2",
+   "name": "Slaughterhouse 5 (200 times)"
+  },
+  {
+   "id": "14",
+   "name": "Fun, Flirty, and Thirty"
+  },
+  {
+   "id": "7",
+   "name": "Shrub it Off"
+  },
+  {
+   "id": "8",
+   "name": "It's Been a Blast"
+  },
+  {
+   "id": "12",
+   "name": "Off the Beaten Path"
+  },
+  {
+   "id": "25",
+   "name": "Yummy!"
+  },
+  {
+   "id": "29",
+   "name": "Fe-Festival"
+  },
+  {
+   "id": "30",
+   "name": "I Believe I Can Fly"
+  },
+  {
+   "id": "31",
+   "name": "Bone Collector"
+  },
+  {
+   "id": "32",
+   "name": "Ghost Facers!"
+  },
+  {
+   "id": "9",
+   "name": "You're In a Cult, Call Your Dad"
+  },
+  {
+   "id": "33",
+   "name": "Best Party Guest"
+  },
+  {
+   "id": "35",
+   "name": "Forager"
+  },
+  {
+   "id": "36",
+   "name": "Budding Gardener"
+  },
+  {
+   "id": "37",
+   "name": "Trying To Get Into That 1%, Huh?"
+  },
+  {
+   "id": "38",
+   "name": "Goldrush Glory Days"
+  },
+  {
+   "id": "34",
+   "name": "Hot Potato"
+  },
+  {
+   "id": "10",
+   "name": "Survived The Slaughter"
+  },
+  {
+   "id": "11",
+   "name": "Eternal Frenemies"
+  },
+  {
+   "id": "20",
+   "name": "Royal Flush, Again"
+  },
+  {
+   "id": "22",
+   "name": "Ultimate Jerk"
+  },
+  {
+   "id": "4",
+   "name": "Employee of the Month"
+  },
+  {
+   "id": "15",
+   "name": "Top of the Food Chain"
+  },
+  {
+   "id": "41",
+   "name": "Can't Touch This"
+  },
+  {
+   "id": "42",
+   "name": "Stop Hitting Each Other"
+  },
+  {
+   "id": "40",
+   "name": "The Poison You Just Drank"
+  },
+  {
+   "id": "39",
+   "name": "OK Boomer"
+  },
+  {
+   "id": "43",
+   "name": "For Rock and Stone!"
+  },
+  {
+   "id": "44",
+   "name": "The Fellowship"
+  },
+  {
+   "id": "46",
+   "name": "Are We Good Guys Or Bad Guys?"
+  },
+  {
+   "id": "47",
+   "name": "Biohazard"
+  },
+  {
+   "id": "48",
+   "name": "Backdraft"
+  },
+  {
+   "id": "45",
+   "name": "The Midas Touch"
+  },
+  {
+   "id": "3",
+   "name": "If It Bleeds, You Can Kill It"
+  }
+ ]
+}

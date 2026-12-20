@@ -1,0 +1,166 @@
+{
+ "name": "Infinite Minigolf",
+ "source": "TrueAchievements full 40-achievement list (32 base + Tortuga/Hangar 37) zipped to catalog IDs 1-40. Ordered first putt, shot feats, create/share holes, tournament wins and gem collectors by difficulty, Tortuga then Hangar 37 casual-to-hard, online win streaks, avatar/level tiers interleaved, then power-up/community-rating grinds, level 50 and Hard hole-in-ones last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "First Step"
+  },
+  {
+   "id": "21",
+   "name": "Eagle-Eye"
+  },
+  {
+   "id": "24",
+   "name": "Aviator"
+  },
+  {
+   "id": "2",
+   "name": "Explorer"
+  },
+  {
+   "id": "19",
+   "name": "Architect"
+  },
+  {
+   "id": "36",
+   "name": "Shipwright"
+  },
+  {
+   "id": "40",
+   "name": "Rocket Science"
+  },
+  {
+   "id": "9",
+   "name": "Veteran 1"
+  },
+  {
+   "id": "4",
+   "name": "Stylist 1"
+  },
+  {
+   "id": "30",
+   "name": "Collector 1"
+  },
+  {
+   "id": "33",
+   "name": "Journeyman"
+  },
+  {
+   "id": "37",
+   "name": "Space Cadet"
+  },
+  {
+   "id": "10",
+   "name": "Veteran 2"
+  },
+  {
+   "id": "5",
+   "name": "Stylist 2"
+  },
+  {
+   "id": "31",
+   "name": "Collector 2"
+  },
+  {
+   "id": "34",
+   "name": "Adventurer"
+  },
+  {
+   "id": "38",
+   "name": "Wing Commander"
+  },
+  {
+   "id": "11",
+   "name": "Veteran 3"
+  },
+  {
+   "id": "6",
+   "name": "Stylist 3"
+  },
+  {
+   "id": "23",
+   "name": "Warrior"
+  },
+  {
+   "id": "27",
+   "name": "Legend 1"
+  },
+  {
+   "id": "12",
+   "name": "Veteran 4"
+  },
+  {
+   "id": "7",
+   "name": "Stylist 4"
+  },
+  {
+   "id": "32",
+   "name": "Collector 3"
+  },
+  {
+   "id": "35",
+   "name": "Swashbuckler"
+  },
+  {
+   "id": "39",
+   "name": "Fleet Admiral"
+  },
+  {
+   "id": "13",
+   "name": "Veteran 5"
+  },
+  {
+   "id": "8",
+   "name": "Stylist 5"
+  },
+  {
+   "id": "28",
+   "name": "Legend 2"
+  },
+  {
+   "id": "14",
+   "name": "Veteran 6"
+  },
+  {
+   "id": "15",
+   "name": "Veteran 7"
+  },
+  {
+   "id": "16",
+   "name": "Veteran 8"
+  },
+  {
+   "id": "17",
+   "name": "Veteran 9"
+  },
+  {
+   "id": "18",
+   "name": "Veteran 10"
+  },
+  {
+   "id": "3",
+   "name": "Champion"
+  },
+  {
+   "id": "25",
+   "name": "Superhero"
+  },
+  {
+   "id": "22",
+   "name": "Connoisseur"
+  },
+  {
+   "id": "26",
+   "name": "Master Builder"
+  },
+  {
+   "id": "29",
+   "name": "Legend 3"
+  },
+  {
+   "id": "20",
+   "name": "Perfectionist"
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "name": "Kick it, Bunny!",
+ "source": "XboxDB numbered 68-achievement list zipped to catalog IDs 1-68; 7 secret positions resolved against TrueAchievements name set and gamerscore (6 Are you a toucan?, 7 Leap of faith, 8 Kick it, Bunny!, 10 Things will wait, 20 Wet jump, 22 Secret, 25 Hatman). Reordered first ring/kick/restore basics, figure tiers and repeat-kick tiers, chests/rings, digging and excavated-item tiers, note statues and Old Bunny quests, statue/solution completion last.",
+ "achievements": [
+  {
+   "id": "12",
+   "name": "Will you marry me?"
+  },
+  {
+   "id": "8",
+   "name": "Kick it, Bunny!"
+  },
+  {
+   "id": "1",
+   "name": "Beginner"
+  },
+  {
+   "id": "5",
+   "name": "Footballer"
+  },
+  {
+   "id": "6",
+   "name": "Are you a toucan?"
+  },
+  {
+   "id": "11",
+   "name": "Why are you lying here?"
+  },
+  {
+   "id": "9",
+   "name": "Don't Bother Me I'm Watching"
+  },
+  {
+   "id": "10",
+   "name": "Things will wait"
+  },
+  {
+   "id": "13",
+   "name": "Don't Kick Me!"
+  },
+  {
+   "id": "7",
+   "name": "Leap of faith"
+  },
+  {
+   "id": "2",
+   "name": "Experienced"
+  },
+  {
+   "id": "18",
+   "name": "Footballer - 2"
+  },
+  {
+   "id": "14",
+   "name": "Don't Kick Me! - 2"
+  },
+  {
+   "id": "16",
+   "name": "Why are you lying here? - 2"
+  },
+  {
+   "id": "26",
+   "name": "Chicky"
+  },
+  {
+   "id": "21",
+   "name": "Colorful"
+  },
+  {
+   "id": "20",
+   "name": "Wet jump"
+  },
+  {
+   "id": "24",
+   "name": "Square Ring"
+  },
+  {
+   "id": "25",
+   "name": "Hatman"
+  },
+  {
+   "id": "3",
+   "name": "Expert"
+  },
+  {
+   "id": "4",
+   "name": "Ringed"
+  },
+  {
+   "id": "19",
+   "name": "Footballer - 3"
+  },
+  {
+   "id": "15",
+   "name": "Don't Kick Me! - 3"
+  },
+  {
+   "id": "17",
+   "name": "Why are you lying here? - 3"
+  },
+  {
+   "id": "23",
+   "name": "All the chests"
+  },
+  {
+   "id": "22",
+   "name": "Secret"
+  },
+  {
+   "id": "27",
+   "name": "I can dig"
+  },
+  {
+   "id": "28",
+   "name": "I can dig 2"
+  },
+  {
+   "id": "31",
+   "name": "Bunny 1"
+  },
+  {
+   "id": "33",
+   "name": "Ancient"
+  },
+  {
+   "id": "29",
+   "name": "I can dig 3"
+  },
+  {
+   "id": "36",
+   "name": "Foliage"
+  },
+  {
+   "id": "37",
+   "name": "Human"
+  },
+  {
+   "id": "38",
+   "name": "Insects"
+  },
+  {
+   "id": "39",
+   "name": "Water"
+  },
+  {
+   "id": "40",
+   "name": "Wild"
+  },
+  {
+   "id": "32",
+   "name": "Bunny 2"
+  },
+  {
+   "id": "34",
+   "name": "Ancient 2"
+  },
+  {
+   "id": "30",
+   "name": "I can dig 4"
+  },
+  {
+   "id": "35",
+   "name": "Ancient 3"
+  },
+  {
+   "id": "41",
+   "name": "I can dig 5"
+  },
+  {
+   "id": "42",
+   "name": "I can dig 6"
+  },
+  {
+   "id": "43",
+   "name": "Triangle ring"
+  },
+  {
+   "id": "44",
+   "name": "High jump"
+  },
+  {
+   "id": "45",
+   "name": "Do"
+  },
+  {
+   "id": "46",
+   "name": "Re"
+  },
+  {
+   "id": "47",
+   "name": "Mi"
+  },
+  {
+   "id": "48",
+   "name": "Fa"
+  },
+  {
+   "id": "49",
+   "name": "Sol"
+  },
+  {
+   "id": "50",
+   "name": "La"
+  },
+  {
+   "id": "51",
+   "name": "Si"
+  },
+  {
+   "id": "52",
+   "name": "Am I Old?"
+  },
+  {
+   "id": "53",
+   "name": "Old kick"
+  },
+  {
+   "id": "54",
+   "name": "1 quest"
+  },
+  {
+   "id": "55",
+   "name": "2 quests"
+  },
+  {
+   "id": "56",
+   "name": "3 quests"
+  },
+  {
+   "id": "57",
+   "name": "4 quests"
+  },
+  {
+   "id": "58",
+   "name": "5 quests"
+  },
+  {
+   "id": "59",
+   "name": "6 quests"
+  },
+  {
+   "id": "60",
+   "name": "7 quests"
+  },
+  {
+   "id": "61",
+   "name": "8 quests"
+  },
+  {
+   "id": "62",
+   "name": "9 quests"
+  },
+  {
+   "id": "63",
+   "name": "10 quests"
+  },
+  {
+   "id": "64",
+   "name": "All the hats"
+  },
+  {
+   "id": "65",
+   "name": "All the beards"
+  },
+  {
+   "id": "68",
+   "name": "Solution is the key"
+  },
+  {
+   "id": "66",
+   "name": "Hare solution"
+  },
+  {
+   "id": "67",
+   "name": "Rabbit solution"
+  }
+ ]
+}

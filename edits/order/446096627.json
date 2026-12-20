@@ -1,0 +1,222 @@
+{
+ "name": "Hard Reset Redux",
+ "source": "XboxDB full 54 list in ID order (catalog IDs 1-54); secret names/positions cross-checked via VGTimes points grouping (34 Mechanic, 48 Power Down, 49 Suicide Mission, 50 Deconstruction, 51 Big Brother's Eyes, 52 Hawk Eye). Ordered Normal campaign/feats, upgrades, bosses, Hard then Insane tiers, grinds, Heroic, unlock-all last.",
+ "achievements": [
+  {
+   "id": "8",
+   "name": "Naughty"
+  },
+  {
+   "id": "6",
+   "name": "Bad Boy"
+  },
+  {
+   "id": "7",
+   "name": "Revenge"
+  },
+  {
+   "id": "17",
+   "name": "Pissed Off"
+  },
+  {
+   "id": "15",
+   "name": "Patient"
+  },
+  {
+   "id": "16",
+   "name": "Pest Control"
+  },
+  {
+   "id": "19",
+   "name": "Monkey Business"
+  },
+  {
+   "id": "18",
+   "name": "Retirement"
+  },
+  {
+   "id": "5",
+   "name": "Rookie"
+  },
+  {
+   "id": "11",
+   "name": "Perceptive"
+  },
+  {
+   "id": "9",
+   "name": "Pyromaniac"
+  },
+  {
+   "id": "4",
+   "name": "Resistant"
+  },
+  {
+   "id": "34",
+   "name": "Mechanic"
+  },
+  {
+   "id": "52",
+   "name": "Hawk Eye"
+  },
+  {
+   "id": "20",
+   "name": "Fugitive"
+  },
+  {
+   "id": "2",
+   "name": "Sergeant"
+  },
+  {
+   "id": "3",
+   "name": "Wanderer"
+  },
+  {
+   "id": "25",
+   "name": "Killer"
+  },
+  {
+   "id": "26",
+   "name": "Retaliation"
+  },
+  {
+   "id": "27",
+   "name": "Hooligan"
+  },
+  {
+   "id": "28",
+   "name": "Searcher"
+  },
+  {
+   "id": "24",
+   "name": "Veteran"
+  },
+  {
+   "id": "29",
+   "name": "Furious"
+  },
+  {
+   "id": "30",
+   "name": "Overkill"
+  },
+  {
+   "id": "31",
+   "name": "No Bananas Today"
+  },
+  {
+   "id": "32",
+   "name": "Cop Killer"
+  },
+  {
+   "id": "33",
+   "name": "Sucker!"
+  },
+  {
+   "id": "53",
+   "name": "Crush'em!"
+  },
+  {
+   "id": "10",
+   "name": "Shock'em!"
+  },
+  {
+   "id": "12",
+   "name": "Engineer"
+  },
+  {
+   "id": "13",
+   "name": "Electrician"
+  },
+  {
+   "id": "14",
+   "name": "Armoured"
+  },
+  {
+   "id": "48",
+   "name": "Power Down"
+  },
+  {
+   "id": "49",
+   "name": "Suicide Mission"
+  },
+  {
+   "id": "50",
+   "name": "Deconstruction"
+  },
+  {
+   "id": "51",
+   "name": "Big Brother's Eyes"
+  },
+  {
+   "id": "21",
+   "name": "Colonel"
+  },
+  {
+   "id": "22",
+   "name": "Discoverer"
+  },
+  {
+   "id": "23",
+   "name": "Immune"
+  },
+  {
+   "id": "35",
+   "name": "General"
+  },
+  {
+   "id": "36",
+   "name": "Conqueror"
+  },
+  {
+   "id": "37",
+   "name": "Immortal"
+  },
+  {
+   "id": "38",
+   "name": "Elite"
+  },
+  {
+   "id": "42",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "43",
+   "name": "Millionaire"
+  },
+  {
+   "id": "46",
+   "name": "Boredom No More"
+  },
+  {
+   "id": "47",
+   "name": "Bug Splatter"
+  },
+  {
+   "id": "44",
+   "name": "Enraged"
+  },
+  {
+   "id": "45",
+   "name": "Extermination"
+  },
+  {
+   "id": "39",
+   "name": "Death Incarnate"
+  },
+  {
+   "id": "40",
+   "name": "Avenging Angel"
+  },
+  {
+   "id": "41",
+   "name": "Vandal"
+  },
+  {
+   "id": "54",
+   "name": "Achilles"
+  },
+  {
+   "id": "1",
+   "name": "Chinese Farmer"
+  }
+ ]
+}

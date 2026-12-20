@@ -1,0 +1,246 @@
+{
+ "name": "Kinect Sports Rivals",
+ "source": "XboxDB 60-achievement list zipped in list order to sorted catalog IDs; recipe stats confirm mapping (SportRankValue=10 per sport, ArmedMine/NoHandedTricks/BoostStart, Turkeys/ClearedSplit, HeadedGoal/SoccerPunch/GoalSaved, CoinsSpent, Live vs offline StatEventResult wins, SponsorReward Mumbo/Blast/dataDyne/Ultratech/BuzzleGum/ZitzBlitz). Ordered Champion creation and tutorials, first win per sport, in-event feats, level-10 per sport, Xbox Live wins, coin spend, sponsor stories last.",
+ "achievements": [
+  {
+   "id": "57",
+   "name": "Awesome You!"
+  },
+  {
+   "id": "60",
+   "name": "Curious"
+  },
+  {
+   "id": "84",
+   "name": "School's Out"
+  },
+  {
+   "id": "67",
+   "name": "Race Winner"
+  },
+  {
+   "id": "158",
+   "name": "Summit Winner"
+  },
+  {
+   "id": "68",
+   "name": "Ten Pin Winner"
+  },
+  {
+   "id": "70",
+   "name": "Crack Shot Winner"
+  },
+  {
+   "id": "71",
+   "name": "Striker Winner"
+  },
+  {
+   "id": "72",
+   "name": "Singles Winner"
+  },
+  {
+   "id": "28",
+   "name": "Jump the Shark"
+  },
+  {
+   "id": "29",
+   "name": "Jump Starter"
+  },
+  {
+   "id": "30",
+   "name": "Escape Artist"
+  },
+  {
+   "id": "35",
+   "name": "Turkey Delight"
+  },
+  {
+   "id": "40",
+   "name": "Quick Draw"
+  },
+  {
+   "id": "42",
+   "name": "Points Poacher"
+  },
+  {
+   "id": "46",
+   "name": "Super Saver"
+  },
+  {
+   "id": "49",
+   "name": "Judging the Line"
+  },
+  {
+   "id": "51",
+   "name": "Keen Lob"
+  },
+  {
+   "id": "52",
+   "name": "Star Player"
+  },
+  {
+   "id": "76",
+   "name": "You Rock!"
+  },
+  {
+   "id": "77",
+   "name": "You're a Fan Favorite"
+  },
+  {
+   "id": "43",
+   "name": "Pacifist"
+  },
+  {
+   "id": "80",
+   "name": "A Clean Sheet"
+  },
+  {
+   "id": "75",
+   "name": "Climbing Clever"
+  },
+  {
+   "id": "36",
+   "name": "Doing the Splits"
+  },
+  {
+   "id": "47",
+   "name": "Aces High"
+  },
+  {
+   "id": "88",
+   "name": "Comeback Kid"
+  },
+  {
+   "id": "87",
+   "name": "You're Mine!"
+  },
+  {
+   "id": "26",
+   "name": "Mine! Mine! Mine!"
+  },
+  {
+   "id": "27",
+   "name": "Look Ma!"
+  },
+  {
+   "id": "37",
+   "name": "Overkill"
+  },
+  {
+   "id": "39",
+   "name": "Calm Under Pressure"
+  },
+  {
+   "id": "44",
+   "name": "Headed Goal"
+  },
+  {
+   "id": "45",
+   "name": "Punched Out"
+  },
+  {
+   "id": "32",
+   "name": "Shake and Quake"
+  },
+  {
+   "id": "79",
+   "name": "Leader of the Pack"
+  },
+  {
+   "id": "59",
+   "name": "Shopaholic"
+  },
+  {
+   "id": "83",
+   "name": "Team Player"
+  },
+  {
+   "id": "85",
+   "name": "Friendly Rivalry"
+  },
+  {
+   "id": "73",
+   "name": "Friend or Foe"
+  },
+  {
+   "id": "53",
+   "name": "Minted"
+  },
+  {
+   "id": "10",
+   "name": "Seasoned Bowler"
+  },
+  {
+   "id": "13",
+   "name": "Seasoned Tennis Player"
+  },
+  {
+   "id": "12",
+   "name": "Seasoned Soccer Player"
+  },
+  {
+   "id": "9",
+   "name": "Seasoned Climber"
+  },
+  {
+   "id": "11",
+   "name": "Seasoned Shooter"
+  },
+  {
+   "id": "8",
+   "name": "Seasoned Wake Racer"
+  },
+  {
+   "id": "61",
+   "name": "Wake Racing Champ"
+  },
+  {
+   "id": "62",
+   "name": "Climbing Champ"
+  },
+  {
+   "id": "63",
+   "name": "Bowling Champ"
+  },
+  {
+   "id": "64",
+   "name": "Shooting Champ"
+  },
+  {
+   "id": "65",
+   "name": "Soccer Champ"
+  },
+  {
+   "id": "66",
+   "name": "Tennis Champ"
+  },
+  {
+   "id": "56",
+   "name": "What Recession?"
+  },
+  {
+   "id": "185",
+   "name": "Mumbo"
+  },
+  {
+   "id": "186",
+   "name": "Blast"
+  },
+  {
+   "id": "187",
+   "name": "dataDyne"
+  },
+  {
+   "id": "188",
+   "name": "Ultratech"
+  },
+  {
+   "id": "189",
+   "name": "BuzzleGum"
+  },
+  {
+   "id": "190",
+   "name": "ZitzBlitz"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "name": "Happy Wars",
+ "source": "TrueAchievements canonical 57 list (41 base + 16 DLC) zipped to sorted catalog IDs; order cross-checked against XboxDB numbered list, whose 3 secret positions (42/46/53) resolve to Heroes Never Perish!/Heart of a Ninja/We love you too!. Reordered first matches and basics, tiered medals/items/ranks ascending, long grinds, DLC feats, story completion and 100 victories last.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "First Victory"
+  },
+  {
+   "id": "17",
+   "name": "Hello World"
+  },
+  {
+   "id": "35",
+   "name": "The Blacksmith"
+  },
+  {
+   "id": "22",
+   "name": "MOD 0"
+  },
+  {
+   "id": "36",
+   "name": "The Card Has Been Dealt"
+  },
+  {
+   "id": "12",
+   "name": "Gang Up"
+  },
+  {
+   "id": "1",
+   "name": "All Rounder"
+  },
+  {
+   "id": "32",
+   "name": "Soloist"
+  },
+  {
+   "id": "40",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "39",
+   "name": "Treasure House"
+  },
+  {
+   "id": "21",
+   "name": "Medal Enthusiast"
+  },
+  {
+   "id": "8",
+   "name": "Chattermouth"
+  },
+  {
+   "id": "28",
+   "name": "Rich Man"
+  },
+  {
+   "id": "38",
+   "name": "The Ultimate Craftsman"
+  },
+  {
+   "id": "29",
+   "name": "Silver Wings"
+  },
+  {
+   "id": "7",
+   "name": "Bronze Wolf"
+  },
+  {
+   "id": "15",
+   "name": "Mighty Knight"
+  },
+  {
+   "id": "34",
+   "name": "The Best Items"
+  },
+  {
+   "id": "4",
+   "name": "Precocious Blacksmith"
+  },
+  {
+   "id": "37",
+   "name": "The Legend Begins"
+  },
+  {
+   "id": "33",
+   "name": "Standing On My Own"
+  },
+  {
+   "id": "31",
+   "name": "Silver Talons"
+  },
+  {
+   "id": "14",
+   "name": "Phantom Knight"
+  },
+  {
+   "id": "26",
+   "name": "Remodeling Geek"
+  },
+  {
+   "id": "24",
+   "name": "Legendary Emperor"
+  },
+  {
+   "id": "27",
+   "name": "Remodeling Master"
+  },
+  {
+   "id": "16",
+   "name": "Happy War-Lord"
+  },
+  {
+   "id": "18",
+   "name": "Knight of the Order of Light"
+  },
+  {
+   "id": "30",
+   "name": "Silver Fangs"
+  },
+  {
+   "id": "20",
+   "name": "Magpie"
+  },
+  {
+   "id": "25",
+   "name": "Legendary Hero"
+  },
+  {
+   "id": "19",
+   "name": "Loudspeaker"
+  },
+  {
+   "id": "13",
+   "name": "Sacred Knight"
+  },
+  {
+   "id": "9",
+   "name": "Collector"
+  },
+  {
+   "id": "23",
+   "name": "Legendary God"
+  },
+  {
+   "id": "3",
+   "name": "Blacksmith Master"
+  },
+  {
+   "id": "10",
+   "name": "Commander of the Light Knight"
+  },
+  {
+   "id": "6",
+   "name": "Bronze Tiger"
+  },
+  {
+   "id": "5",
+   "name": "Bronze Dragon"
+  },
+  {
+   "id": "2",
+   "name": "Battle Master"
+  },
+  {
+   "id": "57",
+   "name": "Heroes Never Perish!"
+  },
+  {
+   "id": "72",
+   "name": "Get Down From There!"
+  },
+  {
+   "id": "59",
+   "name": "Megalopolis"
+  },
+  {
+   "id": "65",
+   "name": "Bulk Purchaser"
+  },
+  {
+   "id": "71",
+   "name": "I Feel Special"
+  },
+  {
+   "id": "60",
+   "name": "Did you get a Haircut?"
+  },
+  {
+   "id": "64",
+   "name": "It Worked!"
+  },
+  {
+   "id": "66",
+   "name": "Theory of Evolution, Proven."
+  },
+  {
+   "id": "61",
+   "name": "Heart of a Ninja"
+  },
+  {
+   "id": "63",
+   "name": "Business Warrior"
+  },
+  {
+   "id": "62",
+   "name": "Angel of Death"
+  },
+  {
+   "id": "58",
+   "name": "I Meant to do That!"
+  },
+  {
+   "id": "70",
+   "name": "War Veteran"
+  },
+  {
+   "id": "67",
+   "name": "Charisma"
+  },
+  {
+   "id": "69",
+   "name": "War Mastermind"
+  },
+  {
+   "id": "68",
+   "name": "We love you too!"
+  },
+  {
+   "id": "41",
+   "name": "World's Fair"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "name": "Late Shift",
+ "source": "XCT.live/XboxDB 20-achievement list (secret names via XCT, positions 10/15/16 match XboxDB) zipped in list order to catalog recipe IDs 2-21; recipe stats confirm (Endings=4 at Proficient Storyteller, Episodes at Choices Matter, Endings=7 at Expert Storyteller). Ordered by a first run's choices, alternate branch/ending variants as replay cleanup, four endings, all chapters, all seven endings last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Cause and Effect"
+  },
+  {
+   "id": "12",
+   "name": "Shill Bidder"
+  },
+  {
+   "id": "15",
+   "name": "Even Tempered"
+  },
+  {
+   "id": "14",
+   "name": "Star-Crossed Lovers"
+  },
+  {
+   "id": "18",
+   "name": "Good Karma"
+  },
+  {
+   "id": "10",
+   "name": "Fair Share"
+  },
+  {
+   "id": "6",
+   "name": "The Delivery"
+  },
+  {
+   "id": "21",
+   "name": "Protector"
+  },
+  {
+   "id": "20",
+   "name": "Interrogation"
+  },
+  {
+   "id": "13",
+   "name": "Office Clerk"
+  },
+  {
+   "id": "2",
+   "name": "The Coward"
+  },
+  {
+   "id": "3",
+   "name": "The Lion's Den"
+  },
+  {
+   "id": "4",
+   "name": "The Ploy"
+  },
+  {
+   "id": "5",
+   "name": "The Fool"
+  },
+  {
+   "id": "7",
+   "name": "The Bribe"
+  },
+  {
+   "id": "8",
+   "name": "The Frenzy"
+  },
+  {
+   "id": "19",
+   "name": "Sabotage"
+  },
+  {
+   "id": "11",
+   "name": "Proficient Storyteller"
+  },
+  {
+   "id": "16",
+   "name": "Choices Matter"
+  },
+  {
+   "id": "17",
+   "name": "Expert Storyteller"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "name": "LEGO Bricktales",
+ "source": "XboxDB 21-achievement list zipped in list order to catalog recipe IDs 1-21; secret names (17-21) identified by matching XboxDB rarity/gamerscore to the same 21-achievement set on Steam/TrueAchievements (Shopaholic, Treat yo self!, I can make my own fun, It works in a frictionless vacuum, Rapid planned disassembly). Ordered by early feats, world crystals in story order, treasure chests and animal collectibles per world, shop/destroyables, 100% last.",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "It works in a frictionless vacuum"
+  },
+  {
+   "id": "18",
+   "name": "Treat yo self!"
+  },
+  {
+   "id": "19",
+   "name": "I can make my own fun"
+  },
+  {
+   "id": "1",
+   "name": "Farewell from the Jungle"
+  },
+  {
+   "id": "2",
+   "name": "Have you seen my cat?"
+  },
+  {
+   "id": "3",
+   "name": "Wizards and Dragons"
+  },
+  {
+   "id": "4",
+   "name": "A jaunt into town"
+  },
+  {
+   "id": "5",
+   "name": "Timbers, shivered"
+  },
+  {
+   "id": "6",
+   "name": "That jungle was bananas! B-A-N-A-N-A-S!"
+  },
+  {
+   "id": "7",
+   "name": "Comb the desert"
+  },
+  {
+   "id": "8",
+   "name": "Wealth Reallocation"
+  },
+  {
+   "id": "9",
+   "name": "Do they have with sprinkles?"
+  },
+  {
+   "id": "10",
+   "name": "As happy as a clam"
+  },
+  {
+   "id": "11",
+   "name": "They have no blind spot!"
+  },
+  {
+   "id": "12",
+   "name": "Technically, half of them are Boydybugs"
+  },
+  {
+   "id": "13",
+   "name": "Don't leave them unattended"
+  },
+  {
+   "id": "14",
+   "name": "Birds of a Feather"
+  },
+  {
+   "id": "15",
+   "name": "Lookout, they pinch!"
+  },
+  {
+   "id": "17",
+   "name": "Shopaholic"
+  },
+  {
+   "id": "21",
+   "name": "Rapid planned disassembly"
+  },
+  {
+   "id": "16",
+   "name": "100% completion"
+  }
+ ]
+}

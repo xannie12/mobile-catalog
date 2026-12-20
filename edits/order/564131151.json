@@ -1,0 +1,182 @@
+{
+ "name": "Kerbal Space Program Enhanced Edition",
+ "source": "XboxDB full 44 list zipped to sorted catalog IDs 1-27,29-45; recipe events confirm mapping (ID27 LaunchRunwayLaunch=No Left Turns, ID45 EVAComplete=Zero Gravity). Ordered by space-program progression: first launches/contract/orbit/EVA/docking, Mun/Minmus, Eve/Gilly, Duna/Ike, Moho, Dres, Jool moons, Eeloo last.",
+ "achievements": [
+  {
+   "id": "33",
+   "name": "Space, Space, SPAAAACE!"
+  },
+  {
+   "id": "27",
+   "name": "No Left Turns"
+  },
+  {
+   "id": "31",
+   "name": "Open for Business"
+  },
+  {
+   "id": "38",
+   "name": "The Right Kind of Pilot"
+  },
+  {
+   "id": "40",
+   "name": "The View From Up Here"
+  },
+  {
+   "id": "22",
+   "name": "Let Me Play Among the Stars"
+  },
+  {
+   "id": "45",
+   "name": "Zero Gravity"
+  },
+  {
+   "id": "16",
+   "name": "Ground Control"
+  },
+  {
+   "id": "17",
+   "name": "Here Comes the Kerbalry"
+  },
+  {
+   "id": "23",
+   "name": "Look Ma! No Tractor Beams!"
+  },
+  {
+   "id": "25",
+   "name": "Mun Rover, Mun Rover"
+  },
+  {
+   "id": "11",
+   "name": "Fly Me to the Mun"
+  },
+  {
+   "id": "26",
+   "name": "Munwalking"
+  },
+  {
+   "id": "30",
+   "name": "One Small Step"
+  },
+  {
+   "id": "41",
+   "name": "To The Mun and Back"
+  },
+  {
+   "id": "24",
+   "name": "Mission to Minmus"
+  },
+  {
+   "id": "12",
+   "name": "Flying Minmus"
+  },
+  {
+   "id": "13",
+   "name": "Getting Eve-n"
+  },
+  {
+   "id": "3",
+   "name": "Almost No Gravity"
+  },
+  {
+   "id": "14",
+   "name": "Gilly Up!"
+  },
+  {
+   "id": "29",
+   "name": "One Does Not Simply Return From Eve"
+  },
+  {
+   "id": "34",
+   "name": "The Biggest Wonder to Kerbalkind"
+  },
+  {
+   "id": "7",
+   "name": "Duna's Only Natural Moon"
+  },
+  {
+   "id": "6",
+   "name": "Duna 2000"
+  },
+  {
+   "id": "2",
+   "name": "A Rocky Planet"
+  },
+  {
+   "id": "18",
+   "name": "Home of the Moholes"
+  },
+  {
+   "id": "15",
+   "name": "Got My Moho Back"
+  },
+  {
+   "id": "9",
+   "name": "Failure is Not an Option"
+  },
+  {
+   "id": "10",
+   "name": "First Dwarf Planet"
+  },
+  {
+   "id": "4",
+   "name": "Completing Missions and Unlocking Asteroids"
+  },
+  {
+   "id": "5",
+   "name": "Crowned Jool"
+  },
+  {
+   "id": "19",
+   "name": "Jool of the Starry Sea"
+  },
+  {
+   "id": "37",
+   "name": "The Only Moon with a True Atmosphere"
+  },
+  {
+   "id": "39",
+   "name": "The Sapphire of Jool"
+  },
+  {
+   "id": "35",
+   "name": "The Home of Vallhenge"
+  },
+  {
+   "id": "44",
+   "name": "Vall Hauler"
+  },
+  {
+   "id": "43",
+   "name": "Tylo, Tylo, It's Off to Space We Go!"
+  },
+  {
+   "id": "36",
+   "name": "The Largest Moon in the Kerbol System"
+  },
+  {
+   "id": "20",
+   "name": "KerBop Doo Wop"
+  },
+  {
+   "id": "21",
+   "name": "Kerboy BeBop"
+  },
+  {
+   "id": "1",
+   "name": "A Grain Of Sand"
+  },
+  {
+   "id": "42",
+   "name": "Too Much RCS"
+  },
+  {
+   "id": "32",
+   "name": "So Eeloosive"
+  },
+  {
+   "id": "8",
+   "name": "Eeloocidate the Matter"
+  }
+ ]
+}

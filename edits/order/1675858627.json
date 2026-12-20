@@ -1,0 +1,146 @@
+{
+ "name": "EA SPORTS FC™ 27 Xbox One",
+ "source": "XboxDB 35-achievement numbered list; catalog AchievementId properties match list numbers 1-35. Ordered kick-off/match feats, FUT, Career (press conferences/rivalries/challenges/transfers to European/Treble, multi-country and 5-season/youth last), Season/Premium Pass last.",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "True to The Game"
+  },
+  {
+   "id": "33",
+   "name": "Football is Everything"
+  },
+  {
+   "id": "32",
+   "name": "Best of Five"
+  },
+  {
+   "id": "11",
+   "name": "Dead-ball Specialist"
+  },
+  {
+   "id": "13",
+   "name": "Thunderstrike"
+  },
+  {
+   "id": "17",
+   "name": "The + Factor"
+  },
+  {
+   "id": "12",
+   "name": "Nerves of Steel"
+  },
+  {
+   "id": "16",
+   "name": "Bullseye"
+  },
+  {
+   "id": "15",
+   "name": "Surgical Aim"
+  },
+  {
+   "id": "18",
+   "name": "Tactical Mastermind"
+  },
+  {
+   "id": "14",
+   "name": "Status Earned"
+  },
+  {
+   "id": "23",
+   "name": "Trust the Process"
+  },
+  {
+   "id": "22",
+   "name": "We've Got Chemistry"
+  },
+  {
+   "id": "29",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "21",
+   "name": "Just a Little Extra"
+  },
+  {
+   "id": "28",
+   "name": "Top Tier"
+  },
+  {
+   "id": "30",
+   "name": "Built Differently"
+  },
+  {
+   "id": "25",
+   "name": "Always Evolving"
+  },
+  {
+   "id": "26",
+   "name": "Weekend Warrior"
+  },
+  {
+   "id": "24",
+   "name": "Defence Wins Games"
+  },
+  {
+   "id": "27",
+   "name": "Still Here"
+  },
+  {
+   "id": "19",
+   "name": "Clean Sheet"
+  },
+  {
+   "id": "6",
+   "name": "Under the Spotlight"
+  },
+  {
+   "id": "5",
+   "name": "Rival Domination"
+  },
+  {
+   "id": "4",
+   "name": "Mission Master"
+  },
+  {
+   "id": "7",
+   "name": "\"Buy now Pay Later\""
+  },
+  {
+   "id": "3",
+   "name": "Legend on the Pitch"
+  },
+  {
+   "id": "2",
+   "name": "European Glory"
+  },
+  {
+   "id": "31",
+   "name": "European Legend"
+  },
+  {
+   "id": "1",
+   "name": "Treble Glory"
+  },
+  {
+   "id": "8",
+   "name": "Win & Travel"
+  },
+  {
+   "id": "9",
+   "name": "Club Ambassador"
+  },
+  {
+   "id": "10",
+   "name": "One of Your Own"
+  },
+  {
+   "id": "34",
+   "name": "One season, wonderful!"
+  },
+  {
+   "id": "35",
+   "name": "All Aboard the Premium Track!"
+  }
+ ]
+}

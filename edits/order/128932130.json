@@ -1,0 +1,86 @@
+{
+ "name": "Kung-Fu for Kinect",
+ "source": "XboxDB 20-achievement list zipped in list order to sorted catalog IDs 1-8,10-20,22; recipe events confirm mapping (KungFuHero, Earthquake, LightningRod, PowerPunisher, Bullseye, InklingComboMaster, LastManStanding, BlackBelt, TheBigBoss, SlowMotionMaster). Ordered story feats and skill levels first, story completion and Big Boss, then Survival/Time Trial/Don't Get Hit/Inkling Hunt/King of the Hill challenge modes, Club Champion last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Earthquake!"
+  },
+  {
+   "id": "11",
+   "name": "Inkling Bullseye"
+  },
+  {
+   "id": "7",
+   "name": "Wham!"
+  },
+  {
+   "id": "6",
+   "name": "Pick on Someone Your Own Size"
+  },
+  {
+   "id": "3",
+   "name": "Lightning Rod"
+  },
+  {
+   "id": "22",
+   "name": "Slow Motion Master"
+  },
+  {
+   "id": "5",
+   "name": "Bullseye!"
+  },
+  {
+   "id": "4",
+   "name": "Power Punisher"
+  },
+  {
+   "id": "8",
+   "name": "Fast as Lightning"
+  },
+  {
+   "id": "10",
+   "name": "Inkling Combo Master"
+  },
+  {
+   "id": "16",
+   "name": "Black Belt"
+  },
+  {
+   "id": "1",
+   "name": "Kung-Fu Hero"
+  },
+  {
+   "id": "20",
+   "name": "The Big Boss"
+  },
+  {
+   "id": "17",
+   "name": "Kung-Fu Master"
+  },
+  {
+   "id": "12",
+   "name": "Last Man Standing"
+  },
+  {
+   "id": "19",
+   "name": "King of the Hill"
+  },
+  {
+   "id": "13",
+   "name": "The Professional"
+  },
+  {
+   "id": "14",
+   "name": "Master of Not Getting Hit"
+  },
+  {
+   "id": "15",
+   "name": "Inkling Hunter"
+  },
+  {
+   "id": "18",
+   "name": "Kung-Fu Club Champion"
+  }
+ ]
+}

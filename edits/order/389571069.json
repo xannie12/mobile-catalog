@@ -1,0 +1,314 @@
+{
+ "name": "LEGO Dimensions",
+ "source": "XboxDB 77-achievement list zipped in list order to sorted catalog recipe IDs (count matches catalog). Ordered by Gateway rebuild, story levels in order and all-story/Keystones, hub quests/renovations/races and Toy Pad mode counters, Batmobile upgrades and Gold Bricks, Minikits and level feats, then level/story packs in list order with Minikit and Rule Breaker variants.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "Time to Break the Rules!"
+  },
+  {
+   "id": "1",
+   "name": "There's no Place Like... This."
+  },
+  {
+   "id": "2",
+   "name": "Chroma Simpson"
+  },
+  {
+   "id": "3",
+   "name": "Of Mice and Chen"
+  },
+  {
+   "id": "4",
+   "name": "In the Nick of Timey-Wimey"
+  },
+  {
+   "id": "5",
+   "name": "Simply Walked Into... Metropolis"
+  },
+  {
+   "id": "6",
+   "name": "Interdimensional Showdown"
+  },
+  {
+   "id": "7",
+   "name": "GLaD to be out of There!"
+  },
+  {
+   "id": "8",
+   "name": "Riddle Me That!"
+  },
+  {
+   "id": "9",
+   "name": "Ghost... busted!"
+  },
+  {
+   "id": "10",
+   "name": "Enter Your Initials: ''AAA''"
+  },
+  {
+   "id": "11",
+   "name": "Zoinks!"
+  },
+  {
+   "id": "12",
+   "name": "Tri Again Next Time"
+  },
+  {
+   "id": "13",
+   "name": "Tri Hard with a Vengeance!"
+  },
+  {
+   "id": "14",
+   "name": "A Serious Loophole"
+  },
+  {
+   "id": "16",
+   "name": "Broke the Rules!"
+  },
+  {
+   "id": "17",
+   "name": "The Keystone to Victory"
+  },
+  {
+   "id": "23",
+   "name": "Home, Sweet Home"
+  },
+  {
+   "id": "31",
+   "name": "The Heroes We Need"
+  },
+  {
+   "id": "32",
+   "name": "Restoring Order"
+  },
+  {
+   "id": "25",
+   "name": "Time for an Upgrade!"
+  },
+  {
+   "id": "27",
+   "name": "Dimensional Dasher"
+  },
+  {
+   "id": "34",
+   "name": "Taking the Tube"
+  },
+  {
+   "id": "40",
+   "name": "Too Old for This Shift"
+  },
+  {
+   "id": "39",
+   "name": "Elemental, My Dear"
+  },
+  {
+   "id": "38",
+   "name": "Painting by Numbers"
+  },
+  {
+   "id": "37",
+   "name": "Lost Property"
+  },
+  {
+   "id": "24",
+   "name": "Dimensional Explorer"
+  },
+  {
+   "id": "19",
+   "name": "Na na na na na na na upgrades!"
+  },
+  {
+   "id": "20",
+   "name": "Holy Upgrades, Batman!"
+  },
+  {
+   "id": "21",
+   "name": "But Does it Come in Pink?"
+  },
+  {
+   "id": "22",
+   "name": "Do You Like Bling, Batman?"
+  },
+  {
+   "id": "26",
+   "name": "The Real Golden Master!"
+  },
+  {
+   "id": "28",
+   "name": "Pedal to the Metal"
+  },
+  {
+   "id": "33",
+   "name": "Official Master Builder"
+  },
+  {
+   "id": "18",
+   "name": "Rare Artefacts, collected!"
+  },
+  {
+   "id": "36",
+   "name": "Forever Alone"
+  },
+  {
+   "id": "35",
+   "name": "Speedy Thing Goes In..."
+  },
+  {
+   "id": "41",
+   "name": "In your face, space coyote!"
+  },
+  {
+   "id": "42",
+   "name": "Mmmm... collectables!"
+  },
+  {
+   "id": "43",
+   "name": "Owww, rules? I hate rules!"
+  },
+  {
+   "id": "44",
+   "name": "That was heavy!"
+  },
+  {
+   "id": "45",
+   "name": "Mr. Fusion Home Energy Reactor"
+  },
+  {
+   "id": "46",
+   "name": "Rules? ...We don't need rules!"
+  },
+  {
+   "id": "47",
+   "name": "It's been fun. Don't come back"
+  },
+  {
+   "id": "48",
+   "name": "When life gives you Minikits..."
+  },
+  {
+   "id": "49",
+   "name": "For science... you monster"
+  },
+  {
+   "id": "50",
+   "name": "Our destiny is in the stars"
+  },
+  {
+   "id": "51",
+   "name": "A Minikit! Minikits are cool!"
+  },
+  {
+   "id": "52",
+   "name": "People come along and break them"
+  },
+  {
+   "id": "53",
+   "name": "I ain't afraid of no Ghosts!"
+  },
+  {
+   "id": "54",
+   "name": "WE GOT ONE!!!"
+  },
+  {
+   "id": "55",
+   "name": "Rule breakin' makes me feel good"
+  },
+  {
+   "id": "56",
+   "name": "New High Score"
+  },
+  {
+   "id": "57",
+   "name": "Power Up!"
+  },
+  {
+   "id": "58",
+   "name": "Insert Stud"
+  },
+  {
+   "id": "59",
+   "name": "The fun will never end!"
+  },
+  {
+   "id": "60",
+   "name": "Mathematical!"
+  },
+  {
+   "id": "61",
+   "name": "Another for the Treasure Room!"
+  },
+  {
+   "id": "62",
+   "name": "Avoided The Cataclysm"
+  },
+  {
+   "id": "63",
+   "name": "Quest Busters"
+  },
+  {
+   "id": "64",
+   "name": "Rule-Breaking the Barrier"
+  },
+  {
+   "id": "65",
+   "name": "Mission: Accomplished"
+  },
+  {
+   "id": "66",
+   "name": "Good Morning, Mr Hunt..."
+  },
+  {
+   "id": "67",
+   "name": "Wouldn't have it any other way"
+  },
+  {
+   "id": "68",
+   "name": "No-maj, No-problem"
+  },
+  {
+   "id": "69",
+   "name": "Manhattan Tourist"
+  },
+  {
+   "id": "70",
+   "name": "More shinies than a niffler"
+  },
+  {
+   "id": "71",
+   "name": "Chaos Theory"
+  },
+  {
+   "id": "72",
+   "name": "I usually collect Emeralds..."
+  },
+  {
+   "id": "73",
+   "name": "Ring Breaker"
+  },
+  {
+   "id": "74",
+   "name": "Make a change"
+  },
+  {
+   "id": "75",
+   "name": "I've been 'Batmanning'"
+  },
+  {
+   "id": "76",
+   "name": "Bat-Dollars"
+  },
+  {
+   "id": "77",
+   "name": "Declared a fellow Goonie"
+  },
+  {
+   "id": "78",
+   "name": "A pirate's bounty"
+  },
+  {
+   "id": "79",
+   "name": "Hey, you guys!"
+  }
+ ]
+}

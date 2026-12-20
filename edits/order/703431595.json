@@ -1,0 +1,178 @@
+{
+ "name": "Knee Deep",
+ "source": "XboxDB 43-achievement list zipped in list order to catalog IDs 1-43. Ordered Act 1 scenes with tablet/website collectibles and article inclusions, Act 2 scenes and Festival, Act 3 story beats and Boomtown, then replay variants: Opto Test outcomes, shack/Woodstep/Chuck branches, consistent-response and report-style sets, all-acts personality sets last.",
+ "achievements": [
+  {
+   "id": "19",
+   "name": "New Girl"
+  },
+  {
+   "id": "7",
+   "name": "Newshound"
+  },
+  {
+   "id": "8",
+   "name": "NSA Pet"
+  },
+  {
+   "id": "9",
+   "name": "Dear Diary"
+  },
+  {
+   "id": "20",
+   "name": "Hometown News"
+  },
+  {
+   "id": "21",
+   "name": "On the Case"
+  },
+  {
+   "id": "22",
+   "name": "Ferreting Out the Facts"
+  },
+  {
+   "id": "11",
+   "name": "All in the Family"
+  },
+  {
+   "id": "12",
+   "name": "Penny Pincher"
+  },
+  {
+   "id": "13",
+   "name": "Travellin' Roots"
+  },
+  {
+   "id": "23",
+   "name": "Wonderland"
+  },
+  {
+   "id": "24",
+   "name": "Bring Out Your Dead"
+  },
+  {
+   "id": "25",
+   "name": "Blogged Down"
+  },
+  {
+   "id": "26",
+   "name": "Paper Boy"
+  },
+  {
+   "id": "27",
+   "name": "That's a Wrap"
+  },
+  {
+   "id": "28",
+   "name": "Dunk Of Doom"
+  },
+  {
+   "id": "29",
+   "name": "Festival"
+  },
+  {
+   "id": "33",
+   "name": "Stop the Signal"
+  },
+  {
+   "id": "38",
+   "name": "Mad Science Unleashed"
+  },
+  {
+   "id": "39",
+   "name": "Appetizer"
+  },
+  {
+   "id": "40",
+   "name": "Vendetta Ends"
+  },
+  {
+   "id": "43",
+   "name": "Boomtown"
+  },
+  {
+   "id": "2",
+   "name": "Unworthy"
+  },
+  {
+   "id": "4",
+   "name": "Unwanted"
+  },
+  {
+   "id": "1",
+   "name": "Ascensitive Nature"
+  },
+  {
+   "id": "3",
+   "name": "In the Dark"
+  },
+  {
+   "id": "5",
+   "name": "Ascensitized"
+  },
+  {
+   "id": "6",
+   "name": "Making it Matter"
+  },
+  {
+   "id": "34",
+   "name": "Shacking Up"
+  },
+  {
+   "id": "35",
+   "name": "Swamped"
+  },
+  {
+   "id": "36",
+   "name": "No Blood"
+  },
+  {
+   "id": "37",
+   "name": "Man Down"
+  },
+  {
+   "id": "41",
+   "name": "Chuck Checks Out"
+  },
+  {
+   "id": "42",
+   "name": "Chuck Walks Away"
+  },
+  {
+   "id": "10",
+   "name": "She's So Unusual"
+  },
+  {
+   "id": "14",
+   "name": "Ultimate Misanthrope"
+  },
+  {
+   "id": "15",
+   "name": "Armored Gumshoe"
+  },
+  {
+   "id": "16",
+   "name": "Extremist"
+  },
+  {
+   "id": "17",
+   "name": "Playing It Safe"
+  },
+  {
+   "id": "18",
+   "name": "Down the Middle"
+  },
+  {
+   "id": "30",
+   "name": "Inherent Noir"
+  },
+  {
+   "id": "31",
+   "name": "Swamp Oddity"
+  },
+  {
+   "id": "32",
+   "name": "Raging Bellet"
+  }
+ ]
+}

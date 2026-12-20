@@ -1,0 +1,14 @@
+{
+ "name": "EA SPORTS™ NBA LIVE 15",
+ "source": "XboxDB numbered list for the full 39-achievement game; catalog contains only AchievementIds 1-2. Ordered create Ultimate Team, then build all-Gold team.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Draft Day"
+  },
+  {
+   "id": "2",
+   "name": "12 Karat Team"
+  }
+ ]
+}

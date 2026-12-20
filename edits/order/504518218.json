@@ -1,0 +1,254 @@
+{
+ "name": "L.A. Noire",
+ "source": "XboxDB/TrueAchievements 62-achievement list (secret names via TrueAchievements, same list order) zipped in list order to sorted catalog recipe IDs; recipe events ACH01..ACH62 confirm sequential mapping. Ordered by early case feats, desks/cases in story order with case-specific feats, counters and street crimes ascending, collectibles/vehicles, five-star-all/Public Menace, 100% last.",
+ "achievements": [
+  {
+   "id": "22",
+   "name": "One For The File"
+  },
+  {
+   "id": "24",
+   "name": "The Plot Thickens"
+  },
+  {
+   "id": "21",
+   "name": "The Straight Dope"
+  },
+  {
+   "id": "23",
+   "name": "Golden Boy"
+  },
+  {
+   "id": "15",
+   "name": "The Up And Up"
+  },
+  {
+   "id": "32",
+   "name": "The Third Degree"
+  },
+  {
+   "id": "31",
+   "name": "The Shadow"
+  },
+  {
+   "id": "37",
+   "name": "Keep A Lid On"
+  },
+  {
+   "id": "19",
+   "name": "Asphalt Jungle"
+  },
+  {
+   "id": "20",
+   "name": "Traffic Stop"
+  },
+  {
+   "id": "18",
+   "name": "Not So Hasty"
+  },
+  {
+   "id": "25",
+   "name": "Lead Foot"
+  },
+  {
+   "id": "39",
+   "name": "Auto Enthusiast"
+  },
+  {
+   "id": "11",
+   "name": "A Cop On Every Corner"
+  },
+  {
+   "id": "47",
+   "name": "Police Academy"
+  },
+  {
+   "id": "43",
+   "name": "Stab-Rite"
+  },
+  {
+   "id": "48",
+   "name": "Paved With Good Intentions"
+  },
+  {
+   "id": "52",
+   "name": "The Printer's Devil"
+  },
+  {
+   "id": "53",
+   "name": "Racing For Pinks"
+  },
+  {
+   "id": "54",
+   "name": "Femme Imbécile"
+  },
+  {
+   "id": "55",
+   "name": "Chop Shop"
+  },
+  {
+   "id": "56",
+   "name": "Nowhere In A Hurry"
+  },
+  {
+   "id": "46",
+   "name": "The Simple Art Of Murder"
+  },
+  {
+   "id": "50",
+   "name": "Round Heels"
+  },
+  {
+   "id": "57",
+   "name": "Eight Million Stories"
+  },
+  {
+   "id": "58",
+   "name": "A Good-Looking Corpse"
+  },
+  {
+   "id": "59",
+   "name": "Fakeloo"
+  },
+  {
+   "id": "60",
+   "name": "Chauffeur Service"
+  },
+  {
+   "id": "61",
+   "name": "Give My Regards"
+  },
+  {
+   "id": "44",
+   "name": "No Rest For The Wicked"
+  },
+  {
+   "id": "67",
+   "name": "Every Herb Bearing Seed"
+  },
+  {
+   "id": "68",
+   "name": "High Flyer"
+  },
+  {
+   "id": "69",
+   "name": "Forcible Rear Entry"
+  },
+  {
+   "id": "70",
+   "name": "Soup In The Pot"
+  },
+  {
+   "id": "71",
+   "name": "Spare A Dime"
+  },
+  {
+   "id": "62",
+   "name": "The Big Unfriendly"
+  },
+  {
+   "id": "65",
+   "name": "Skeletons In The Icebox"
+  },
+  {
+   "id": "66",
+   "name": "The Nose Knows"
+  },
+  {
+   "id": "64",
+   "name": "Out Of The Frying Pan"
+  },
+  {
+   "id": "63",
+   "name": "Bulletproof Windshield"
+  },
+  {
+   "id": "49",
+   "name": "Huckster"
+  },
+  {
+   "id": "51",
+   "name": "The Fighting Sixth"
+  },
+  {
+   "id": "36",
+   "name": "The Moose"
+  },
+  {
+   "id": "45",
+   "name": "Moth To A Flame"
+  },
+  {
+   "id": "33",
+   "name": "The Hunch"
+  },
+  {
+   "id": "27",
+   "name": "Wooden Overcoats"
+  },
+  {
+   "id": "28",
+   "name": "Dead Men Are Heavier"
+  },
+  {
+   "id": "12",
+   "name": "Johnny On The Spot"
+  },
+  {
+   "id": "40",
+   "name": "Auto Collector"
+  },
+  {
+   "id": "26",
+   "name": "Miles On The Clock"
+  },
+  {
+   "id": "17",
+   "name": "The Brass"
+  },
+  {
+   "id": "13",
+   "name": "The Long Arm Of The Law"
+  },
+  {
+   "id": "34",
+   "name": "Star Map"
+  },
+  {
+   "id": "38",
+   "name": "Hollywoodland"
+  },
+  {
+   "id": "72",
+   "name": "You Found My Tune!"
+  },
+  {
+   "id": "73",
+   "name": "Well Read Individual"
+  },
+  {
+   "id": "41",
+   "name": "Auto Fanatic"
+  },
+  {
+   "id": "29",
+   "name": "Roscoe And Friends"
+  },
+  {
+   "id": "30",
+   "name": "Magpie"
+  },
+  {
+   "id": "16",
+   "name": "Shamus To The Stars"
+  },
+  {
+   "id": "35",
+   "name": "Public Menace"
+  },
+  {
+   "id": "14",
+   "name": "The City Of The Angels"
+  }
+ ]
+}

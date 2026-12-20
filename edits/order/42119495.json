@@ -1,0 +1,126 @@
+{
+ "name": "Killer Instinct Classic",
+ "source": "XboxDB 30-achievement list zipped in list order to catalog IDs 1-30; recipe events EvAchMyFirstUltra through EvAchWorldTour confirm mapping. Ordered first Ultra/humiliation, Eyedol clears per character, Monster Mash and all-character Eyedol, 40 wins per character, arena/Ultra-every/humiliate-every/endings, 400 credits, one-credit Eyedol last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "My First Ultra"
+  },
+  {
+   "id": "2",
+   "name": "Mildly Embarrassing"
+  },
+  {
+   "id": "15",
+   "name": "Sammamish"
+  },
+  {
+   "id": "16",
+   "name": "Inferno"
+  },
+  {
+   "id": "17",
+   "name": "Laser Storm"
+  },
+  {
+   "id": "18",
+   "name": "Cold Shoulder"
+  },
+  {
+   "id": "19",
+   "name": "Endokuken"
+  },
+  {
+   "id": "20",
+   "name": "Lasaken"
+  },
+  {
+   "id": "21",
+   "name": "Rampage"
+  },
+  {
+   "id": "22",
+   "name": "Howl"
+  },
+  {
+   "id": "23",
+   "name": "Power Devour"
+  },
+  {
+   "id": "24",
+   "name": "Rollercoaster"
+  },
+  {
+   "id": "14",
+   "name": "Monster Mash"
+  },
+  {
+   "id": "25",
+   "name": "Ultratech Employee Of The Month"
+  },
+  {
+   "id": "4",
+   "name": "All Hail The Chief!"
+  },
+  {
+   "id": "5",
+   "name": "Blaze Of Glory"
+  },
+  {
+   "id": "6",
+   "name": "Termination"
+  },
+  {
+   "id": "7",
+   "name": "Frostburn"
+  },
+  {
+   "id": "8",
+   "name": "Tiger's Fury"
+  },
+  {
+   "id": "9",
+   "name": "Deadly Grace"
+  },
+  {
+   "id": "10",
+   "name": "Jurassic Bite"
+  },
+  {
+   "id": "11",
+   "name": "Feral Strength"
+  },
+  {
+   "id": "12",
+   "name": "Ancient Power"
+  },
+  {
+   "id": "13",
+   "name": "Rapid Jabs"
+  },
+  {
+   "id": "30",
+   "name": "World Tour"
+  },
+  {
+   "id": "28",
+   "name": "Around The World"
+  },
+  {
+   "id": "27",
+   "name": "Shameless"
+  },
+  {
+   "id": "29",
+   "name": "Film Critic"
+  },
+  {
+   "id": "3",
+   "name": "Support Your Local Arcade"
+  },
+  {
+   "id": "26",
+   "name": "Thrifty"
+  }
+ ]
+}

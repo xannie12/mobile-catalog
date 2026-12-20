@@ -1,0 +1,266 @@
+{
+ "name": "Killing Floor 2",
+ "source": "XboxDB 65-achievement list zipped in list order to sorted catalog IDs (1-5,7-67); recipe stats confirm mapping (MrPerky tiers, MatchWins 1/10, map collectibles, Siren/Fleshpound/Volter/Scrake, Hard/Suicidal/Hell wins, VS wins). Ordered first-match feats and boss, perk levels and win counts ascending, base-map collectibles, VS and Suicidal, later-map collectibles in list order, Matriarch and Endless wave 15, Win 25, Perky 25, Hell on Earth last.",
+ "achievements": [
+  {
+   "id": "17",
+   "name": "Dead Silence"
+  },
+  {
+   "id": "18",
+   "name": "It's Only a Flesh Wound"
+  },
+  {
+   "id": "20",
+   "name": "Hack and Slash"
+  },
+  {
+   "id": "28",
+   "name": "Hold Out"
+  },
+  {
+   "id": "27",
+   "name": "I Got Your Back"
+  },
+  {
+   "id": "7",
+   "name": "Win 1"
+  },
+  {
+   "id": "1",
+   "name": "Mr. Perky 5"
+  },
+  {
+   "id": "19",
+   "name": "Die Volter"
+  },
+  {
+   "id": "32",
+   "name": "Benefactor"
+  },
+  {
+   "id": "2",
+   "name": "Mr. Perky 10"
+  },
+  {
+   "id": "8",
+   "name": "Win 10"
+  },
+  {
+   "id": "21",
+   "name": "Win Hard"
+  },
+  {
+   "id": "33",
+   "name": "Quick on the Trigger"
+  },
+  {
+   "id": "3",
+   "name": "Mr. Perky 15"
+  },
+  {
+   "id": "9",
+   "name": "Catacombs Cash"
+  },
+  {
+   "id": "10",
+   "name": "Biotics Bling"
+  },
+  {
+   "id": "11",
+   "name": "Point Paper"
+  },
+  {
+   "id": "12",
+   "name": "Manor Money"
+  },
+  {
+   "id": "13",
+   "name": "Paris Plunder"
+  },
+  {
+   "id": "14",
+   "name": "Darkness Dolls"
+  },
+  {
+   "id": "15",
+   "name": "Black Forest Babies"
+  },
+  {
+   "id": "16",
+   "name": "Infernal Relics"
+  },
+  {
+   "id": "26",
+   "name": "Outpost Offerings"
+  },
+  {
+   "id": "29",
+   "name": "Perilous Prison"
+  },
+  {
+   "id": "30",
+   "name": "Can't Be Contained"
+  },
+  {
+   "id": "31",
+   "name": "You've Got Red on You"
+  },
+  {
+   "id": "4",
+   "name": "Mr. Perky 20"
+  },
+  {
+   "id": "24",
+   "name": "VS Zed Win"
+  },
+  {
+   "id": "25",
+   "name": "VS Human Win"
+  },
+  {
+   "id": "22",
+   "name": "Win Suicidal"
+  },
+  {
+   "id": "35",
+   "name": "ALAN!!!!!!"
+  },
+  {
+   "id": "36",
+   "name": "Hans Off the Merchandise"
+  },
+  {
+   "id": "37",
+   "name": "Davy Crockett"
+  },
+  {
+   "id": "38",
+   "name": "The Slaycation Kingdom"
+  },
+  {
+   "id": "39",
+   "name": "Cracking Heads and Taking Names"
+  },
+  {
+   "id": "40",
+   "name": "Free the Snow!"
+  },
+  {
+   "id": "41",
+   "name": "Limited Edition"
+  },
+  {
+   "id": "42",
+   "name": "Energized!"
+  },
+  {
+   "id": "43",
+   "name": "Powered by Steam"
+  },
+  {
+   "id": "44",
+   "name": "Shocking Discovery!"
+  },
+  {
+   "id": "45",
+   "name": "Spooky Scary Skeletons"
+  },
+  {
+   "id": "46",
+   "name": "Death's Door"
+  },
+  {
+   "id": "47",
+   "name": "Yule Shoot Your Eye Out"
+  },
+  {
+   "id": "48",
+   "name": "A Special Deal"
+  },
+  {
+   "id": "50",
+   "name": "Money Down the Drain"
+  },
+  {
+   "id": "51",
+   "name": "All This Science I Don't Understand"
+  },
+  {
+   "id": "52",
+   "name": "Money Mania"
+  },
+  {
+   "id": "53",
+   "name": "Oleaginous Old Ones"
+  },
+  {
+   "id": "54",
+   "name": "End of the Line"
+  },
+  {
+   "id": "55",
+   "name": "Nobel Prize for Destruction"
+  },
+  {
+   "id": "56",
+   "name": "You are my Only Hope"
+  },
+  {
+   "id": "57",
+   "name": "Old Skull"
+  },
+  {
+   "id": "59",
+   "name": "Like Tears in Rain"
+  },
+  {
+   "id": "60",
+   "name": "The Dark Side of the Moon"
+  },
+  {
+   "id": "61",
+   "name": "Forgotten Knowledge"
+  },
+  {
+   "id": "62",
+   "name": "Hidden Globes"
+  },
+  {
+   "id": "63",
+   "name": "Marine Research"
+  },
+  {
+   "id": "64",
+   "name": "Not Night Lamps"
+  },
+  {
+   "id": "65",
+   "name": "Lost Goods"
+  },
+  {
+   "id": "66",
+   "name": "Projections from the Deep"
+  },
+  {
+   "id": "67",
+   "name": "Cult of Personality"
+  },
+  {
+   "id": "58",
+   "name": "From Here to Eternity"
+  },
+  {
+   "id": "34",
+   "name": "Win 25"
+  },
+  {
+   "id": "5",
+   "name": "Mr. Perky 25"
+  },
+  {
+   "id": "23",
+   "name": "Win Hell on Earth"
+  }
+ ]
+}

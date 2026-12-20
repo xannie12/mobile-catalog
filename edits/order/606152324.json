@@ -1,0 +1,206 @@
+{
+ "name": "GWENT: The Witcher Card Game",
+ "source": "TrueAchievements full 50-achievement list zipped to catalog IDs 2-51 (recipe events confirm: 2=BasicsMastered, 3=Milestone). Ordered tutorial and first online/ranked/arena matches, deck and collection setup, level 15/40, rank and prestige, in-match feats from basic to situational, arena completion and 6-win run, then keg/mill/GG and premium-card grinds last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Basics Mastered"
+  },
+  {
+   "id": "10",
+   "name": "Gloves Off"
+  },
+  {
+   "id": "17",
+   "name": "Kickin' Up Dust"
+  },
+  {
+   "id": "18",
+   "name": "Deal With The Devil"
+  },
+  {
+   "id": "19",
+   "name": "Blacksmith"
+  },
+  {
+   "id": "8",
+   "name": "Ready for Battle"
+  },
+  {
+   "id": "6",
+   "name": "Alchemist"
+  },
+  {
+   "id": "7",
+   "name": "Fantastic Five"
+  },
+  {
+   "id": "14",
+   "name": "Catch 'em all!"
+  },
+  {
+   "id": "3",
+   "name": "Milestone"
+  },
+  {
+   "id": "13",
+   "name": "Trouper"
+  },
+  {
+   "id": "11",
+   "name": "Munchkin"
+  },
+  {
+   "id": "12",
+   "name": "Hall of Heroes"
+  },
+  {
+   "id": "20",
+   "name": "The More the Merrier"
+  },
+  {
+   "id": "24",
+   "name": "Blitz"
+  },
+  {
+   "id": "28",
+   "name": "Destroyer"
+  },
+  {
+   "id": "21",
+   "name": "Aggressor"
+  },
+  {
+   "id": "22",
+   "name": "Leviathan"
+  },
+  {
+   "id": "26",
+   "name": "Head Start"
+  },
+  {
+   "id": "41",
+   "name": "Quintuplets"
+  },
+  {
+   "id": "42",
+   "name": "Quick, before-"
+  },
+  {
+   "id": "39",
+   "name": "Mission Impossible"
+  },
+  {
+   "id": "47",
+   "name": "Napoleon Complex"
+  },
+  {
+   "id": "50",
+   "name": "Romeo and Juliet"
+  },
+  {
+   "id": "45",
+   "name": "We Are Legion"
+  },
+  {
+   "id": "44",
+   "name": "No man left behind"
+  },
+  {
+   "id": "38",
+   "name": "Art of War"
+  },
+  {
+   "id": "46",
+   "name": "Your wish is our command"
+  },
+  {
+   "id": "43",
+   "name": "Iron Fist"
+  },
+  {
+   "id": "49",
+   "name": "Artifanatic"
+  },
+  {
+   "id": "27",
+   "name": "Hurricane Season"
+  },
+  {
+   "id": "29",
+   "name": "Baptized with Fire"
+  },
+  {
+   "id": "23",
+   "name": "Common Denominator"
+  },
+  {
+   "id": "36",
+   "name": "Heart of Gold"
+  },
+  {
+   "id": "37",
+   "name": "Specialist"
+  },
+  {
+   "id": "40",
+   "name": "Thanks, but No Thanks"
+  },
+  {
+   "id": "35",
+   "name": "Had Enough Yet?"
+  },
+  {
+   "id": "30",
+   "name": "Go All In"
+  },
+  {
+   "id": "25",
+   "name": "Tables Turned"
+  },
+  {
+   "id": "15",
+   "name": "Overkill"
+  },
+  {
+   "id": "16",
+   "name": "Head to Head"
+  },
+  {
+   "id": "48",
+   "name": "Master Tactician"
+  },
+  {
+   "id": "33",
+   "name": "Next!"
+  },
+  {
+   "id": "34",
+   "name": "Traditionalist"
+  },
+  {
+   "id": "32",
+   "name": "Dupe The Devil"
+  },
+  {
+   "id": "51",
+   "name": "Apple of his Eye"
+  },
+  {
+   "id": "4",
+   "name": "Uman make smashsmash?!"
+  },
+  {
+   "id": "5",
+   "name": "Nothing Wasted"
+  },
+  {
+   "id": "31",
+   "name": "Greatest Admirer"
+  },
+  {
+   "id": "9",
+   "name": "Shiny!"
+  }
+ ]
+}

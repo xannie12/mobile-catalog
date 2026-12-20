@@ -1,0 +1,314 @@
+{
+ "name": "Grand Theft Auto V",
+ "source": "Questly Grand Theft Auto V Xbox One 77-achievement numbered list (same 77 set on XboxDB for this title); names zipped to sorted catalog keys, catalog event suffixes ACH01-ACH49/ACH51/ACHH/ACHR/ACHGO confirm the sequence. Ordered story missions in plot sequence, story side activities/collectibles to 100%, GTA Online intro/activities/ranks, Heists, Director Mode, Doomsday Heist acts and elite/mastermind challenges last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Welcome to Los Santos"
+  },
+  {
+   "id": "6",
+   "name": "Diamond Hard"
+  },
+  {
+   "id": "2",
+   "name": "A Friendship Resurrected"
+  },
+  {
+   "id": "7",
+   "name": "Subversive"
+  },
+  {
+   "id": "8",
+   "name": "Blitzed"
+  },
+  {
+   "id": "9",
+   "name": "Small Town, Big Job"
+  },
+  {
+   "id": "3",
+   "name": "A Fair Day's Pay"
+  },
+  {
+   "id": "10",
+   "name": "The Government Gimps"
+  },
+  {
+   "id": "4",
+   "name": "The Moment of Truth"
+  },
+  {
+   "id": "11",
+   "name": "The Big One!"
+  },
+  {
+   "id": "5",
+   "name": "To Live or Die in Los Santos"
+  },
+  {
+   "id": "28",
+   "name": "Trading Pure Alpha"
+  },
+  {
+   "id": "29",
+   "name": "Pimp My Sidearm"
+  },
+  {
+   "id": "31",
+   "name": "Los Santos Customs"
+  },
+  {
+   "id": "30",
+   "name": "Wanted: Alive Or Alive"
+  },
+  {
+   "id": "15",
+   "name": "All's Fare in Love and War"
+  },
+  {
+   "id": "16",
+   "name": "TP Industries Arms Race"
+  },
+  {
+   "id": "26",
+   "name": "Altruist Acolyte"
+  },
+  {
+   "id": "25",
+   "name": "Out of Your Depth"
+  },
+  {
+   "id": "24",
+   "name": "Three Man Army"
+  },
+  {
+   "id": "21",
+   "name": "Red Mist"
+  },
+  {
+   "id": "23",
+   "name": "Kifflom!"
+  },
+  {
+   "id": "14",
+   "name": "San Andreas Sightseer"
+  },
+  {
+   "id": "22",
+   "name": "Show Off"
+  },
+  {
+   "id": "32",
+   "name": "Close Shave"
+  },
+  {
+   "id": "17",
+   "name": "Multi-Disciplined"
+  },
+  {
+   "id": "18",
+   "name": "From Beyond the Stars"
+  },
+  {
+   "id": "19",
+   "name": "A Mystery, Solved"
+  },
+  {
+   "id": "20",
+   "name": "Waste Management"
+  },
+  {
+   "id": "27",
+   "name": "A Lot of Cheddar"
+  },
+  {
+   "id": "50",
+   "name": "A New Perspective"
+  },
+  {
+   "id": "12",
+   "name": "Solid Gold, Baby!"
+  },
+  {
+   "id": "13",
+   "name": "Career Criminal"
+  },
+  {
+   "id": "33",
+   "name": "Off the Plane"
+  },
+  {
+   "id": "49",
+   "name": "American Dream"
+  },
+  {
+   "id": "46",
+   "name": "Crew Cut"
+  },
+  {
+   "id": "42",
+   "name": "Clean Sweep"
+  },
+  {
+   "id": "44",
+   "name": "Stick Up Kid"
+  },
+  {
+   "id": "38",
+   "name": "The Midnight Club"
+  },
+  {
+   "id": "39",
+   "name": "Unnatural Selection"
+  },
+  {
+   "id": "40",
+   "name": "Backseat Driver"
+  },
+  {
+   "id": "41",
+   "name": "Run Like The Wind"
+  },
+  {
+   "id": "47",
+   "name": "Full Refund"
+  },
+  {
+   "id": "48",
+   "name": "Dialling Digits"
+  },
+  {
+   "id": "45",
+   "name": "Enjoy Your Stay"
+  },
+  {
+   "id": "37",
+   "name": "Numero Uno"
+  },
+  {
+   "id": "34",
+   "name": "Three-Bit Gangster"
+  },
+  {
+   "id": "35",
+   "name": "Making Moves"
+  },
+  {
+   "id": "36",
+   "name": "Above the Law"
+  },
+  {
+   "id": "43",
+   "name": "Decorated"
+  },
+  {
+   "id": "55",
+   "name": "Shot Caller"
+  },
+  {
+   "id": "51",
+   "name": "Be Prepared"
+  },
+  {
+   "id": "53",
+   "name": "Dead Presidents"
+  },
+  {
+   "id": "54",
+   "name": "Parole Day"
+  },
+  {
+   "id": "52",
+   "name": "In the Name of Science"
+  },
+  {
+   "id": "56",
+   "name": "Four Way"
+  },
+  {
+   "id": "58",
+   "name": "Can't Touch This"
+  },
+  {
+   "id": "57",
+   "name": "Live a Little"
+  },
+  {
+   "id": "60",
+   "name": "Mastermind"
+  },
+  {
+   "id": "64",
+   "name": "First Time Director"
+  },
+  {
+   "id": "69",
+   "name": "Method Actor"
+  },
+  {
+   "id": "61",
+   "name": "Vinewood Visionary"
+  },
+  {
+   "id": "65",
+   "name": "Animal Lover"
+  },
+  {
+   "id": "62",
+   "name": "Majestic"
+  },
+  {
+   "id": "68",
+   "name": "Location Scout"
+  },
+  {
+   "id": "66",
+   "name": "Ensemble Piece"
+  },
+  {
+   "id": "63",
+   "name": "Humans of Los Santos"
+  },
+  {
+   "id": "67",
+   "name": "Cult Movie"
+  },
+  {
+   "id": "70",
+   "name": "Cryptozoologist"
+  },
+  {
+   "id": "71",
+   "name": "Getting Started"
+  },
+  {
+   "id": "72",
+   "name": "The Data Breaches"
+  },
+  {
+   "id": "73",
+   "name": "The Bogdan Problem"
+  },
+  {
+   "id": "74",
+   "name": "The Doomsday Scenario"
+  },
+  {
+   "id": "75",
+   "name": "A World Worth Saving"
+  },
+  {
+   "id": "76",
+   "name": "Orbital Obliteration"
+  },
+  {
+   "id": "78",
+   "name": "Elitist"
+  },
+  {
+   "id": "79",
+   "name": "Masterminds"
+  }
+ ]
+}

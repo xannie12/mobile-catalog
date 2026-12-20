@@ -1,0 +1,202 @@
+{
+ "name": "LEGO Jurassic World",
+ "source": "XboxDB 49-achievement list zipped in list order to catalog recipe IDs 1-49 (count matches catalog). Ordered by prologue and early feats, story levels in film order and all-story, custom dinosaur/character and character feats, Minikits/Amber/workers/healing/races/photos/Red Bricks, True Survivor all, all Minikits, stud total, 100% last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Welcome To Jurassic Park"
+  },
+  {
+   "id": "28",
+   "name": "Bingo! Dino DNA!"
+  },
+  {
+   "id": "36",
+   "name": "Helping Hand"
+  },
+  {
+   "id": "44",
+   "name": "Remember To Wash Your Hands"
+  },
+  {
+   "id": "45",
+   "name": "Do-You-Think-He-Saurus?"
+  },
+  {
+   "id": "2",
+   "name": "The Calm Before The Storm"
+  },
+  {
+   "id": "22",
+   "name": "Something Has Survived"
+  },
+  {
+   "id": "3",
+   "name": "Objects In The Mirror"
+  },
+  {
+   "id": "4",
+   "name": "We're Being Hunted"
+  },
+  {
+   "id": "5",
+   "name": "Decided Not To Endorse Your Park"
+  },
+  {
+   "id": "6",
+   "name": "That's How It All Starts..."
+  },
+  {
+   "id": "7",
+   "name": "Mommy's Very Angry"
+  },
+  {
+   "id": "8",
+   "name": "Don't Go Into The Long Grass"
+  },
+  {
+   "id": "9",
+   "name": "What About The Others?"
+  },
+  {
+   "id": "10",
+   "name": "Just Follow The Screams"
+  },
+  {
+   "id": "11",
+   "name": "Not On InGen's List"
+  },
+  {
+   "id": "12",
+   "name": "Nobody Move A Muscle"
+  },
+  {
+   "id": "13",
+   "name": "Is This How You Make Dinosaurs?"
+  },
+  {
+   "id": "14",
+   "name": "Family Reunion"
+  },
+  {
+   "id": "15",
+   "name": "Going Home"
+  },
+  {
+   "id": "16",
+   "name": "The Park Is Open"
+  },
+  {
+   "id": "17",
+   "name": "Full Jurassic World Experience"
+  },
+  {
+   "id": "18",
+   "name": "Are You Following The Dinosaur?"
+  },
+  {
+   "id": "19",
+   "name": "A New Alpha"
+  },
+  {
+   "id": "20",
+   "name": "We Need More Teeth"
+  },
+  {
+   "id": "21",
+   "name": "65 Million Bricks In The Making"
+  },
+  {
+   "id": "25",
+   "name": "Went And Made A New Dinosaur"
+  },
+  {
+   "id": "39",
+   "name": "We Want To Be Thrilled"
+  },
+  {
+   "id": "26",
+   "name": "All I Got Was This T-Shirt"
+  },
+  {
+   "id": "41",
+   "name": "Not Machine Compatible"
+  },
+  {
+   "id": "42",
+   "name": "Pack Hunter"
+  },
+  {
+   "id": "47",
+   "name": "Hello John!"
+  },
+  {
+   "id": "43",
+   "name": "Anybody want a Soda?"
+  },
+  {
+   "id": "46",
+   "name": "Clever Goal"
+  },
+  {
+   "id": "48",
+   "name": "Building Blocks Of Life"
+  },
+  {
+   "id": "49",
+   "name": "The Human Piece Of Toast"
+  },
+  {
+   "id": "38",
+   "name": "Reason To Fear Man"
+  },
+  {
+   "id": "23",
+   "name": "We're Out Of A Job…"
+  },
+  {
+   "id": "29",
+   "name": "The Legacy of John Hammond"
+  },
+  {
+   "id": "30",
+   "name": "Send The Helicopters"
+  },
+  {
+   "id": "31",
+   "name": "What Lysine Contingency?"
+  },
+  {
+   "id": "32",
+   "name": "Must Go Faster"
+  },
+  {
+   "id": "33",
+   "name": "Observe And Document"
+  },
+  {
+   "id": "35",
+   "name": "One Big Pile Of Bricks"
+  },
+  {
+   "id": "40",
+   "name": "The Concept Of Attraction"
+  },
+  {
+   "id": "37",
+   "name": "Survival Expert"
+  },
+  {
+   "id": "24",
+   "name": "… Don't You Mean Extinct?"
+  },
+  {
+   "id": "27",
+   "name": "Spared No Expense"
+  },
+  {
+   "id": "34",
+   "name": "Next Time It'll Be Flawless!"
+  }
+ ]
+}

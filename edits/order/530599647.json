@@ -1,0 +1,302 @@
+{
+ "name": "Homefront®: The Revolution",
+ "source": "Questly Xbox One numbered 74-achievement list (positions cross-checked against XboxDB) zipped to catalog IDs 2-75; reordered campaign story beats, GTK/weapon basics and combat feats, strike points/jobs/strongholds and collectibles, Resistance Mode tiers and citations, DLC packs in order (Voice of Freedom, Aftermath, Beyond the Walls), Deathwish campaign last.",
+ "achievements": [
+  {
+   "id": "29",
+   "name": "Welcome to the Resistance"
+  },
+  {
+   "id": "2",
+   "name": "Cooking up a storm"
+  },
+  {
+   "id": "12",
+   "name": "There are many like it, but this one is mine"
+  },
+  {
+   "id": "11",
+   "name": "Accessorize"
+  },
+  {
+   "id": "37",
+   "name": "First-Strike"
+  },
+  {
+   "id": "30",
+   "name": "Red Dawn"
+  },
+  {
+   "id": "31",
+   "name": "Hit and run"
+  },
+  {
+   "id": "41",
+   "name": "Fyre Starter"
+  },
+  {
+   "id": "48",
+   "name": "Riding High"
+  },
+  {
+   "id": "18",
+   "name": "Silent but Deadly"
+  },
+  {
+   "id": "7",
+   "name": "Micro Machine"
+  },
+  {
+   "id": "9",
+   "name": "Gogigui"
+  },
+  {
+   "id": "17",
+   "name": "Guerrilla Master"
+  },
+  {
+   "id": "14",
+   "name": "Surprise!"
+  },
+  {
+   "id": "8",
+   "name": "King David"
+  },
+  {
+   "id": "32",
+   "name": "Heist of the century"
+  },
+  {
+   "id": "33",
+   "name": "Declaration of Independence"
+  },
+  {
+   "id": "34",
+   "name": "We Can Be Heroes"
+  },
+  {
+   "id": "35",
+   "name": "Land of the free"
+  },
+  {
+   "id": "39",
+   "name": "Dear diary…"
+  },
+  {
+   "id": "43",
+   "name": "Striking Back"
+  },
+  {
+   "id": "44",
+   "name": "Part-timer"
+  },
+  {
+   "id": "49",
+   "name": "Can't stop the signal"
+  },
+  {
+   "id": "28",
+   "name": "Flash ah aaaahhh!"
+  },
+  {
+   "id": "40",
+   "name": "Oh a piece of candy!"
+  },
+  {
+   "id": "42",
+   "name": "Robin Hood"
+  },
+  {
+   "id": "46",
+   "name": "Inside Job"
+  },
+  {
+   "id": "47",
+   "name": "Conqueror"
+  },
+  {
+   "id": "38",
+   "name": "This is our town, Nork"
+  },
+  {
+   "id": "45",
+   "name": "Jobsworth"
+  },
+  {
+   "id": "15",
+   "name": "The bigger they are…"
+  },
+  {
+   "id": "10",
+   "name": "Fighting fire with fire"
+  },
+  {
+   "id": "23",
+   "name": "Phased plasma rifle in a 40 watt range"
+  },
+  {
+   "id": "51",
+   "name": "Star of the show"
+  },
+  {
+   "id": "50",
+   "name": "It's a trap!"
+  },
+  {
+   "id": "16",
+   "name": "Take me out"
+  },
+  {
+   "id": "13",
+   "name": "Adaptive warfare"
+  },
+  {
+   "id": "19",
+   "name": "Danger Zone!"
+  },
+  {
+   "id": "24",
+   "name": "Peace of cake"
+  },
+  {
+   "id": "25",
+   "name": "Peace in our time"
+  },
+  {
+   "id": "26",
+   "name": "Peace your pants"
+  },
+  {
+   "id": "3",
+   "name": "#Winning"
+  },
+  {
+   "id": "27",
+   "name": "Everyone fights, no one quits"
+  },
+  {
+   "id": "4",
+   "name": "Minuteman"
+  },
+  {
+   "id": "5",
+   "name": "Son of Liberty"
+  },
+  {
+   "id": "6",
+   "name": "E Pluribus Unum"
+  },
+  {
+   "id": "20",
+   "name": "Mayhem 101"
+  },
+  {
+   "id": "21",
+   "name": "Practical Mayhem"
+  },
+  {
+   "id": "22",
+   "name": "Professor Mayhem"
+  },
+  {
+   "id": "52",
+   "name": "Documentarian"
+  },
+  {
+   "id": "57",
+   "name": "Going underground"
+  },
+  {
+   "id": "59",
+   "name": "Welcome to Philly"
+  },
+  {
+   "id": "53",
+   "name": "Shadow Hunter"
+  },
+  {
+   "id": "56",
+   "name": "Do you like to play with FIRE?!"
+  },
+  {
+   "id": "54",
+   "name": "The Need for speed"
+  },
+  {
+   "id": "58",
+   "name": "Witness me!"
+  },
+  {
+   "id": "55",
+   "name": "Unbreakable"
+  },
+  {
+   "id": "60",
+   "name": "Duck Hunt"
+  },
+  {
+   "id": "65",
+   "name": "DAB Hand"
+  },
+  {
+   "id": "66",
+   "name": "Walker Stalker"
+  },
+  {
+   "id": "61",
+   "name": "Journalist"
+  },
+  {
+   "id": "62",
+   "name": "Signal To Noise"
+  },
+  {
+   "id": "63",
+   "name": "Safe and Sound"
+  },
+  {
+   "id": "64",
+   "name": "Death by Boom"
+  },
+  {
+   "id": "67",
+   "name": "Cookie Monster"
+  },
+  {
+   "id": "68",
+   "name": "Mixologist"
+  },
+  {
+   "id": "69",
+   "name": "Hydrophobia"
+  },
+  {
+   "id": "70",
+   "name": "Cooking With Gas"
+  },
+  {
+   "id": "71",
+   "name": "Swamp Fox"
+  },
+  {
+   "id": "72",
+   "name": "Swan Song"
+  },
+  {
+   "id": "73",
+   "name": "Learn Me A Book"
+  },
+  {
+   "id": "74",
+   "name": "Sanctuary"
+  },
+  {
+   "id": "75",
+   "name": "Rocketman"
+  },
+  {
+   "id": "36",
+   "name": "Home of the brave"
+  }
+ ]
+}

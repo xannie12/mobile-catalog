@@ -1,0 +1,370 @@
+{
+ "name": "Call of Duty: Ghosts (Windows)",
+ "source": "Title ID 1724764656 identified as Call of Duty: Ghosts (Windows) (XCT.live 91-achievement list, catalog payload CallofDutyGhostsPCMS); Windows list names match the console Ghosts list name-for-name in the same sequence, zipped to contiguous catalog IDs 1-91 (recipe Achievement0-90Unlocked; no missing ID 51 slot as on console, so Undiscovered Truths onward shift down one). True unlock order follows the verified console order: campaign missions with their feats in mission order, Audiophile and Veteran completion, base Extinction progression, Safeguard, then Onslaught/Nightfall, Devastation/Mayday, Invasion/Awakening and Nemesis/Exodus DLC in episode order.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Ghost Stories"
+  },
+  {
+   "id": "2",
+   "name": "Spatial Awareness"
+  },
+  {
+   "id": "3",
+   "name": "Brave New World"
+  },
+  {
+   "id": "4",
+   "name": "Liberty Wall"
+  },
+  {
+   "id": "5",
+   "name": "No Man's Land"
+  },
+  {
+   "id": "6",
+   "name": "Blimey O'Riley"
+  },
+  {
+   "id": "7",
+   "name": "Struck Down"
+  },
+  {
+   "id": "8",
+   "name": "Waste Not"
+  },
+  {
+   "id": "9",
+   "name": "Homecoming"
+  },
+  {
+   "id": "10",
+   "name": "Go Ugly Early"
+  },
+  {
+   "id": "11",
+   "name": "Legends Never Die"
+  },
+  {
+   "id": "12",
+   "name": "It Came from Below!"
+  },
+  {
+   "id": "13",
+   "name": "Federation Day"
+  },
+  {
+   "id": "14",
+   "name": "Sleeping Beauty"
+  },
+  {
+   "id": "15",
+   "name": "Carbon Faceprint"
+  },
+  {
+   "id": "16",
+   "name": "Birds of Prey"
+  },
+  {
+   "id": "17",
+   "name": "Burn Baby Burn"
+  },
+  {
+   "id": "18",
+   "name": "The Hunted"
+  },
+  {
+   "id": "19",
+   "name": "Jungle Ghosts"
+  },
+  {
+   "id": "20",
+   "name": "Clockwork"
+  },
+  {
+   "id": "21",
+   "name": "Deep Freeze"
+  },
+  {
+   "id": "22",
+   "name": "Atlas Falls"
+  },
+  {
+   "id": "23",
+   "name": "Grindin'"
+  },
+  {
+   "id": "24",
+   "name": "Piece of cake"
+  },
+  {
+   "id": "25",
+   "name": "Into the Deep"
+  },
+  {
+   "id": "26",
+   "name": "David & Goliath"
+  },
+  {
+   "id": "27",
+   "name": "End of the Line"
+  },
+  {
+   "id": "28",
+   "name": "Cog in the machine"
+  },
+  {
+   "id": "29",
+   "name": "Sin City"
+  },
+  {
+   "id": "30",
+   "name": "Jack-pot"
+  },
+  {
+   "id": "31",
+   "name": "All or nothing"
+  },
+  {
+   "id": "32",
+   "name": "End of your rope"
+  },
+  {
+   "id": "33",
+   "name": "Severed Ties"
+  },
+  {
+   "id": "34",
+   "name": "Fly-by-wire"
+  },
+  {
+   "id": "35",
+   "name": "Loki"
+  },
+  {
+   "id": "36",
+   "name": "They look like ants"
+  },
+  {
+   "id": "37",
+   "name": "The Ghost Killer"
+  },
+  {
+   "id": "38",
+   "name": "Tickets please"
+  },
+  {
+   "id": "39",
+   "name": "Audiophile"
+  },
+  {
+   "id": "50",
+   "name": "You've earned it"
+  },
+  {
+   "id": "44",
+   "name": "Cabin Fever"
+  },
+  {
+   "id": "45",
+   "name": "City Dweller"
+  },
+  {
+   "id": "47",
+   "name": "Trash Picker"
+  },
+  {
+   "id": "46",
+   "name": "Any Means necessary"
+  },
+  {
+   "id": "42",
+   "name": "Made it Out Alive"
+  },
+  {
+   "id": "40",
+   "name": "No Man Left"
+  },
+  {
+   "id": "41",
+   "name": "Sprinter"
+  },
+  {
+   "id": "43",
+   "name": "Completionist"
+  },
+  {
+   "id": "48",
+   "name": "Throttled Escape"
+  },
+  {
+   "id": "49",
+   "name": "Safeguard"
+  },
+  {
+   "id": "51",
+   "name": "Undiscovered Truths"
+  },
+  {
+   "id": "52",
+   "name": "Pushing Ahead"
+  },
+  {
+   "id": "53",
+   "name": "Weapon Facility"
+  },
+  {
+   "id": "54",
+   "name": "Survived Nightfall"
+  },
+  {
+   "id": "55",
+   "name": "Speed Slayer"
+  },
+  {
+   "id": "56",
+   "name": "Turnabout is Fair Play"
+  },
+  {
+   "id": "57",
+   "name": "Nightfall Completionist"
+  },
+  {
+   "id": "58",
+   "name": "Throttled Survival"
+  },
+  {
+   "id": "59",
+   "name": "Phantom Exterminator"
+  },
+  {
+   "id": "60",
+   "name": "Egg-stra XP!"
+  },
+  {
+   "id": "61",
+   "name": "Pea Shooter"
+  },
+  {
+   "id": "62",
+   "name": "The Belly of the Beast"
+  },
+  {
+   "id": "63",
+   "name": "Come Up For Air"
+  },
+  {
+   "id": "64",
+   "name": "Survived Mayday"
+  },
+  {
+   "id": "65",
+   "name": "Upping the Ante"
+  },
+  {
+   "id": "66",
+   "name": "Mayday Completionist"
+  },
+  {
+   "id": "67",
+   "name": "Inquisitive Mind"
+  },
+  {
+   "id": "68",
+   "name": "Deforestation"
+  },
+  {
+   "id": "69",
+   "name": "Big Game Trapper"
+  },
+  {
+   "id": "70",
+   "name": "Egg-stra Devastation!"
+  },
+  {
+   "id": "71",
+   "name": "The Architect"
+  },
+  {
+   "id": "72",
+   "name": "Targets Acquired"
+  },
+  {
+   "id": "73",
+   "name": "A Bridge To Somewhere"
+  },
+  {
+   "id": "74",
+   "name": "Escaped Awakening"
+  },
+  {
+   "id": "75",
+   "name": "Twice The Fun"
+  },
+  {
+   "id": "76",
+   "name": "Awakening Completionist"
+  },
+  {
+   "id": "77",
+   "name": "Spelunker"
+  },
+  {
+   "id": "78",
+   "name": "Dog Fight"
+  },
+  {
+   "id": "79",
+   "name": "Egg-stra Awakening!"
+  },
+  {
+   "id": "80",
+   "name": "Like A Glove"
+  },
+  {
+   "id": "81",
+   "name": "Well Rounded"
+  },
+  {
+   "id": "82",
+   "name": "Mass Exodus"
+  },
+  {
+   "id": "83",
+   "name": "Unstoppable"
+  },
+  {
+   "id": "84",
+   "name": "Nemesis Completionist"
+  },
+  {
+   "id": "85",
+   "name": "The Final Chapter"
+  },
+  {
+   "id": "86",
+   "name": "Postmaster"
+  },
+  {
+   "id": "87",
+   "name": "Eggstra Nemesis!"
+  },
+  {
+   "id": "88",
+   "name": "Timing is Everything"
+  },
+  {
+   "id": "89",
+   "name": "You Wish"
+  },
+  {
+   "id": "90",
+   "name": "Always Hard"
+  },
+  {
+   "id": "91",
+   "name": "Hat Trick"
+  }
+ ]
+}

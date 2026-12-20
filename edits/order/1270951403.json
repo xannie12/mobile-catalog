@@ -1,0 +1,422 @@
+{
+ "name": "Dead Rising 4",
+ "source": "XboxDB list order (104, base+multiplayer+Mini Golf+Frank Rising+Capcom Heroes) zipped to sorted catalog IDs; recipe events confirm mapping (e.g. ID16 Case0Complete, ID89 GolfClubUnlock, ID111 HEROES_AMATERASU). Unlock order: story cases with investigations/skills/collections interleaved, kill/difficulty completion, multiplayer episodes, Mini Golf, Frank Rising, Capcom Heroes.",
+ "achievements": [
+  {
+   "id": "16",
+   "name": "Time For Mini Golf"
+  },
+  {
+   "id": "25",
+   "name": "Elementary!"
+  },
+  {
+   "id": "31",
+   "name": "A Whole New World"
+  },
+  {
+   "id": "50",
+   "name": "Faaantastic!"
+  },
+  {
+   "id": "51",
+   "name": "C-C-C-Combo!!"
+  },
+  {
+   "id": "17",
+   "name": "Door Crasher Special"
+  },
+  {
+   "id": "23",
+   "name": "Rookie Journalist"
+  },
+  {
+   "id": "26",
+   "name": "Tinkerer"
+  },
+  {
+   "id": "32",
+   "name": "Building a New You"
+  },
+  {
+   "id": "53",
+   "name": "Stop Hitting Yourself"
+  },
+  {
+   "id": "18",
+   "name": "Invasion on Main Street"
+  },
+  {
+   "id": "37",
+   "name": "Get to Work"
+  },
+  {
+   "id": "44",
+   "name": "Fashionista"
+  },
+  {
+   "id": "47",
+   "name": "Zombie Destruction"
+  },
+  {
+   "id": "19",
+   "name": "$#!&'s Getting Science"
+  },
+  {
+   "id": "27",
+   "name": "Inventor"
+  },
+  {
+   "id": "29",
+   "name": "Vehicular Manslaughter"
+  },
+  {
+   "id": "30",
+   "name": "We Are Canceling The Apocalypse"
+  },
+  {
+   "id": "40",
+   "name": "Otis Would Be Proud"
+  },
+  {
+   "id": "20",
+   "name": "Look Who's Coming to Dinner"
+  },
+  {
+   "id": "33",
+   "name": "Skilled Brawler"
+  },
+  {
+   "id": "34",
+   "name": "Skilled Shooter"
+  },
+  {
+   "id": "35",
+   "name": "Skilled Survivalist"
+  },
+  {
+   "id": "36",
+   "name": "Skilled Athlete"
+  },
+  {
+   "id": "21",
+   "name": "Man of the Year"
+  },
+  {
+   "id": "41",
+   "name": "Hunting Grounds"
+  },
+  {
+   "id": "42",
+   "name": "Idol Worship"
+  },
+  {
+   "id": "45",
+   "name": "Tape It or Die AGAIN"
+  },
+  {
+   "id": "52",
+   "name": "Hey Big Spender"
+  },
+  {
+   "id": "22",
+   "name": "Eyes on the Prize"
+  },
+  {
+   "id": "28",
+   "name": "Innovator"
+  },
+  {
+   "id": "24",
+   "name": "Seasoned Journalist"
+  },
+  {
+   "id": "43",
+   "name": "Master Journalist"
+  },
+  {
+   "id": "38",
+   "name": "Workin' Hard"
+  },
+  {
+   "id": "39",
+   "name": "Story Completionist"
+  },
+  {
+   "id": "46",
+   "name": "Tape It or Die Fanatic"
+  },
+  {
+   "id": "48",
+   "name": "Z-Genocider 4: The Return"
+  },
+  {
+   "id": "49",
+   "name": "Left 100,004 Dead 2"
+  },
+  {
+   "id": "54",
+   "name": "Chopping Spree"
+  },
+  {
+   "id": "55",
+   "name": "Biter's Remorse"
+  },
+  {
+   "id": "3",
+   "name": "Survive Holiday Hell"
+  },
+  {
+   "id": "8",
+   "name": "Like a Boss"
+  },
+  {
+   "id": "11",
+   "name": "Busy Day"
+  },
+  {
+   "id": "4",
+   "name": "Survive the Plaza"
+  },
+  {
+   "id": "9",
+   "name": "Bareknuckle Boxing"
+  },
+  {
+   "id": "10",
+   "name": "Hangry"
+  },
+  {
+   "id": "13",
+   "name": "Family Photo"
+  },
+  {
+   "id": "5",
+   "name": "Survive the Boardwalk"
+  },
+  {
+   "id": "14",
+   "name": "Combat Ready"
+  },
+  {
+   "id": "6",
+   "name": "Survive the Food Court"
+  },
+  {
+   "id": "7",
+   "name": "Craftsman"
+  },
+  {
+   "id": "15",
+   "name": "All About the Points"
+  },
+  {
+   "id": "61",
+   "name": "Perfect Day"
+  },
+  {
+   "id": "56",
+   "name": "Pardonable"
+  },
+  {
+   "id": "60",
+   "name": "Flip 'Em the Bird"
+  },
+  {
+   "id": "59",
+   "name": "Shoot the Moon"
+  },
+  {
+   "id": "58",
+   "name": "Aceface"
+  },
+  {
+   "id": "57",
+   "name": "Holey Moley"
+  },
+  {
+   "id": "62",
+   "name": "Ball Busted!"
+  },
+  {
+   "id": "71",
+   "name": "A Real Ball Buster"
+  },
+  {
+   "id": "64",
+   "name": "Killer Drive"
+  },
+  {
+   "id": "89",
+   "name": "Club Membership"
+  },
+  {
+   "id": "68",
+   "name": "Stylin'"
+  },
+  {
+   "id": "63",
+   "name": "Up to Snuff"
+  },
+  {
+   "id": "65",
+   "name": "Exterminator"
+  },
+  {
+   "id": "67",
+   "name": "Flush"
+  },
+  {
+   "id": "69",
+   "name": "Splurged"
+  },
+  {
+   "id": "70",
+   "name": "#1 Ball Buster"
+  },
+  {
+   "id": "85",
+   "name": "Up and at 'Em"
+  },
+  {
+   "id": "88",
+   "name": "Good, Smart, Super Weird Zombie"
+  },
+  {
+   "id": "83",
+   "name": "Work Up an Appetite"
+  },
+  {
+   "id": "82",
+   "name": "This Little Piggy"
+  },
+  {
+   "id": "86",
+   "name": "Good Stock"
+  },
+  {
+   "id": "77",
+   "name": "Entomologist"
+  },
+  {
+   "id": "76",
+   "name": "Bloodhound"
+  },
+  {
+   "id": "84",
+   "name": "Killer Queen"
+  },
+  {
+   "id": "72",
+   "name": "Well Read"
+  },
+  {
+   "id": "73",
+   "name": "Smart Food"
+  },
+  {
+   "id": "74",
+   "name": "Not the Good Stuff"
+  },
+  {
+   "id": "75",
+   "name": "Cool & Collected"
+  },
+  {
+   "id": "87",
+   "name": "Royal Fool"
+  },
+  {
+   "id": "81",
+   "name": "Living on a Prayer"
+  },
+  {
+   "id": "80",
+   "name": "Pack Leader"
+  },
+  {
+   "id": "78",
+   "name": "Hard Line"
+  },
+  {
+   "id": "79",
+   "name": "No Compromise"
+  },
+  {
+   "id": "93",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "105",
+   "name": "Clowning Around"
+  },
+  {
+   "id": "111",
+   "name": "Gong Show"
+  },
+  {
+   "id": "97",
+   "name": "Deep Dish Demons"
+  },
+  {
+   "id": "96",
+   "name": "Ghost-Ride the Whip"
+  },
+  {
+   "id": "94",
+   "name": "Fighting in the Streets"
+  },
+  {
+   "id": "98",
+   "name": "Frank Is Back"
+  },
+  {
+   "id": "100",
+   "name": "Chivalry is Dead"
+  },
+  {
+   "id": "103",
+   "name": "Crack Shot"
+  },
+  {
+   "id": "106",
+   "name": "Charging My Laser"
+  },
+  {
+   "id": "107",
+   "name": "Bison Dollars"
+  },
+  {
+   "id": "108",
+   "name": "The Red Cyclone"
+  },
+  {
+   "id": "99",
+   "name": "Tastes like Chicken"
+  },
+  {
+   "id": "101",
+   "name": "Satsui no Hado"
+  },
+  {
+   "id": "104",
+   "name": "I'd like some pound cake"
+  },
+  {
+   "id": "109",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "91",
+   "name": "Full Wardrobe"
+  },
+  {
+   "id": "92",
+   "name": "Capcom Hero"
+  },
+  {
+   "id": "95",
+   "name": "Cosplay"
+  }
+ ]
+}

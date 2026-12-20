@@ -1,0 +1,322 @@
+{
+ "name": "Dead Rising 3",
+ "source": "XboxDB list positions 1-52 (base) + 89-115 (Super Arcade Remix) = supported subset of 115 (story DLC 53-88 unsupported), zipped to sorted catalog IDs; recipe events confirm every mapping (e.g. ID63 FullPosse=Gang Banger, ID68-70 lockers, ID153 ExOpponents=Team Player, ID170 ExPerfectRound=Perfect!). Unlock order: chapters/psychopaths with levels, blueprints, survivors, trials interleaved, completion/kill counts/Nightmare, then Arcade Remix districts and costumes.",
+ "achievements": [
+  {
+   "id": "56",
+   "name": "Starter"
+  },
+  {
+   "id": "1",
+   "name": "Zombie Killer"
+  },
+  {
+   "id": "46",
+   "name": "Local Hero"
+  },
+  {
+   "id": "52",
+   "name": "Planner"
+  },
+  {
+   "id": "31",
+   "name": "A Little Ambition"
+  },
+  {
+   "id": "20",
+   "name": "Apprentice"
+  },
+  {
+   "id": "26",
+   "name": "Be a Dick!"
+  },
+  {
+   "id": "57",
+   "name": "Quarantined"
+  },
+  {
+   "id": "2",
+   "name": "Zombie Butcher"
+  },
+  {
+   "id": "13",
+   "name": "Greedy"
+  },
+  {
+   "id": "17",
+   "name": "Wrathful"
+  },
+  {
+   "id": "4",
+   "name": "Morgue-ified"
+  },
+  {
+   "id": "53",
+   "name": "Journeyman"
+  },
+  {
+   "id": "32",
+   "name": "Ladder Climber"
+  },
+  {
+   "id": "29",
+   "name": "Customizer"
+  },
+  {
+   "id": "69",
+   "name": "Driven"
+  },
+  {
+   "id": "58",
+   "name": "Family Man"
+  },
+  {
+   "id": "15",
+   "name": "Prideful"
+  },
+  {
+   "id": "16",
+   "name": "Gluttonous"
+  },
+  {
+   "id": "6",
+   "name": "Happy Camper"
+  },
+  {
+   "id": "21",
+   "name": "Expert"
+  },
+  {
+   "id": "27",
+   "name": "T.I.O.D. Disciple"
+  },
+  {
+   "id": "33",
+   "name": "Zombie Slayer"
+  },
+  {
+   "id": "39",
+   "name": "Prestigious"
+  },
+  {
+   "id": "45",
+   "name": "Sideswiped"
+  },
+  {
+   "id": "47",
+   "name": "Man of the People"
+  },
+  {
+   "id": "48",
+   "name": "Help Wanted"
+  },
+  {
+   "id": "59",
+   "name": "Day at the Museum"
+  },
+  {
+   "id": "14",
+   "name": "Slothful"
+  },
+  {
+   "id": "23",
+   "name": "Engineer"
+  },
+  {
+   "id": "60",
+   "name": "The Doctor is Out"
+  },
+  {
+   "id": "12",
+   "name": "Lusty"
+  },
+  {
+   "id": "18",
+   "name": "Envious"
+  },
+  {
+   "id": "61",
+   "name": "Them's the Facts"
+  },
+  {
+   "id": "62",
+   "name": "Complete Package"
+  },
+  {
+   "id": "63",
+   "name": "Gang Banger"
+  },
+  {
+   "id": "54",
+   "name": "Master Builder"
+  },
+  {
+   "id": "70",
+   "name": "Fashion Plate"
+  },
+  {
+   "id": "68",
+   "name": "Collector"
+  },
+  {
+   "id": "22",
+   "name": "Maxed!"
+  },
+  {
+   "id": "24",
+   "name": "Specialist"
+  },
+  {
+   "id": "28",
+   "name": "Duct Tape Master"
+  },
+  {
+   "id": "30",
+   "name": "Master Mechanic"
+  },
+  {
+   "id": "40",
+   "name": "Almost Famous"
+  },
+  {
+   "id": "41",
+   "name": "Prestige Hound"
+  },
+  {
+   "id": "34",
+   "name": "Master of Massacre"
+  },
+  {
+   "id": "55",
+   "name": "Genius of Zombie Slaying"
+  },
+  {
+   "id": "37",
+   "name": "Left 100,004 Dead"
+  },
+  {
+   "id": "65",
+   "name": "Certified Survivalist"
+  },
+  {
+   "id": "66",
+   "name": "Survival Training Specialist"
+  },
+  {
+   "id": "67",
+   "name": "Survival Training Master"
+  },
+  {
+   "id": "64",
+   "name": "Nightmare Master"
+  },
+  {
+   "id": "144",
+   "name": "Up To No Good"
+  },
+  {
+   "id": "170",
+   "name": "Perfect!"
+  },
+  {
+   "id": "154",
+   "name": "Cleaning The Streets"
+  },
+  {
+   "id": "156",
+   "name": "10 Stacks"
+  },
+  {
+   "id": "160",
+   "name": "Poppin' Tags"
+  },
+  {
+   "id": "158",
+   "name": "Sense of Nostalgia"
+  },
+  {
+   "id": "145",
+   "name": "The Big City"
+  },
+  {
+   "id": "166",
+   "name": "Pumpin' Quarters"
+  },
+  {
+   "id": "169",
+   "name": "C-C-Combo"
+  },
+  {
+   "id": "146",
+   "name": "Suburbia"
+  },
+  {
+   "id": "151",
+   "name": "All Four Won"
+  },
+  {
+   "id": "153",
+   "name": "Team Player"
+  },
+  {
+   "id": "147",
+   "name": "Kill Screen Coming Up"
+  },
+  {
+   "id": "148",
+   "name": "The World Warrior"
+  },
+  {
+   "id": "149",
+   "name": "District Rookie"
+  },
+  {
+   "id": "155",
+   "name": "Cleaning The City"
+  },
+  {
+   "id": "157",
+   "name": "Big Money"
+  },
+  {
+   "id": "152",
+   "name": "Champion"
+  },
+  {
+   "id": "159",
+   "name": "Arcade Collector"
+  },
+  {
+   "id": "161",
+   "name": "Nick's Wardrobe"
+  },
+  {
+   "id": "162",
+   "name": "Annie's Wardrobe"
+  },
+  {
+   "id": "163",
+   "name": "Chuck's Wardrobe"
+  },
+  {
+   "id": "164",
+   "name": "Frank's Wardrobe"
+  },
+  {
+   "id": "165",
+   "name": "The Whole Crew"
+  },
+  {
+   "id": "167",
+   "name": "Super!"
+  },
+  {
+   "id": "168",
+   "name": "Powerup Sampler"
+  },
+  {
+   "id": "150",
+   "name": "District Wizard"
+  }
+ ]
+}

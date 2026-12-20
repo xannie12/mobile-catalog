@@ -1,0 +1,150 @@
+{
+ "name": "Jotun: Valhalla Edition",
+ "source": "XboxDB full 36 list zipped to sorted catalog IDs 1-5,11-41; ordered jotun defeats in progression, shrines/apples/100%, Shun-the-Gods and special feats, Perfect and Time Trial sets, Valhalla Mode clear/no-powers/no-damage last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Tame the Wilds"
+  },
+  {
+   "id": "11",
+   "name": "Defeat the Darkness"
+  },
+  {
+   "id": "12",
+   "name": "Conquer the Cold"
+  },
+  {
+   "id": "13",
+   "name": "Weather the Storm"
+  },
+  {
+   "id": "14",
+   "name": "Brave the Inferno"
+  },
+  {
+   "id": "15",
+   "name": "Valhalla Awaits"
+  },
+  {
+   "id": "17",
+   "name": "Impress the Gods"
+  },
+  {
+   "id": "16",
+   "name": "Ithunn's Chosen"
+  },
+  {
+   "id": "38",
+   "name": "Completionist"
+  },
+  {
+   "id": "4",
+   "name": "Shun the Gods - Jera"
+  },
+  {
+   "id": "5",
+   "name": "Vegetarian"
+  },
+  {
+   "id": "28",
+   "name": "Shun the Gods - Fé"
+  },
+  {
+   "id": "29",
+   "name": "Shun the Gods - Isa"
+  },
+  {
+   "id": "30",
+   "name": "Shun the Gods - Hagalaz"
+  },
+  {
+   "id": "31",
+   "name": "Shun the Gods - Kaunan"
+  },
+  {
+   "id": "32",
+   "name": "Shun the Gods - Odin"
+  },
+  {
+   "id": "33",
+   "name": "Ultimate Fé's-bee"
+  },
+  {
+   "id": "34",
+   "name": "Sniper"
+  },
+  {
+   "id": "35",
+   "name": "No K.O."
+  },
+  {
+   "id": "36",
+   "name": "Risky Business"
+  },
+  {
+   "id": "37",
+   "name": "Gungnir-phobia"
+  },
+  {
+   "id": "2",
+   "name": "Perfect - Jera"
+  },
+  {
+   "id": "18",
+   "name": "Perfect - Fé"
+  },
+  {
+   "id": "19",
+   "name": "Perfect - Isa"
+  },
+  {
+   "id": "20",
+   "name": "Perfect - Hagalaz"
+  },
+  {
+   "id": "21",
+   "name": "Perfect - Kaunan"
+  },
+  {
+   "id": "22",
+   "name": "Perfect - Odin"
+  },
+  {
+   "id": "3",
+   "name": "Time Trial - Jera"
+  },
+  {
+   "id": "23",
+   "name": "Time Trial - Fé"
+  },
+  {
+   "id": "24",
+   "name": "Time Trial - Isa"
+  },
+  {
+   "id": "25",
+   "name": "Time Trial - Hagalaz"
+  },
+  {
+   "id": "26",
+   "name": "Time Trial - Kaunan"
+  },
+  {
+   "id": "27",
+   "name": "Time Trial - Odin"
+  },
+  {
+   "id": "40",
+   "name": "Valkyrie"
+  },
+  {
+   "id": "39",
+   "name": "Shun the Gods - Valhalla"
+  },
+  {
+   "id": "41",
+   "name": "Perfect - Valhalla"
+  }
+ ]
+}

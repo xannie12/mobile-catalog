@@ -1,0 +1,42 @@
+{
+ "name": "EA SPORTS™ NHL® 18",
+ "source": "XCT.live 48-achievement numbered list for exact titleId 374274123 (XCT identifies the title as NHL 19); catalog holds only keys 3-11, matching list #3-11, with catalog events AwardProScoutMaster and 3StarPerformanceAchievement confirming #9/#10. Ordered Be A Pro draft/training/Stanley Cup, Franchise scouting to 32nd-team Cup, NHL Threes 3-star win then Western Circuit boss.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Getting Drafted"
+  },
+  {
+   "id": "5",
+   "name": "Practice Makes Perfect"
+  },
+  {
+   "id": "3",
+   "name": "Champion"
+  },
+  {
+   "id": "6",
+   "name": "CHL Scout"
+  },
+  {
+   "id": "8",
+   "name": "Fully Scouted!"
+  },
+  {
+   "id": "9",
+   "name": "Pro Scout Master"
+  },
+  {
+   "id": "7",
+   "name": "Cup Champs"
+  },
+  {
+   "id": "10",
+   "name": "3 Star Performance"
+  },
+  {
+   "id": "11",
+   "name": "King of the West"
+  }
+ ]
+}

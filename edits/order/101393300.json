@@ -1,0 +1,286 @@
+{
+ "name": "LEGO Batman 3: Beyond Gotham",
+ "source": "XboxDB 70-achievement list zipped in list order to sorted catalog recipe IDs (count matches catalog). Ordered by story levels 1-15 with True Hero early, bonus level, hub/character feats, DLC packs in list order with their Minikit/True Hero variants, all Red Bricks, 100% fountain last.",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Pursuers in the Sewers"
+  },
+  {
+   "id": "2",
+   "name": "True Hero"
+  },
+  {
+   "id": "4",
+   "name": "Breaking BATS!"
+  },
+  {
+   "id": "5",
+   "name": "Space suits you, Sir!"
+  },
+  {
+   "id": "6",
+   "name": "Space Station Infestation"
+  },
+  {
+   "id": "7",
+   "name": "The Big Grapple"
+  },
+  {
+   "id": "8",
+   "name": "The Lantern Menace"
+  },
+  {
+   "id": "9",
+   "name": "Europe Against It"
+  },
+  {
+   "id": "10",
+   "name": "Big Trouble in Little Gotham"
+  },
+  {
+   "id": "11",
+   "name": "Power of Love"
+  },
+  {
+   "id": "12",
+   "name": "A Blue Hope"
+  },
+  {
+   "id": "13",
+   "name": "Jailhouse Nok"
+  },
+  {
+   "id": "14",
+   "name": "All the Rage"
+  },
+  {
+   "id": "15",
+   "name": "Need for Greed"
+  },
+  {
+   "id": "16",
+   "name": "Aw-Qward Situation"
+  },
+  {
+   "id": "17",
+   "name": "Breaking the Ice"
+  },
+  {
+   "id": "43",
+   "name": "Same Bat-time! Same Bat-channel!"
+  },
+  {
+   "id": "19",
+   "name": "An Unearthly Likeness"
+  },
+  {
+   "id": "20",
+   "name": "Bane and Gain"
+  },
+  {
+   "id": "21",
+   "name": "Beings from the 5th Dimension"
+  },
+  {
+   "id": "22",
+   "name": "Doughnut Discoverer"
+  },
+  {
+   "id": "23",
+   "name": "Everyone Loves Bouncing"
+  },
+  {
+   "id": "24",
+   "name": "Glide on Time"
+  },
+  {
+   "id": "25",
+   "name": "Hard Traveling Heroes"
+  },
+  {
+   "id": "26",
+   "name": "Hey Diddle Diddle"
+  },
+  {
+   "id": "27",
+   "name": "Intruder alert! Intruder alert!"
+  },
+  {
+   "id": "29",
+   "name": "Loontern's Space Race"
+  },
+  {
+   "id": "30",
+   "name": "Mirror... MIRROR!"
+  },
+  {
+   "id": "31",
+   "name": "Nok Nok!"
+  },
+  {
+   "id": "32",
+   "name": "New Queens of Crime"
+  },
+  {
+   "id": "33",
+   "name": "Now THAT'S impressive!"
+  },
+  {
+   "id": "35",
+   "name": "One Giant Leap for (Bat)Man-kind"
+  },
+  {
+   "id": "36",
+   "name": "One Small Step for (Bat)Man..."
+  },
+  {
+   "id": "37",
+   "name": "SHAZAM!"
+  },
+  {
+   "id": "38",
+   "name": "Super Buddies"
+  },
+  {
+   "id": "39",
+   "name": "Super Pets"
+  },
+  {
+   "id": "40",
+   "name": "The Bright Knight"
+  },
+  {
+   "id": "41",
+   "name": "The Green Room"
+  },
+  {
+   "id": "59",
+   "name": "It's not an 'S'"
+  },
+  {
+   "id": "60",
+   "name": "An ideal to strive towards"
+  },
+  {
+   "id": "61",
+   "name": "Nice suit, Son"
+  },
+  {
+   "id": "62",
+   "name": "I will find him!"
+  },
+  {
+   "id": "63",
+   "name": "Krypto Come Home"
+  },
+  {
+   "id": "64",
+   "name": "Amazing and Unique Adventures"
+  },
+  {
+   "id": "65",
+   "name": "World's Greatest Detective"
+  },
+  {
+   "id": "66",
+   "name": "The Joker's Back in Town!"
+  },
+  {
+   "id": "67",
+   "name": "Batman Gone Bad"
+  },
+  {
+   "id": "68",
+   "name": "Bat-Dancer"
+  },
+  {
+   "id": "69",
+   "name": "You... you... complete me."
+  },
+  {
+   "id": "70",
+   "name": "Why so serious?"
+  },
+  {
+   "id": "71",
+   "name": "A hero can be anyone"
+  },
+  {
+   "id": "72",
+   "name": "Would you like to see my mask?"
+  },
+  {
+   "id": "73",
+   "name": "It's simple..."
+  },
+  {
+   "id": "74",
+   "name": "Only One Goal... Survive"
+  },
+  {
+   "id": "75",
+   "name": "Oliver Queen is Alive"
+  },
+  {
+   "id": "76",
+   "name": "I'm not Robin Hood"
+  },
+  {
+   "id": "77",
+   "name": "Team Arrow"
+  },
+  {
+   "id": "78",
+   "name": "Superior Archery Skills"
+  },
+  {
+   "id": "79",
+   "name": "Pizza Party!"
+  },
+  {
+   "id": "80",
+   "name": "Task Force Expert"
+  },
+  {
+   "id": "81",
+   "name": "If Mr. J could only see me now!"
+  },
+  {
+   "id": "82",
+   "name": "Wardens of Belle Reve"
+  },
+  {
+   "id": "83",
+   "name": "Vroom! Vroom!"
+  },
+  {
+   "id": "84",
+   "name": "Level not complete!"
+  },
+  {
+   "id": "85",
+   "name": "All Minikits Lost!"
+  },
+  {
+   "id": "86",
+   "name": "Collect no LEGO studs!"
+  },
+  {
+   "id": "87",
+   "name": "The Omega Powers"
+  },
+  {
+   "id": "88",
+   "name": "Darkseid on the Moon"
+  },
+  {
+   "id": "42",
+   "name": "Under the Red Brick"
+  },
+  {
+   "id": "18",
+   "name": "Bat's all, folks"
+  }
+ ]
+}

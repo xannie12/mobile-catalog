@@ -1,0 +1,114 @@
+{
+ "name": "Layers of Fear (2016)",
+ "source": "XCT.live 27-achievement list (base 18 + Inheritance DLC 9, matching catalog count) zipped in list order to catalog recipe IDs 1-27; recipe clues generic. Ordered by first-run exploration feats and painting completion/ending, collectible sets and gaze grinds, Inheritance DLC feats and endings, every note, all outcomes last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "It's covered up for a reason"
+  },
+  {
+   "id": "18",
+   "name": "Wanderer"
+  },
+  {
+   "id": "3",
+   "name": "The artist's impression"
+  },
+  {
+   "id": "5",
+   "name": "It rings a bell"
+  },
+  {
+   "id": "7",
+   "name": "Scraps of love"
+  },
+  {
+   "id": "15",
+   "name": "Inspired OCD"
+  },
+  {
+   "id": "12",
+   "name": "It was worth a try"
+  },
+  {
+   "id": "13",
+   "name": "Instinct of self-preservation"
+  },
+  {
+   "id": "14",
+   "name": "Artist's struggle"
+  },
+  {
+   "id": "2",
+   "name": "Sketchbook of the damned"
+  },
+  {
+   "id": "9",
+   "name": "Finishing touch"
+  },
+  {
+   "id": "10",
+   "name": "I know what I want"
+  },
+  {
+   "id": "4",
+   "name": "You might have a problem"
+  },
+  {
+   "id": "6",
+   "name": "Whispers long forgotten"
+  },
+  {
+   "id": "8",
+   "name": "Immortalized in my heart"
+  },
+  {
+   "id": "16",
+   "name": "Those eyes can pierce a man's soul"
+  },
+  {
+   "id": "17",
+   "name": "Art Connoisseur"
+  },
+  {
+   "id": "26",
+   "name": "Preferred Parent"
+  },
+  {
+   "id": "24",
+   "name": "Once Upon A Time"
+  },
+  {
+   "id": "25",
+   "name": "Sword Of The Serpent"
+  },
+  {
+   "id": "23",
+   "name": "I Remember It Like It Was Yesterday"
+  },
+  {
+   "id": "22",
+   "name": "The Big Picture"
+  },
+  {
+   "id": "19",
+   "name": "Let Bygones Be Bygones"
+  },
+  {
+   "id": "20",
+   "name": "Too Little, Too Late"
+  },
+  {
+   "id": "21",
+   "name": "The Tree and the Apple"
+  },
+  {
+   "id": "27",
+   "name": "This could be important"
+  },
+  {
+   "id": "11",
+   "name": "Omniscient"
+  }
+ ]
+}

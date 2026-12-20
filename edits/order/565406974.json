@@ -1,0 +1,262 @@
+{
+ "name": "LEGO STAR WARS: The Force Awakens",
+ "source": "XboxDB 64-achievement list zipped in list order to sorted catalog recipe IDs (count matches catalog; recipe clues Chapter1Completed onward). Ordered by Endor prologue and early blaster/multi-build feats, story chapters 1-10 and Luke's Island, adventure levels, character feats, mission sets and races, Red Bricks, True Jedi all, Minikits all, 100%, then DLC levels in list order with Minikit and True Jedi variants.",
+ "achievements": [
+  {
+   "id": "12",
+   "name": "A Long Time Ago...."
+  },
+  {
+   "id": "24",
+   "name": "Unlearn What You Have Learned."
+  },
+  {
+   "id": "25",
+   "name": "They're Shooting At Both Of Us!"
+  },
+  {
+   "id": "49",
+   "name": "Stormtrooper Syndrome"
+  },
+  {
+   "id": "26",
+   "name": "I'm Getting Pretty Good At This!"
+  },
+  {
+   "id": "40",
+   "name": "Quick On The Draw"
+  },
+  {
+   "id": "21",
+   "name": "The Force, It's Calling To You."
+  },
+  {
+   "id": "36",
+   "name": "We Need More Troops!"
+  },
+  {
+   "id": "1",
+   "name": "I'll Come Back For You!"
+  },
+  {
+   "id": "2",
+   "name": "Classified? Me Too."
+  },
+  {
+   "id": "3",
+   "name": "The Garbage Will Do"
+  },
+  {
+   "id": "4",
+   "name": "...What Was The Second Time?"
+  },
+  {
+   "id": "5",
+   "name": "Eyes Of A Man Who Wants To Run"
+  },
+  {
+   "id": "6",
+   "name": "Don't Let These Dogs Scare You"
+  },
+  {
+   "id": "7",
+   "name": "You Wouldn't Like It"
+  },
+  {
+   "id": "8",
+   "name": "Is There A Garbage Chute?"
+  },
+  {
+   "id": "9",
+   "name": "A Bag Full Of Explosives"
+  },
+  {
+   "id": "10",
+   "name": "It Belongs To Me!"
+  },
+  {
+   "id": "11",
+   "name": "Speechless"
+  },
+  {
+   "id": "19",
+   "name": "There Has Been An Awakening..."
+  },
+  {
+   "id": "13",
+   "name": "Never Tell Me The Odds"
+  },
+  {
+   "id": "14",
+   "name": "Travelled Too Far. Seen Too Much"
+  },
+  {
+   "id": "15",
+   "name": "Used To Have A Bigger Crew"
+  },
+  {
+   "id": "16",
+   "name": "The Crimson Corsair"
+  },
+  {
+   "id": "17",
+   "name": "Hello! Were You Looking For Me?"
+  },
+  {
+   "id": "18",
+   "name": "It's A Trap!"
+  },
+  {
+   "id": "20",
+   "name": "It's True. All of it..."
+  },
+  {
+   "id": "34",
+   "name": "Cryptosurgeon"
+  },
+  {
+   "id": "41",
+   "name": "Not The Droid You're Looking For"
+  },
+  {
+   "id": "45",
+   "name": "STOP.....Kylo Time"
+  },
+  {
+   "id": "39",
+   "name": "Hey! That's Miiiiiiine!"
+  },
+  {
+   "id": "43",
+   "name": "Family Reunion"
+  },
+  {
+   "id": "44",
+   "name": "Show Me, Grandfather"
+  },
+  {
+   "id": "42",
+   "name": "Traitor!"
+  },
+  {
+   "id": "46",
+   "name": "Little Short For A Stormtrooper?"
+  },
+  {
+   "id": "48",
+   "name": "Chewie, We're Home"
+  },
+  {
+   "id": "38",
+   "name": "I Like That Wookiee..."
+  },
+  {
+   "id": "47",
+   "name": "Anything Else?"
+  },
+  {
+   "id": "37",
+   "name": "Don't Get Cocky!"
+  },
+  {
+   "id": "22",
+   "name": "Just A Scavenger"
+  },
+  {
+   "id": "27",
+   "name": "Bow To The First Order!"
+  },
+  {
+   "id": "28",
+   "name": "A Big Deal In The Resistance"
+  },
+  {
+   "id": "29",
+   "name": "He's No Good To Me Dead"
+  },
+  {
+   "id": "30",
+   "name": "Less Than 12 Parsecs"
+  },
+  {
+   "id": "31",
+   "name": "60 Portions!"
+  },
+  {
+   "id": "33",
+   "name": "Red Leader"
+  },
+  {
+   "id": "35",
+   "name": "The New Jedi Will Rise"
+  },
+  {
+   "id": "23",
+   "name": "I Can Fly Anything"
+  },
+  {
+   "id": "32",
+   "name": "Force Is Strong With This One"
+  },
+  {
+   "id": "51",
+   "name": "Kinda Like To Get Back To Work"
+  },
+  {
+   "id": "52",
+   "name": "A Use For Scrap..."
+  },
+  {
+   "id": "53",
+   "name": "Who's Gonna Pick That Stuff Up?"
+  },
+  {
+   "id": "54",
+   "name": "Quite The Marksman!"
+  },
+  {
+   "id": "55",
+   "name": "Greatest Pilot I've Ever Met"
+  },
+  {
+   "id": "56",
+   "name": "We Must Have The Girl"
+  },
+  {
+   "id": "57",
+   "name": "On Your Wing, Epsilon Six"
+  },
+  {
+   "id": "58",
+   "name": "I'll Remedy That Immediately Sir"
+  },
+  {
+   "id": "59",
+   "name": "Those Beasts!"
+  },
+  {
+   "id": "60",
+   "name": "I Shall Deal With Her On My Own"
+  },
+  {
+   "id": "61",
+   "name": "Hey! That's Not Yours!"
+  },
+  {
+   "id": "62",
+   "name": "I Loosened The Lid"
+  },
+  {
+   "id": "63",
+   "name": "Time To Earn Your Passage R3"
+  },
+  {
+   "id": "64",
+   "name": "Another Textbook Landing"
+  },
+  {
+   "id": "65",
+   "name": "Crush The First Order"
+  }
+ ]
+}

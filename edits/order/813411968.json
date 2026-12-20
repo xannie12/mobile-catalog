@@ -1,0 +1,306 @@
+{
+ "name": "LEGO Marvel Super Heroes 2",
+ "source": "XboxDB/XCT.live 75-achievement list (10 secret names from XCT, positions and rarity matching XboxDB) zipped in list order to sorted catalog recipe IDs; recipe clues show story levels first and all-story at position 21. Ordered by story levels and story completion, hub/party feats and counters, peril/quests/races/True Believer/Minikits/Gold Bricks/characters, 100% fountain, then DLC level packs in list order with Minikit and True Believer variants.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "404: Xandar Not Found"
+  },
+  {
+   "id": "45",
+   "name": "Celestial Selfie"
+  },
+  {
+   "id": "3",
+   "name": "No More Tomorrows"
+  },
+  {
+   "id": "4",
+   "name": "None Shall Pass"
+  },
+  {
+   "id": "5",
+   "name": "The Klaws Are Out"
+  },
+  {
+   "id": "6",
+   "name": "Live and Let Fly"
+  },
+  {
+   "id": "7",
+   "name": "Circus of Crime, Doesn't Pay!"
+  },
+  {
+   "id": "8",
+   "name": "Ash-gard"
+  },
+  {
+   "id": "9",
+   "name": "Searching the Sanctum"
+  },
+  {
+   "id": "10",
+   "name": "A Bridge too Noir"
+  },
+  {
+   "id": "11",
+   "name": "How Now Shou-Lao"
+  },
+  {
+   "id": "12",
+   "name": "Carnom-Nom-Nom-Nom"
+  },
+  {
+   "id": "13",
+   "name": "Once, Twice, Kree Times a Sentry"
+  },
+  {
+   "id": "14",
+   "name": "A Family Feud"
+  },
+  {
+   "id": "15",
+   "name": "Hala from the other side"
+  },
+  {
+   "id": "16",
+   "name": "He's a friend from work"
+  },
+  {
+   "id": "17",
+   "name": "Commotion in the Ocean"
+  },
+  {
+   "id": "18",
+   "name": "I want my Mummy"
+  },
+  {
+   "id": "19",
+   "name": "EGO the LEGO Planet"
+  },
+  {
+   "id": "20",
+   "name": "By A Horse's Hair..."
+  },
+  {
+   "id": "21",
+   "name": "Kang's for the Memories"
+  },
+  {
+   "id": "22",
+   "name": "Kang, the Conquered"
+  },
+  {
+   "id": "40",
+   "name": "Operation: Rebirth"
+  },
+  {
+   "id": "39",
+   "name": "Grandmaster Greetings"
+  },
+  {
+   "id": "46",
+   "name": "Dancing in the Moon Knight"
+  },
+  {
+   "id": "33",
+   "name": "Bicentennial Battles"
+  },
+  {
+   "id": "35",
+   "name": "We are Groot"
+  },
+  {
+   "id": "34",
+   "name": "Road Rage 2"
+  },
+  {
+   "id": "44",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "32",
+   "name": "'Tis but a scratch!"
+  },
+  {
+   "id": "37",
+   "name": "Are You Not Entertained?"
+  },
+  {
+   "id": "38",
+   "name": "Fin Fang Fanboy"
+  },
+  {
+   "id": "43",
+   "name": "Dog Meet Dog"
+  },
+  {
+   "id": "36",
+   "name": "Monster Squad"
+  },
+  {
+   "id": "41",
+   "name": "The Council of Kangs"
+  },
+  {
+   "id": "42",
+   "name": "Back to where it all began"
+  },
+  {
+   "id": "31",
+   "name": "Hello World!"
+  },
+  {
+   "id": "23",
+   "name": "A Hero's Job Is Never Easy"
+  },
+  {
+   "id": "28",
+   "name": "Journey through time and space"
+  },
+  {
+   "id": "30",
+   "name": "Time Waits For No Kang"
+  },
+  {
+   "id": "24",
+   "name": "Don't Stop, Believer!"
+  },
+  {
+   "id": "25",
+   "name": "Comic Book Collector"
+  },
+  {
+   "id": "26",
+   "name": "Another Gold Brick in the Wall"
+  },
+  {
+   "id": "27",
+   "name": "The Inhabitants of Chronopolis"
+  },
+  {
+   "id": "29",
+   "name": "'Nuff Said"
+  },
+  {
+   "id": "56",
+   "name": "The Galaxy Won't Save Itself"
+  },
+  {
+   "id": "57",
+   "name": "You Wanna Buy Some Minikits?"
+  },
+  {
+   "id": "58",
+   "name": "I did it because I wanted to"
+  },
+  {
+   "id": "59",
+   "name": "Happy Roots"
+  },
+  {
+   "id": "60",
+   "name": "Thousands of units a piece"
+  },
+  {
+   "id": "61",
+   "name": "A Great Rescue, Or Only A Drill?"
+  },
+  {
+   "id": "62",
+   "name": "All Of Them? Are You Shur-i?"
+  },
+  {
+   "id": "63",
+   "name": "Hero. Legend. King."
+  },
+  {
+   "id": "64",
+   "name": "Me Tarleton, You Jayne"
+  },
+  {
+   "id": "65",
+   "name": "You Cannot Be Rhino-Serious!"
+  },
+  {
+   "id": "66",
+   "name": "Only the Beginning..."
+  },
+  {
+   "id": "67",
+   "name": "Under the Cloak of Darkness"
+  },
+  {
+   "id": "68",
+   "name": "In the Light of Darkness"
+  },
+  {
+   "id": "69",
+   "name": "A Double Negative"
+  },
+  {
+   "id": "70",
+   "name": "Double Edged Dagger"
+  },
+  {
+   "id": "71",
+   "name": "How do you pilot this thing?"
+  },
+  {
+   "id": "72",
+   "name": "Pride and Joy"
+  },
+  {
+   "id": "73",
+   "name": "Beats working for Val Rhymin"
+  },
+  {
+   "id": "74",
+   "name": "Tougher Than She Looks..."
+  },
+  {
+   "id": "75",
+   "name": "Shades of The Gibborim"
+  },
+  {
+   "id": "76",
+   "name": "The King Awaits"
+  },
+  {
+   "id": "77",
+   "name": "Fine. I'll do it myself."
+  },
+  {
+   "id": "78",
+   "name": "A Fitting Tribute"
+  },
+  {
+   "id": "79",
+   "name": "Until Thanos Do Us Part"
+  },
+  {
+   "id": "80",
+   "name": "The Mad Titan"
+  },
+  {
+   "id": "81",
+   "name": "A Giant-Man Among Insects"
+  },
+  {
+   "id": "82",
+   "name": "Eggs-traordinary Eggs-ploration"
+  },
+  {
+   "id": "83",
+   "name": "Ain't Just Chicken Feed"
+  },
+  {
+   "id": "84",
+   "name": "Stirring Up A Wasps' Nest"
+  },
+  {
+   "id": "85",
+   "name": "Fried Eggmen, Sunny Side Singed"
+  }
+ ]
+}

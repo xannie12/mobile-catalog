@@ -1,0 +1,402 @@
+{
+ "name": "HUMANKIND (PC)",
+ "source": "TrueAchievements HUMANKIND (Windows) canonical 99 list (98 base in same order as Xbox title 1829828400 plus 0G DLC Close Encounters of the Endless Kind at ID 99; recipe events ID1 turns/ID2 money/ID3 wonders confirm) zipped to catalog IDs 1-99; same natural ordering as the Xbox file with the mod achievement before the final difficulty wins.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Toe in the water"
+  },
+  {
+   "id": "53",
+   "name": "Animal Lover"
+  },
+  {
+   "id": "52",
+   "name": "Neanderthal"
+  },
+  {
+   "id": "51",
+   "name": "A Meeting of Minds"
+  },
+  {
+   "id": "49",
+   "name": "Sí, Patrón"
+  },
+  {
+   "id": "46",
+   "name": "Welcome to the Club"
+  },
+  {
+   "id": "47",
+   "name": "Welcome to the Collective"
+  },
+  {
+   "id": "48",
+   "name": "Welcome to the Borg"
+  },
+  {
+   "id": "16",
+   "name": "Collector"
+  },
+  {
+   "id": "17",
+   "name": "Hoarder"
+  },
+  {
+   "id": "18",
+   "name": "Obsessive"
+  },
+  {
+   "id": "43",
+   "name": "Cartographer"
+  },
+  {
+   "id": "23",
+   "name": "Row, Row, Row Your Boat"
+  },
+  {
+   "id": "19",
+   "name": "Continental Shift"
+  },
+  {
+   "id": "41",
+   "name": "I'm a Lumberjack..."
+  },
+  {
+   "id": "72",
+   "name": "Rewilder"
+  },
+  {
+   "id": "42",
+   "name": "Blasphemer"
+  },
+  {
+   "id": "13",
+   "name": "Don't Know Much About History"
+  },
+  {
+   "id": "11",
+   "name": "Life of Luxury"
+  },
+  {
+   "id": "12",
+   "name": "Everybody's Friend"
+  },
+  {
+   "id": "81",
+   "name": "Crossroads of the World"
+  },
+  {
+   "id": "82",
+   "name": "Material World"
+  },
+  {
+   "id": "10",
+   "name": "Check my Bling!"
+  },
+  {
+   "id": "63",
+   "name": "Just Eat"
+  },
+  {
+   "id": "64",
+   "name": "All You Can Eat Buffet"
+  },
+  {
+   "id": "65",
+   "name": "Industrial Action"
+  },
+  {
+   "id": "66",
+   "name": "Captain of Industry"
+  },
+  {
+   "id": "67",
+   "name": "Money for Nothing"
+  },
+  {
+   "id": "68",
+   "name": "Money, Money, Money"
+  },
+  {
+   "id": "69",
+   "name": "Eureka!"
+  },
+  {
+   "id": "70",
+   "name": "Nerdopolis"
+  },
+  {
+   "id": "74",
+   "name": "Swordpay"
+  },
+  {
+   "id": "75",
+   "name": "Hard Rock Knife"
+  },
+  {
+   "id": "76",
+   "name": "Price Cuts"
+  },
+  {
+   "id": "71",
+   "name": "The Six-Turns War"
+  },
+  {
+   "id": "98",
+   "name": "No Man Down"
+  },
+  {
+   "id": "89",
+   "name": "Punching Up"
+  },
+  {
+   "id": "80",
+   "name": "Ave Caesar!"
+  },
+  {
+   "id": "97",
+   "name": "Unbend the Knee"
+  },
+  {
+   "id": "8",
+   "name": "How the Mighty Have Fallen"
+  },
+  {
+   "id": "62",
+   "name": "One True Faith"
+  },
+  {
+   "id": "78",
+   "name": "Jack of All Trades"
+  },
+  {
+   "id": "79",
+   "name": "Omnist"
+  },
+  {
+   "id": "39",
+   "name": "Extremist"
+  },
+  {
+   "id": "44",
+   "name": "From Zero to Hero"
+  },
+  {
+   "id": "40",
+   "name": "Pacesetter"
+  },
+  {
+   "id": "25",
+   "name": "Sejong"
+  },
+  {
+   "id": "27",
+   "name": "Antoine-Augustin"
+  },
+  {
+   "id": "29",
+   "name": "Hatchepsut"
+  },
+  {
+   "id": "31",
+   "name": "Timur"
+  },
+  {
+   "id": "33",
+   "name": "Moctezuma"
+  },
+  {
+   "id": "35",
+   "name": "Nikola"
+  },
+  {
+   "id": "26",
+   "name": "Victoria"
+  },
+  {
+   "id": "28",
+   "name": "Jawaharlal"
+  },
+  {
+   "id": "30",
+   "name": "Khufu"
+  },
+  {
+   "id": "32",
+   "name": "Genghis"
+  },
+  {
+   "id": "34",
+   "name": "Napoléon"
+  },
+  {
+   "id": "36",
+   "name": "Ada"
+  },
+  {
+   "id": "77",
+   "name": "Seven Wonders of My World"
+  },
+  {
+   "id": "4",
+   "name": "Culture Vulture"
+  },
+  {
+   "id": "3",
+   "name": "Wonder-Full"
+  },
+  {
+   "id": "14",
+   "name": "Megalopolis"
+  },
+  {
+   "id": "15",
+   "name": "Gigalopolis"
+  },
+  {
+   "id": "45",
+   "name": "Trans-Siberian Lover"
+  },
+  {
+   "id": "56",
+   "name": "Nuclear Power"
+  },
+  {
+   "id": "57",
+   "name": "Deterrence Era"
+  },
+  {
+   "id": "58",
+   "name": "M.A.D."
+  },
+  {
+   "id": "59",
+   "name": "Capital Punishment"
+  },
+  {
+   "id": "60",
+   "name": "Falling Out"
+  },
+  {
+   "id": "61",
+   "name": "Big Red Button Masher"
+  },
+  {
+   "id": "2",
+   "name": "Midas Touch"
+  },
+  {
+   "id": "50",
+   "name": "Millionaires Club"
+  },
+  {
+   "id": "83",
+   "name": "Heroic Patience"
+  },
+  {
+   "id": "84",
+   "name": "MVP"
+  },
+  {
+   "id": "85",
+   "name": "One Man Army"
+  },
+  {
+   "id": "22",
+   "name": "Unplugged"
+  },
+  {
+   "id": "21",
+   "name": "Disconnected"
+  },
+  {
+   "id": "20",
+   "name": "Terminated"
+  },
+  {
+   "id": "37",
+   "name": "Flawless"
+  },
+  {
+   "id": "54",
+   "name": "They Know Not What They Ask"
+  },
+  {
+   "id": "73",
+   "name": "Talk to the Hand"
+  },
+  {
+   "id": "55",
+   "name": "In Sargon's Footsteps"
+  },
+  {
+   "id": "90",
+   "name": "The Meek Shall Inherit the Earth"
+  },
+  {
+   "id": "91",
+   "name": "Peacemonger"
+  },
+  {
+   "id": "92",
+   "name": "Spartan"
+  },
+  {
+   "id": "93",
+   "name": "Rave Culture"
+  },
+  {
+   "id": "94",
+   "name": "An Endless Civilization"
+  },
+  {
+   "id": "95",
+   "name": "The Land of Smiles"
+  },
+  {
+   "id": "96",
+   "name": "Landstalker"
+  },
+  {
+   "id": "24",
+   "name": "Behold!"
+  },
+  {
+   "id": "5",
+   "name": "Key Influencer"
+  },
+  {
+   "id": "86",
+   "name": "King of Kings"
+  },
+  {
+   "id": "6",
+   "name": "Does Not Play Well With Others"
+  },
+  {
+   "id": "7",
+   "name": "The Stars My Destination"
+  },
+  {
+   "id": "9",
+   "name": "Polymath"
+  },
+  {
+   "id": "99",
+   "name": "Close Encounters of the Endless Kind"
+  },
+  {
+   "id": "38",
+   "name": "All the Things"
+  },
+  {
+   "id": "87",
+   "name": "Lord of the Flies"
+  },
+  {
+   "id": "88",
+   "name": "There Can Be Only One"
+  }
+ ]
+}

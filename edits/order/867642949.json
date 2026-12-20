@@ -1,0 +1,290 @@
+{
+ "name": "LEGO Worlds",
+ "source": "XboxDB/XCT.live 71-achievement list (secret position 61 BADGER! from XCT, rarity matching) zipped in list order to catalog recipe IDs 1-71. Ordered by adventure start and starter worlds, Gold Brick ranks ascending, exploration/creature/music feats, biomes, Legendary bricks, all brick elements, billion studs, then Classic Space and Monsters DLC in list order.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Rank - Learner Builder!"
+  },
+  {
+   "id": "1",
+   "name": "Pirate Playground Professional"
+  },
+  {
+   "id": "2",
+   "name": "Prehistoric Protector"
+  },
+  {
+   "id": "3",
+   "name": "Candy Custodian"
+  },
+  {
+   "id": "5",
+   "name": "Rank - Discoverer Builder!"
+  },
+  {
+   "id": "6",
+   "name": "Rank - Explorer Builder!"
+  },
+  {
+   "id": "7",
+   "name": "Rank - Observer Builder!"
+  },
+  {
+   "id": "8",
+   "name": "Rank - Finder Builder!"
+  },
+  {
+   "id": "9",
+   "name": "Rank - Traveler Builder!"
+  },
+  {
+   "id": "10",
+   "name": "Rank - Navigator Builder!"
+  },
+  {
+   "id": "11",
+   "name": "Rank - Collector Builder!"
+  },
+  {
+   "id": "12",
+   "name": "Rank - Adventurer Builder!"
+  },
+  {
+   "id": "13",
+   "name": "Rank - Advanced Builder!"
+  },
+  {
+   "id": "14",
+   "name": "Rank - Expert Builder!"
+  },
+  {
+   "id": "15",
+   "name": "Rank - MASTER BUILDER!!!"
+  },
+  {
+   "id": "19",
+   "name": "Proficient Parkour Prowess"
+  },
+  {
+   "id": "32",
+   "name": "Pink Steed"
+  },
+  {
+   "id": "33",
+   "name": "Fluffy Steed"
+  },
+  {
+   "id": "58",
+   "name": "Troublemaker Takedown"
+  },
+  {
+   "id": "59",
+   "name": "Bartering, Banter and Balloons!"
+  },
+  {
+   "id": "36",
+   "name": "It's Dangerous To Go Alone!"
+  },
+  {
+   "id": "37",
+   "name": "Photogenic"
+  },
+  {
+   "id": "16",
+   "name": "Champion of Companions"
+  },
+  {
+   "id": "18",
+   "name": "Insane stunts!"
+  },
+  {
+   "id": "24",
+   "name": "Champion of Combat Capers"
+  },
+  {
+   "id": "23",
+   "name": "Ravenous Stud Collector"
+  },
+  {
+   "id": "53",
+   "name": "Hopping Hot and High"
+  },
+  {
+   "id": "35",
+   "name": "Civilization!"
+  },
+  {
+   "id": "55",
+   "name": "Dark, Dank and Dangerous"
+  },
+  {
+   "id": "56",
+   "name": "Land Shark!"
+  },
+  {
+   "id": "61",
+   "name": "BADGER!"
+  },
+  {
+   "id": "31",
+   "name": "Pied Piper of Squirreldom"
+  },
+  {
+   "id": "21",
+   "name": "Creature Comforts"
+  },
+  {
+   "id": "28",
+   "name": "Duet"
+  },
+  {
+   "id": "29",
+   "name": "Highland Coo!"
+  },
+  {
+   "id": "30",
+   "name": "Trumpet Trunk Trumpeter"
+  },
+  {
+   "id": "34",
+   "name": "A Well-Trained Dragon"
+  },
+  {
+   "id": "20",
+   "name": "The Great and Grand Grappler"
+  },
+  {
+   "id": "25",
+   "name": "The Ultimate Skydive!"
+  },
+  {
+   "id": "26",
+   "name": "Into the Abyss"
+  },
+  {
+   "id": "27",
+   "name": "Flying Paintbrush"
+  },
+  {
+   "id": "17",
+   "name": "Tremendous Vehicular Terraformer"
+  },
+  {
+   "id": "22",
+   "name": "All Biomed Out"
+  },
+  {
+   "id": "38",
+   "name": "Legendary 1x1 Brick"
+  },
+  {
+   "id": "39",
+   "name": "Legendary 1x2 Brick"
+  },
+  {
+   "id": "40",
+   "name": "Legendary 2x2 Brick"
+  },
+  {
+   "id": "41",
+   "name": "Legendary 2x3 Brick"
+  },
+  {
+   "id": "42",
+   "name": "Legendary 2x4 Brick"
+  },
+  {
+   "id": "43",
+   "name": "Legendary 1x2 Slope Brick"
+  },
+  {
+   "id": "44",
+   "name": "Legendary 2x2 Slope Brick"
+  },
+  {
+   "id": "45",
+   "name": "Legendary 1x3 Slope Brick"
+  },
+  {
+   "id": "46",
+   "name": "Legendary 2x3 Slope Brick"
+  },
+  {
+   "id": "47",
+   "name": "Legendary 1x4 Slope Brick"
+  },
+  {
+   "id": "48",
+   "name": "Legendary 2x4 Slope Brick"
+  },
+  {
+   "id": "49",
+   "name": "Legendary 1x2x3 Slope Brick"
+  },
+  {
+   "id": "50",
+   "name": "Legendary 2x2x3 Slope Brick"
+  },
+  {
+   "id": "51",
+   "name": "Legendary 2x2 Corner Brick"
+  },
+  {
+   "id": "52",
+   "name": "Legendary 3x3 Corner Brick"
+  },
+  {
+   "id": "54",
+   "name": "Full Scale Musical"
+  },
+  {
+   "id": "57",
+   "name": "Designer's Delight"
+  },
+  {
+   "id": "60",
+   "name": "Billionaire!"
+  },
+  {
+   "id": "62",
+   "name": "...One Giant Leap for LEGO-kind!"
+  },
+  {
+   "id": "63",
+   "name": "No Space For Spiders"
+  },
+  {
+   "id": "64",
+   "name": "Space Jam"
+  },
+  {
+   "id": "65",
+   "name": "No Space Like Home"
+  },
+  {
+   "id": "66",
+   "name": "What Does This Button Do?"
+  },
+  {
+   "id": "67",
+   "name": "It's Alive!"
+  },
+  {
+   "id": "68",
+   "name": "The Mayor of Monsterville"
+  },
+  {
+   "id": "69",
+   "name": "Monster Mash"
+  },
+  {
+   "id": "70",
+   "name": "Colour me Spooked"
+  },
+  {
+   "id": "71",
+   "name": "Sucker For Love"
+  }
+ ]
+}
