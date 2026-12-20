@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 45,
+  "revision": 46,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -405,10 +405,10 @@
     },
     "122277778": {
       "name": "Bastion",
-      "path": "titles/122277778.3b9f6d6f131a.json",
+      "path": "titles/122277778.233850feb618.json",
       "revision": 20,
-      "sha256": "3b9f6d6f131abef0b4b1b89d86dad73831bce8c09fe76711676a885e3fef9698",
-      "size": 4269
+      "sha256": "233850feb6182dac01273fc078c119fcdbc266db4e430ed66fc7dbb04da5e874",
+      "size": 4253
     },
     "1223839444": {
       "name": "RIDE",
@@ -1763,10 +1763,10 @@
     },
     "240091546": {
       "name": "SUPERHOT",
-      "path": "titles/240091546.27c2bbd24c27.json",
+      "path": "titles/240091546.806261158038.json",
       "revision": 2,
-      "sha256": "27c2bbd24c27b4a2910247d2a209e2d2220abdcf1e9ead818cbd0ba7a1cfbc0e",
-      "size": 3545
+      "sha256": "8062611580380ec3809126d4a9aa85bc15ac09dd56cd1cb87c0094fd7b88e6ba",
+      "size": 3523
     },
     "241082371": {
       "name": "ACA NEOGEO SAMURAI SHODOWN",
@@ -2883,10 +2883,10 @@
     },
     "58039508": {
       "name": "Bridge Constructor Portal",
-      "path": "titles/58039508.716e448bca2d.json",
+      "path": "titles/58039508.8acf087dfa98.json",
       "revision": 2,
-      "sha256": "716e448bca2de67c6d67142c28a7d4cc99d814284e4632ac4abeaba2e42f2095",
-      "size": 3712
+      "sha256": "8acf087dfa9848f1efe8d5f414113f33231cecb514dba9cb50da3c650cf5c72d",
+      "size": 3692
     },
     "58472989": {
       "name": "Killer Instinct",
@@ -3009,10 +3009,10 @@
     },
     "625948041": {
       "name": "Slime Rancher",
-      "path": "titles/625948041.f2e5349a6099.json",
+      "path": "titles/625948041.6fb2bcee3c56.json",
       "revision": 2,
-      "sha256": "f2e5349a6099073382d6c6febbff54ab0dd71ea3549db5d9bc6373f724d6df8d",
-      "size": 3554
+      "sha256": "6fb2bcee3c565b1c9381b104ee1e4a1e154cd806e57a24180979cb528f20ac49",
+      "size": 3538
     },
     "629798227": {
       "name": "Deadpool",
@@ -3387,10 +3387,10 @@
     },
     "791545701": {
       "name": "Goat Simulator",
-      "path": "titles/791545701.4b6f33ca476c.json",
+      "path": "titles/791545701.68197c36f06d.json",
       "revision": 2,
-      "sha256": "4b6f33ca476cbcd92a43572d1f34effc30b42d8d924228cf7325d6fab52a9cdd",
-      "size": 3521
+      "sha256": "68197c36f06ddfe27c9b3aa821b0b9356a1b8e5110bec81501086b274e78537b",
+      "size": 3505
     },
     "793248549": {
       "name": "ACA NEOGEO BURNING FIGHT",
@@ -3849,10 +3849,10 @@
     },
     "943525768": {
       "name": "Pinstripe",
-      "path": "titles/943525768.6aea72ffbc55.json",
+      "path": "titles/943525768.c00450ba5836.json",
       "revision": 16,
-      "sha256": "6aea72ffbc553662b40ac23195c1de341efe6a3ca30b3f21e0c7446354fa120c",
-      "size": 4965
+      "sha256": "c00450ba583655dac5bd0ef4a71fff227fdaf731473348e57085b080c1a10b87",
+      "size": 4949
     },
     "945174237": {
       "name": "Geometry Wars\u2122 3: Dimensions Evolved",
