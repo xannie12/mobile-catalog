@@ -1,0 +1,202 @@
+{
+ "name": "Metro: Last Light Redux",
+ "source": "TrueAchievements 49-achievement list; catalog recipe events fix ID-name mapping 1-49 (Antibiotic through Revelation). Ordered story levels Sparta to D6 with level/stealth feats in place, cumulative counters and diary cleanup, endings and mode completions, DLC levels last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Rabbit"
+  },
+  {
+   "id": "3",
+   "name": "Not A Rabbit"
+  },
+  {
+   "id": "8",
+   "name": "Clean Escape"
+  },
+  {
+   "id": "16",
+   "name": "Invisible Intruder"
+  },
+  {
+   "id": "17",
+   "name": "Invisible Savior"
+  },
+  {
+   "id": "20",
+   "name": "Mouse"
+  },
+  {
+   "id": "22",
+   "name": "Patron of the Arts"
+  },
+  {
+   "id": "36",
+   "name": "Within a Hair of Death"
+  },
+  {
+   "id": "18",
+   "name": "Invisible Soldier"
+  },
+  {
+   "id": "10",
+   "name": "Derailed"
+  },
+  {
+   "id": "9",
+   "name": "Commando"
+  },
+  {
+   "id": "15",
+   "name": "Freedom!"
+  },
+  {
+   "id": "27",
+   "name": "Reunion"
+  },
+  {
+   "id": "19",
+   "name": "Cheers!"
+  },
+  {
+   "id": "30",
+   "name": "Scram"
+  },
+  {
+   "id": "25",
+   "name": "Rain Man"
+  },
+  {
+   "id": "5",
+   "name": "Back to the Past"
+  },
+  {
+   "id": "14",
+   "name": "Forest Guardian"
+  },
+  {
+   "id": "34",
+   "name": "Tortoise"
+  },
+  {
+   "id": "6",
+   "name": "Big Momma"
+  },
+  {
+   "id": "28",
+   "name": "Revenge"
+  },
+  {
+   "id": "31",
+   "name": "Secret"
+  },
+  {
+   "id": "49",
+   "name": "Revelation"
+  },
+  {
+   "id": "29",
+   "name": "Savior"
+  },
+  {
+   "id": "32",
+   "name": "Shadow"
+  },
+  {
+   "id": "21",
+   "name": "No shooting allowed"
+  },
+  {
+   "id": "12",
+   "name": "Edison"
+  },
+  {
+   "id": "11",
+   "name": "Engineer"
+  },
+  {
+   "id": "13",
+   "name": "Ever Vigilant"
+  },
+  {
+   "id": "24",
+   "name": "Pyromaniac"
+  },
+  {
+   "id": "4",
+   "name": "Air!"
+  },
+  {
+   "id": "39",
+   "name": "Master Thief"
+  },
+  {
+   "id": "35",
+   "name": "Veteran"
+  },
+  {
+   "id": "1",
+   "name": "Antibiotic"
+  },
+  {
+   "id": "33",
+   "name": "Soldier"
+  },
+  {
+   "id": "23",
+   "name": "Published"
+  },
+  {
+   "id": "26",
+   "name": "Redemption"
+  },
+  {
+   "id": "7",
+   "name": "C'est la vie"
+  },
+  {
+   "id": "38",
+   "name": "Spartan 2034"
+  },
+  {
+   "id": "37",
+   "name": "Survivor 2034"
+  },
+  {
+   "id": "41",
+   "name": "Kshatriya"
+  },
+  {
+   "id": "40",
+   "name": "Saboteur"
+  },
+  {
+   "id": "42",
+   "name": "Hail Reich!"
+  },
+  {
+   "id": "44",
+   "name": "Through the Fire"
+  },
+  {
+   "id": "43",
+   "name": "Test Complete"
+  },
+  {
+   "id": "46",
+   "name": "Heads Up!"
+  },
+  {
+   "id": "47",
+   "name": "No Way Out"
+  },
+  {
+   "id": "48",
+   "name": "The Sunset of Hope"
+  },
+  {
+   "id": "45",
+   "name": "Developer"
+  }
+ ]
+}

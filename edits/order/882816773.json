@@ -1,0 +1,54 @@
+{
+ "name": "Animated Puzzles Star",
+ "source": "TrueAchievements/MyGamerProfile/GameFAQs 14-achievement list in identical order; catalog holds only IDs 3-14 (Master puzzler through Sleepy cat), excluding #1 Puzzler and #2 Experienced puzzler, and recipe AchievementId values 72-83 group campaign (72-75), specific-puzzle feats (76-79) and battle/daily (80-83) under that mapping. Ordered by natural completion route per TrueAchievements walkthrough: battle begin/win and first daily medal early, Tier I specials (Checker dandelion, then that puzzle in all difficulties for Repetitive, Upside down sunset house, Sleepy cat black cat), Tier II Horizontal Stripes cow, then all-tier grinds Master (hard), Maniac (all difficulties) and Shape shifter (three shapes) completing together on the final puzzle, Daily champion (diamond medal, every daily challenge in a month) last.",
+ "achievements": [
+  {
+   "id": "8",
+   "name": "En garde"
+  },
+  {
+   "id": "9",
+   "name": "One-win wonder"
+  },
+  {
+   "id": "10",
+   "name": "I do this daily"
+  },
+  {
+   "id": "12",
+   "name": "Checker"
+  },
+  {
+   "id": "4",
+   "name": "Repetitive puzzler"
+  },
+  {
+   "id": "7",
+   "name": "Upside down"
+  },
+  {
+   "id": "14",
+   "name": "Sleepy cat"
+  },
+  {
+   "id": "13",
+   "name": "Horizontal Stripes"
+  },
+  {
+   "id": "3",
+   "name": "Master puzzler"
+  },
+  {
+   "id": "5",
+   "name": "Maniac puzzler"
+  },
+  {
+   "id": "6",
+   "name": "Shape shifter"
+  },
+  {
+   "id": "11",
+   "name": "Daily champion"
+  }
+ ]
+}

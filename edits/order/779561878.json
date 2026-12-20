@@ -1,0 +1,158 @@
+{
+ "name": "Dungeons and Dragons: Sword Coast Legends",
+ "source": "Xbox One HQ canonical list (38) zipped to sorted catalog IDs 1,2,3,41-75; recipe stat clues confirm (Used_Healing_Potions=Heavy Drinker, Traps_Disabled=Cautious, Locks_Picked=Locksmith, gold/kill/summon/possess counters, Dungeon Crawl and DM counters, Finished_Class=Dedicated). Natural order: Prologue and early feats, Act I with companion quests, Acts II-III, level/gold feats, Dungeon Crawl and DM counters ascending, co-op, Hard, all-class and all-race/class completion last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Long Road Ahead"
+  },
+  {
+   "id": "55",
+   "name": "Cleric!"
+  },
+  {
+   "id": "56",
+   "name": "Heavy Drinker"
+  },
+  {
+   "id": "57",
+   "name": "I Search The Room"
+  },
+  {
+   "id": "58",
+   "name": "Cautious"
+  },
+  {
+   "id": "59",
+   "name": "Locksmith"
+  },
+  {
+   "id": "63",
+   "name": "Destroyer"
+  },
+  {
+   "id": "42",
+   "name": "Tarnished Knight"
+  },
+  {
+   "id": "2",
+   "name": "The Fires That Burn"
+  },
+  {
+   "id": "47",
+   "name": "Family Matters"
+  },
+  {
+   "id": "48",
+   "name": "Childish Things"
+  },
+  {
+   "id": "49",
+   "name": "For Old Time's Sake"
+  },
+  {
+   "id": "50",
+   "name": "A Burning Lich"
+  },
+  {
+   "id": "51",
+   "name": "The Infernal Stone"
+  },
+  {
+   "id": "52",
+   "name": "Twisted Sister"
+  },
+  {
+   "id": "53",
+   "name": "No One Crosses Golgamann"
+  },
+  {
+   "id": "54",
+   "name": "The Lesser of Two Evils"
+  },
+  {
+   "id": "43",
+   "name": "Enemy of my Enemy"
+  },
+  {
+   "id": "44",
+   "name": "Tears of the Moon"
+  },
+  {
+   "id": "45",
+   "name": "Rouse the Troops"
+  },
+  {
+   "id": "46",
+   "name": "For the Good of the Team"
+  },
+  {
+   "id": "3",
+   "name": "Descent Into Darkness"
+  },
+  {
+   "id": "41",
+   "name": "A New Dawn"
+  },
+  {
+   "id": "62",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "60",
+   "name": "Top of the Class"
+  },
+  {
+   "id": "74",
+   "name": "Limit Break"
+  },
+  {
+   "id": "67",
+   "name": "Learning to Crawl"
+  },
+  {
+   "id": "70",
+   "name": "Behind the Screen"
+  },
+  {
+   "id": "68",
+   "name": "Dungeon Delver"
+  },
+  {
+   "id": "65",
+   "name": "Summoner"
+  },
+  {
+   "id": "66",
+   "name": "Dominator"
+  },
+  {
+   "id": "69",
+   "name": "Veteran Dungeoneer"
+  },
+  {
+   "id": "71",
+   "name": "Master of Dungeons"
+  },
+  {
+   "id": "64",
+   "name": "Bringer of Death"
+  },
+  {
+   "id": "75",
+   "name": "I Got Your Back"
+  },
+  {
+   "id": "72",
+   "name": "Truly Outrageous"
+  },
+  {
+   "id": "61",
+   "name": "Jack of All Trades"
+  },
+  {
+   "id": "73",
+   "name": "Dedicated"
+  }
+ ]
+}

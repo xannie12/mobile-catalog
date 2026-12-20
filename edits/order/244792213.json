@@ -1,0 +1,106 @@
+{
+ "name": "Morphite",
+ "source": "XboxDB 25 list zipped to catalog ids 1-25 (AchievementID property equals catalog id). Ordered training/first weapon, scanning counters, planet visits, bosses/story, suit/weapons/trinkets/trades and 50 side missions near last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Good Trainee"
+  },
+  {
+   "id": "5",
+   "name": "Bomb Squad"
+  },
+  {
+   "id": "13",
+   "name": "Botanist"
+  },
+  {
+   "id": "9",
+   "name": "Rarity"
+  },
+  {
+   "id": "23",
+   "name": "Space Rookie"
+  },
+  {
+   "id": "8",
+   "name": "Suited up"
+  },
+  {
+   "id": "17",
+   "name": "Zoologist"
+  },
+  {
+   "id": "12",
+   "name": "Boss Trainee"
+  },
+  {
+   "id": "15",
+   "name": "Trinket Scout"
+  },
+  {
+   "id": "18",
+   "name": "Explorer"
+  },
+  {
+   "id": "11",
+   "name": "Tech farmer"
+  },
+  {
+   "id": "10",
+   "name": "Super Rarity"
+  },
+  {
+   "id": "19",
+   "name": "Nomad"
+  },
+  {
+   "id": "16",
+   "name": "Geologist"
+  },
+  {
+   "id": "20",
+   "name": "Wanderer"
+  },
+  {
+   "id": "6",
+   "name": "Locked and loaded"
+  },
+  {
+   "id": "21",
+   "name": "Expert Driver"
+  },
+  {
+   "id": "22",
+   "name": "Space Cowboy"
+  },
+  {
+   "id": "1",
+   "name": "Finisher"
+  },
+  {
+   "id": "2",
+   "name": "The Boss"
+  },
+  {
+   "id": "7",
+   "name": "Full Suit"
+  },
+  {
+   "id": "14",
+   "name": "Master of Trinkets"
+  },
+  {
+   "id": "24",
+   "name": "Trader Rookie"
+  },
+  {
+   "id": "3",
+   "name": "Side swiper"
+  },
+  {
+   "id": "25",
+   "name": "Trader Elite"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "name": "Duke Nukem 3D: 20th Anniversary World Tour",
+ "source": "XboxDB numbered list (27) zipped to catalog IDs 1-27; recipe events confirm every mapping (EpisodeOne-FiveCompleted, FoundDoomguy/FoundSkywalker/FoundSam for the 3 secrets at 14/15/17, named Doomed Marine / Duke, Use the Force! / Why So Serious!?! per guides). Natural order: early feats and easter eggs in episode order, episodes 1-5 in sequence, combat counters ascending, Damn I'm Good level, 70 secret areas last.",
+ "achievements": [
+  {
+   "id": "16",
+   "name": "All Too Easy"
+  },
+  {
+   "id": "8",
+   "name": "Shake It, Baby"
+  },
+  {
+   "id": "7",
+   "name": "It Happens"
+  },
+  {
+   "id": "13",
+   "name": "Cheating!"
+  },
+  {
+   "id": "21",
+   "name": "That's What She Said"
+  },
+  {
+   "id": "10",
+   "name": "Alien Maggots are Gonna Pay"
+  },
+  {
+   "id": "1",
+   "name": "Piece of Cake"
+  },
+  {
+   "id": "14",
+   "name": "Doomed Marine"
+  },
+  {
+   "id": "2",
+   "name": "Let's Rock"
+  },
+  {
+   "id": "15",
+   "name": "Duke, Use the Force!"
+  },
+  {
+   "id": "3",
+   "name": "Come Get Some"
+  },
+  {
+   "id": "4",
+   "name": "Damn, I'm Good"
+  },
+  {
+   "id": "5",
+   "name": "I'm Back, Baby"
+  },
+  {
+   "id": "18",
+   "name": "I Never Inhaled"
+  },
+  {
+   "id": "17",
+   "name": "Why So Serious!?!"
+  },
+  {
+   "id": "20",
+   "name": "I Never Knew This Was Here"
+  },
+  {
+   "id": "22",
+   "name": "Smoke 'Em If You Got 'Em"
+  },
+  {
+   "id": "23",
+   "name": "Roast 'Em"
+  },
+  {
+   "id": "6",
+   "name": "Duke's Mighty Foot"
+  },
+  {
+   "id": "12",
+   "name": "Take No Prisoners"
+  },
+  {
+   "id": "11",
+   "name": "Invaders Must Die!"
+  },
+  {
+   "id": "24",
+   "name": "Buzz Off"
+  },
+  {
+   "id": "25",
+   "name": "More Than 2 Weapons At Once?"
+  },
+  {
+   "id": "26",
+   "name": "Nukem All"
+  },
+  {
+   "id": "27",
+   "name": "Rage Engage"
+  },
+  {
+   "id": "19",
+   "name": "See, I'm Tough Too!"
+  },
+  {
+   "id": "9",
+   "name": "Oomph, Uugh, Where Is It?"
+  }
+ ]
+}

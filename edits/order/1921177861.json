@@ -1,0 +1,62 @@
+{
+ "name": "Marathon",
+ "source": "XCT.live/TrueAchievements 14-achievement list in ID order 1-14; ordered initial run and first shell death, Sol comms, exfil/run and combat/contract counters by threshold, faction/capstone/season-level grind, completion last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Welcome to Tau Ceti"
+  },
+  {
+   "id": "5",
+   "name": "This is Marathon"
+  },
+  {
+   "id": "2",
+   "name": "Everything Runs on CyberAcme"
+  },
+  {
+   "id": "4",
+   "name": "Run, Repeat"
+  },
+  {
+   "id": "3",
+   "name": "Run Executable"
+  },
+  {
+   "id": "7",
+   "name": "Antiestablishment"
+  },
+  {
+   "id": "9",
+   "name": "End Run"
+  },
+  {
+   "id": "10",
+   "name": "Sign Here"
+  },
+  {
+   "id": "8",
+   "name": "RIP UESC"
+  },
+  {
+   "id": "6",
+   "name": "Jackpot"
+  },
+  {
+   "id": "12",
+   "name": "Cutting Edge"
+  },
+  {
+   "id": "11",
+   "name": "Reliable Asset"
+  },
+  {
+   "id": "13",
+   "name": "Seasoned Veteran"
+  },
+  {
+   "id": "14",
+   "name": "Escape Will Make Me..."
+  }
+ ]
+}

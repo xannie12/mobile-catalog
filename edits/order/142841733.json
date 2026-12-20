@@ -1,0 +1,14 @@
+{
+ "name": "Madden NFL 25",
+ "source": "2013-era Madden NFL 25 (ElectronicArtsMobile.MaddenNFL25). Catalog supports 2: recipe AchievementId 1-2 = first two of the numbered Xbox One list (Questly and multiple guides agree): 1 On the Ball (Kinect no-huddle), 2 Going for Gold (Skills Trainer drill gold). Ordered Going for Gold first as the ordinary gameplay feat, Kinect-specific On the Ball after.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Going for Gold"
+  },
+  {
+   "id": "1",
+   "name": "On the Ball"
+  }
+ ]
+}

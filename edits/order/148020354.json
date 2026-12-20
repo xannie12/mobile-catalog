@@ -1,0 +1,174 @@
+{
+ "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+ "source": "TrueAchievements/XCT 42-achievement list zipped to sorted catalog recipe IDs 11-28,31-54; catalog recipe events (Awakening through Hero) confirm ID-name mapping. Ordered story missions in plot sequence with Mother Base/buddy/staff milestones interleaved, then all-missions/Side Ops/dispatch/collectible cleanup and all-S-rank Elite last.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "Awakening"
+  },
+  {
+   "id": "12",
+   "name": "Phantom Limb"
+  },
+  {
+   "id": "38",
+   "name": "Extraction"
+  },
+  {
+   "id": "39",
+   "name": "Interrogation"
+  },
+  {
+   "id": "28",
+   "name": "Captured"
+  },
+  {
+   "id": "13",
+   "name": "Beekeeper"
+  },
+  {
+   "id": "25",
+   "name": "Undertaken"
+  },
+  {
+   "id": "40",
+   "name": "To The Rescue"
+  },
+  {
+   "id": "41",
+   "name": "Platoon"
+  },
+  {
+   "id": "14",
+   "name": "Gears Turn"
+  },
+  {
+   "id": "15",
+   "name": "Caravan"
+  },
+  {
+   "id": "33",
+   "name": "Cry Havoc"
+  },
+  {
+   "id": "35",
+   "name": "Trusty Steed"
+  },
+  {
+   "id": "16",
+   "name": "Voices"
+  },
+  {
+   "id": "34",
+   "name": "Speechless"
+  },
+  {
+   "id": "44",
+   "name": "Enhancement"
+  },
+  {
+   "id": "42",
+   "name": "Battalion"
+  },
+  {
+   "id": "17",
+   "name": "Immortal"
+  },
+  {
+   "id": "18",
+   "name": "Skull"
+  },
+  {
+   "id": "21",
+   "name": "Apprentice"
+  },
+  {
+   "id": "36",
+   "name": "Man's Best Friend"
+  },
+  {
+   "id": "37",
+   "name": "War Buddy"
+  },
+  {
+   "id": "19",
+   "name": "Disappearance"
+  },
+  {
+   "id": "20",
+   "name": "Truth"
+  },
+  {
+   "id": "32",
+   "name": "Intruder"
+  },
+  {
+   "id": "45",
+   "name": "Reinforcement"
+  },
+  {
+   "id": "47",
+   "name": "Architect"
+  },
+  {
+   "id": "43",
+   "name": "Army"
+  },
+  {
+   "id": "50",
+   "name": "Prosperity"
+  },
+  {
+   "id": "48",
+   "name": "Deterrence"
+  },
+  {
+   "id": "49",
+   "name": "Disarmament"
+  },
+  {
+   "id": "54",
+   "name": "Hero"
+  },
+  {
+   "id": "22",
+   "name": "Accomplished"
+  },
+  {
+   "id": "27",
+   "name": "Achieved"
+  },
+  {
+   "id": "26",
+   "name": "Cleared"
+  },
+  {
+   "id": "31",
+   "name": "Deployment"
+  },
+  {
+   "id": "51",
+   "name": "Conservation"
+  },
+  {
+   "id": "53",
+   "name": "Reminiscence"
+  },
+  {
+   "id": "52",
+   "name": "Collector"
+  },
+  {
+   "id": "46",
+   "name": "Locked and Loaded"
+  },
+  {
+   "id": "23",
+   "name": "Executed"
+  },
+  {
+   "id": "24",
+   "name": "Elite"
+  }
+ ]
+}

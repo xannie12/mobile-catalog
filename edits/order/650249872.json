@@ -1,0 +1,66 @@
+{
+ "name": "Metal Gear Solid V: Ground Zeroes",
+ "source": "XCT.live 15-achievement list zipped to sorted catalog recipe IDs 3-13,16-19; catalog recipe events (Reunion, Genesis, Accomplished, Skilled, Hero, Rescue, Depth, Pacifist, Infiltration, Extraction, Unlocked, Information, Insignia) confirm mapping. Ordered Ground Zeroes mission, Side/Extra Ops with their specific feats, collectibles/trials, all-S-rank Hero last.",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Reunion"
+  },
+  {
+   "id": "9",
+   "name": "Rescue"
+  },
+  {
+   "id": "4",
+   "name": "Downfall"
+  },
+  {
+   "id": "18",
+   "name": "Insignia"
+  },
+  {
+   "id": "5",
+   "name": "Genesis"
+  },
+  {
+   "id": "10",
+   "name": "Depth"
+  },
+  {
+   "id": "11",
+   "name": "Pacifist"
+  },
+  {
+   "id": "12",
+   "name": "Infiltration"
+  },
+  {
+   "id": "13",
+   "name": "Extraction"
+  },
+  {
+   "id": "19",
+   "name": "Hidden"
+  },
+  {
+   "id": "7",
+   "name": "Skilled"
+  },
+  {
+   "id": "6",
+   "name": "Accomplished"
+  },
+  {
+   "id": "17",
+   "name": "Information"
+  },
+  {
+   "id": "16",
+   "name": "Unlocked"
+  },
+  {
+   "id": "8",
+   "name": "Hero"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "name": "Mega Man™ Legacy Collection",
+ "source": "TrueAchievements 24-achievement list zipped in list order to sorted catalog recipe IDs 2-25 (recipe AchievementId properties 1-24 confirm zip); ordered Mega Man 1-6 completions and Full Set, challenge medal tiers x1/x10/x25/x50 ascending with specific challenges, ALL ROBOT RUSH challenges last.",
+ "achievements": [
+  {
+   "id": "22",
+   "name": "Rock and Roll"
+  },
+  {
+   "id": "21",
+   "name": "The Mystery of Dr. Wily"
+  },
+  {
+   "id": "20",
+   "name": "The End of Dr. Wily?!"
+  },
+  {
+   "id": "19",
+   "name": "A New Ambition!!"
+  },
+  {
+   "id": "18",
+   "name": "Proto Man's Trap"
+  },
+  {
+   "id": "16",
+   "name": "The Greatest Battle Ever!"
+  },
+  {
+   "id": "17",
+   "name": "Full Set"
+  },
+  {
+   "id": "23",
+   "name": "Bronze x1"
+  },
+  {
+   "id": "24",
+   "name": "Silver x1"
+  },
+  {
+   "id": "25",
+   "name": "Gold x1"
+  },
+  {
+   "id": "15",
+   "name": "Bronze x10"
+  },
+  {
+   "id": "14",
+   "name": "Silver x10"
+  },
+  {
+   "id": "13",
+   "name": "Gold x10"
+  },
+  {
+   "id": "8",
+   "name": "All You Need is Mega Buster"
+  },
+  {
+   "id": "9",
+   "name": "All Appearing Blocks"
+  },
+  {
+   "id": "12",
+   "name": "Bronze x25"
+  },
+  {
+   "id": "11",
+   "name": "Silver x25"
+  },
+  {
+   "id": "10",
+   "name": "Gold x25"
+  },
+  {
+   "id": "5",
+   "name": "Bronze x50"
+  },
+  {
+   "id": "6",
+   "name": "Silver x50"
+  },
+  {
+   "id": "7",
+   "name": "Gold x50"
+  },
+  {
+   "id": "4",
+   "name": "Dr. Wily Forever"
+  },
+  {
+   "id": "2",
+   "name": "Bring Them All On!"
+  },
+  {
+   "id": "3",
+   "name": "Unstoppable"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "name": "Microsoft Solitaire Collection",
+ "source": "XCT.live lists 76 for title 85494077; catalog has 73. Guide refs fix id8=Came To Play, id9=Came To Win; recipe events then fix the rest in sequence (7 CardFlipped=Flipping Out, 15 BestTime=Classic Speed Run, 17-20 BadgeEarned, 22/23 Star Club pack/world, 26 waste, 34/35 FreeCell cells/column, 42/43 waste/row, 54-59 LevelEarned, 61 UniqueGameDifficultyWon=Tough but Fair, 73/78/79 BraceletEarned, 75 dash bracelet, 80 EventChallengesCompleted=Perfect 10). Absent from catalog: Jack Of All Trades and ids 68/69 Aficionado/Expert of All Trades. Ordered first flip/win, per-mode feats, win/board counters, levels, daily badges, events and rarest last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "First One's Free"
+  },
+  {
+   "id": "3",
+   "name": "Well Played"
+  },
+  {
+   "id": "60",
+   "name": "Personalized"
+  },
+  {
+   "id": "54",
+   "name": "First of Many"
+  },
+  {
+   "id": "26",
+   "name": "Mining For Gold"
+  },
+  {
+   "id": "27",
+   "name": "Ice Castle"
+  },
+  {
+   "id": "43",
+   "name": "Careful Excavation"
+  },
+  {
+   "id": "42",
+   "name": "Treasure Chamber"
+  },
+  {
+   "id": "8",
+   "name": "Came To Play"
+  },
+  {
+   "id": "9",
+   "name": "Came To Win"
+  },
+  {
+   "id": "24",
+   "name": "Snowfall Success"
+  },
+  {
+   "id": "28",
+   "name": "Itsy-Bitsy Spider"
+  },
+  {
+   "id": "32",
+   "name": "Get Out of Jail Free"
+  },
+  {
+   "id": "36",
+   "name": "Low Altitude"
+  },
+  {
+   "id": "40",
+   "name": "Mummy’s Boy"
+  },
+  {
+   "id": "38",
+   "name": "Expedition Leader"
+  },
+  {
+   "id": "39",
+   "name": "Peak Jumper"
+  },
+  {
+   "id": "34",
+   "name": "On Parole"
+  },
+  {
+   "id": "35",
+   "name": "Guard Duty"
+  },
+  {
+   "id": "30",
+   "name": "2-Piece Silk Suit"
+  },
+  {
+   "id": "22",
+   "name": "Become a Star"
+  },
+  {
+   "id": "65",
+   "name": "XP Chaser"
+  },
+  {
+   "id": "67",
+   "name": "Perfectionist"
+  },
+  {
+   "id": "7",
+   "name": "Flipping Out"
+  },
+  {
+   "id": "13",
+   "name": "King Of The Hill"
+  },
+  {
+   "id": "14",
+   "name": "Good To Be King"
+  },
+  {
+   "id": "55",
+   "name": "Become an Aficionado"
+  },
+  {
+   "id": "61",
+   "name": "Tough but Fair"
+  },
+  {
+   "id": "62",
+   "name": "Mastering the Art"
+  },
+  {
+   "id": "64",
+   "name": "Double Level Up"
+  },
+  {
+   "id": "52",
+   "name": "Back in Time"
+  },
+  {
+   "id": "10",
+   "name": "Gimme 5!"
+  },
+  {
+   "id": "56",
+   "name": "Call the Expert"
+  },
+  {
+   "id": "57",
+   "name": "Masterful"
+  },
+  {
+   "id": "58",
+   "name": "Call me Grandmaster"
+  },
+  {
+   "id": "59",
+   "name": "Grandmaster of Bronze"
+  },
+  {
+   "id": "25",
+   "name": "Blizzard of Bliss"
+  },
+  {
+   "id": "29",
+   "name": "Web Surfing"
+  },
+  {
+   "id": "33",
+   "name": "Alcatraz Escape"
+  },
+  {
+   "id": "37",
+   "name": "Extreme Altitude"
+  },
+  {
+   "id": "41",
+   "name": "Golden Pharaoh"
+  },
+  {
+   "id": "16",
+   "name": "“Board” Yet?"
+  },
+  {
+   "id": "15",
+   "name": "Classic Speed Run"
+  },
+  {
+   "id": "45",
+   "name": "Yuck, Random!"
+  },
+  {
+   "id": "49",
+   "name": "Aces High"
+  },
+  {
+   "id": "70",
+   "name": "Eventgoer"
+  },
+  {
+   "id": "78",
+   "name": "Welcome to Puppytown"
+  },
+  {
+   "id": "71",
+   "name": "Event Afficionado"
+  },
+  {
+   "id": "76",
+   "name": "Always Invited"
+  },
+  {
+   "id": "79",
+   "name": "Dragonslayer"
+  },
+  {
+   "id": "73",
+   "name": "Blinged Out"
+  },
+  {
+   "id": "74",
+   "name": "Nice Profile You Got There"
+  },
+  {
+   "id": "11",
+   "name": "Marathon"
+  },
+  {
+   "id": "17",
+   "name": "Go for the Bronze"
+  },
+  {
+   "id": "18",
+   "name": "Go for the Silver"
+  },
+  {
+   "id": "19",
+   "name": "Go for the Gold"
+  },
+  {
+   "id": "20",
+   "name": "Diamonds are Forever"
+  },
+  {
+   "id": "21",
+   "name": "Strive for Perfection"
+  },
+  {
+   "id": "23",
+   "name": "Become a Superstar"
+  },
+  {
+   "id": "63",
+   "name": "Grandmastering the Art?"
+  },
+  {
+   "id": "53",
+   "name": "Perfect Past"
+  },
+  {
+   "id": "46",
+   "name": "4-Piece Silk Suit"
+  },
+  {
+   "id": "48",
+   "name": "Dig, Dig, Dig!"
+  },
+  {
+   "id": "50",
+   "name": "They Made Me Do It"
+  },
+  {
+   "id": "44",
+   "name": "There's a Timed Mode?"
+  },
+  {
+   "id": "72",
+   "name": "Don't Label Me"
+  },
+  {
+   "id": "51",
+   "name": "Back in My Day"
+  },
+  {
+   "id": "47",
+   "name": "Elite Gamer"
+  },
+  {
+   "id": "31",
+   "name": "Entangled"
+  },
+  {
+   "id": "66",
+   "name": "Expert Hunter"
+  },
+  {
+   "id": "75",
+   "name": "One with the Dash"
+  },
+  {
+   "id": "77",
+   "name": "Playing the Odds"
+  },
+  {
+   "id": "80",
+   "name": "Perfect 10"
+  }
+ ]
+}

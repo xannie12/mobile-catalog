@@ -1,0 +1,142 @@
+{
+ "name": "Just Dance 2015 (second title ID)",
+ "source": "Second title ID for Just Dance 2015 (Ubisoft.JustDance2015). Each of the 34 catalog recipes signature-matches a recipe in the main title 1117499725 payload exactly once titleId/serviceConfigId are normalized out (keys 1-16 identical to main 1-16; 17-34 match main 21,22,20,34,41-48,58,52,53,55-57; keys 4/26 are the identical-recipe pair NAILED it!/All your dance are belong to us!, resolved by position pattern). Names transferred from the verified main-title order file; ordering follows that file's relative order filtered to these 34: first song/star and gold tiers, variety/solo/Mojo and menu basics, playlist/coop feats, then social/level grinds and unlock-all near last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Welcome to Just Dance 2015!"
+  },
+  {
+   "id": "2",
+   "name": "Finding your feet"
+  },
+  {
+   "id": "4",
+   "name": "NAILED it!"
+  },
+  {
+   "id": "3",
+   "name": "Just Dance Warm-up"
+  },
+  {
+   "id": "5",
+   "name": "Born to Perform"
+  },
+  {
+   "id": "11",
+   "name": "Perfect Finish!"
+  },
+  {
+   "id": "12",
+   "name": "The perfect combo"
+  },
+  {
+   "id": "6",
+   "name": "Solid Gold Performance"
+  },
+  {
+   "id": "21",
+   "name": "Variety Act"
+  },
+  {
+   "id": "27",
+   "name": "Forever alone"
+  },
+  {
+   "id": "22",
+   "name": "First purchase!"
+  },
+  {
+   "id": "20",
+   "name": "Bring on the wall!"
+  },
+  {
+   "id": "33",
+   "name": "Say CHEESE!"
+  },
+  {
+   "id": "34",
+   "name": "Everyday I'm Shuffling"
+  },
+  {
+   "id": "29",
+   "name": "Gonna make you Sweat!"
+  },
+  {
+   "id": "9",
+   "name": "You've got a friend in me…"
+  },
+  {
+   "id": "7",
+   "name": "You're GOLD, Gold!"
+  },
+  {
+   "id": "23",
+   "name": "Loaded!"
+  },
+  {
+   "id": "30",
+   "name": "Power Playlist"
+  },
+  {
+   "id": "32",
+   "name": "Get your high 5 a day!"
+  },
+  {
+   "id": "19",
+   "name": "Just starting out..."
+  },
+  {
+   "id": "14",
+   "name": "Dance Crew"
+  },
+  {
+   "id": "26",
+   "name": "All your dance are belong to us!"
+  },
+  {
+   "id": "28",
+   "name": "The definition of Insanity"
+  },
+  {
+   "id": "10",
+   "name": "Party Animal"
+  },
+  {
+   "id": "8",
+   "name": "It's all Good!"
+  },
+  {
+   "id": "17",
+   "name": "Out of this world!"
+  },
+  {
+   "id": "15",
+   "name": "Funky Four!"
+  },
+  {
+   "id": "16",
+   "name": "The Dynamic Duo"
+  },
+  {
+   "id": "31",
+   "name": "Everybody Dance Now!"
+  },
+  {
+   "id": "13",
+   "name": "Got those moves like Jagger"
+  },
+  {
+   "id": "24",
+   "name": "Make it RAIN!"
+  },
+  {
+   "id": "18",
+   "name": "The ULTIMATE Just Dance fan"
+  },
+  {
+   "id": "25",
+   "name": "I Want It ALL!"
+  }
+ ]
+}

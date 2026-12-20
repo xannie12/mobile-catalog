@@ -1,0 +1,90 @@
+{
+ "name": "Guns, Gore and Cannoli",
+ "source": "XboxDB numbered 21-achievement list; catalog keys 1-21 match list positions and recipe event tokens confirm each mapping (KilledEnemy tiers, HeadShot, MultiEnemyGrenadeMilestone1/2, AteCannoli, CompleteStripclubWithoutDying, SonnyDefeated, GiantRatDefeated, CompleteTheGameEasy/Normal/Hard/Impossible, DestroyedCar, WickerMan, ConsecutivelyKillWithHeadshot, SurviveArmyStronghold/ConstructionSite, CompleteSewers, SurviveBrokenBridge). Ordered early kill/headshot/cannoli/grenade tiers, level-specific feats and bosses in progression, easy then normal completion, higher kill tiers and headshot streak, hard then impossible last.",
+ "achievements": [
+  {
+   "id": "6",
+   "name": "Cannoli Enthusiast"
+  },
+  {
+   "id": "3",
+   "name": "Popcorn Maker"
+  },
+  {
+   "id": "1",
+   "name": "Undertaker"
+  },
+  {
+   "id": "4",
+   "name": "Mafiapocalypse"
+  },
+  {
+   "id": "13",
+   "name": "Mechanic Maniac"
+  },
+  {
+   "id": "7",
+   "name": "Live And Let Die"
+  },
+  {
+   "id": "8",
+   "name": "Sonny Goes South"
+  },
+  {
+   "id": "9",
+   "name": "Verminator"
+  },
+  {
+   "id": "14",
+   "name": "Wicker Man"
+  },
+  {
+   "id": "17",
+   "name": "Alive and Kickin'"
+  },
+  {
+   "id": "18",
+   "name": "Its a long way to the top"
+  },
+  {
+   "id": "19",
+   "name": "Smokin' Barrels"
+  },
+  {
+   "id": "20",
+   "name": "Gunslinger"
+  },
+  {
+   "id": "21",
+   "name": "Boyscout"
+  },
+  {
+   "id": "10",
+   "name": "Goodfella"
+  },
+  {
+   "id": "2",
+   "name": "Lead for Dead"
+  },
+  {
+   "id": "5",
+   "name": "Spicy Meatball Mayhem"
+  },
+  {
+   "id": "16",
+   "name": "Undead Head Harvester"
+  },
+  {
+   "id": "15",
+   "name": "Moonshine Massacre"
+  },
+  {
+   "id": "11",
+   "name": "Godfather"
+  },
+  {
+   "id": "12",
+   "name": "Capo Di tutti Capi"
+  }
+ ]
+}

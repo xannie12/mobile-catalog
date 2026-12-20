@@ -1,0 +1,58 @@
+{
+ "name": "Borderlands 2",
+ "source": "XCT.live exact-title list (title 1204533074, 75 achievements); catalog holds only IDs 1-8, 10-12, 37, 48, matching those list positions (recipe AchievementID values 2, 3, 7 confirm). Natural order: story missions in sequence, Tediore feat and 20 side missions along the way, Identity Theft last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "First One's Free"
+  },
+  {
+   "id": "2",
+   "name": "Dragon Slayer"
+  },
+  {
+   "id": "3",
+   "name": "A Road Less Traveled"
+  },
+  {
+   "id": "4",
+   "name": "New In Town"
+  },
+  {
+   "id": "5",
+   "name": "An Old Flame"
+  },
+  {
+   "id": "6",
+   "name": "No Man Left Behind"
+  },
+  {
+   "id": "7",
+   "name": "Wilhelm Screamed"
+  },
+  {
+   "id": "8",
+   "name": "Sky's The Limit"
+  },
+  {
+   "id": "10",
+   "name": "Farewell, Old Girl"
+  },
+  {
+   "id": "11",
+   "name": "Got The Band Back Together"
+  },
+  {
+   "id": "37",
+   "name": "High-Flying Hurler"
+  },
+  {
+   "id": "48",
+   "name": "Bounty Hunter"
+  },
+  {
+   "id": "12",
+   "name": "Identity Theft"
+  }
+ ]
+}

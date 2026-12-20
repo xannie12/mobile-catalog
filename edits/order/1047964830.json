@@ -1,0 +1,86 @@
+{
+ "name": "Microsoft Bingo",
+ "source": "XCT.live 20 list for title 1047964830 zipped to catalog ids 1-20; recipe events match in sequence (MatchCompleted x2, LuggageUnlocked, PowerUpUsed x2, CallBingoCorners, DaubCells x2, level x2, PowerBingo, BarCharged, CoinSpent x2, CollectionComplete x2, multi-line, every-destination, travel pattern, cannot-daub). Ordered by natural play: first-match feats, daub/match/coin/power-up counters by threshold, level 10/30, collections, every-destination last.",
+ "achievements": [
+  {
+   "id": "20",
+   "name": "Jet Lag"
+  },
+  {
+   "id": "19",
+   "name": "Sightseeing"
+  },
+  {
+   "id": "12",
+   "name": "Supersonic"
+  },
+  {
+   "id": "7",
+   "name": "Daub Stamper"
+  },
+  {
+   "id": "1",
+   "name": "Wanderlust"
+  },
+  {
+   "id": "13",
+   "name": "Star Traveler"
+  },
+  {
+   "id": "4",
+   "name": "Frequent Flyer"
+  },
+  {
+   "id": "9",
+   "name": "First Flight"
+  },
+  {
+   "id": "3",
+   "name": "It's in the Bag"
+  },
+  {
+   "id": "15",
+   "name": "A Few Souvenirs"
+  },
+  {
+   "id": "8",
+   "name": "The Dauber"
+  },
+  {
+   "id": "17",
+   "name": "Last-Second Bingo"
+  },
+  {
+   "id": "6",
+   "name": "Corner Star"
+  },
+  {
+   "id": "2",
+   "name": "Sight Seeker"
+  },
+  {
+   "id": "14",
+   "name": "First Class"
+  },
+  {
+   "id": "11",
+   "name": "Power to the People"
+  },
+  {
+   "id": "5",
+   "name": "Jet-Setter"
+  },
+  {
+   "id": "10",
+   "name": "Everyday Explorer"
+  },
+  {
+   "id": "16",
+   "name": "Mementos"
+  },
+  {
+   "id": "18",
+   "name": "Around the Globe"
+  }
+ ]
+}

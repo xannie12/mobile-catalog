@@ -1,0 +1,14 @@
+{
+ "name": "Madden NFL 16",
+ "source": "Catalog supports 2 of 37: recipe AchievementId 1-2 = first two of Questly's numbered Xbox list (Xbox One list, incl. EA Access 'Played It First' at 37): 1 Marshawn Lynch Legacy Award (legacy 6,500), 2 Ndamukong Suh Legacy Award (legacy 3,600). Ordered by ascending legacy threshold, Suh before Lynch.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Ndamukong Suh Legacy Award"
+  },
+  {
+   "id": "1",
+   "name": "Marshawn Lynch Legacy Award"
+  }
+ ]
+}

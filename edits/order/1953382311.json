@@ -1,0 +1,398 @@
+{
+ "name": "Metro Redux",
+ "source": "Metro 2033 Redux + Metro: Last Light Redux 49+49 achievement sets (TrueAchievements); catalog recipe events fix the combined 98 ID-name mapping (RainMan through EverVigilant). Ordered 2033 campaign route first, then Last Light campaign route, each as in their standalone order files.",
+ "achievements": [
+  {
+   "id": "55",
+   "name": "Quick Draw"
+  },
+  {
+   "id": "36",
+   "name": "Generous"
+  },
+  {
+   "id": "77",
+   "name": "Who goes there?"
+  },
+  {
+   "id": "31",
+   "name": "Demolitionist"
+  },
+  {
+   "id": "57",
+   "name": "Ranger"
+  },
+  {
+   "id": "44",
+   "name": "Manhattan Project"
+  },
+  {
+   "id": "49",
+   "name": "Snake"
+  },
+  {
+   "id": "68",
+   "name": "Stunning"
+  },
+  {
+   "id": "62",
+   "name": "Slice & Dice"
+  },
+  {
+   "id": "65",
+   "name": "Soft Touch"
+  },
+  {
+   "id": "59",
+   "name": "Thief"
+  },
+  {
+   "id": "42",
+   "name": "Invisible man"
+  },
+  {
+   "id": "39",
+   "name": "Hedge-hopper"
+  },
+  {
+   "id": "58",
+   "name": "Rescue Ranger"
+  },
+  {
+   "id": "56",
+   "name": "Raider"
+  },
+  {
+   "id": "32",
+   "name": "DJ Artyom"
+  },
+  {
+   "id": "47",
+   "name": "Merciful"
+  },
+  {
+   "id": "46",
+   "name": "Toast!"
+  },
+  {
+   "id": "38",
+   "name": "Heavy Reader"
+  },
+  {
+   "id": "67",
+   "name": "Spider hunter"
+  },
+  {
+   "id": "34",
+   "name": "Fire in the hole"
+  },
+  {
+   "id": "51",
+   "name": "Nosalis hunter"
+  },
+  {
+   "id": "74",
+   "name": "Watchman hunter"
+  },
+  {
+   "id": "40",
+   "name": "Hunter"
+  },
+  {
+   "id": "41",
+   "name": "Inquisitor"
+  },
+  {
+   "id": "70",
+   "name": "Tank"
+  },
+  {
+   "id": "63",
+   "name": "Sniper"
+  },
+  {
+   "id": "64",
+   "name": "Marksman"
+  },
+  {
+   "id": "50",
+   "name": "Ninja"
+  },
+  {
+   "id": "30",
+   "name": "Cowboy"
+  },
+  {
+   "id": "37",
+   "name": "Gunman"
+  },
+  {
+   "id": "45",
+   "name": "Trigger Happy"
+  },
+  {
+   "id": "73",
+   "name": "Warrior"
+  },
+  {
+   "id": "29",
+   "name": "Air Bender"
+  },
+  {
+   "id": "61",
+   "name": "Shocking"
+  },
+  {
+   "id": "54",
+   "name": "Pyro"
+  },
+  {
+   "id": "35",
+   "name": "Fire!"
+  },
+  {
+   "id": "43",
+   "name": "Ka-Boom!"
+  },
+  {
+   "id": "71",
+   "name": "Tonic Man"
+  },
+  {
+   "id": "48",
+   "name": "Metro Trader"
+  },
+  {
+   "id": "76",
+   "name": "Wheeler-Dealer"
+  },
+  {
+   "id": "60",
+   "name": "Scrooge"
+  },
+  {
+   "id": "75",
+   "name": "Weaponsmith"
+  },
+  {
+   "id": "53",
+   "name": "Blogger"
+  },
+  {
+   "id": "52",
+   "name": "Pathoanatomist"
+  },
+  {
+   "id": "66",
+   "name": "Spartan 2033"
+  },
+  {
+   "id": "69",
+   "name": "Survivor 2033"
+  },
+  {
+   "id": "72",
+   "name": "If it's hostile, you kill it."
+  },
+  {
+   "id": "33",
+   "name": "Enlightened"
+  },
+  {
+   "id": "27",
+   "name": "Rabbit"
+  },
+  {
+   "id": "28",
+   "name": "Not A Rabbit"
+  },
+  {
+   "id": "82",
+   "name": "Clean Escape"
+  },
+  {
+   "id": "90",
+   "name": "Invisible Intruder"
+  },
+  {
+   "id": "91",
+   "name": "Invisible Savior"
+  },
+  {
+   "id": "94",
+   "name": "Mouse"
+  },
+  {
+   "id": "96",
+   "name": "Patron of the Arts"
+  },
+  {
+   "id": "13",
+   "name": "Within a Hair of Death"
+  },
+  {
+   "id": "92",
+   "name": "Invisible Soldier"
+  },
+  {
+   "id": "84",
+   "name": "Derailed"
+  },
+  {
+   "id": "83",
+   "name": "Commando"
+  },
+  {
+   "id": "89",
+   "name": "Freedom!"
+  },
+  {
+   "id": "3",
+   "name": "Reunion"
+  },
+  {
+   "id": "93",
+   "name": "Cheers!"
+  },
+  {
+   "id": "7",
+   "name": "Scram"
+  },
+  {
+   "id": "1",
+   "name": "Rain Man"
+  },
+  {
+   "id": "79",
+   "name": "Back to the Past"
+  },
+  {
+   "id": "88",
+   "name": "Forest Guardian"
+  },
+  {
+   "id": "11",
+   "name": "Tortoise"
+  },
+  {
+   "id": "80",
+   "name": "Big Momma"
+  },
+  {
+   "id": "5",
+   "name": "Revenge"
+  },
+  {
+   "id": "8",
+   "name": "Secret"
+  },
+  {
+   "id": "4",
+   "name": "Revelation"
+  },
+  {
+   "id": "6",
+   "name": "Savior"
+  },
+  {
+   "id": "9",
+   "name": "Shadow"
+  },
+  {
+   "id": "95",
+   "name": "No shooting allowed"
+  },
+  {
+   "id": "85",
+   "name": "Edison"
+  },
+  {
+   "id": "86",
+   "name": "Engineer"
+  },
+  {
+   "id": "101",
+   "name": "Ever Vigilant"
+  },
+  {
+   "id": "98",
+   "name": "Pyromaniac"
+  },
+  {
+   "id": "78",
+   "name": "Air!"
+  },
+  {
+   "id": "16",
+   "name": "Master Thief"
+  },
+  {
+   "id": "12",
+   "name": "Veteran"
+  },
+  {
+   "id": "26",
+   "name": "Antibiotic"
+  },
+  {
+   "id": "10",
+   "name": "Soldier"
+  },
+  {
+   "id": "97",
+   "name": "Published"
+  },
+  {
+   "id": "2",
+   "name": "Redemption"
+  },
+  {
+   "id": "81",
+   "name": "C'est la vie"
+  },
+  {
+   "id": "15",
+   "name": "Spartan 2034"
+  },
+  {
+   "id": "14",
+   "name": "Survivor 2034"
+  },
+  {
+   "id": "18",
+   "name": "Kshatriya"
+  },
+  {
+   "id": "17",
+   "name": "Saboteur"
+  },
+  {
+   "id": "19",
+   "name": "Hail Reich!"
+  },
+  {
+   "id": "21",
+   "name": "Through the Fire"
+  },
+  {
+   "id": "20",
+   "name": "Test Complete"
+  },
+  {
+   "id": "23",
+   "name": "Heads Up!"
+  },
+  {
+   "id": "24",
+   "name": "No Way Out"
+  },
+  {
+   "id": "25",
+   "name": "The Sunset of Hope"
+  },
+  {
+   "id": "22",
+   "name": "Developer"
+  }
+ ]
+}

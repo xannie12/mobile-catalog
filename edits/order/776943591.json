@@ -1,0 +1,94 @@
+{
+ "name": "DUCATI - 90th Anniversary",
+ "source": "XboxDB numbered list (22) zipped to catalog IDs 1-22. Natural order: first title and Historic Tour era unlocks in sequence with bike-collection tiers ascending alongside, stunt/Pro-physics feats, multiplayer races ascending, Champion, Collector, all Titles last.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "The Aristocrat"
+  },
+  {
+   "id": "4",
+   "name": "First victory"
+  },
+  {
+   "id": "5",
+   "name": "Welcome to the 70s"
+  },
+  {
+   "id": "17",
+   "name": "Just the beginning"
+  },
+  {
+   "id": "6",
+   "name": "Welcome to the 80s"
+  },
+  {
+   "id": "18",
+   "name": "One bike leads to another"
+  },
+  {
+   "id": "7",
+   "name": "Welcome to the 90s"
+  },
+  {
+   "id": "19",
+   "name": "Spacious garage"
+  },
+  {
+   "id": "8",
+   "name": "Welcome to the 2000s"
+  },
+  {
+   "id": "20",
+   "name": "Last one, I swear!"
+  },
+  {
+   "id": "9",
+   "name": "Welcome to the Modern Era"
+  },
+  {
+   "id": "21",
+   "name": "I’ve lost count"
+  },
+  {
+   "id": "10",
+   "name": "Welcome to the Court of Kings"
+  },
+  {
+   "id": "12",
+   "name": "Monocycle"
+  },
+  {
+   "id": "13",
+   "name": "For the fans"
+  },
+  {
+   "id": "14",
+   "name": "Challenge accepted"
+  },
+  {
+   "id": "1",
+   "name": "Connecting"
+  },
+  {
+   "id": "2",
+   "name": "Double digit"
+  },
+  {
+   "id": "3",
+   "name": "It’s better with friends"
+  },
+  {
+   "id": "11",
+   "name": "The Champion"
+  },
+  {
+   "id": "22",
+   "name": "The Collector"
+  },
+  {
+   "id": "16",
+   "name": "Title winner"
+  }
+ ]
+}

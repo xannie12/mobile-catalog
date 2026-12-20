@@ -1,0 +1,66 @@
+{
+ "name": "MONOPOLY DEAL",
+ "source": "XCT.live 15 list for title 1869122946; catalog ids 1-15 each carry a recipe event variant equal to the achievement name (BusinessMaster, HelpfulDeal, IWantThoseOnes, FinalNo, Collector, WildWildSet, Settler, GimmeMoney, Selective, MyProperties, Tactician, InAHurry, MoreCards, Investor, RentBasics), fixing the mapping. Ordered by natural play/unlock rate, rarest win conditions last.",
+ "achievements": [
+  {
+   "id": "10",
+   "name": "My properties!!!"
+  },
+  {
+   "id": "12",
+   "name": "In a hurry"
+  },
+  {
+   "id": "15",
+   "name": "Rent basics"
+  },
+  {
+   "id": "7",
+   "name": "Settler"
+  },
+  {
+   "id": "14",
+   "name": "Investor"
+  },
+  {
+   "id": "8",
+   "name": "Gimme money"
+  },
+  {
+   "id": "11",
+   "name": "Tactician"
+  },
+  {
+   "id": "6",
+   "name": "Wild wild set"
+  },
+  {
+   "id": "13",
+   "name": "More cards!"
+  },
+  {
+   "id": "4",
+   "name": "Final no"
+  },
+  {
+   "id": "5",
+   "name": "Collector"
+  },
+  {
+   "id": "2",
+   "name": "Helpful deal"
+  },
+  {
+   "id": "9",
+   "name": "Selective"
+  },
+  {
+   "id": "1",
+   "name": "Business master"
+  },
+  {
+   "id": "3",
+   "name": "I want those ones."
+  }
+ ]
+}

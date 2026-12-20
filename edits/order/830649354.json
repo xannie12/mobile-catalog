@@ -1,0 +1,278 @@
+{
+ "name": "Dying Light",
+ "source": "XCT.live exact-title list (title 830649354, 68 achievements including 9 hidden story achievements) zipped to sorted catalog IDs 4-71. Natural order: early feats, story missions in sequence, side-quest/survivor/package feats, combat and parkour counters, ranks, co-op, all side quests and text collectibles, then Parkour Fever/Bozak and The Following DLC in list order.",
+ "achievements": [
+  {
+   "id": "26",
+   "name": "Is It Really Necessary?"
+  },
+  {
+   "id": "41",
+   "name": "Little Craftsman"
+  },
+  {
+   "id": "4",
+   "name": "Flight of the Crane"
+  },
+  {
+   "id": "5",
+   "name": "My left or your left?"
+  },
+  {
+   "id": "24",
+   "name": "Pheidippides"
+  },
+  {
+   "id": "43",
+   "name": "Open Sesame"
+  },
+  {
+   "id": "21",
+   "name": "Trade Company"
+  },
+  {
+   "id": "14",
+   "name": "Disaster Recovery"
+  },
+  {
+   "id": "15",
+   "name": "We're All In This Together"
+  },
+  {
+   "id": "16",
+   "name": "Homo Homini Lupus Est"
+  },
+  {
+   "id": "6",
+   "name": "Snake in the grass"
+  },
+  {
+   "id": "7",
+   "name": "Sightseeing"
+  },
+  {
+   "id": "8",
+   "name": "Making Faces"
+  },
+  {
+   "id": "9",
+   "name": "Tied loose end"
+  },
+  {
+   "id": "10",
+   "name": "Now You Can Come In"
+  },
+  {
+   "id": "11",
+   "name": "Vertigo"
+  },
+  {
+   "id": "12",
+   "name": "Bittersweet"
+  },
+  {
+   "id": "39",
+   "name": "Prom Night"
+  },
+  {
+   "id": "31",
+   "name": "Hush, Hush Now"
+  },
+  {
+   "id": "30",
+   "name": "Mouths Wide Open"
+  },
+  {
+   "id": "32",
+   "name": "BBQ"
+  },
+  {
+   "id": "33",
+   "name": "A Game of Catch"
+  },
+  {
+   "id": "34",
+   "name": "Harran Shooting Club"
+  },
+  {
+   "id": "27",
+   "name": "Everybody Dance Now"
+  },
+  {
+   "id": "35",
+   "name": "Electrified!"
+  },
+  {
+   "id": "40",
+   "name": "Enlightened!"
+  },
+  {
+   "id": "36",
+   "name": "Blinded by the Lights"
+  },
+  {
+   "id": "37",
+   "name": "High Flyer"
+  },
+  {
+   "id": "38",
+   "name": "Judo Master"
+  },
+  {
+   "id": "28",
+   "name": "Can't Touch This"
+  },
+  {
+   "id": "29",
+   "name": "This is Harraaaaan!"
+  },
+  {
+   "id": "25",
+   "name": "Mount Everest"
+  },
+  {
+   "id": "42",
+   "name": "Master Crafter"
+  },
+  {
+   "id": "44",
+   "name": "Everybody Knows Kyle"
+  },
+  {
+   "id": "46",
+   "name": "Agile"
+  },
+  {
+   "id": "47",
+   "name": "Strong"
+  },
+  {
+   "id": "45",
+   "name": "The Legend of Harran"
+  },
+  {
+   "id": "49",
+   "name": "I've Got Your Back"
+  },
+  {
+   "id": "19",
+   "name": "Lucky 7"
+  },
+  {
+   "id": "20",
+   "name": "Harran Athletics"
+  },
+  {
+   "id": "18",
+   "name": "I'm a Runner and a fighter"
+  },
+  {
+   "id": "17",
+   "name": "Bolter Hunting"
+  },
+  {
+   "id": "23",
+   "name": "Now It's Safe"
+  },
+  {
+   "id": "22",
+   "name": "Trespassing"
+  },
+  {
+   "id": "51",
+   "name": "Italian Plumber"
+  },
+  {
+   "id": "52",
+   "name": "Gabriel's Sword"
+  },
+  {
+   "id": "13",
+   "name": "The Whole Story"
+  },
+  {
+   "id": "48",
+   "name": "It's All In the Writing"
+  },
+  {
+   "id": "50",
+   "name": "Polyamory"
+  },
+  {
+   "id": "53",
+   "name": "A Long Way Down"
+  },
+  {
+   "id": "54",
+   "name": "The Boy Who Could Run"
+  },
+  {
+   "id": "55",
+   "name": "GD Parkour Instructor"
+  },
+  {
+   "id": "56",
+   "name": "Pearls in the Mud"
+  },
+  {
+   "id": "57",
+   "name": "Get the Bozak"
+  },
+  {
+   "id": "58",
+   "name": "Together Till the End"
+  },
+  {
+   "id": "59",
+   "name": "Electric Whisper"
+  },
+  {
+   "id": "60",
+   "name": "Things That Go Ka-Boom"
+  },
+  {
+   "id": "61",
+   "name": "Robin Hood Theory"
+  },
+  {
+   "id": "62",
+   "name": "Afraid to get wet?"
+  },
+  {
+   "id": "63",
+   "name": "And you liked him, didn't you?"
+  },
+  {
+   "id": "64",
+   "name": "I was waiting for you for so long"
+  },
+  {
+   "id": "65",
+   "name": "Sweaty palms?"
+  },
+  {
+   "id": "66",
+   "name": "It wasn't that hard, was it?"
+  },
+  {
+   "id": "67",
+   "name": "What If You Picked The Other One?"
+  },
+  {
+   "id": "68",
+   "name": "I Felt Your Presence"
+  },
+  {
+   "id": "69",
+   "name": "You realize it's only points, do you?"
+  },
+  {
+   "id": "70",
+   "name": "Formidophobic? Interesting..."
+  },
+  {
+   "id": "71",
+   "name": "I don't approve of mindless fun"
+  }
+ ]
+}

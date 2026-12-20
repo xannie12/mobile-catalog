@@ -1,0 +1,1862 @@
+{
+ "name": "Killer Instinct",
+ "source": "Questly Killer Instinct list positions 1-464 (465-468 are 0G specials Day One Killer/It's a Celebration!/World Tour/On a Roll, excluded; XboxDB shows 464) zipped in list order to sorted catalog recipe IDs 2-535; every recipe EvAch event token matches its zipped name (character-prefix/possessive tokenization aside), verifying the mapping. Ordered by natural route: Dojo/trials/general challenges ascending, then each season's roster in release order (Sparring/Friendly/Survival/Competitive/Stylish, instinct feats, Novice/Apprentice/Master fight challenges, Supreme/Endurance/Matchups, Battle-worn ranked wins, Chosen One 200 matches), league ranks and Season 1 mural, Shadow mode, Season 2 story finishes, Shadow Lords intro and grind (Hardcore last), then Kilgore/Shin Hisako/Eagle.",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Triple Trials!"
+  },
+  {
+   "id": "4",
+   "name": "White Belt"
+  },
+  {
+   "id": "2",
+   "name": "General Novice"
+  },
+  {
+   "id": "22",
+   "name": "Orange Belt"
+  },
+  {
+   "id": "19",
+   "name": "Hyper Trials!"
+  },
+  {
+   "id": "17",
+   "name": "General Apprentice"
+  },
+  {
+   "id": "23",
+   "name": "Black Belt"
+  },
+  {
+   "id": "20",
+   "name": "Monster Trials!"
+  },
+  {
+   "id": "18",
+   "name": "General Master"
+  },
+  {
+   "id": "21",
+   "name": "ULTRA TRIALS!"
+  },
+  {
+   "id": "7",
+   "name": "Stylish Jago"
+  },
+  {
+   "id": "13",
+   "name": "Sparring Jago"
+  },
+  {
+   "id": "16",
+   "name": "Survival Jago"
+  },
+  {
+   "id": "26",
+   "name": "Stylish Sabrewulf"
+  },
+  {
+   "id": "32",
+   "name": "Sparring Sabrewulf"
+  },
+  {
+   "id": "33",
+   "name": "Friendly Sabrewulf"
+  },
+  {
+   "id": "35",
+   "name": "Survival Sabrewulf"
+  },
+  {
+   "id": "38",
+   "name": "Stylish Glacius"
+  },
+  {
+   "id": "44",
+   "name": "Sparring Glacius"
+  },
+  {
+   "id": "45",
+   "name": "Friendly Glacius"
+  },
+  {
+   "id": "47",
+   "name": "Survival Glacius"
+  },
+  {
+   "id": "50",
+   "name": "Stylish Thunder"
+  },
+  {
+   "id": "56",
+   "name": "Sparring Thunder"
+  },
+  {
+   "id": "57",
+   "name": "Friendly Thunder"
+  },
+  {
+   "id": "59",
+   "name": "Survival Thunder"
+  },
+  {
+   "id": "62",
+   "name": "Stylish Sadira"
+  },
+  {
+   "id": "68",
+   "name": "Sparring Sadira"
+  },
+  {
+   "id": "69",
+   "name": "Friendly Sadira"
+  },
+  {
+   "id": "72",
+   "name": "Survival Sadira"
+  },
+  {
+   "id": "75",
+   "name": "Stylish Orchid"
+  },
+  {
+   "id": "81",
+   "name": "Sparring Orchid"
+  },
+  {
+   "id": "82",
+   "name": "Friendly Orchid"
+  },
+  {
+   "id": "84",
+   "name": "Survival Orchid"
+  },
+  {
+   "id": "98",
+   "name": "Friendly Jago"
+  },
+  {
+   "id": "110",
+   "name": "Competitive Jago"
+  },
+  {
+   "id": "111",
+   "name": "Competitive Sabrewulf"
+  },
+  {
+   "id": "112",
+   "name": "Competitive Glacius"
+  },
+  {
+   "id": "113",
+   "name": "Competitive Thunder"
+  },
+  {
+   "id": "114",
+   "name": "Competitive Sadira"
+  },
+  {
+   "id": "115",
+   "name": "Competitive Orchid"
+  },
+  {
+   "id": "8",
+   "name": "Tiger's Fury"
+  },
+  {
+   "id": "27",
+   "name": "Sabrewulf's Claws"
+  },
+  {
+   "id": "39",
+   "name": "Glacius' Armor"
+  },
+  {
+   "id": "51",
+   "name": "Thunder's Spirit Dash"
+  },
+  {
+   "id": "63",
+   "name": "Sadira's Web Trap"
+  },
+  {
+   "id": "76",
+   "name": "Orchid's Jaguar"
+  },
+  {
+   "id": "5",
+   "name": "Jago Novice"
+  },
+  {
+   "id": "24",
+   "name": "Sabrewulf Novice"
+  },
+  {
+   "id": "36",
+   "name": "Glacius Novice"
+  },
+  {
+   "id": "48",
+   "name": "Thunder Novice"
+  },
+  {
+   "id": "60",
+   "name": "Sadira Novice"
+  },
+  {
+   "id": "73",
+   "name": "Orchid Novice"
+  },
+  {
+   "id": "104",
+   "name": "Jago Apprentice"
+  },
+  {
+   "id": "105",
+   "name": "Sabrewulf Apprentice"
+  },
+  {
+   "id": "106",
+   "name": "Glacius Apprentice"
+  },
+  {
+   "id": "107",
+   "name": "Thunder Apprentice"
+  },
+  {
+   "id": "108",
+   "name": "Sadira Apprentice"
+  },
+  {
+   "id": "109",
+   "name": "Orchid Apprentice"
+  },
+  {
+   "id": "99",
+   "name": "Jago Master"
+  },
+  {
+   "id": "100",
+   "name": "Sabrewulf Master"
+  },
+  {
+   "id": "101",
+   "name": "Thunder Master"
+  },
+  {
+   "id": "102",
+   "name": "Sadira Master"
+  },
+  {
+   "id": "103",
+   "name": "Orchid Master"
+  },
+  {
+   "id": "116",
+   "name": "Glacius Master"
+  },
+  {
+   "id": "9",
+   "name": "Supreme Jago"
+  },
+  {
+   "id": "10",
+   "name": "Jago's Endurance"
+  },
+  {
+   "id": "11",
+   "name": "Jago's Matchups"
+  },
+  {
+   "id": "28",
+   "name": "Supreme Sabrewulf"
+  },
+  {
+   "id": "29",
+   "name": "Sabrewulf's Endurance"
+  },
+  {
+   "id": "30",
+   "name": "Sabrewulf's Matchups"
+  },
+  {
+   "id": "40",
+   "name": "Supreme Glacius"
+  },
+  {
+   "id": "41",
+   "name": "Glacius' Endurance"
+  },
+  {
+   "id": "42",
+   "name": "Glacius' Matchups"
+  },
+  {
+   "id": "52",
+   "name": "Supreme Thunder"
+  },
+  {
+   "id": "53",
+   "name": "Thunder's Endurance"
+  },
+  {
+   "id": "54",
+   "name": "Thunder's Matchups"
+  },
+  {
+   "id": "64",
+   "name": "Supreme Sadira"
+  },
+  {
+   "id": "65",
+   "name": "Sadira's Endurance"
+  },
+  {
+   "id": "66",
+   "name": "Sadira's Matchups"
+  },
+  {
+   "id": "77",
+   "name": "Supreme Orchid"
+  },
+  {
+   "id": "78",
+   "name": "Orchid's Endurance"
+  },
+  {
+   "id": "79",
+   "name": "Orchid's Matchups"
+  },
+  {
+   "id": "6",
+   "name": "Battle-worn Jago"
+  },
+  {
+   "id": "25",
+   "name": "Battle-worn Sabrewulf"
+  },
+  {
+   "id": "37",
+   "name": "Battle-worn Glacius"
+  },
+  {
+   "id": "49",
+   "name": "Battle-worn Thunder"
+  },
+  {
+   "id": "61",
+   "name": "Battle-worn Sadira"
+  },
+  {
+   "id": "74",
+   "name": "Battle-worn Orchid"
+  },
+  {
+   "id": "12",
+   "name": "Jago Chosen One"
+  },
+  {
+   "id": "31",
+   "name": "Sabrewulf Chosen One"
+  },
+  {
+   "id": "43",
+   "name": "Glacius Chosen One"
+  },
+  {
+   "id": "55",
+   "name": "Thunder Chosen One"
+  },
+  {
+   "id": "67",
+   "name": "Sadira Chosen One"
+  },
+  {
+   "id": "80",
+   "name": "Orchid Chosen One"
+  },
+  {
+   "id": "119",
+   "name": "Stylish Spinal"
+  },
+  {
+   "id": "124",
+   "name": "Sparring Spinal"
+  },
+  {
+   "id": "125",
+   "name": "Friendly Spinal"
+  },
+  {
+   "id": "126",
+   "name": "Survival Spinal"
+  },
+  {
+   "id": "129",
+   "name": "Competitive Spinal"
+  },
+  {
+   "id": "143",
+   "name": "Stylish Fulgore"
+  },
+  {
+   "id": "148",
+   "name": "Sparring Fulgore"
+  },
+  {
+   "id": "149",
+   "name": "Friendly Fulgore"
+  },
+  {
+   "id": "150",
+   "name": "Survival Fulgore"
+  },
+  {
+   "id": "153",
+   "name": "Competitive Fulgore"
+  },
+  {
+   "id": "160",
+   "name": "Stylish TJ Combo"
+  },
+  {
+   "id": "165",
+   "name": "Sparring TJ Combo"
+  },
+  {
+   "id": "166",
+   "name": "Friendly TJ Combo"
+  },
+  {
+   "id": "167",
+   "name": "Survival TJ Combo"
+  },
+  {
+   "id": "170",
+   "name": "Competitive TJ Combo"
+  },
+  {
+   "id": "174",
+   "name": "Stylish Maya"
+  },
+  {
+   "id": "179",
+   "name": "Sparring Maya"
+  },
+  {
+   "id": "180",
+   "name": "Friendly Maya"
+  },
+  {
+   "id": "181",
+   "name": "Survival Maya"
+  },
+  {
+   "id": "185",
+   "name": "Competitive Maya"
+  },
+  {
+   "id": "189",
+   "name": "Stylish Kan-Ra"
+  },
+  {
+   "id": "194",
+   "name": "Sparring Kan-Ra"
+  },
+  {
+   "id": "195",
+   "name": "Friendly Kan-Ra"
+  },
+  {
+   "id": "196",
+   "name": "Survival Kan-Ra"
+  },
+  {
+   "id": "199",
+   "name": "Competitive Kan-Ra"
+  },
+  {
+   "id": "202",
+   "name": "Competitive Riptor"
+  },
+  {
+   "id": "203",
+   "name": "Friendly Riptor"
+  },
+  {
+   "id": "210",
+   "name": "Sparring Riptor"
+  },
+  {
+   "id": "211",
+   "name": "Stylish Riptor"
+  },
+  {
+   "id": "213",
+   "name": "Survival Riptor"
+  },
+  {
+   "id": "230",
+   "name": "Stylish Aganos"
+  },
+  {
+   "id": "235",
+   "name": "Sparring Aganos"
+  },
+  {
+   "id": "236",
+   "name": "Friendly Aganos"
+  },
+  {
+   "id": "237",
+   "name": "Survival Aganos"
+  },
+  {
+   "id": "240",
+   "name": "Competitive Aganos"
+  },
+  {
+   "id": "244",
+   "name": "Stylish Hisako"
+  },
+  {
+   "id": "249",
+   "name": "Sparring Hisako"
+  },
+  {
+   "id": "250",
+   "name": "Friendly Hisako"
+  },
+  {
+   "id": "251",
+   "name": "Survival Hisako"
+  },
+  {
+   "id": "254",
+   "name": "Competitive Hisako"
+  },
+  {
+   "id": "258",
+   "name": "Stylish Cinder"
+  },
+  {
+   "id": "263",
+   "name": "Sparring Cinder"
+  },
+  {
+   "id": "264",
+   "name": "Friendly Cinder"
+  },
+  {
+   "id": "265",
+   "name": "Survival Cinder"
+  },
+  {
+   "id": "268",
+   "name": "Competitive Cinder"
+  },
+  {
+   "id": "278",
+   "name": "Stylish ARIA"
+  },
+  {
+   "id": "283",
+   "name": "Sparring ARIA"
+  },
+  {
+   "id": "284",
+   "name": "Friendly ARIA"
+  },
+  {
+   "id": "285",
+   "name": "Survival ARIA"
+  },
+  {
+   "id": "288",
+   "name": "Competitive ARIA"
+  },
+  {
+   "id": "130",
+   "name": "Spinal's Searing Skull"
+  },
+  {
+   "id": "154",
+   "name": "Fulgore's Devastation Beam"
+  },
+  {
+   "id": "171",
+   "name": "I Can’t Control It"
+  },
+  {
+   "id": "186",
+   "name": "Dagger Storm"
+  },
+  {
+   "id": "200",
+   "name": "Sandstorm"
+  },
+  {
+   "id": "214",
+   "name": "Primal Instincts"
+  },
+  {
+   "id": "215",
+   "name": "Demonic Barrage"
+  },
+  {
+   "id": "216",
+   "name": "Demonic Marksman"
+  },
+  {
+   "id": "217",
+   "name": "Demonic Despair"
+  },
+  {
+   "id": "218",
+   "name": "Demonic Luck"
+  },
+  {
+   "id": "219",
+   "name": "Demonic Annihilation"
+  },
+  {
+   "id": "241",
+   "name": "Peace Keeper"
+  },
+  {
+   "id": "255",
+   "name": "Vengeful Wrath"
+  },
+  {
+   "id": "269",
+   "name": "Criminal Flair"
+  },
+  {
+   "id": "289",
+   "name": "Symphony of the Fight"
+  },
+  {
+   "id": "117",
+   "name": "Spinal Novice"
+  },
+  {
+   "id": "141",
+   "name": "Fulgore Novice"
+  },
+  {
+   "id": "158",
+   "name": "TJ Combo Novice"
+  },
+  {
+   "id": "172",
+   "name": "Maya Novice"
+  },
+  {
+   "id": "187",
+   "name": "Kan-Ra Novice"
+  },
+  {
+   "id": "207",
+   "name": "Riptor Novice"
+  },
+  {
+   "id": "228",
+   "name": "Aganos Novice"
+  },
+  {
+   "id": "242",
+   "name": "Hisako Novice"
+  },
+  {
+   "id": "256",
+   "name": "Cinder Novice"
+  },
+  {
+   "id": "276",
+   "name": "ARIA Novice"
+  },
+  {
+   "id": "128",
+   "name": "Spinal Apprentice"
+  },
+  {
+   "id": "152",
+   "name": "Fulgore Apprentice"
+  },
+  {
+   "id": "169",
+   "name": "TJ Combo Apprentice"
+  },
+  {
+   "id": "183",
+   "name": "Maya Apprentice"
+  },
+  {
+   "id": "198",
+   "name": "Kan-Ra Apprentice"
+  },
+  {
+   "id": "204",
+   "name": "Riptor Apprentice"
+  },
+  {
+   "id": "239",
+   "name": "Aganos Apprentice"
+  },
+  {
+   "id": "253",
+   "name": "Hisako Apprentice"
+  },
+  {
+   "id": "267",
+   "name": "Cinder Apprentice"
+  },
+  {
+   "id": "287",
+   "name": "ARIA Apprentice"
+  },
+  {
+   "id": "127",
+   "name": "Spinal Master"
+  },
+  {
+   "id": "151",
+   "name": "Fulgore Master"
+  },
+  {
+   "id": "168",
+   "name": "TJ Combo Master"
+  },
+  {
+   "id": "182",
+   "name": "Maya Master"
+  },
+  {
+   "id": "197",
+   "name": "Kan-Ra Master"
+  },
+  {
+   "id": "206",
+   "name": "Riptor Master"
+  },
+  {
+   "id": "238",
+   "name": "Aganos Master"
+  },
+  {
+   "id": "252",
+   "name": "Hisako Master"
+  },
+  {
+   "id": "266",
+   "name": "Cinder Master"
+  },
+  {
+   "id": "286",
+   "name": "ARIA Master"
+  },
+  {
+   "id": "120",
+   "name": "Supreme Spinal"
+  },
+  {
+   "id": "121",
+   "name": "Spinal's Endurance"
+  },
+  {
+   "id": "122",
+   "name": "Spinal's Matchups"
+  },
+  {
+   "id": "144",
+   "name": "Supreme Fulgore"
+  },
+  {
+   "id": "145",
+   "name": "Fulgore's Endurance"
+  },
+  {
+   "id": "146",
+   "name": "Fulgore's Matchups"
+  },
+  {
+   "id": "161",
+   "name": "Supreme TJ Combo"
+  },
+  {
+   "id": "162",
+   "name": "TJ Combo's Endurance"
+  },
+  {
+   "id": "163",
+   "name": "TJ Combo's Matchups"
+  },
+  {
+   "id": "175",
+   "name": "Supreme Maya"
+  },
+  {
+   "id": "176",
+   "name": "Maya's Endurance"
+  },
+  {
+   "id": "177",
+   "name": "Maya's Matchups"
+  },
+  {
+   "id": "190",
+   "name": "Supreme Kan-Ra"
+  },
+  {
+   "id": "191",
+   "name": "Kan-Ra's Endurance"
+  },
+  {
+   "id": "192",
+   "name": "Kan-Ra's Matchups"
+  },
+  {
+   "id": "208",
+   "name": "Riptor's Endurance"
+  },
+  {
+   "id": "209",
+   "name": "Riptor's Matchups"
+  },
+  {
+   "id": "212",
+   "name": "Supreme Riptor"
+  },
+  {
+   "id": "231",
+   "name": "Supreme Aganos"
+  },
+  {
+   "id": "232",
+   "name": "Aganos' Endurance"
+  },
+  {
+   "id": "233",
+   "name": "Aganos' Matchups"
+  },
+  {
+   "id": "245",
+   "name": "Supreme Hisako"
+  },
+  {
+   "id": "246",
+   "name": "Hisako's Endurance"
+  },
+  {
+   "id": "247",
+   "name": "Hisako's Matchups"
+  },
+  {
+   "id": "259",
+   "name": "Supreme Cinder"
+  },
+  {
+   "id": "260",
+   "name": "Cinder's Endurance"
+  },
+  {
+   "id": "261",
+   "name": "Cinder's Matchups"
+  },
+  {
+   "id": "279",
+   "name": "Supreme ARIA"
+  },
+  {
+   "id": "280",
+   "name": "ARIA's Endurance"
+  },
+  {
+   "id": "281",
+   "name": "ARIA's Matchups"
+  },
+  {
+   "id": "118",
+   "name": "Battle-worn Spinal"
+  },
+  {
+   "id": "142",
+   "name": "Battle-worn Fulgore"
+  },
+  {
+   "id": "159",
+   "name": "Battle-worn TJ Combo"
+  },
+  {
+   "id": "173",
+   "name": "Battle-worn Maya"
+  },
+  {
+   "id": "188",
+   "name": "Battle-worn Kan-Ra"
+  },
+  {
+   "id": "201",
+   "name": "Battle-worn Riptor"
+  },
+  {
+   "id": "229",
+   "name": "Battle-worn Aganos"
+  },
+  {
+   "id": "243",
+   "name": "Battle-worn Hisako"
+  },
+  {
+   "id": "257",
+   "name": "Battle-worn Cinder"
+  },
+  {
+   "id": "277",
+   "name": "Battle-worn ARIA"
+  },
+  {
+   "id": "123",
+   "name": "Spinal Chosen One"
+  },
+  {
+   "id": "147",
+   "name": "Fulgore Chosen One"
+  },
+  {
+   "id": "164",
+   "name": "TJ Combo Chosen One"
+  },
+  {
+   "id": "178",
+   "name": "Maya Chosen One"
+  },
+  {
+   "id": "193",
+   "name": "Kan-Ra Chosen One"
+  },
+  {
+   "id": "205",
+   "name": "Riptor Chosen One"
+  },
+  {
+   "id": "234",
+   "name": "Aganos Chosen One"
+  },
+  {
+   "id": "248",
+   "name": "Hisako Chosen One"
+  },
+  {
+   "id": "262",
+   "name": "Cinder Chosen One"
+  },
+  {
+   "id": "282",
+   "name": "ARIA Chosen One"
+  },
+  {
+   "id": "225",
+   "name": "Ready to Body"
+  },
+  {
+   "id": "226",
+   "name": "Livin' in the League"
+  },
+  {
+   "id": "223",
+   "name": "24 Carat"
+  },
+  {
+   "id": "224",
+   "name": "Natural Born"
+  },
+  {
+   "id": "227",
+   "name": "The Killer of Killers"
+  },
+  {
+   "id": "222",
+   "name": "Mural Artist"
+  },
+  {
+   "id": "290",
+   "name": "Graduation Day"
+  },
+  {
+   "id": "291",
+   "name": "Higher Learning"
+  },
+  {
+   "id": "293",
+   "name": "Shadow Apprentice"
+  },
+  {
+   "id": "292",
+   "name": "Shadow Survivalist"
+  },
+  {
+   "id": "294",
+   "name": "Shadow Ruffian"
+  },
+  {
+   "id": "295",
+   "name": "Bounty Hunter"
+  },
+  {
+   "id": "304",
+   "name": "Back on Top"
+  },
+  {
+   "id": "303",
+   "name": "The Night Guard"
+  },
+  {
+   "id": "302",
+   "name": "Lord of Chaos"
+  },
+  {
+   "id": "301",
+   "name": "Appetite for Destruction"
+  },
+  {
+   "id": "300",
+   "name": "A New Destiny Forged"
+  },
+  {
+   "id": "299",
+   "name": "The Eternal Child"
+  },
+  {
+   "id": "298",
+   "name": "Rising Sun"
+  },
+  {
+   "id": "297",
+   "name": "Savior of Humanity"
+  },
+  {
+   "id": "296",
+   "name": "Rivaled!"
+  },
+  {
+   "id": "312",
+   "name": "Stylish Shadow Jago"
+  },
+  {
+   "id": "317",
+   "name": "Sparring Shadow Jago"
+  },
+  {
+   "id": "318",
+   "name": "Friendly Shadow Jago"
+  },
+  {
+   "id": "319",
+   "name": "Survival Shadow Jago"
+  },
+  {
+   "id": "322",
+   "name": "Competitive Shadow Jago"
+  },
+  {
+   "id": "328",
+   "name": "Stylish Rash"
+  },
+  {
+   "id": "333",
+   "name": "Sparring Rash"
+  },
+  {
+   "id": "334",
+   "name": "Friendly Rash"
+  },
+  {
+   "id": "335",
+   "name": "Survival Rash"
+  },
+  {
+   "id": "338",
+   "name": "Competitive Rash"
+  },
+  {
+   "id": "342",
+   "name": "Stylish Arbiter"
+  },
+  {
+   "id": "347",
+   "name": "Sparring Arbiter"
+  },
+  {
+   "id": "348",
+   "name": "Friendly Arbiter"
+  },
+  {
+   "id": "349",
+   "name": "Survival Arbiter"
+  },
+  {
+   "id": "352",
+   "name": "Competitive Arbiter"
+  },
+  {
+   "id": "356",
+   "name": "Stylish Kim Wu"
+  },
+  {
+   "id": "361",
+   "name": "Sparring Kim Wu"
+  },
+  {
+   "id": "362",
+   "name": "Friendly Kim Wu"
+  },
+  {
+   "id": "363",
+   "name": "Survival Kim Wu"
+  },
+  {
+   "id": "366",
+   "name": "Competitive Kim Wu"
+  },
+  {
+   "id": "370",
+   "name": "Stylish Tusk"
+  },
+  {
+   "id": "375",
+   "name": "Sparring Tusk"
+  },
+  {
+   "id": "376",
+   "name": "Friendly Tusk"
+  },
+  {
+   "id": "377",
+   "name": "Survival Tusk"
+  },
+  {
+   "id": "380",
+   "name": "Competitive Tusk"
+  },
+  {
+   "id": "384",
+   "name": "Stylish Mira"
+  },
+  {
+   "id": "389",
+   "name": "Sparring Mira"
+  },
+  {
+   "id": "390",
+   "name": "Friendly Mira"
+  },
+  {
+   "id": "391",
+   "name": "Survival Mira"
+  },
+  {
+   "id": "394",
+   "name": "Competitive Mira"
+  },
+  {
+   "id": "398",
+   "name": "Stylish Gargos"
+  },
+  {
+   "id": "403",
+   "name": "Sparring Gargos"
+  },
+  {
+   "id": "404",
+   "name": "Friendly Gargos"
+  },
+  {
+   "id": "405",
+   "name": "Survival Gargos"
+  },
+  {
+   "id": "408",
+   "name": "Competitive Gargos"
+  },
+  {
+   "id": "420",
+   "name": "Stylish General RAAM"
+  },
+  {
+   "id": "425",
+   "name": "Sparring General RAAM"
+  },
+  {
+   "id": "426",
+   "name": "Friendly General RAAM"
+  },
+  {
+   "id": "427",
+   "name": "Survival General RAAM"
+  },
+  {
+   "id": "430",
+   "name": "Competitive General RAAM"
+  },
+  {
+   "id": "434",
+   "name": "Stylish Eyedol"
+  },
+  {
+   "id": "439",
+   "name": "Sparring Eyedol"
+  },
+  {
+   "id": "440",
+   "name": "Friendly Eyedol"
+  },
+  {
+   "id": "441",
+   "name": "Survival Eyedol"
+  },
+  {
+   "id": "444",
+   "name": "Competitive Eyedol"
+  },
+  {
+   "id": "323",
+   "name": "Ultimate End"
+  },
+  {
+   "id": "339",
+   "name": "Drive By Madness"
+  },
+  {
+   "id": "353",
+   "name": "Elite Skills"
+  },
+  {
+   "id": "367",
+   "name": "Dragon Spirit"
+  },
+  {
+   "id": "381",
+   "name": "Nordic Skewer"
+  },
+  {
+   "id": "395",
+   "name": "Expert Vampirism"
+  },
+  {
+   "id": "409",
+   "name": "A Shadow Lord’s True Power"
+  },
+  {
+   "id": "431",
+   "name": "Combo Emergence Day"
+  },
+  {
+   "id": "445",
+   "name": "Insomniac"
+  },
+  {
+   "id": "310",
+   "name": "Shadow Jago Novice"
+  },
+  {
+   "id": "326",
+   "name": "Rash Novice"
+  },
+  {
+   "id": "340",
+   "name": "Arbiter Novice"
+  },
+  {
+   "id": "354",
+   "name": "Kim Wu Novice"
+  },
+  {
+   "id": "368",
+   "name": "Tusk Novice"
+  },
+  {
+   "id": "382",
+   "name": "Mira Novice"
+  },
+  {
+   "id": "396",
+   "name": "Gargos Novice"
+  },
+  {
+   "id": "418",
+   "name": "General RAAM Novice"
+  },
+  {
+   "id": "432",
+   "name": "Eyedol Novice"
+  },
+  {
+   "id": "321",
+   "name": "Shadow Jago Apprentice"
+  },
+  {
+   "id": "337",
+   "name": "Rash Apprentice"
+  },
+  {
+   "id": "351",
+   "name": "Arbiter Apprentice"
+  },
+  {
+   "id": "365",
+   "name": "Kim Wu Apprentice"
+  },
+  {
+   "id": "379",
+   "name": "Tusk Apprentice"
+  },
+  {
+   "id": "393",
+   "name": "Mira Apprentice"
+  },
+  {
+   "id": "407",
+   "name": "Gargos Apprentice"
+  },
+  {
+   "id": "429",
+   "name": "General RAAM Apprentice"
+  },
+  {
+   "id": "443",
+   "name": "Eyedol Apprentice"
+  },
+  {
+   "id": "320",
+   "name": "Shadow Jago Master"
+  },
+  {
+   "id": "336",
+   "name": "Rash Master"
+  },
+  {
+   "id": "350",
+   "name": "Arbiter Master"
+  },
+  {
+   "id": "364",
+   "name": "Kim Wu Master"
+  },
+  {
+   "id": "378",
+   "name": "Tusk Master"
+  },
+  {
+   "id": "392",
+   "name": "Mira Master"
+  },
+  {
+   "id": "406",
+   "name": "Gargos Master"
+  },
+  {
+   "id": "428",
+   "name": "General RAAM Master"
+  },
+  {
+   "id": "442",
+   "name": "Eyedol Master"
+  },
+  {
+   "id": "313",
+   "name": "Supreme Shadow Jago"
+  },
+  {
+   "id": "314",
+   "name": "Shadow Jago's Endurance"
+  },
+  {
+   "id": "315",
+   "name": "Shadow Jago's Matchups"
+  },
+  {
+   "id": "329",
+   "name": "Supreme Rash"
+  },
+  {
+   "id": "330",
+   "name": "Rash's Endurance"
+  },
+  {
+   "id": "331",
+   "name": "Rash's Matchups"
+  },
+  {
+   "id": "343",
+   "name": "Supreme Arbiter"
+  },
+  {
+   "id": "344",
+   "name": "Arbiter's Endurance"
+  },
+  {
+   "id": "345",
+   "name": "Arbiter's Matchups"
+  },
+  {
+   "id": "357",
+   "name": "Supreme Kim Wu"
+  },
+  {
+   "id": "358",
+   "name": "Kim Wu's Endurance"
+  },
+  {
+   "id": "359",
+   "name": "Kim Wu's Matchups"
+  },
+  {
+   "id": "371",
+   "name": "Supreme Tusk"
+  },
+  {
+   "id": "372",
+   "name": "Tusk's Endurance"
+  },
+  {
+   "id": "373",
+   "name": "Tusk's Matchups"
+  },
+  {
+   "id": "385",
+   "name": "Supreme Mira"
+  },
+  {
+   "id": "386",
+   "name": "Mira's Endurance"
+  },
+  {
+   "id": "387",
+   "name": "Mira's Matchups"
+  },
+  {
+   "id": "399",
+   "name": "Supreme Gargos"
+  },
+  {
+   "id": "400",
+   "name": "Gargos' Endurance"
+  },
+  {
+   "id": "401",
+   "name": "Gargos' Matchups"
+  },
+  {
+   "id": "421",
+   "name": "Supreme General RAAM"
+  },
+  {
+   "id": "422",
+   "name": "General RAAM's Endurance"
+  },
+  {
+   "id": "423",
+   "name": "General RAAM's Matchups"
+  },
+  {
+   "id": "435",
+   "name": "Supreme Eyedol"
+  },
+  {
+   "id": "436",
+   "name": "Eyedol's Endurance"
+  },
+  {
+   "id": "437",
+   "name": "Eyedol's Matchups"
+  },
+  {
+   "id": "311",
+   "name": "Battle-worn Shadow Jago"
+  },
+  {
+   "id": "327",
+   "name": "Battle-worn Rash"
+  },
+  {
+   "id": "341",
+   "name": "Battle-worn Arbiter"
+  },
+  {
+   "id": "355",
+   "name": "Battle-worn Kim Wu"
+  },
+  {
+   "id": "369",
+   "name": "Battle-worn Tusk"
+  },
+  {
+   "id": "383",
+   "name": "Battle-worn Mira"
+  },
+  {
+   "id": "397",
+   "name": "Battle-worn Gargos"
+  },
+  {
+   "id": "419",
+   "name": "Battle-worn General RAAM"
+  },
+  {
+   "id": "433",
+   "name": "Battle-worn Eyedol"
+  },
+  {
+   "id": "316",
+   "name": "Shadow Jago Chosen One"
+  },
+  {
+   "id": "332",
+   "name": "Rash Chosen One"
+  },
+  {
+   "id": "346",
+   "name": "Arbiter Chosen One"
+  },
+  {
+   "id": "360",
+   "name": "Kim Wu Chosen One"
+  },
+  {
+   "id": "374",
+   "name": "Tusk Chosen One"
+  },
+  {
+   "id": "388",
+   "name": "Mira Chosen One"
+  },
+  {
+   "id": "402",
+   "name": "Gargos Chosen One"
+  },
+  {
+   "id": "424",
+   "name": "General RAAM Chosen One"
+  },
+  {
+   "id": "438",
+   "name": "Eyedol Chosen One"
+  },
+  {
+   "id": "410",
+   "name": "Astral Assistance"
+  },
+  {
+   "id": "411",
+   "name": "Enemy of My Enemy"
+  },
+  {
+   "id": "412",
+   "name": "Three's A Crowd"
+  },
+  {
+   "id": "415",
+   "name": "Artisan"
+  },
+  {
+   "id": "416",
+   "name": "Open for Business"
+  },
+  {
+   "id": "417",
+   "name": "Rewards Club Member"
+  },
+  {
+   "id": "413",
+   "name": "Nerf Master"
+  },
+  {
+   "id": "414",
+   "name": "The End"
+  },
+  {
+   "id": "480",
+   "name": "Gambler"
+  },
+  {
+   "id": "478",
+   "name": "End of Days"
+  },
+  {
+   "id": "459",
+   "name": "Astral Miner"
+  },
+  {
+   "id": "483",
+   "name": "Skeletal Bounty"
+  },
+  {
+   "id": "482",
+   "name": "Might Tester"
+  },
+  {
+   "id": "481",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "452",
+   "name": "Infiltrator"
+  },
+  {
+   "id": "453",
+   "name": "The Hatchery's Secret"
+  },
+  {
+   "id": "479",
+   "name": "Threat Eliminated"
+  },
+  {
+   "id": "491",
+   "name": "Top Percentage Guardian"
+  },
+  {
+   "id": "470",
+   "name": "Man's Best Friend"
+  },
+  {
+   "id": "472",
+   "name": "Blood Sucker"
+  },
+  {
+   "id": "474",
+   "name": "Serpent's Kiss"
+  },
+  {
+   "id": "475",
+   "name": "Seething Agility"
+  },
+  {
+   "id": "476",
+   "name": "R-R-R-Rammed!"
+  },
+  {
+   "id": "493",
+   "name": "Protection Protocol"
+  },
+  {
+   "id": "484",
+   "name": "Hoarder"
+  },
+  {
+   "id": "490",
+   "name": "Guardian Tamer"
+  },
+  {
+   "id": "467",
+   "name": "Guardian Collector"
+  },
+  {
+   "id": "486",
+   "name": "Juiced Up"
+  },
+  {
+   "id": "488",
+   "name": "Necromancer"
+  },
+  {
+   "id": "466",
+   "name": "Platinum Club Member"
+  },
+  {
+   "id": "485",
+   "name": "Expert Artisan"
+  },
+  {
+   "id": "446",
+   "name": "Prolific"
+  },
+  {
+   "id": "477",
+   "name": "Mimic Slayer"
+  },
+  {
+   "id": "449",
+   "name": "Survivor"
+  },
+  {
+   "id": "450",
+   "name": "Buff Master"
+  },
+  {
+   "id": "451",
+   "name": "Hardcore"
+  },
+  {
+   "id": "497",
+   "name": "Competitive Kilgore"
+  },
+  {
+   "id": "499",
+   "name": "Stylish Kilgore"
+  },
+  {
+   "id": "504",
+   "name": "Sparring Kilgore"
+  },
+  {
+   "id": "505",
+   "name": "Friendly Kilgore"
+  },
+  {
+   "id": "506",
+   "name": "Survival Kilgore"
+  },
+  {
+   "id": "510",
+   "name": "Stylish Shin Hisako"
+  },
+  {
+   "id": "515",
+   "name": "Sparring Shin Hisako"
+  },
+  {
+   "id": "516",
+   "name": "Friendly Shin Hisako"
+  },
+  {
+   "id": "517",
+   "name": "Survival Shin Hisako"
+  },
+  {
+   "id": "520",
+   "name": "Competitive Shin Hisako"
+  },
+  {
+   "id": "524",
+   "name": "Stylish Eagle"
+  },
+  {
+   "id": "529",
+   "name": "Sparring Eagle"
+  },
+  {
+   "id": "530",
+   "name": "Friendly Eagle"
+  },
+  {
+   "id": "531",
+   "name": "Survival Eagle"
+  },
+  {
+   "id": "534",
+   "name": "Competitive Eagle"
+  },
+  {
+   "id": "507",
+   "name": "Ultra 64"
+  },
+  {
+   "id": "521",
+   "name": "Grabbed by the Ghoulies"
+  },
+  {
+   "id": "535",
+   "name": "Air Support"
+  },
+  {
+   "id": "494",
+   "name": "Kilgore Novice"
+  },
+  {
+   "id": "508",
+   "name": "Shin Hisako Novice"
+  },
+  {
+   "id": "522",
+   "name": "Eagle Novice"
+  },
+  {
+   "id": "495",
+   "name": "Kilgore Apprentice"
+  },
+  {
+   "id": "519",
+   "name": "Shin Hisako Apprentice"
+  },
+  {
+   "id": "533",
+   "name": "Eagle Apprentice"
+  },
+  {
+   "id": "496",
+   "name": "Kilgore Master"
+  },
+  {
+   "id": "518",
+   "name": "Shin Hisako Master"
+  },
+  {
+   "id": "532",
+   "name": "Eagle Master"
+  },
+  {
+   "id": "500",
+   "name": "Supreme Kilgore"
+  },
+  {
+   "id": "501",
+   "name": "Kilgore's Endurance"
+  },
+  {
+   "id": "502",
+   "name": "Kilgore's Matchups"
+  },
+  {
+   "id": "511",
+   "name": "Supreme Shin Hisako"
+  },
+  {
+   "id": "512",
+   "name": "Shin Hisako's Endurance"
+  },
+  {
+   "id": "513",
+   "name": "Shin Hisako's Matchups"
+  },
+  {
+   "id": "525",
+   "name": "Supreme Eagle"
+  },
+  {
+   "id": "526",
+   "name": "Eagle's Endurance"
+  },
+  {
+   "id": "527",
+   "name": "Eagle's Matchups"
+  },
+  {
+   "id": "498",
+   "name": "Battle-worn Kilgore"
+  },
+  {
+   "id": "509",
+   "name": "Battle-worn Shin Hisako"
+  },
+  {
+   "id": "523",
+   "name": "Battle-worn Eagle"
+  },
+  {
+   "id": "503",
+   "name": "Kilgore Chosen One"
+  },
+  {
+   "id": "514",
+   "name": "Shin Hisako Chosen One"
+  },
+  {
+   "id": "528",
+   "name": "Eagle Chosen One"
+  }
+ ]
+}

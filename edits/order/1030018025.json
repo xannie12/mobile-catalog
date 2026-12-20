@@ -1,0 +1,282 @@
+{
+ "name": "Halo Wars: Definitive Edition",
+ "source": "XboxDB/TrueAchievements 75-achievement numbered list; catalog keys 5-79 equal list position + 4 (keys 46-50 and 55 absent = list 42-46 and 51 unsupported), confirmed by recipe AchievementUpdate Id values and event types (SkullsCollected, TimelineEventsUnlocked, MissionCompleted, SkirmishOrMultiplayerVictory). Catalog name blank, app Microsoft.BulldogThreshold. Ordered missions 1-15 with their mission-specific feats, first/eight/all skulls and timeline tiers as encountered, campaign gold/par/difficulty feats with Legendary late, skirmish and multiplayer feats, 100 wins and 1M score/24 hours grinds, 100% completion last.",
+ "achievements": [
+  {
+   "id": "62",
+   "name": "Meet Sergeant Forge"
+  },
+  {
+   "id": "13",
+   "name": "Everything's Better with Bacon"
+  },
+  {
+   "id": "60",
+   "name": "Alas, Poor Andrew Thomas"
+  },
+  {
+   "id": "35",
+   "name": "Halo Undergraduate"
+  },
+  {
+   "id": "63",
+   "name": "Build for Success"
+  },
+  {
+   "id": "14",
+   "name": "Endless Fun"
+  },
+  {
+   "id": "64",
+   "name": "Smash and Grab"
+  },
+  {
+   "id": "15",
+   "name": "Covenant \"Hot Drop\""
+  },
+  {
+   "id": "65",
+   "name": "High Class Escort"
+  },
+  {
+   "id": "16",
+   "name": "The Real Winner"
+  },
+  {
+   "id": "66",
+   "name": "Patience IS a Virtue"
+  },
+  {
+   "id": "17",
+   "name": "He's Got the Jack"
+  },
+  {
+   "id": "67",
+   "name": "Great Form!"
+  },
+  {
+   "id": "18",
+   "name": "Rhino Hugger"
+  },
+  {
+   "id": "68",
+   "name": "Dancing with the Beam Queen"
+  },
+  {
+   "id": "19",
+   "name": "Micro Manager"
+  },
+  {
+   "id": "69",
+   "name": "Saving the Parade"
+  },
+  {
+   "id": "20",
+   "name": "Ramblin' Man"
+  },
+  {
+   "id": "54",
+   "name": "Lovely Bunch of Coconuts"
+  },
+  {
+   "id": "70",
+   "name": "Staving Off the Infection"
+  },
+  {
+   "id": "21",
+   "name": "Sweet Naptime"
+  },
+  {
+   "id": "71",
+   "name": "Evacuation of the Fittest"
+  },
+  {
+   "id": "22",
+   "name": "The Procrastinator"
+  },
+  {
+   "id": "72",
+   "name": "Most Valuable Deck Hand"
+  },
+  {
+   "id": "23",
+   "name": "Battened Down the Hatches"
+  },
+  {
+   "id": "73",
+   "name": "She's my Fixer Upper"
+  },
+  {
+   "id": "24",
+   "name": "Handy with Tools"
+  },
+  {
+   "id": "74",
+   "name": "A Means to an End"
+  },
+  {
+   "id": "25",
+   "name": "Beaming with Pride"
+  },
+  {
+   "id": "75",
+   "name": "Signed, Sealed, Delivered"
+  },
+  {
+   "id": "26",
+   "name": "Didn't Get to Second Base"
+  },
+  {
+   "id": "76",
+   "name": "Forging a Way to History"
+  },
+  {
+   "id": "27",
+   "name": "Thinkin' about My Doorbell"
+  },
+  {
+   "id": "61",
+   "name": "Tour Coming Through"
+  },
+  {
+   "id": "28",
+   "name": "Graverobber"
+  },
+  {
+   "id": "40",
+   "name": "Halo Academic"
+  },
+  {
+   "id": "41",
+   "name": "Halo Historian"
+  },
+  {
+   "id": "7",
+   "name": "Momma's Boy"
+  },
+  {
+   "id": "8",
+   "name": "Crushed Colors"
+  },
+  {
+   "id": "5",
+   "name": "Adjudicate the Arbiter"
+  },
+  {
+   "id": "56",
+   "name": "Racing the Clock"
+  },
+  {
+   "id": "52",
+   "name": "Hardly Tardy"
+  },
+  {
+   "id": "9",
+   "name": "Mr. Punctual"
+  },
+  {
+   "id": "11",
+   "name": "Wall of Recognition"
+  },
+  {
+   "id": "10",
+   "name": "Own Worst Enemy"
+  },
+  {
+   "id": "6",
+   "name": "Detour the Great Journey"
+  },
+  {
+   "id": "29",
+   "name": "One and Done"
+  },
+  {
+   "id": "30",
+   "name": "Backscratcher"
+  },
+  {
+   "id": "31",
+   "name": "Playin' the Field"
+  },
+  {
+   "id": "32",
+   "name": "Gallivant around the Galaxy"
+  },
+  {
+   "id": "33",
+   "name": "Empire Builder"
+  },
+  {
+   "id": "34",
+   "name": "Titan"
+  },
+  {
+   "id": "36",
+   "name": "My Virtual Friends Love Me"
+  },
+  {
+   "id": "37",
+   "name": "Walk-off Winner"
+  },
+  {
+   "id": "38",
+   "name": "2 Bugs are Better Than 1"
+  },
+  {
+   "id": "39",
+   "name": "Penny Pincher"
+  },
+  {
+   "id": "44",
+   "name": "N00b n0 M0r3"
+  },
+  {
+   "id": "45",
+   "name": "So Lonely At the Top"
+  },
+  {
+   "id": "51",
+   "name": "Pull Hard, Pull Deep"
+  },
+  {
+   "id": "57",
+   "name": "Living Loving Bug"
+  },
+  {
+   "id": "58",
+   "name": "Freak on a Streak"
+  },
+  {
+   "id": "59",
+   "name": "Never Leave a Man Behind"
+  },
+  {
+   "id": "77",
+   "name": "Drain Cleaner"
+  },
+  {
+   "id": "78",
+   "name": "KillJoy"
+  },
+  {
+   "id": "79",
+   "name": "Big Al's Scooter"
+  },
+  {
+   "id": "53",
+   "name": "Weapon of Zeus"
+  },
+  {
+   "id": "12",
+   "name": "Epic Grinder"
+  },
+  {
+   "id": "43",
+   "name": "24 Hours of Quality"
+  },
+  {
+   "id": "42",
+   "name": "Ready for the Sequel"
+  }
+ ]
+}

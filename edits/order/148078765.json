@@ -1,0 +1,118 @@
+{
+ "name": "Madden NFL 20",
+ "source": "XboxDB numbered list, matching Questly Xbox order (38 total); catalog supports AchievementIds 1-28 only, recipe AchievementId properties are the shared Madden permutation mapping list numbers to catalog keys 41-68. Ordered QB1 creation/nationals and Perfect Passer, single-game feats, Skill Trainer gold, Franchise fantasy draft/relocate/future/contracts, ROTY then MVP, online league Head-to-Head then Bragging Rights, MUT Negotiator/Ultimate Grind, legacy awards ascending (Derwin James 900 to John Madden 10,000), Tom Brady Legacy Award (32,000) last.",
+ "achievements": [
+  {
+   "id": "53",
+   "name": "Going to Nationals"
+  },
+  {
+   "id": "41",
+   "name": "Already in Progress"
+  },
+  {
+   "id": "51",
+   "name": "Perfect Passer"
+  },
+  {
+   "id": "66",
+   "name": "2nd Rounder"
+  },
+  {
+   "id": "67",
+   "name": "Move Master"
+  },
+  {
+   "id": "43",
+   "name": "Lockdown Corner"
+  },
+  {
+   "id": "45",
+   "name": "Comeback City"
+  },
+  {
+   "id": "50",
+   "name": "Michelangelo Would Be Proud"
+  },
+  {
+   "id": "62",
+   "name": "Dealmaker"
+  },
+  {
+   "id": "65",
+   "name": "Going For Gold"
+  },
+  {
+   "id": "59",
+   "name": "Roster Reshuffle"
+  },
+  {
+   "id": "63",
+   "name": "Change of Scenery"
+  },
+  {
+   "id": "55",
+   "name": "Future of the Franchise"
+  },
+  {
+   "id": "57",
+   "name": "Big Spender"
+  },
+  {
+   "id": "54",
+   "name": "ROTY"
+  },
+  {
+   "id": "49",
+   "name": "MVP"
+  },
+  {
+   "id": "47",
+   "name": "Head-to-Head"
+  },
+  {
+   "id": "52",
+   "name": "Bragging Rights"
+  },
+  {
+   "id": "44",
+   "name": "Negotiator"
+  },
+  {
+   "id": "56",
+   "name": "Ultimate Grind"
+  },
+  {
+   "id": "42",
+   "name": "Derwin James Legacy Award"
+  },
+  {
+   "id": "60",
+   "name": "Patrick Mahomes Legacy Award"
+  },
+  {
+   "id": "61",
+   "name": "Odell Beckham Jr. Legacy Award"
+  },
+  {
+   "id": "68",
+   "name": "Travis Kelce Legacy Award"
+  },
+  {
+   "id": "58",
+   "name": "Aaron Donald Legacy Award"
+  },
+  {
+   "id": "64",
+   "name": "J.J Watt Legacy Award"
+  },
+  {
+   "id": "46",
+   "name": "John Madden Legacy Award"
+  },
+  {
+   "id": "48",
+   "name": "Tom Brady Legacy Award"
+  }
+ ]
+}

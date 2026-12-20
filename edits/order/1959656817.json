@@ -1,0 +1,126 @@
+{
+ "name": "Dungeon of the ENDLESS™",
+ "source": "XboxDB numbered list (30) zipped to catalog IDs 1-30; recipe events confirm (POD_WINNER through ORGANIC_WINNER in list order, Endless Day at 29, Soiled with glue at 30). Natural order: first-floor/team basics, Escape Pod and multiplayer wins, in-run feats, other pod wins including Organic, research/door feats, special win conditions, Champions' League and Album, 10,000 doors, Elevator Song, date-specific Endless Day last.",
+ "achievements": [
+  {
+   "id": "9",
+   "name": "Onward and Upward"
+  },
+  {
+   "id": "10",
+   "name": "Team Builder"
+  },
+  {
+   "id": "12",
+   "name": "HR Boss"
+  },
+  {
+   "id": "17",
+   "name": "Waste Not Want Not"
+  },
+  {
+   "id": "1",
+   "name": "Basic Training"
+  },
+  {
+   "id": "8",
+   "name": "The Other Great Escape"
+  },
+  {
+   "id": "14",
+   "name": "Medpack Addict"
+  },
+  {
+   "id": "15",
+   "name": "Too Much Is Not Enough"
+  },
+  {
+   "id": "22",
+   "name": "Everybody Goes Home"
+  },
+  {
+   "id": "23",
+   "name": "Real Heroes Don't Pause"
+  },
+  {
+   "id": "27",
+   "name": "The Good, the Bad and the Ugly"
+  },
+  {
+   "id": "2",
+   "name": "Graduated Med School"
+  },
+  {
+   "id": "3",
+   "name": "Guns 'n Glory"
+  },
+  {
+   "id": "5",
+   "name": "Bookworm"
+  },
+  {
+   "id": "6",
+   "name": "Mr Cleaner"
+  },
+  {
+   "id": "7",
+   "name": "Out of the Cold"
+  },
+  {
+   "id": "30",
+   "name": "Soiled with glue"
+  },
+  {
+   "id": "4",
+   "name": "Endless Mining"
+  },
+  {
+   "id": "11",
+   "name": "Maxed Out"
+  },
+  {
+   "id": "18",
+   "name": "What's Behind Every Door?"
+  },
+  {
+   "id": "20",
+   "name": "Science Fair Winner"
+  },
+  {
+   "id": "21",
+   "name": "Rocket Scientist"
+  },
+  {
+   "id": "16",
+   "name": "Dexterous"
+  },
+  {
+   "id": "24",
+   "name": "Dust Hoarder"
+  },
+  {
+   "id": "26",
+   "name": "Members Only"
+  },
+  {
+   "id": "13",
+   "name": "Champions' League"
+  },
+  {
+   "id": "25",
+   "name": "Yearbook Editor"
+  },
+  {
+   "id": "19",
+   "name": "I Could Quit If I Wanted To"
+  },
+  {
+   "id": "28",
+   "name": "Elevator Song"
+  },
+  {
+   "id": "29",
+   "name": "Endless Day"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "name": "Madden NFL 19",
+ "source": "Questly numbered Xbox list (38 total); catalog supports AchievementIds 1-28 only, recipe AchievementId properties are the shared Madden permutation mapping list numbers to catalog keys 41-68. Ordered single-game feats, MUT creation/chemistries/solos/auction, supported Longshot story beats in progression, legacy awards ascending by threshold (Kamara 750 to Jerry Jones 12,500), Full Set, Tom Brady Legacy Award (27,000) last.",
+ "achievements": [
+  {
+   "id": "67",
+   "name": "Move Master"
+  },
+  {
+   "id": "43",
+   "name": "Lockdown Corner"
+  },
+  {
+   "id": "62",
+   "name": "Not OP"
+  },
+  {
+   "id": "53",
+   "name": "Situational Awareness"
+  },
+  {
+   "id": "41",
+   "name": "Comeback City"
+  },
+  {
+   "id": "49",
+   "name": "Throwin’ Dots"
+  },
+  {
+   "id": "47",
+   "name": "This is My Ultimate Team"
+  },
+  {
+   "id": "56",
+   "name": "Team Building 101"
+  },
+  {
+   "id": "57",
+   "name": "Grindin' Solos"
+  },
+  {
+   "id": "65",
+   "name": "Negotiator"
+  },
+  {
+   "id": "66",
+   "name": "2nd Rounder"
+  },
+  {
+   "id": "59",
+   "name": "Step Up"
+  },
+  {
+   "id": "63",
+   "name": "Living in the Past"
+  },
+  {
+   "id": "55",
+   "name": "Audibilizing"
+  },
+  {
+   "id": "44",
+   "name": "Face the Dolphins"
+  },
+  {
+   "id": "46",
+   "name": "7 on 7"
+  },
+  {
+   "id": "48",
+   "name": "Colt's Grade"
+  },
+  {
+   "id": "68",
+   "name": "Alvin Kamara Legacy Award"
+  },
+  {
+   "id": "54",
+   "name": "Aaron Donald Legacy Award"
+  },
+  {
+   "id": "51",
+   "name": "Todd Gurley Legacy Award"
+  },
+  {
+   "id": "61",
+   "name": "Antonio Brown Legacy Award"
+  },
+  {
+   "id": "45",
+   "name": "Von Miller Legacy Award"
+  },
+  {
+   "id": "52",
+   "name": "Richard Sherman Legacy Award"
+  },
+  {
+   "id": "42",
+   "name": "Aaron Rodgers Legacy Award"
+  },
+  {
+   "id": "50",
+   "name": "John Madden Legacy Award"
+  },
+  {
+   "id": "60",
+   "name": "Jerry Jones Legacy Award"
+  },
+  {
+   "id": "64",
+   "name": "Full Set"
+  },
+  {
+   "id": "58",
+   "name": "Tom Brady Legacy Award"
+  }
+ ]
+}

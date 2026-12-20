@@ -1,0 +1,118 @@
+{
+ "name": "Madden NFL 21 Xbox One",
+ "source": "Questly numbered Xbox list (28 total, full list supported; Xbox order differs from PS/Steam order); recipe AchievementId properties are the shared Madden permutation mapping list numbers to catalog keys 41-68. Ordered single-game feats, Franchise fantasy draft/relocate/stud finder/future/contracts, Pro Bowler/ROTY/MVP, online league Head-to-Head then Bragging Rights, Face of the Franchise legacy ranks ascending Role Player to The GOAT last.",
+ "achievements": [
+  {
+   "id": "66",
+   "name": "Move Master"
+  },
+  {
+   "id": "64",
+   "name": "Lockdown Corner"
+  },
+  {
+   "id": "42",
+   "name": "Comeback City"
+  },
+  {
+   "id": "47",
+   "name": "Situational Awareness"
+  },
+  {
+   "id": "63",
+   "name": "Throwin’ Dots"
+  },
+  {
+   "id": "46",
+   "name": "Unblockable"
+  },
+  {
+   "id": "44",
+   "name": "Primetime"
+  },
+  {
+   "id": "45",
+   "name": "Roster Reshuffle"
+  },
+  {
+   "id": "58",
+   "name": "Change of Scenery"
+  },
+  {
+   "id": "59",
+   "name": "Stud Finder"
+  },
+  {
+   "id": "57",
+   "name": "Future of the Franchise"
+  },
+  {
+   "id": "43",
+   "name": "Dealmaker"
+  },
+  {
+   "id": "61",
+   "name": "Big Spender"
+  },
+  {
+   "id": "62",
+   "name": "Already in Progress"
+  },
+  {
+   "id": "55",
+   "name": "Pro Bowler"
+  },
+  {
+   "id": "49",
+   "name": "ROTY"
+  },
+  {
+   "id": "53",
+   "name": "MVP"
+  },
+  {
+   "id": "68",
+   "name": "Head-to-Head"
+  },
+  {
+   "id": "41",
+   "name": "Bragging Rights"
+  },
+  {
+   "id": "48",
+   "name": "Role Player"
+  },
+  {
+   "id": "56",
+   "name": "Key Contributor"
+  },
+  {
+   "id": "65",
+   "name": "Pro Bowl Caliber"
+  },
+  {
+   "id": "67",
+   "name": "Team Legend"
+  },
+  {
+   "id": "60",
+   "name": "Hall of Very Good"
+  },
+  {
+   "id": "54",
+   "name": "Future HOF"
+  },
+  {
+   "id": "52",
+   "name": "1st Ballot HOF"
+  },
+  {
+   "id": "51",
+   "name": "NFL Icon"
+  },
+  {
+   "id": "50",
+   "name": "The GOAT"
+  }
+ ]
+}

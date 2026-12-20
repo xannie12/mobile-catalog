@@ -1,0 +1,66 @@
+{
+ "name": "MONOPOLY PLUS",
+ "source": "TrueAchievements 15 list; catalog ids 1-15 recipe events match in sequence (PropertyAcquired, HouseBuilt, HotelBuilt, NbGameStartFirst, PercentDeltaBuyable, RentTurn, trade sets, card money, bank houses, each color, rent value, hotel sets, house rule, local win, Victory). Ordered first property/house/hotel, trade/collector feats, house-rule and 6-player wins last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Pole Position"
+  },
+  {
+   "id": "1",
+   "name": "Good Start"
+  },
+  {
+   "id": "6",
+   "name": "Precocious"
+  },
+  {
+   "id": "5",
+   "name": "Bargain Master"
+  },
+  {
+   "id": "8",
+   "name": "Lucky Draw"
+  },
+  {
+   "id": "2",
+   "name": "Investor"
+  },
+  {
+   "id": "3",
+   "name": "VIP"
+  },
+  {
+   "id": "10",
+   "name": "Collector"
+  },
+  {
+   "id": "11",
+   "name": "Great Income"
+  },
+  {
+   "id": "7",
+   "name": "Business Master"
+  },
+  {
+   "id": "12",
+   "name": "Now We Can Play"
+  },
+  {
+   "id": "9",
+   "name": "Out of Stock"
+  },
+  {
+   "id": "13",
+   "name": "Your Way"
+  },
+  {
+   "id": "15",
+   "name": "The Master"
+  },
+  {
+   "id": "14",
+   "name": "Champion"
+  }
+ ]
+}

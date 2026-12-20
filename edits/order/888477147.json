@@ -1,0 +1,210 @@
+{
+ "name": "METAL GEAR SURVIVE",
+ "source": "TrueAchievements 51-achievement list in list order zipped to catalog IDs 56-106; catalog recipe events match list names in sequence (Dite through Best Buddy). Ordered story/recruit progression with first-time survival feats early, Salvage/co-op and weapon-class counters, exploration/food/gear cleanup, Survivalist last.",
+ "achievements": [
+  {
+   "id": "56",
+   "name": "Dite"
+  },
+  {
+   "id": "72",
+   "name": "Production"
+  },
+  {
+   "id": "73",
+   "name": "Construction"
+  },
+  {
+   "id": "74",
+   "name": "Education"
+  },
+  {
+   "id": "79",
+   "name": "Hunt"
+  },
+  {
+   "id": "80",
+   "name": "Cook"
+  },
+  {
+   "id": "81",
+   "name": "Harvest"
+  },
+  {
+   "id": "57",
+   "name": "The Soldier"
+  },
+  {
+   "id": "58",
+   "name": "Defender"
+  },
+  {
+   "id": "59",
+   "name": "Digger"
+  },
+  {
+   "id": "82",
+   "name": "Mission"
+  },
+  {
+   "id": "83",
+   "name": "Exploration"
+  },
+  {
+   "id": "60",
+   "name": "The Boy"
+  },
+  {
+   "id": "61",
+   "name": "The Nurse"
+  },
+  {
+   "id": "62",
+   "name": "Progress"
+  },
+  {
+   "id": "63",
+   "name": "Expansion"
+  },
+  {
+   "id": "64",
+   "name": "Refuge"
+  },
+  {
+   "id": "65",
+   "name": "The Cop"
+  },
+  {
+   "id": "66",
+   "name": "The Giant"
+  },
+  {
+   "id": "67",
+   "name": "The Engineer"
+  },
+  {
+   "id": "68",
+   "name": "The EM Gun"
+  },
+  {
+   "id": "69",
+   "name": "Rescue"
+  },
+  {
+   "id": "75",
+   "name": "Ability"
+  },
+  {
+   "id": "76",
+   "name": "Cooperation"
+  },
+  {
+   "id": "77",
+   "name": "Results"
+  },
+  {
+   "id": "84",
+   "name": "Revival"
+  },
+  {
+   "id": "70",
+   "name": "Sacrifice"
+  },
+  {
+   "id": "71",
+   "name": "Home"
+  },
+  {
+   "id": "103",
+   "name": "Prosperity"
+  },
+  {
+   "id": "94",
+   "name": "Iron Wall"
+  },
+  {
+   "id": "96",
+   "name": "Locksmith"
+  },
+  {
+   "id": "104",
+   "name": "Spit"
+  },
+  {
+   "id": "105",
+   "name": "Bad Meal"
+  },
+  {
+   "id": "87",
+   "name": "Slicer"
+  },
+  {
+   "id": "88",
+   "name": "Ripper"
+  },
+  {
+   "id": "89",
+   "name": "Impaler"
+  },
+  {
+   "id": "90",
+   "name": "Crusher"
+  },
+  {
+   "id": "91",
+   "name": "Marksman"
+  },
+  {
+   "id": "92",
+   "name": "Responder"
+  },
+  {
+   "id": "93",
+   "name": "Protector"
+  },
+  {
+   "id": "106",
+   "name": "Best Buddy"
+  },
+  {
+   "id": "95",
+   "name": "Rod and Snake"
+  },
+  {
+   "id": "97",
+   "name": "Comrades in Arms"
+  },
+  {
+   "id": "86",
+   "name": "Common Struggle"
+  },
+  {
+   "id": "100",
+   "name": "Glory"
+  },
+  {
+   "id": "78",
+   "name": "Suppression"
+  },
+  {
+   "id": "98",
+   "name": "Surveyor"
+  },
+  {
+   "id": "101",
+   "name": "Foodie"
+  },
+  {
+   "id": "85",
+   "name": "Proficient"
+  },
+  {
+   "id": "102",
+   "name": "Collector"
+  },
+  {
+   "id": "99",
+   "name": "Survivalist"
+  }
+ ]
+}

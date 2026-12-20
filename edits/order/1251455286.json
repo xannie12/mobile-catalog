@@ -1,0 +1,202 @@
+{
+ "name": "Metro 2033 Redux",
+ "source": "TrueAchievements 49-achievement list; catalog recipe events fix ID-name mapping 1-49 (AirBender through WhoGoesThere, incl. 25=Blogger, 44=If it's hostile). Ordered story levels Hunter to D6 with level feats in place, cumulative kill/weapon counters, economy/collectible cleanup, mode completions and endings last.",
+ "achievements": [
+  {
+   "id": "27",
+   "name": "Quick Draw"
+  },
+  {
+   "id": "8",
+   "name": "Generous"
+  },
+  {
+   "id": "49",
+   "name": "Who goes there?"
+  },
+  {
+   "id": "3",
+   "name": "Demolitionist"
+  },
+  {
+   "id": "29",
+   "name": "Ranger"
+  },
+  {
+   "id": "16",
+   "name": "Manhattan Project"
+  },
+  {
+   "id": "21",
+   "name": "Snake"
+  },
+  {
+   "id": "40",
+   "name": "Stunning"
+  },
+  {
+   "id": "34",
+   "name": "Slice & Dice"
+  },
+  {
+   "id": "37",
+   "name": "Soft Touch"
+  },
+  {
+   "id": "31",
+   "name": "Thief"
+  },
+  {
+   "id": "14",
+   "name": "Invisible man"
+  },
+  {
+   "id": "11",
+   "name": "Hedge-hopper"
+  },
+  {
+   "id": "30",
+   "name": "Rescue Ranger"
+  },
+  {
+   "id": "28",
+   "name": "Raider"
+  },
+  {
+   "id": "4",
+   "name": "DJ Artyom"
+  },
+  {
+   "id": "19",
+   "name": "Merciful"
+  },
+  {
+   "id": "18",
+   "name": "Toast!"
+  },
+  {
+   "id": "10",
+   "name": "Heavy Reader"
+  },
+  {
+   "id": "39",
+   "name": "Spider hunter"
+  },
+  {
+   "id": "6",
+   "name": "Fire in the hole"
+  },
+  {
+   "id": "23",
+   "name": "Nosalis hunter"
+  },
+  {
+   "id": "46",
+   "name": "Watchman hunter"
+  },
+  {
+   "id": "12",
+   "name": "Hunter"
+  },
+  {
+   "id": "13",
+   "name": "Inquisitor"
+  },
+  {
+   "id": "42",
+   "name": "Tank"
+  },
+  {
+   "id": "35",
+   "name": "Sniper"
+  },
+  {
+   "id": "36",
+   "name": "Marksman"
+  },
+  {
+   "id": "22",
+   "name": "Ninja"
+  },
+  {
+   "id": "2",
+   "name": "Cowboy"
+  },
+  {
+   "id": "9",
+   "name": "Gunman"
+  },
+  {
+   "id": "17",
+   "name": "Trigger Happy"
+  },
+  {
+   "id": "45",
+   "name": "Warrior"
+  },
+  {
+   "id": "1",
+   "name": "Air Bender"
+  },
+  {
+   "id": "33",
+   "name": "Shocking"
+  },
+  {
+   "id": "26",
+   "name": "Pyro"
+  },
+  {
+   "id": "7",
+   "name": "Fire!"
+  },
+  {
+   "id": "15",
+   "name": "Ka-Boom!"
+  },
+  {
+   "id": "43",
+   "name": "Tonic Man"
+  },
+  {
+   "id": "20",
+   "name": "Metro Trader"
+  },
+  {
+   "id": "48",
+   "name": "Wheeler-Dealer"
+  },
+  {
+   "id": "32",
+   "name": "Scrooge"
+  },
+  {
+   "id": "47",
+   "name": "Weaponsmith"
+  },
+  {
+   "id": "25",
+   "name": "Blogger"
+  },
+  {
+   "id": "24",
+   "name": "Pathoanatomist"
+  },
+  {
+   "id": "38",
+   "name": "Spartan 2033"
+  },
+  {
+   "id": "41",
+   "name": "Survivor 2033"
+  },
+  {
+   "id": "44",
+   "name": "If it's hostile, you kill it."
+  },
+  {
+   "id": "5",
+   "name": "Enlightened"
+  }
+ ]
+}

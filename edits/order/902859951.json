@@ -1,0 +1,86 @@
+{
+ "name": "Marvel Pinball Epic Collection Vol. 1",
+ "source": "XCT.live 20-achievement list in ID order 1-20 (two per table across ten tables; catalog AchievementId properties 1-20 confirm zip); ordered 30G table feats first by rarity/ease, then 70G table-completion feats as cleanup.",
+ "achievements": [
+  {
+   "id": "11",
+   "name": "Enter Hulk's Arena"
+  },
+  {
+   "id": "18",
+   "name": "The Secret Formula"
+  },
+  {
+   "id": "7",
+   "name": "Cathari Treasure"
+  },
+  {
+   "id": "8",
+   "name": "Forsaken Shrine"
+  },
+  {
+   "id": "1",
+   "name": "Aunt May's Dinner Party"
+  },
+  {
+   "id": "16",
+   "name": "Law Enforcement"
+  },
+  {
+   "id": "4",
+   "name": "Sorcerer Supreme Frenzy"
+  },
+  {
+   "id": "17",
+   "name": "Sparring Complete"
+  },
+  {
+   "id": "19",
+   "name": "Alien Substance"
+  },
+  {
+   "id": "15",
+   "name": "Prison Break"
+  },
+  {
+   "id": "5",
+   "name": "Tony Stark, Living Legend"
+  },
+  {
+   "id": "13",
+   "name": "Army of the Serpent"
+  },
+  {
+   "id": "3",
+   "name": "Recover the Book of the Vishanti"
+  },
+  {
+   "id": "9",
+   "name": "Back From The Dead"
+  },
+  {
+   "id": "2",
+   "name": "Maximum Clonage"
+  },
+  {
+   "id": "6",
+   "name": "The Invincible Iron Man"
+  },
+  {
+   "id": "10",
+   "name": "Just like the Movies"
+  },
+  {
+   "id": "12",
+   "name": "Hulk' Vengeance"
+  },
+  {
+   "id": "14",
+   "name": "Avengers Assemble!"
+  },
+  {
+   "id": "20",
+   "name": "Wall-Crawlers"
+  }
+ ]
+}
