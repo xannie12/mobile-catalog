@@ -1,0 +1,654 @@
+{
+  "name": "Overwatch 2",
+  "source": "XCT.live 164-achievement list for title 94618376; catalog holds 162 recipes (ids 1-114 and 116-163). Mapping verified from recipe AchievementName values (1=GeneralLevel10, 5=HeroReaperUlt, 116=HeroBaptisteImmortalityField=XCT 115 Stand By Me, 163=HeroRamattraBlock=XCT 162 Incomparable Pain), so ids 116-163 are XCT positions 115-162 and the two Lifeweaver achievements are absent. Ordered general milestones first (friend game, challenges, battle-pass tiers, endorsements), then hero/map feats and seasonal event sets in release order, with Level 50, Centenary (100 wins) and Decked Out last.",
+  "achievements": [
+    {
+      "id": "6",
+      "name": "The Friend Zone"
+    },
+    {
+      "id": "11",
+      "name": "Decorated"
+    },
+    {
+      "id": "1",
+      "name": "Level 10"
+    },
+    {
+      "id": "19",
+      "name": "Blackjack"
+    },
+    {
+      "id": "2",
+      "name": "Level 25"
+    },
+    {
+      "id": "5",
+      "name": "Die Die Die... Die"
+    },
+    {
+      "id": "7",
+      "name": "Slice and Dice"
+    },
+    {
+      "id": "8",
+      "name": "Undying"
+    },
+    {
+      "id": "9",
+      "name": "The Path Is Closed"
+    },
+    {
+      "id": "10",
+      "name": "Survival Expert"
+    },
+    {
+      "id": "13",
+      "name": "Their Own Worst Enemy"
+    },
+    {
+      "id": "14",
+      "name": "Waste Not, Want Not"
+    },
+    {
+      "id": "15",
+      "name": "Gotcha"
+    },
+    {
+      "id": "16",
+      "name": "It's High Noon"
+    },
+    {
+      "id": "17",
+      "name": "Death From Above"
+    },
+    {
+      "id": "18",
+      "name": "Clearing the Area"
+    },
+    {
+      "id": "20",
+      "name": "Rocket Man"
+    },
+    {
+      "id": "21",
+      "name": "Target Rich Environment"
+    },
+    {
+      "id": "22",
+      "name": "Special Delivery"
+    },
+    {
+      "id": "23",
+      "name": "Power Overwhelming"
+    },
+    {
+      "id": "24",
+      "name": "The Power of Attraction"
+    },
+    {
+      "id": "25",
+      "name": "The Floor Is Lava"
+    },
+    {
+      "id": "26",
+      "name": "Supersonic"
+    },
+    {
+      "id": "27",
+      "name": "Group Health Plan"
+    },
+    {
+      "id": "28",
+      "name": "Huge Rez"
+    },
+    {
+      "id": "29",
+      "name": "The Car Wash"
+    },
+    {
+      "id": "30",
+      "name": "Anger Management"
+    },
+    {
+      "id": "31",
+      "name": "Huge Success"
+    },
+    {
+      "id": "32",
+      "name": "The Iris Embraces You"
+    },
+    {
+      "id": "33",
+      "name": "Lockdown"
+    },
+    {
+      "id": "34",
+      "name": "Double Cap"
+    },
+    {
+      "id": "35",
+      "name": "Escort Duty"
+    },
+    {
+      "id": "36",
+      "name": "Can't Touch This"
+    },
+    {
+      "id": "37",
+      "name": "Shutout"
+    },
+    {
+      "id": "38",
+      "name": "World Traveler"
+    },
+    {
+      "id": "39",
+      "name": "Rapid Discord"
+    },
+    {
+      "id": "40",
+      "name": "Total Recall"
+    },
+    {
+      "id": "41",
+      "name": "Mine Sweeper"
+    },
+    {
+      "id": "42",
+      "name": "Giving You the Hook"
+    },
+    {
+      "id": "43",
+      "name": "Triple Threat"
+    },
+    {
+      "id": "44",
+      "name": "Incoming!"
+    },
+    {
+      "id": "45",
+      "name": "Simple Geometry"
+    },
+    {
+      "id": "46",
+      "name": "The Dragon Is Sated"
+    },
+    {
+      "id": "47",
+      "name": "Mine Like a Steel Trap"
+    },
+    {
+      "id": "48",
+      "name": "Roadkill"
+    },
+    {
+      "id": "49",
+      "name": "Ice Blocked"
+    },
+    {
+      "id": "50",
+      "name": "Hog Wild"
+    },
+    {
+      "id": "51",
+      "name": "Cold Snap"
+    },
+    {
+      "id": "52",
+      "name": "Armor Up!"
+    },
+    {
+      "id": "53",
+      "name": "Did That Sting?"
+    },
+    {
+      "id": "54",
+      "name": "Smooth as Silk"
+    },
+    {
+      "id": "55",
+      "name": "Shot Down"
+    },
+    {
+      "id": "56",
+      "name": "Game Over"
+    },
+    {
+      "id": "57",
+      "name": "I Am Your Shield"
+    },
+    {
+      "id": "58",
+      "name": "Storm, Earth and Fire"
+    },
+    {
+      "id": "59",
+      "name": "Raid Wipe"
+    },
+    {
+      "id": "60",
+      "name": "Enabler"
+    },
+    {
+      "id": "61",
+      "name": "Naptime"
+    },
+    {
+      "id": "62",
+      "name": "Four They Were"
+    },
+    {
+      "id": "63",
+      "name": "Not a Scratch"
+    },
+    {
+      "id": "64",
+      "name": "Survived the Night"
+    },
+    {
+      "id": "65",
+      "name": "Held The Door"
+    },
+    {
+      "id": "66",
+      "name": "Hack the Planet"
+    },
+    {
+      "id": "67",
+      "name": "Power Outage"
+    },
+    {
+      "id": "68",
+      "name": "Ambush!"
+    },
+    {
+      "id": "69",
+      "name": "Cool As Ice"
+    },
+    {
+      "id": "70",
+      "name": "Snowed In"
+    },
+    {
+      "id": "71",
+      "name": "Whap!"
+    },
+    {
+      "id": "72",
+      "name": "Flagbearer"
+    },
+    {
+      "id": "73",
+      "name": "Cleanup Duty"
+    },
+    {
+      "id": "74",
+      "name": "Tip Of The Spear"
+    },
+    {
+      "id": "75",
+      "name": "Terrable Terrable Damage"
+    },
+    {
+      "id": "76",
+      "name": "Replacements"
+    },
+    {
+      "id": "77",
+      "name": "Strike Team"
+    },
+    {
+      "id": "78",
+      "name": "Handle With Care"
+    },
+    {
+      "id": "79",
+      "name": "Distinguished Service"
+    },
+    {
+      "id": "80",
+      "name": "Unit Commendation"
+    },
+    {
+      "id": "81",
+      "name": "Mission Complete"
+    },
+    {
+      "id": "82",
+      "name": "Lúcio Hat Trick"
+    },
+    {
+      "id": "83",
+      "name": "Safe Hands"
+    },
+    {
+      "id": "84",
+      "name": "Volley"
+    },
+    {
+      "id": "85",
+      "name": "Cratered"
+    },
+    {
+      "id": "86",
+      "name": "Power Punch"
+    },
+    {
+      "id": "87",
+      "name": "Dawn Breaks"
+    },
+    {
+      "id": "88",
+      "name": "Six They Were"
+    },
+    {
+      "id": "89",
+      "name": "Unscathed"
+    },
+    {
+      "id": "90",
+      "name": "Survivor"
+    },
+    {
+      "id": "91",
+      "name": "Simple Trigonometry"
+    },
+    {
+      "id": "92",
+      "name": "Antipode"
+    },
+    {
+      "id": "93",
+      "name": "Yeti Catcher"
+    },
+    {
+      "id": "94",
+      "name": "Thinking With Your Stomach"
+    },
+    {
+      "id": "95",
+      "name": "Excuse Me"
+    },
+    {
+      "id": "96",
+      "name": "Grounded"
+    },
+    {
+      "id": "97",
+      "name": "Redacted"
+    },
+    {
+      "id": "98",
+      "name": "The Venice Incident"
+    },
+    {
+      "id": "99",
+      "name": "A Quiet Night"
+    },
+    {
+      "id": "100",
+      "name": "Into the Shadows"
+    },
+    {
+      "id": "101",
+      "name": "Plausible Deniability"
+    },
+    {
+      "id": "102",
+      "name": "Clean Getaway"
+    },
+    {
+      "id": "103",
+      "name": "Adaptation"
+    },
+    {
+      "id": "104",
+      "name": "Strike"
+    },
+    {
+      "id": "105",
+      "name": "Dawn Patrol"
+    },
+    {
+      "id": "106",
+      "name": "Hardened Defenders"
+    },
+    {
+      "id": "107",
+      "name": "Six Wanderers"
+    },
+    {
+      "id": "108",
+      "name": "Short Fuse"
+    },
+    {
+      "id": "109",
+      "name": "Served Up"
+    },
+    {
+      "id": "110",
+      "name": "A Couple Of Flakes"
+    },
+    {
+      "id": "111",
+      "name": "Hot Hand"
+    },
+    {
+      "id": "112",
+      "name": "Rampage"
+    },
+    {
+      "id": "113",
+      "name": "Captured"
+    },
+    {
+      "id": "114",
+      "name": "Delivery Interruption"
+    },
+    {
+      "id": "116",
+      "name": "Stand By Me"
+    },
+    {
+      "id": "117",
+      "name": "Window of Opportunity"
+    },
+    {
+      "id": "118",
+      "name": "Storm Rider"
+    },
+    {
+      "id": "119",
+      "name": "Storm Chaser"
+    },
+    {
+      "id": "120",
+      "name": "Eye of the Hurricane"
+    },
+    {
+      "id": "121",
+      "name": "Storm Warning"
+    },
+    {
+      "id": "122",
+      "name": "Maelstrom"
+    },
+    {
+      "id": "123",
+      "name": "Tempest"
+    },
+    {
+      "id": "124",
+      "name": "Hurricane"
+    },
+    {
+      "id": "125",
+      "name": "Freelancers"
+    },
+    {
+      "id": "126",
+      "name": "Event Horizon"
+    },
+    {
+      "id": "127",
+      "name": "Conservation of Energy"
+    },
+    {
+      "id": "128",
+      "name": "Breached"
+    },
+    {
+      "id": "129",
+      "name": "Caught You!"
+    },
+    {
+      "id": "130",
+      "name": "Threepeat"
+    },
+    {
+      "id": "131",
+      "name": "Molten Cores"
+    },
+    {
+      "id": "132",
+      "name": "Glass Cannon"
+    },
+    {
+      "id": "133",
+      "name": "Surgical Strike"
+    },
+    {
+      "id": "134",
+      "name": "Close Quarters"
+    },
+    {
+      "id": "135",
+      "name": "Blood Moon Rising"
+    },
+    {
+      "id": "136",
+      "name": "Storm Raging"
+    },
+    {
+      "id": "137",
+      "name": "Adaptability"
+    },
+    {
+      "id": "138",
+      "name": "Focused"
+    },
+    {
+      "id": "139",
+      "name": "Frenzied Defense"
+    },
+    {
+      "id": "140",
+      "name": "Quick Brace"
+    },
+    {
+      "id": "141",
+      "name": "Vengeful Ghost"
+    },
+    {
+      "id": "142",
+      "name": "Frenzied Stampede"
+    },
+    {
+      "id": "143",
+      "name": "Three They Were"
+    },
+    {
+      "id": "144",
+      "name": "Volatile Zomnics"
+    },
+    {
+      "id": "145",
+      "name": "Mystery Swap"
+    },
+    {
+      "id": "146",
+      "name": "Shocking Surprise"
+    },
+    {
+      "id": "147",
+      "name": "Relentless Cold"
+    },
+    {
+      "id": "148",
+      "name": "Snow Trouble, Friend"
+    },
+    {
+      "id": "149",
+      "name": "Thaw-Stopper"
+    },
+    {
+      "id": "150",
+      "name": "Quick on the Draw"
+    },
+    {
+      "id": "151",
+      "name": "Pay Up"
+    },
+    {
+      "id": "152",
+      "name": "Not So Fast, Outlaw"
+    },
+    {
+      "id": "153",
+      "name": "Bulletproof Barriers"
+    },
+    {
+      "id": "154",
+      "name": "Sympathy Gains"
+    },
+    {
+      "id": "155",
+      "name": "Thunderstorm"
+    },
+    {
+      "id": "156",
+      "name": "On The Move"
+    },
+    {
+      "id": "157",
+      "name": "Purified"
+    },
+    {
+      "id": "158",
+      "name": "Yokai"
+    },
+    {
+      "id": "159",
+      "name": "Taking Charge"
+    },
+    {
+      "id": "160",
+      "name": "Adrenaline Junkie"
+    },
+    {
+      "id": "161",
+      "name": "Coup De Gracie"
+    },
+    {
+      "id": "162",
+      "name": "Any Means"
+    },
+    {
+      "id": "163",
+      "name": "Incomparable Pain"
+    },
+    {
+      "id": "3",
+      "name": "Level 50"
+    },
+    {
+      "id": "4",
+      "name": "Centenary"
+    },
+    {
+      "id": "12",
+      "name": "Decked Out"
+    }
+  ]
+}

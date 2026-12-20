@@ -1,0 +1,86 @@
+{
+ "name": "The Jackbox Party Pack 5",
+ "source": "TrueAchievements 20-achievement list; catalog IDs 1-20 each verified by recipe tokens naming the game and feat. Ordered setup/player-count/custom/secret-word feats first, then single-round feats, win/perfect feats, and streak, grind and hardest feats last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "YDKJ: First time for Everything"
+  },
+  {
+   "id": 15,
+   "name": "Zeeple Dome: Alien Baby Steps"
+  },
+  {
+   "id": 16,
+   "name": "Zeeple Dome: Life Saver"
+  },
+  {
+   "id": 13,
+   "name": "Zeeple Dome: Goopledorps"
+  },
+  {
+   "id": 14,
+   "name": "Zeeple Dome: Tossed in Space"
+  },
+  {
+   "id": 6,
+   "name": "Split the Room: Naysayers"
+  },
+  {
+   "id": 7,
+   "name": "Split the Room: Super Splitter"
+  },
+  {
+   "id": 5,
+   "name": "Split the Room: Mind Reader"
+  },
+  {
+   "id": 8,
+   "name": "Split the Room: Audience Victim"
+  },
+  {
+   "id": 4,
+   "name": "YDKJ: This Is Why You Can't Play"
+  },
+  {
+   "id": 3,
+   "name": "YDKJ: Everybody Gets Some"
+  },
+  {
+   "id": 10,
+   "name": "Mad Verse City: Raise the Roof"
+  },
+  {
+   "id": 11,
+   "name": "Mad Verse City: Beat Gene"
+  },
+  {
+   "id": 17,
+   "name": "Patently Stupid: Mean Gene"
+  },
+  {
+   "id": 18,
+   "name": "Patently Stupid: Lovin' An Innovator"
+  },
+  {
+   "id": 19,
+   "name": "Patently Stupid: Diversified!"
+  },
+  {
+   "id": 20,
+   "name": "Patently Stupid: Invention's a Mother"
+  },
+  {
+   "id": 9,
+   "name": "Mad Verse City: Millionaire"
+  },
+  {
+   "id": 12,
+   "name": "Mad Verse City: Destroy Jackbox"
+  },
+  {
+   "id": 2,
+   "name": "YDKJ: Cracker Jack Attacker"
+  }
+ ]
+}

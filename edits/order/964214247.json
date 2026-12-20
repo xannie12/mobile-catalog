@@ -1,0 +1,282 @@
+{
+  "name": "Saints Row IV: Re-Elected",
+  "source": "XCT.live 70-achievement Xbox One list (Australia stack, alphabetical) cross-checked with the W10 story-order list; catalog has 69 recipes = full list minus Fourth and Forty. Id mapping verified from recipe AchievementName properties (e.g. 1=BEEPYOUCLAWZ, 12=BenjaminCENSOREDKing, 42=Imperator, 78=HowManyLicksDoesitTake=Minty Fresh!) and stat/mission events (3/52 ORBS cluster counts, 34/39 CTO district completion, mission ids m00-m21 in campaign sequence). Ordered by campaign mission order first, then early feats/upgrades, homie completions, open-world and super-power kill grinds, Dominatrix/Christmas DLC, with The Challenge King last.",
+  "achievements": [
+    {
+      "id": "58",
+      "name": "Saintified"
+    },
+    {
+      "id": "73",
+      "name": "Zero Saints Thirty"
+    },
+    {
+      "id": "21",
+      "name": "Destroyer-In-Chief"
+    },
+    {
+      "id": "67",
+      "name": "There Is No Pancakes"
+    },
+    {
+      "id": "71",
+      "name": "Woah."
+    },
+    {
+      "id": "72",
+      "name": "You Chose... Poorly"
+    },
+    {
+      "id": "24",
+      "name": "Don't Panic"
+    },
+    {
+      "id": "33",
+      "name": "Ghost in the Machine"
+    },
+    {
+      "id": "22",
+      "name": "Didn't Need to See Him Naked"
+    },
+    {
+      "id": "15",
+      "name": "Blast from the Past"
+    },
+    {
+      "id": "6",
+      "name": "About Time!"
+    },
+    {
+      "id": "13",
+      "name": "Betrayed"
+    },
+    {
+      "id": "55",
+      "name": "Poodle Skirt"
+    },
+    {
+      "id": "44",
+      "name": "Keymaster"
+    },
+    {
+      "id": "42",
+      "name": "Imperator"
+    },
+    {
+      "id": "8",
+      "name": "All Too Easy"
+    },
+    {
+      "id": "28",
+      "name": "First of Many"
+    },
+    {
+      "id": "52",
+      "name": "Ooo A Piece of Candy!"
+    },
+    {
+      "id": "14",
+      "name": "Better This Way"
+    },
+    {
+      "id": "25",
+      "name": "Elementary"
+    },
+    {
+      "id": "23",
+      "name": "Don't Look Down"
+    },
+    {
+      "id": "10",
+      "name": "Back in the Day"
+    },
+    {
+      "id": "60",
+      "name": "Switch Hitter"
+    },
+    {
+      "id": "48",
+      "name": "Maximum Stopping Power"
+    },
+    {
+      "id": "70",
+      "name": "Where's My Cape?"
+    },
+    {
+      "id": "7",
+      "name": "Actor-Turned-Politician"
+    },
+    {
+      "id": "12",
+      "name": "Benjamin [CENSORED] King"
+    },
+    {
+      "id": "63",
+      "name": "The Face of the Saints"
+    },
+    {
+      "id": "51",
+      "name": "On Her Saint's Secret Service"
+    },
+    {
+      "id": "64",
+      "name": "The Full Kinzie"
+    },
+    {
+      "id": "65",
+      "name": "The Two Shaundis"
+    },
+    {
+      "id": "54",
+      "name": "Paranormal Bromance"
+    },
+    {
+      "id": "16",
+      "name": "Bouncin' with an Old Friend"
+    },
+    {
+      "id": "45",
+      "name": "Machine Man"
+    },
+    {
+      "id": "34",
+      "name": "Half Way Home"
+    },
+    {
+      "id": "66",
+      "name": "The Whole Story"
+    },
+    {
+      "id": "36",
+      "name": "Hello Little Friend"
+    },
+    {
+      "id": "50",
+      "name": "OMGWTFBBQ"
+    },
+    {
+      "id": "68",
+      "name": "Ultimate Hot Potato"
+    },
+    {
+      "id": "18",
+      "name": "Bringin' the Heat"
+    },
+    {
+      "id": "19",
+      "name": "Chill Out"
+    },
+    {
+      "id": "37",
+      "name": "Here! Catch!"
+    },
+    {
+      "id": "56",
+      "name": "Pounding the Pavement"
+    },
+    {
+      "id": "29",
+      "name": "Fist Meet Ground"
+    },
+    {
+      "id": "27",
+      "name": "Experimental Tech"
+    },
+    {
+      "id": "74",
+      "name": "Zoo Keeper"
+    },
+    {
+      "id": "26",
+      "name": "Epic Jump Quest"
+    },
+    {
+      "id": "69",
+      "name": "Walking the Dinosaur"
+    },
+    {
+      "id": "9",
+      "name": "And I Ran..."
+    },
+    {
+      "id": "40",
+      "name": "I Am Become Death"
+    },
+    {
+      "id": "3",
+      "name": "A Real Cluster...."
+    },
+    {
+      "id": "17",
+      "name": "Bow to the Boss!"
+    },
+    {
+      "id": "43",
+      "name": "Indomitable"
+    },
+    {
+      "id": "31",
+      "name": "Friend of the Raptors"
+    },
+    {
+      "id": "57",
+      "name": "Rigging the Race"
+    },
+    {
+      "id": "53",
+      "name": "Our Gift to You"
+    },
+    {
+      "id": "35",
+      "name": "Health Inspector"
+    },
+    {
+      "id": "39",
+      "name": "How It Should Be"
+    },
+    {
+      "id": "59",
+      "name": "Saints & Sensibility"
+    },
+    {
+      "id": "2",
+      "name": "...A Saint Gets a Gun"
+    },
+    {
+      "id": "20",
+      "name": "Dear Santa"
+    },
+    {
+      "id": "32",
+      "name": "Get that Kid to a Psychologist"
+    },
+    {
+      "id": "38",
+      "name": "He's Still on the Naughty List"
+    },
+    {
+      "id": "46",
+      "name": "Make a List, Check it Twice"
+    },
+    {
+      "id": "4",
+      "name": "A Very Genki Holiday"
+    },
+    {
+      "id": "5",
+      "name": "A World Without Christmas"
+    },
+    {
+      "id": "78",
+      "name": "Minty Fresh!"
+    },
+    {
+      "id": "1",
+      "name": "*BEEP* YOU, CLAWZ!"
+    },
+    {
+      "id": "61",
+      "name": "The Challenge King"
+    }
+  ]
+}

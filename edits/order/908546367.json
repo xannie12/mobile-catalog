@@ -1,0 +1,134 @@
+{
+ "name": "Songbringer",
+ "source": "TrueAchievements/XboxDB numbered 32 list; recipe REPLACEID values fix catalog mapping (ID39=pos1 Wielder, ID40=pos31 Doubler of Eleven, IDs41-52=pos2-13, ID53=pos15 Etheric, ID54=pos14 Psychedelic Wanderer, IDs55-69=pos16-30, ID70=pos32 Wizard). Ordered nanosword and first dungeon, belt dungeons in sequence with secret/crafting/kill feats interleaved, NPC and enemy-type completion, game completion variants, speedrun, permadeath, swordless permadeath, Wizard unlock-all last.",
+ "achievements": [
+  {
+   "id": "39",
+   "name": "Wielder"
+  },
+  {
+   "id": "41",
+   "name": "Explorer"
+  },
+  {
+   "id": "51",
+   "name": "Shopper"
+  },
+  {
+   "id": "40",
+   "name": "Doubler of Eleven"
+  },
+  {
+   "id": "42",
+   "name": "White Belt"
+  },
+  {
+   "id": "53",
+   "name": "Brute Enforcer"
+  },
+  {
+   "id": "60",
+   "name": "Lucid"
+  },
+  {
+   "id": "43",
+   "name": "Yellow Belt"
+  },
+  {
+   "id": "52",
+   "name": "Psychedelic Wanderer"
+  },
+  {
+   "id": "54",
+   "name": "Etheric"
+  },
+  {
+   "id": "44",
+   "name": "Orange Belt"
+  },
+  {
+   "id": "57",
+   "name": "Crafty"
+  },
+  {
+   "id": "58",
+   "name": "Simukiller"
+  },
+  {
+   "id": "45",
+   "name": "Green Belt"
+  },
+  {
+   "id": "55",
+   "name": "Friend of Durin"
+  },
+  {
+   "id": "46",
+   "name": "Blue Belt"
+  },
+  {
+   "id": "62",
+   "name": "Survivalist"
+  },
+  {
+   "id": "47",
+   "name": "Purple Belt"
+  },
+  {
+   "id": "48",
+   "name": "Red Belt"
+  },
+  {
+   "id": "49",
+   "name": "Brown Belt"
+  },
+  {
+   "id": "61",
+   "name": "Pellucid"
+  },
+  {
+   "id": "50",
+   "name": "Black Belt"
+  },
+  {
+   "id": "56",
+   "name": "Smiley Gladhander"
+  },
+  {
+   "id": "59",
+   "name": "Omnikiller"
+  },
+  {
+   "id": "65",
+   "name": "Vanquisher"
+  },
+  {
+   "id": "68",
+   "name": "Cheapskate"
+  },
+  {
+   "id": "67",
+   "name": "Journeyer"
+  },
+  {
+   "id": "66",
+   "name": "Completionist"
+  },
+  {
+   "id": "64",
+   "name": "Speedrunner"
+  },
+  {
+   "id": "63",
+   "name": "Permenant Being"
+  },
+  {
+   "id": "69",
+   "name": "Swordless Master"
+  },
+  {
+   "id": "70",
+   "name": "Wizard"
+  }
+ ]
+}

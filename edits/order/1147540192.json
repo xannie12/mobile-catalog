@@ -1,0 +1,174 @@
+{
+ "name": "Shape Up",
+ "source": "XboxDB numbered 54-achievement list; catalog 42 is base game positions 1-42 mapped to catalog IDs with slots 7/10/27 absent, recipe tokens confirm (8 push-ups, 23-25 online, 39 Piano Step, 45 Double Down). Ordered: first challenge/workout/badges, challenge feats, quest days/stars and both quest bosses with all stars, week-in-a-day and quest-under-month, ten-badge/consistency and workout badge grinds, online trio, weekly objective and Double Down, streaks 2x-24x last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Challenge Accepted"
+  },
+  {
+   "id": "33",
+   "name": "Practice Makes Perfect"
+  },
+  {
+   "id": "3",
+   "name": "I Got a Badge!"
+  },
+  {
+   "id": "5",
+   "name": "Consistency is Key"
+  },
+  {
+   "id": "35",
+   "name": "Have a Badge"
+  },
+  {
+   "id": "37",
+   "name": "Consistent Training"
+  },
+  {
+   "id": "2",
+   "name": "I Got Five on it"
+  },
+  {
+   "id": "34",
+   "name": "More Practice, More Perfect"
+  },
+  {
+   "id": "8",
+   "name": "Can't Stop the Beast!"
+  },
+  {
+   "id": "9",
+   "name": "Alien Empathy"
+  },
+  {
+   "id": "11",
+   "name": "Artful Dodger"
+  },
+  {
+   "id": "12",
+   "name": "Can't Touch This"
+  },
+  {
+   "id": "39",
+   "name": "I Could Do This All Day"
+  },
+  {
+   "id": "40",
+   "name": "Savior of the Universe!"
+  },
+  {
+   "id": "41",
+   "name": "None Shall Pass!"
+  },
+  {
+   "id": "42",
+   "name": "Supreme Skater"
+  },
+  {
+   "id": "43",
+   "name": "Super Surfer"
+  },
+  {
+   "id": "44",
+   "name": "Arctic Perfection"
+  },
+  {
+   "id": "17",
+   "name": "Putting in Work"
+  },
+  {
+   "id": "19",
+   "name": "It Was a Good Day"
+  },
+  {
+   "id": "18",
+   "name": "Consistency Equals Results"
+  },
+  {
+   "id": "20",
+   "name": "Star Power"
+  },
+  {
+   "id": "13",
+   "name": "Beat the Beat Up"
+  },
+  {
+   "id": "15",
+   "name": "Luchamania"
+  },
+  {
+   "id": "14",
+   "name": "A Star is Born"
+  },
+  {
+   "id": "16",
+   "name": "Legendary Luchador"
+  },
+  {
+   "id": "21",
+   "name": "On the Grind"
+  },
+  {
+   "id": "22",
+   "name": "Bro Do You Even Quest?"
+  },
+  {
+   "id": "4",
+   "name": "I Got Ten Badges!!"
+  },
+  {
+   "id": "6",
+   "name": "Like Clockwork"
+  },
+  {
+   "id": "36",
+   "name": "So Many Badges!"
+  },
+  {
+   "id": "38",
+   "name": "All the Training!!"
+  },
+  {
+   "id": "23",
+   "name": "Friendly Competition"
+  },
+  {
+   "id": "24",
+   "name": "Throwing down the Gauntlet"
+  },
+  {
+   "id": "25",
+   "name": "Gimme All the Bolts"
+  },
+  {
+   "id": "26",
+   "name": "Objective Completed"
+  },
+  {
+   "id": "45",
+   "name": "Double Down"
+  },
+  {
+   "id": "28",
+   "name": "2x Streak!"
+  },
+  {
+   "id": "29",
+   "name": "4x Streak!!"
+  },
+  {
+   "id": "30",
+   "name": "8x Streak!!!"
+  },
+  {
+   "id": "31",
+   "name": "16x Streak!!!"
+  },
+  {
+   "id": "32",
+   "name": "How Winning is Done"
+  }
+ ]
+}

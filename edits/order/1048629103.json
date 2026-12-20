@@ -1,0 +1,110 @@
+{
+ "name": "Stikbold! A Dodgeball Adventure",
+ "source": "XboxDB numbered 26 list zipped to catalog IDs 1-26 (recipe Achievement000-025). Ordered story levels with all daisies in progression, versus feats interleaved, Finally Finals difficulty tiers ascending, all characters unlocked, catch and stinger counters last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Warming Up"
+  },
+  {
+   "id": "2",
+   "name": "A Shady Fellowship"
+  },
+  {
+   "id": "17",
+   "name": "Home Game"
+  },
+  {
+   "id": "21",
+   "name": "IMBA"
+  },
+  {
+   "id": "3",
+   "name": "A Sweet Ride"
+  },
+  {
+   "id": "16",
+   "name": "Sausage Feast"
+  },
+  {
+   "id": "4",
+   "name": "Beached Bikers"
+  },
+  {
+   "id": "18",
+   "name": "Airborne"
+  },
+  {
+   "id": "15",
+   "name": "Pacifist"
+  },
+  {
+   "id": "5",
+   "name": "Legend, Schmegend!"
+  },
+  {
+   "id": "6",
+   "name": "Blind Redemption"
+  },
+  {
+   "id": "19",
+   "name": "Ridiculous Fishing"
+  },
+  {
+   "id": "22",
+   "name": "Keep it Reel"
+  },
+  {
+   "id": "7",
+   "name": "Whale Sign"
+  },
+  {
+   "id": "8",
+   "name": "Lord of Darkness"
+  },
+  {
+   "id": "9",
+   "name": "Unexpected Reunion"
+  },
+  {
+   "id": "10",
+   "name": "Something’s cooking"
+  },
+  {
+   "id": "11",
+   "name": "Finally Finals"
+  },
+  {
+   "id": "12",
+   "name": "Prodigies"
+  },
+  {
+   "id": "23",
+   "name": "Adventurer"
+  },
+  {
+   "id": "13",
+   "name": "Superstars"
+  },
+  {
+   "id": "20",
+   "name": "Hard Knocks"
+  },
+  {
+   "id": "25",
+   "name": "Untouchable"
+  },
+  {
+   "id": "26",
+   "name": "Critical Hit"
+  },
+  {
+   "id": "14",
+   "name": "Hall of Famers"
+  },
+  {
+   "id": "24",
+   "name": "Completionist"
+  }
+ ]
+}

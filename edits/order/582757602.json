@@ -1,0 +1,54 @@
+{
+ "name": "Tennis in the Face",
+ "source": "TrueAchievements 12-achievement list zipped to catalog IDs 1-12. Ordered first-serve and sparing-bounces feats, first-district extra balls, single-serve score/headshot/glass/vending/briefcase feats, Explodz and 100 bounces, defeat 10tons crew, main-menu 1,000,000 points last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Serves Them Right"
+  },
+  {
+   "id": 2,
+   "name": "Sparing Bounces"
+  },
+  {
+   "id": 3,
+   "name": "Ball Saver"
+  },
+  {
+   "id": 4,
+   "name": "25k"
+  },
+  {
+   "id": 5,
+   "name": "Tennis In The Face"
+  },
+  {
+   "id": 8,
+   "name": "Glass Destroyer"
+  },
+  {
+   "id": 10,
+   "name": "Vending Champion"
+  },
+  {
+   "id": 12,
+   "name": "Cash Cow"
+  },
+  {
+   "id": 7,
+   "name": "Explodz Junkie"
+  },
+  {
+   "id": 6,
+   "name": "100 Bounces"
+  },
+  {
+   "id": 11,
+   "name": "10tons Defeater"
+  },
+  {
+   "id": 9,
+   "name": "Main Menu Enthusiast"
+  }
+ ]
+}

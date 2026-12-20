@@ -1,0 +1,158 @@
+{
+ "name": "Styx: Shards of Darkness",
+ "source": "TrueAchievements/XboxDB 38-achievement list (counts match catalog) zipped in list order to sorted catalog IDs 52-86,89-91; secret slots 10/15/26/31 = Revenge/Golden Gob/The Unseen Gob is the Deadliest/A Taste of Gob per TA. Ordered introduction and early stealth feats, Missions 1-9 in story order with insignia/craft/clone counters interleaved, gold-insignia feats, all skills and all-insignias completion, Goblin Master last.",
+ "achievements": [
+  {
+   "id": 52,
+   "name": "Slowly but surely?"
+  },
+  {
+   "id": 64,
+   "name": "Morpheus' Blade"
+  },
+  {
+   "id": 53,
+   "name": "The Mysterious Scepter"
+  },
+  {
+   "id": 68,
+   "name": "A Rat Life"
+  },
+  {
+   "id": 69,
+   "name": "Pickpocket King"
+  },
+  {
+   "id": 54,
+   "name": "Welcome to Korrangar"
+  },
+  {
+   "id": 71,
+   "name": "Untouched"
+  },
+  {
+   "id": 76,
+   "name": "Rehab"
+  },
+  {
+   "id": 73,
+   "name": "Did you see something?"
+  },
+  {
+   "id": 75,
+   "name": "Sensitive Gob"
+  },
+  {
+   "id": 55,
+   "name": "A Handsome Gift"
+  },
+  {
+   "id": 86,
+   "name": "Goblin Farmer"
+  },
+  {
+   "id": 67,
+   "name": "Fugitive"
+  },
+  {
+   "id": 56,
+   "name": "Weapon of Choice"
+  },
+  {
+   "id": 65,
+   "name": "Master Alchemist"
+  },
+  {
+   "id": 57,
+   "name": "Desertion"
+  },
+  {
+   "id": 62,
+   "name": "The Professional"
+  },
+  {
+   "id": 63,
+   "name": "This. Is. THOBEN!!"
+  },
+  {
+   "id": 58,
+   "name": "Crime and Prejudice"
+  },
+  {
+   "id": 78,
+   "name": "Phoenix"
+  },
+  {
+   "id": 80,
+   "name": "Lamb of Gob"
+  },
+  {
+   "id": 59,
+   "name": "The Seed of Discord"
+  },
+  {
+   "id": 77,
+   "name": "The Unseen Gob is the Deadliest"
+  },
+  {
+   "id": 81,
+   "name": "The Gob in a Box"
+  },
+  {
+   "id": 60,
+   "name": "Dr. Boom!"
+  },
+  {
+   "id": 82,
+   "name": "A Taste of Gob"
+  },
+  {
+   "id": 83,
+   "name": "Acidification"
+  },
+  {
+   "id": 85,
+   "name": "It's time for soup"
+  },
+  {
+   "id": 84,
+   "name": "My precious…"
+  },
+  {
+   "id": 79,
+   "name": "Devoted Servants"
+  },
+  {
+   "id": 61,
+   "name": "Revenge"
+  },
+  {
+   "id": 89,
+   "name": "Trigonal Elven System"
+  },
+  {
+   "id": 72,
+   "name": "Ace of Scrap!"
+  },
+  {
+   "id": 74,
+   "name": "An athlete through and through"
+  },
+  {
+   "id": 66,
+   "name": "Golden Gob"
+  },
+  {
+   "id": 90,
+   "name": "Oh My Gob!"
+  },
+  {
+   "id": 70,
+   "name": "All Along The Gobtower"
+  },
+  {
+   "id": 91,
+   "name": "Goblin Master"
+  }
+ ]
+}

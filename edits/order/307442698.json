@@ -1,0 +1,66 @@
+{
+ "name": "The Turing Test",
+ "source": "TrueAchievements 15-achievement list mapped to catalog IDs 8-22 by recipe tokens (chapters 1-7, game completion, optional rooms 1-7). Ordered chapters 1-7 with each optional room in its chapter, game completion last.",
+ "achievements": [
+  {
+   "id": 8,
+   "name": "Complete Chapter One"
+  },
+  {
+   "id": 16,
+   "name": "This is a Lock"
+  },
+  {
+   "id": 9,
+   "name": "Complete Chapter Two"
+  },
+  {
+   "id": 17,
+   "name": "A Polite Conversation"
+  },
+  {
+   "id": 10,
+   "name": "Complete Chapter Three"
+  },
+  {
+   "id": 18,
+   "name": "The Universe's Machine Epsilon"
+  },
+  {
+   "id": 11,
+   "name": "Complete Chapter Four"
+  },
+  {
+   "id": 19,
+   "name": "Algorithmic Composition"
+  },
+  {
+   "id": 12,
+   "name": "Complete Chapter Five"
+  },
+  {
+   "id": 20,
+   "name": "The Chinese Room"
+  },
+  {
+   "id": 13,
+   "name": "Complete Chapter Six"
+  },
+  {
+   "id": 21,
+   "name": "Boolean Logic"
+  },
+  {
+   "id": 14,
+   "name": "Complete Chapter Seven"
+  },
+  {
+   "id": 22,
+   "name": "Thinking Outside of the Box"
+  },
+  {
+   "id": 15,
+   "name": "Complete The Game"
+  }
+ ]
+}

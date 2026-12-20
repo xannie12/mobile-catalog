@@ -1,0 +1,146 @@
+{
+ "name": "Squid Hero for Kinect",
+ "source": "TrueAchievements canonical 35 list mapped to catalog IDs 1-28 and 34-40; recipe event tokens confirm (ChunkBroken tiers, LongShot/SuperLongShot tiers, ComboArtist/Combonator/MayhemMaker/ArtfulDodger/KaBoomBoom/AnimalFriend, DefeatBoss1-5, RoboGone, MadHatter, Turbo tiers, level specials, WorldsRichestSquid, BetterWithFriends, Awesome/ColorMaster, TreasureChest1-5). Ordered two-player and color feats, treasure chests and no-life-loss bosses by world, chunk/long-shot/combo counters ascending, all hats and gold, final boss feats last.",
+ "achievements": [
+  {
+   "id": "28",
+   "name": "Better With Friends"
+  },
+  {
+   "id": "34",
+   "name": "Maker of Matches"
+  },
+  {
+   "id": "36",
+   "name": "Caribbean Treasure Hunter"
+  },
+  {
+   "id": "21",
+   "name": "Turbo!"
+  },
+  {
+   "id": "8",
+   "name": "Combo Artist"
+  },
+  {
+   "id": "9",
+   "name": "Combonator"
+  },
+  {
+   "id": "12",
+   "name": "Ka-Boom-Boom"
+  },
+  {
+   "id": "14",
+   "name": "Snapped"
+  },
+  {
+   "id": "37",
+   "name": "Sewer Treasure Hunter"
+  },
+  {
+   "id": "23",
+   "name": "Mines Down the Drain"
+  },
+  {
+   "id": "15",
+   "name": "Chomped"
+  },
+  {
+   "id": "1",
+   "name": "Ice Crusher"
+  },
+  {
+   "id": "4",
+   "name": "Good Aim"
+  },
+  {
+   "id": "6",
+   "name": "Eagle Eye"
+  },
+  {
+   "id": "38",
+   "name": "Grand Canyon Treasure Hunter"
+  },
+  {
+   "id": "24",
+   "name": "Turbo Reflexes"
+  },
+  {
+   "id": "16",
+   "name": "Snapped Redux"
+  },
+  {
+   "id": "39",
+   "name": "European Treasure Hunter"
+  },
+  {
+   "id": "25",
+   "name": "Color Me Impressed"
+  },
+  {
+   "id": "17",
+   "name": "Chomped Redux"
+  },
+  {
+   "id": "40",
+   "name": "Canadian Treasure Hunter"
+  },
+  {
+   "id": "26",
+   "name": "Nice Ice Mines"
+  },
+  {
+   "id": "18",
+   "name": "Croaked"
+  },
+  {
+   "id": "19",
+   "name": "Robo-Gone"
+  },
+  {
+   "id": "10",
+   "name": "Mayhem Maker"
+  },
+  {
+   "id": "11",
+   "name": "Artful Dodger"
+  },
+  {
+   "id": "13",
+   "name": "Animal Friend"
+  },
+  {
+   "id": "35",
+   "name": "Color Master"
+  },
+  {
+   "id": "2",
+   "name": "Master Ice Crusher"
+  },
+  {
+   "id": "5",
+   "name": "Practice Makes Perfect"
+  },
+  {
+   "id": "22",
+   "name": "Rocketeer"
+  },
+  {
+   "id": "27",
+   "name": "World's Richest Squid"
+  },
+  {
+   "id": "20",
+   "name": "Mad Hatter"
+  },
+  {
+   "id": "7",
+   "name": "Sharpshooter"
+  },
+  {
+   "id": "3",
+   "name": "Ice Crusher Extraordinaire"
+  }
+ ]
+}

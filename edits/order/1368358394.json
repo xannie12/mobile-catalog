@@ -1,0 +1,138 @@
+{
+ "name": "Soda Drinker Pro",
+ "source": "TrueAchievements/XboxDB 34 list; catalog has 33 (IDs 2,4-35), excluding One Fine Beverage. Recipe events confirm mapping: ID2 SectionEnd SectionId1=Level 1, ID7/10/11/12 SectionEnd 10/60/90/102, ID8 ItemAcquired x1000=Bonus Soda Master, ID6 ItemAcquired=first bonus soda, ID31/34 ItemAcquired=guidebook/collects. Ordered start and Level 1, sip feats, level milestones 10/60/90 and completion, level-specific secrets, guidebook/collects/bonus-soda grinds, midnight and hour-long feats, Party Time last.",
+ "achievements": [
+  {
+   "id": "5",
+   "name": "Start Sipping"
+  },
+  {
+   "id": "2",
+   "name": "Effervescent Sipper"
+  },
+  {
+   "id": "6",
+   "name": "Your Cup Runneth Over"
+  },
+  {
+   "id": "17",
+   "name": "The Thirst is Real"
+  },
+  {
+   "id": "19",
+   "name": "360 No scope soda sip"
+  },
+  {
+   "id": "20",
+   "name": "Ansipipation"
+  },
+  {
+   "id": "4",
+   "name": "2001 A Sip Odyssey"
+  },
+  {
+   "id": "7",
+   "name": "Effervescent Burper"
+  },
+  {
+   "id": "21",
+   "name": "S.K.A.T.E."
+  },
+  {
+   "id": "22",
+   "name": "Sip and slide"
+  },
+  {
+   "id": "23",
+   "name": "1 Point"
+  },
+  {
+   "id": "24",
+   "name": "Another point"
+  },
+  {
+   "id": "25",
+   "name": "Xtreem Friendship!"
+  },
+  {
+   "id": "26",
+   "name": "Pizza Time!"
+  },
+  {
+   "id": "27",
+   "name": "Say Cheese (or Soda)"
+  },
+  {
+   "id": "28",
+   "name": "Find a friend in the maze"
+  },
+  {
+   "id": "29",
+   "name": "Earl's Soda Strike"
+  },
+  {
+   "id": "30",
+   "name": "8 legs can hold 8 cups"
+  },
+  {
+   "id": "33",
+   "name": "Stoke the fire"
+  },
+  {
+   "id": "16",
+   "name": "Old Man Soda"
+  },
+  {
+   "id": "15",
+   "name": "Sip, Don't Slurp"
+  },
+  {
+   "id": "13",
+   "name": "BL4CK and S1LV3R"
+  },
+  {
+   "id": "10",
+   "name": "Effervescent Ingurgitater"
+  },
+  {
+   "id": "11",
+   "name": "Effervescent Imbiber"
+  },
+  {
+   "id": "12",
+   "name": "I Am Soda!"
+  },
+  {
+   "id": "9",
+   "name": "Life without soda isn't worth living"
+  },
+  {
+   "id": "31",
+   "name": "Your first guidebook"
+  },
+  {
+   "id": "32",
+   "name": "Your finished guidebook"
+  },
+  {
+   "id": "34",
+   "name": "Collects Collects Collects"
+  },
+  {
+   "id": "8",
+   "name": "Bonus Soda Master"
+  },
+  {
+   "id": "14",
+   "name": "Midnight Soda"
+  },
+  {
+   "id": "18",
+   "name": "Oh So Parched"
+  },
+  {
+   "id": "35",
+   "name": "Party Time!"
+  }
+ ]
+}

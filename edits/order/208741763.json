@@ -1,0 +1,58 @@
+{
+ "name": "SUBJECT 13",
+ "source": "TrueAchievements/XboxDB 13-achievement list zipped to catalog IDs 1-13 (secret chapter slots 2-4 = Some fresh air?/Are you lost?/Revelation? per TA). Ordered first testimony and chapters 1-4 with testimony tiers and monkeys enigma, ending choices, then final-puzzle timer, no-skip and no-help challenge runs last.",
+ "achievements": [
+  {
+   "id": 5,
+   "name": "So, what is it?"
+  },
+  {
+   "id": 1,
+   "name": "The start"
+  },
+  {
+   "id": 2,
+   "name": "Some fresh air?"
+  },
+  {
+   "id": 6,
+   "name": "Informed Subject"
+  },
+  {
+   "id": 3,
+   "name": "Are you lost?"
+  },
+  {
+   "id": 13,
+   "name": "Did you say monkey business?"
+  },
+  {
+   "id": 4,
+   "name": "Revelation?"
+  },
+  {
+   "id": 7,
+   "name": "You know everything"
+  },
+  {
+   "id": 9,
+   "name": "I'm a liar"
+  },
+  {
+   "id": 10,
+   "name": "Desperate Subject"
+  },
+  {
+   "id": 12,
+   "name": "Cold-blooded Subject"
+  },
+  {
+   "id": 11,
+   "name": "Incorruptible Subject"
+  },
+  {
+   "id": 8,
+   "name": "The best Subject"
+  }
+ ]
+}

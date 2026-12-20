@@ -1,0 +1,110 @@
+{
+ "name": "Tachyon Project",
+ "source": "TrueAchievements 26-achievement list mapped to catalog IDs 1-12,14-27 (ID 13 absent); recipe tokens confirm 11 Bullfighter, 16 Shield Bearer, 21 bomb kills, 25 Snake, 26 Smasher, 27 Constructor. Ordered Levels 1-10 in progression with enemy-type and kill tiers interleaved, weapon 2500-kill grinds, 10000 kills and 10,000,000 points last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Level 1 Completed"
+  },
+  {
+   "id": 14,
+   "name": "Butcher"
+  },
+  {
+   "id": 2,
+   "name": "Level 2 Complete"
+  },
+  {
+   "id": 11,
+   "name": "Bullfighter"
+  },
+  {
+   "id": 16,
+   "name": "Shield Breaker"
+  },
+  {
+   "id": 3,
+   "name": "Level 3 Complete"
+  },
+  {
+   "id": 25,
+   "name": "Snakes!"
+  },
+  {
+   "id": 4,
+   "name": "Level 4 Complete"
+  },
+  {
+   "id": 15,
+   "name": "Slayer"
+  },
+  {
+   "id": 5,
+   "name": "Level 5 Complete"
+  },
+  {
+   "id": 27,
+   "name": "Garbage Collector"
+  },
+  {
+   "id": 6,
+   "name": "Level 6 Complete"
+  },
+  {
+   "id": 17,
+   "name": "Bullet Hell"
+  },
+  {
+   "id": 7,
+   "name": "Level 7 Complete"
+  },
+  {
+   "id": 26,
+   "name": "Heavy Duty"
+  },
+  {
+   "id": 8,
+   "name": "Level 8 Complete"
+  },
+  {
+   "id": 23,
+   "name": "Millionaire"
+  },
+  {
+   "id": 9,
+   "name": "Level 9 Complete"
+  },
+  {
+   "id": 10,
+   "name": "Level 10 Complete"
+  },
+  {
+   "id": 18,
+   "name": "Mr Gunner"
+  },
+  {
+   "id": 19,
+   "name": "Shotgun Lover"
+  },
+  {
+   "id": 20,
+   "name": "Missiles Everywhere"
+  },
+  {
+   "id": 21,
+   "name": "Bomber"
+  },
+  {
+   "id": 22,
+   "name": "Sniper"
+  },
+  {
+   "id": 12,
+   "name": "Mass Murderer"
+  },
+  {
+   "id": 24,
+   "name": "Multi-Millionaire"
+  }
+ ]
+}

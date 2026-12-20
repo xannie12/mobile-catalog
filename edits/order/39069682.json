@@ -1,0 +1,86 @@
+{
+ "name": "The Jackbox Party Pack 2",
+ "source": "TrueAchievements 20-achievement list; catalog IDs 1-20 each verified by recipe tokens naming the game and feat. Ordered setup/player-count/custom/secret-word feats first, then single-round feats, win/perfect feats, and streak, grind and hardest feats last.",
+ "achievements": [
+  {
+   "id": 12,
+   "name": "Bidiots: Six for Money"
+  },
+  {
+   "id": 2,
+   "name": "Fibbage 2: Eight Isn't Enough"
+  },
+  {
+   "id": 6,
+   "name": "Quiplash XL: Jinx Jinx"
+  },
+  {
+   "id": 8,
+   "name": "Quiplash XL: Pork Pants"
+  },
+  {
+   "id": 7,
+   "name": "Quiplash XL: Back Talk"
+  },
+  {
+   "id": 1,
+   "name": "Fibbage 2: True Lies"
+  },
+  {
+   "id": 4,
+   "name": "Fibbage 2: Fire the Writers"
+  },
+  {
+   "id": 3,
+   "name": "Fibbage 2: Lord of the Lies"
+  },
+  {
+   "id": 5,
+   "name": "Quiplash XL: Quip Tease"
+  },
+  {
+   "id": 14,
+   "name": "Earwax: Sound Body"
+  },
+  {
+   "id": 16,
+   "name": "Earwax: Yada Yada"
+  },
+  {
+   "id": 15,
+   "name": "Earwax: Bodily Malfunction"
+  },
+  {
+   "id": 13,
+   "name": "Earwax: Aural Surgeon"
+  },
+  {
+   "id": 11,
+   "name": "Bidiots: Bid Business"
+  },
+  {
+   "id": 10,
+   "name": "Bidiots: Art of the Screw"
+  },
+  {
+   "id": 9,
+   "name": "Bidiots: Shark Bait"
+  },
+  {
+   "id": 17,
+   "name": "Bomb Corp.: Jewel of the File"
+  },
+  {
+   "id": 18,
+   "name": "Bomb Corp.: Java Well Done"
+  },
+  {
+   "id": 19,
+   "name": "Bomb Corp.: UFOB/GYN"
+  },
+  {
+   "id": 20,
+   "name": "Bomb Corp.: Grinders Keepers"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "name": "Sleeping Dogs™ Definitive Edition",
+ "source": "Recipe Ach_ event names fix IDs 1-59, exact names/descriptions from TrueAchievements 59 list. Ordered story opening and early feats, Face/completion tiers ascending, cases/favors/events/clubs/races, scavenger and collectible cleanup, story finale, silver/gold stat tiers, Nightmare in North Point and Year of the Snake DLC, evidence collectibles, Chief Inspector 100% last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "In With the Gang"
+  },
+  {
+   "id": "8",
+   "name": "Fashion Statement"
+  },
+  {
+   "id": "5",
+   "name": "Minor Face"
+  },
+  {
+   "id": "12",
+   "name": "Man Around Town"
+  },
+  {
+   "id": "13",
+   "name": "Foodie"
+  },
+  {
+   "id": "9",
+   "name": "Stuntman"
+  },
+  {
+   "id": "14",
+   "name": "Environmentalist"
+  },
+  {
+   "id": "10",
+   "name": "A Slap in the Face"
+  },
+  {
+   "id": "19",
+   "name": "Tourist"
+  },
+  {
+   "id": "47",
+   "name": "Rookie"
+  },
+  {
+   "id": "11",
+   "name": "Take A Bite Out Of Crime"
+  },
+  {
+   "id": "2",
+   "name": "That'll Show 'em"
+  },
+  {
+   "id": "6",
+   "name": "Gaining Face"
+  },
+  {
+   "id": "16",
+   "name": "Safe Driver"
+  },
+  {
+   "id": "15",
+   "name": "Gadgetman"
+  },
+  {
+   "id": "18",
+   "name": "Whatever's Handy"
+  },
+  {
+   "id": "40",
+   "name": "Slight Silver"
+  },
+  {
+   "id": "43",
+   "name": "Strike Gold"
+  },
+  {
+   "id": "48",
+   "name": "Officer"
+  },
+  {
+   "id": "25",
+   "name": "Event Driven"
+  },
+  {
+   "id": "17",
+   "name": "Gun Nut"
+  },
+  {
+   "id": "22",
+   "name": "Sharpshooter"
+  },
+  {
+   "id": "21",
+   "name": "Kleptomaniac"
+  },
+  {
+   "id": "3",
+   "name": "A Big Betrayal"
+  },
+  {
+   "id": "7",
+   "name": "Great Face"
+  },
+  {
+   "id": "41",
+   "name": "Substantial Silver"
+  },
+  {
+   "id": "44",
+   "name": "Gold Rush"
+  },
+  {
+   "id": "49",
+   "name": "Detective"
+  },
+  {
+   "id": "23",
+   "name": "Case Closed"
+  },
+  {
+   "id": "24",
+   "name": "Mr. Nice Guy"
+  },
+  {
+   "id": "26",
+   "name": "Event Planner"
+  },
+  {
+   "id": "27",
+   "name": "Martial Law"
+  },
+  {
+   "id": "28",
+   "name": "Wei of the Road"
+  },
+  {
+   "id": "29",
+   "name": "Ultimate Fighter"
+  },
+  {
+   "id": "30",
+   "name": "Super Cop"
+  },
+  {
+   "id": "31",
+   "name": "North Point Scavenger"
+  },
+  {
+   "id": "32",
+   "name": "Central Scavenger"
+  },
+  {
+   "id": "33",
+   "name": "West End Scavenger"
+  },
+  {
+   "id": "34",
+   "name": "Bounty Hunter"
+  },
+  {
+   "id": "35",
+   "name": "Karaoke Superstar"
+  },
+  {
+   "id": "36",
+   "name": "Hong Kong Super Hacker"
+  },
+  {
+   "id": "38",
+   "name": "Spiritual Healing"
+  },
+  {
+   "id": "20",
+   "name": "Infowlable"
+  },
+  {
+   "id": "37",
+   "name": "Fashion Victim"
+  },
+  {
+   "id": "39",
+   "name": "Auto Enthusiast"
+  },
+  {
+   "id": "4",
+   "name": "Big Smiles All Around"
+  },
+  {
+   "id": "42",
+   "name": "Solid Silver"
+  },
+  {
+   "id": "45",
+   "name": "Golden Touch"
+  },
+  {
+   "id": "46",
+   "name": "Pure Gold"
+  },
+  {
+   "id": "51",
+   "name": "Pet Cemetery"
+  },
+  {
+   "id": "52",
+   "name": "I Can Haz Banishment"
+  },
+  {
+   "id": "53",
+   "name": "Ghosts and Stuff"
+  },
+  {
+   "id": "55",
+   "name": "Hell Money"
+  },
+  {
+   "id": "54",
+   "name": "Cursed Gold"
+  },
+  {
+   "id": "56",
+   "name": "Bomb Squad"
+  },
+  {
+   "id": "57",
+   "name": "Cult Master"
+  },
+  {
+   "id": "58",
+   "name": "Hong Kong’s Finest"
+  },
+  {
+   "id": "59",
+   "name": "Goodie Monster"
+  },
+  {
+   "id": "50",
+   "name": "Chief Inspector"
+  }
+ ]
+}

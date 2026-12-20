@@ -1,0 +1,110 @@
+{
+ "name": "The Golf Club 2™",
+ "source": "TrueAchievements 26-achievement list mapped to catalog IDs 3-21,23-29, each verified by recipe token name. Ordered practice feats, first round and social/society feats, ferret feats and Lee challenge, career season/level 5, Tour-club par and scratch handicap, Hard event/season wins, career level 10, course challenges on one course, 99 unlocks, millionaire, +10 handicap, ace, 250 challenges, 250-yard hole-in-one last.",
+ "achievements": [
+  {
+   "id": 11,
+   "name": "Bucket o' Balls"
+  },
+  {
+   "id": 13,
+   "name": "Chipping Connoisseur"
+  },
+  {
+   "id": 14,
+   "name": "Putt-Putt... and Putt and Putt…"
+  },
+  {
+   "id": 3,
+   "name": "Amateur Golfer"
+  },
+  {
+   "id": 6,
+   "name": "Golf Buddy"
+  },
+  {
+   "id": 7,
+   "name": "Playing Favorites"
+  },
+  {
+   "id": 29,
+   "name": "Participation Medal"
+  },
+  {
+   "id": 21,
+   "name": "Team Player"
+  },
+  {
+   "id": 4,
+   "name": "I'll Take That…"
+  },
+  {
+   "id": 5,
+   "name": "Ferret"
+  },
+  {
+   "id": 9,
+   "name": "Golden Ferret"
+  },
+  {
+   "id": 20,
+   "name": "You Have Selected No"
+  },
+  {
+   "id": 12,
+   "name": "Inaugural Season"
+  },
+  {
+   "id": 23,
+   "name": "Career Pro"
+  },
+  {
+   "id": 19,
+   "name": "Tour Par"
+  },
+  {
+   "id": 16,
+   "name": "Scratch Golfer"
+  },
+  {
+   "id": 26,
+   "name": "Event Champion"
+  },
+  {
+   "id": 25,
+   "name": "Season Champion"
+  },
+  {
+   "id": 24,
+   "name": "Career Veteran"
+  },
+  {
+   "id": 27,
+   "name": "Back of My Hand"
+  },
+  {
+   "id": 15,
+   "name": "Dressed To The Nines"
+  },
+  {
+   "id": 18,
+   "name": "Millionaire"
+  },
+  {
+   "id": 17,
+   "name": "Plus Ten"
+  },
+  {
+   "id": 8,
+   "name": "Ace"
+  },
+  {
+   "id": 28,
+   "name": "Challenge Hunter"
+  },
+  {
+   "id": 10,
+   "name": "Super Ace"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "name": "Styx: Master of Shadows",
+ "source": "TrueAchievements 33 list mapped to catalog IDs 1-33; recipe ACH_/STAT_ tokens and thresholds name each ID (AirKill, UsedAmber 20, ChandeliersRain, CreatedClones 30, KilledClones 15, CoopKill, CoverKill, CunningGoblin, Cupidity, TurnedOffTorches 30, SilentKills 50, Fearless, LastChanceWon 20, Music, Methodical, MischievousGobelin, MissionFinished0-7, UnlockedDoors 20, Pickpockets 15, SeasonedGobelin, SelfConceit, KnifeKills 40, KilledEnemies 200, TowerGhost, ToxicSaliva, ViciousGobelin). Ordered introduction and missions 1-7 with kill/clone/stealth feats interleaved, counters ascending, all treasures and skills, Shadow insignia every mission last.",
+ "achievements": [
+  {
+   "id": "17",
+   "name": "Reminiscences"
+  },
+  {
+   "id": "1",
+   "name": "Goblin-tossing"
+  },
+  {
+   "id": "7",
+   "name": "Wrong turn"
+  },
+  {
+   "id": "18",
+   "name": "Akenash's Atrium"
+  },
+  {
+   "id": "32",
+   "name": "Indigestion"
+  },
+  {
+   "id": "3",
+   "name": "Watch out below!"
+  },
+  {
+   "id": "15",
+   "name": "Tidy up your room!"
+  },
+  {
+   "id": "19",
+   "name": "Master key"
+  },
+  {
+   "id": "10",
+   "name": "Born in the shadow"
+  },
+  {
+   "id": "26",
+   "name": "Sticky-fingered"
+  },
+  {
+   "id": "20",
+   "name": "Deliverance"
+  },
+  {
+   "id": "14",
+   "name": "Music Lover"
+  },
+  {
+   "id": "21",
+   "name": "The creator"
+  },
+  {
+   "id": "6",
+   "name": "Dodge this"
+  },
+  {
+   "id": "16",
+   "name": "Suicide mission"
+  },
+  {
+   "id": "8",
+   "name": "Goblin snack"
+  },
+  {
+   "id": "22",
+   "name": "The architect"
+  },
+  {
+   "id": "28",
+   "name": "Pretentious"
+  },
+  {
+   "id": "2",
+   "name": "Unquenched thirst"
+  },
+  {
+   "id": "4",
+   "name": "Army of clones"
+  },
+  {
+   "id": "5",
+   "name": "Expendable"
+  },
+  {
+   "id": "23",
+   "name": "Conflagration"
+  },
+  {
+   "id": "25",
+   "name": "Passkey"
+  },
+  {
+   "id": "12",
+   "name": "Dose of his own medicine"
+  },
+  {
+   "id": "13",
+   "name": "Outstanding duelist"
+  },
+  {
+   "id": "29",
+   "name": "Sharpshooter"
+  },
+  {
+   "id": "24",
+   "name": "Renaissance"
+  },
+  {
+   "id": "11",
+   "name": "Sudden silence…"
+  },
+  {
+   "id": "30",
+   "name": "Serial killer"
+  },
+  {
+   "id": "9",
+   "name": "My precious"
+  },
+  {
+   "id": "27",
+   "name": "Great power..."
+  },
+  {
+   "id": "33",
+   "name": "Like looking through a wall"
+  },
+  {
+   "id": "31",
+   "name": "Unseen, unknown"
+  }
+ ]
+}

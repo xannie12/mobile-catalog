@@ -1,0 +1,178 @@
+{
+ "name": "Saints Row: Gat out of Hell",
+ "source": "XboxDB 45-achievement list; catalog recipe AchievementName tokens fix each ID (catalog 43 excludes Plague of Gat and Twenty-Twenty Vision). Ordered: first powers/upgrade and lava feats, soul clusters and flight basics, vehicle/diversion feats, weapon/power kill counters, Arch Dukes and district takeover, barnstorming/power upgrades/deadly weapons, character/co-op time, beat game, tomes, all clusters, flight distance, 100% takeover, all challenges last.",
+ "achievements": [
+  {
+   "id": "12",
+   "name": "Fallen Angel"
+  },
+  {
+   "id": "23",
+   "name": "Level One Demon"
+  },
+  {
+   "id": "11",
+   "name": "Extra Crispy"
+  },
+  {
+   "id": "25",
+   "name": "Out of the Frying Pan"
+  },
+  {
+   "id": "37",
+   "name": "Soft Shoe"
+  },
+  {
+   "id": "8",
+   "name": "Cluster Luck"
+  },
+  {
+   "id": "39",
+   "name": "Soul in One"
+  },
+  {
+   "id": "20",
+   "name": "Hell Buoy"
+  },
+  {
+   "id": "45",
+   "name": "The Wings of Angels"
+  },
+  {
+   "id": "47",
+   "name": "Transcontinental"
+  },
+  {
+   "id": "30",
+   "name": "Raise the Roof"
+  },
+  {
+   "id": "22",
+   "name": "Let's Bounce"
+  },
+  {
+   "id": "17",
+   "name": "Gnarly Wave"
+  },
+  {
+   "id": "5",
+   "name": "Are You Crazy?"
+  },
+  {
+   "id": "31",
+   "name": "Saints' Creed"
+  },
+  {
+   "id": "34",
+   "name": "Shooting Star"
+  },
+  {
+   "id": "10",
+   "name": "Epic Flight Quest"
+  },
+  {
+   "id": "42",
+   "name": "The Devil's Dues"
+  },
+  {
+   "id": "2",
+   "name": "...My Dear Watson"
+  },
+  {
+   "id": "15",
+   "name": "Footprints in the Sand"
+  },
+  {
+   "id": "16",
+   "name": "Get Stoned"
+  },
+  {
+   "id": "26",
+   "name": "Oxymoronic"
+  },
+  {
+   "id": "28",
+   "name": "Purple Demons"
+  },
+  {
+   "id": "21",
+   "name": "Imp-fanticide"
+  },
+  {
+   "id": "24",
+   "name": "Nailed It"
+  },
+  {
+   "id": "35",
+   "name": "Shut Your Eyes"
+  },
+  {
+   "id": "36",
+   "name": "Sloth Love Chunk"
+  },
+  {
+   "id": "29",
+   "name": "Put Up Your Dukes"
+  },
+  {
+   "id": "18",
+   "name": "Hazardous Dukes"
+  },
+  {
+   "id": "46",
+   "name": "Top Gunner"
+  },
+  {
+   "id": "40",
+   "name": "Terminal Hog"
+  },
+  {
+   "id": "19",
+   "name": "H-E..."
+  },
+  {
+   "id": "6",
+   "name": "Barn Burner"
+  },
+  {
+   "id": "13",
+   "name": "Fell from Heaven"
+  },
+  {
+   "id": "44",
+   "name": "The Seven Deadly Weapons"
+  },
+  {
+   "id": "33",
+   "name": "Seraphim and Cherubim"
+  },
+  {
+   "id": "9",
+   "name": "Double Trouble"
+  },
+  {
+   "id": "32",
+   "name": "Satan Punchers"
+  },
+  {
+   "id": "41",
+   "name": "The Book of More, Man"
+  },
+  {
+   "id": "38",
+   "name": "Soul Drain"
+  },
+  {
+   "id": "14",
+   "name": "Fly, You Fools"
+  },
+  {
+   "id": "1",
+   "name": "...Double-Hockey-Sticks"
+  },
+  {
+   "id": "43",
+   "name": "The King of Hell"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "name": "STAR WARS Battlefront II",
+ "source": "XboxAchievements/TrueAchievements canonical 43 list (base 40 + Resurrection DLC 3) mapped via recipe AchievementId ach01-ach43 to catalog IDs 13-61 with gaps. Ordered campaign missions in story order with campaign feats, Arcade and Battle Scenarios, multiplayer mode wins and hero feats, class/ship counters, milestones, Rank 25, Resurrection DLC missions, Rank 50, 500 hero defeats last.",
+ "achievements": [
+  {
+   "id": "13",
+   "name": "The Cleaner"
+  },
+  {
+   "id": "42",
+   "name": "The Battle of Endor"
+  },
+  {
+   "id": "43",
+   "name": "The Dauntless"
+  },
+  {
+   "id": "44",
+   "name": "The Observatory"
+  },
+  {
+   "id": "45",
+   "name": "The Storm"
+  },
+  {
+   "id": "46",
+   "name": "Royalty"
+  },
+  {
+   "id": "47",
+   "name": "General Distress"
+  },
+  {
+   "id": "48",
+   "name": "Under Covered Skies"
+  },
+  {
+   "id": "49",
+   "name": "Cache Grab"
+  },
+  {
+   "id": "50",
+   "name": "Until Ashes"
+  },
+  {
+   "id": "51",
+   "name": "Discoveries"
+  },
+  {
+   "id": "57",
+   "name": "Outcasts"
+  },
+  {
+   "id": "58",
+   "name": "The Battle of Jakku"
+  },
+  {
+   "id": "53",
+   "name": "Dark Forces"
+  },
+  {
+   "id": "55",
+   "name": "Balance Point"
+  },
+  {
+   "id": "56",
+   "name": "Master of Deception"
+  },
+  {
+   "id": "52",
+   "name": "X-Wing vs. TIE Fighter"
+  },
+  {
+   "id": "23",
+   "name": "There is No Such Thing As Luck"
+  },
+  {
+   "id": "22",
+   "name": "Complete Your Training"
+  },
+  {
+   "id": "27",
+   "name": "What a Blast"
+  },
+  {
+   "id": "24",
+   "name": "Strike Back"
+  },
+  {
+   "id": "28",
+   "name": "Battle Beyond the Stars"
+  },
+  {
+   "id": "38",
+   "name": "Heavy is the Hand"
+  },
+  {
+   "id": "14",
+   "name": "Outbound Flight"
+  },
+  {
+   "id": "32",
+   "name": "Quick Strike"
+  },
+  {
+   "id": "40",
+   "name": "A Galaxy at War"
+  },
+  {
+   "id": "39",
+   "name": "Do. Or Do Not. There is no Try."
+  },
+  {
+   "id": "26",
+   "name": "Choose Your Path"
+  },
+  {
+   "id": "17",
+   "name": "Not All Miss"
+  },
+  {
+   "id": "29",
+   "name": "A Dominating Presence"
+  },
+  {
+   "id": "18",
+   "name": "Sentry Mode Engaged"
+  },
+  {
+   "id": "19",
+   "name": "Scoped"
+  },
+  {
+   "id": "21",
+   "name": "The Bomber"
+  },
+  {
+   "id": "25",
+   "name": "Ignore Your Instincts At Your Peril"
+  },
+  {
+   "id": "20",
+   "name": "The Interceptor"
+  },
+  {
+   "id": "30",
+   "name": "Multi-tasking"
+  },
+  {
+   "id": "54",
+   "name": "A Job Well Done"
+  },
+  {
+   "id": "15",
+   "name": "There Has Been An Awakening"
+  },
+  {
+   "id": "59",
+   "name": "Project: Resurrection"
+  },
+  {
+   "id": "60",
+   "name": "Ashes of the Empire"
+  },
+  {
+   "id": "61",
+   "name": "Inferno"
+  },
+  {
+   "id": "16",
+   "name": "The Force is Strong With This One"
+  },
+  {
+   "id": "41",
+   "name": "We are the Spark"
+  }
+ ]
+}

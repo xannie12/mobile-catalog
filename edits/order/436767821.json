@@ -1,0 +1,142 @@
+{
+ "name": "State of Mind",
+ "source": "TrueAchievements canonical 34 list mapped to catalog IDs 2-50 with gaps; recipe Ach_ event tokens name each achievement in catalog ID order (FaceToFace = Meet Your Alter Ego). Ordered story chapters and meetings, Adam/John choice feats, article and piano feats, robot-saving and ending variants, Roll credits last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Welcome home, Sir"
+  },
+  {
+   "id": "4",
+   "name": "Depressive Weekend"
+  },
+  {
+   "id": "6",
+   "name": "Enjoy This Sunny Day"
+  },
+  {
+   "id": "26",
+   "name": "Supreme Chef"
+  },
+  {
+   "id": "28",
+   "name": "Sleep Tight, Son"
+  },
+  {
+   "id": "30",
+   "name": "Best Dad Ever!"
+  },
+  {
+   "id": "32",
+   "name": "Robot Family"
+  },
+  {
+   "id": "7",
+   "name": "Sigmund Would Be Proud"
+  },
+  {
+   "id": "8",
+   "name": "The System Strikes Back"
+  },
+  {
+   "id": "9",
+   "name": "Meet Your Alter Ego"
+  },
+  {
+   "id": "12",
+   "name": "The Nanny"
+  },
+  {
+   "id": "13",
+   "name": "This is Insane"
+  },
+  {
+   "id": "18",
+   "name": "Sea Anemone"
+  },
+  {
+   "id": "34",
+   "name": "News Bomb"
+  },
+  {
+   "id": "35",
+   "name": "Conformist"
+  },
+  {
+   "id": "19",
+   "name": "All Ties Cut"
+  },
+  {
+   "id": "21",
+   "name": "A New Mankind"
+  },
+  {
+   "id": "22",
+   "name": "U-Bahn"
+  },
+  {
+   "id": "50",
+   "name": "Science Rules!"
+  },
+  {
+   "id": "36",
+   "name": "Maestro"
+  },
+  {
+   "id": "37",
+   "name": "Out-of-tune"
+  },
+  {
+   "id": "48",
+   "name": "Stay… Just Stay..."
+  },
+  {
+   "id": "23",
+   "name": "No Place Like Home"
+  },
+  {
+   "id": "38",
+   "name": "Let My People Go"
+  },
+  {
+   "id": "39",
+   "name": "Egocentric Android"
+  },
+  {
+   "id": "24",
+   "name": "Wizard of Oz"
+  },
+  {
+   "id": "43",
+   "name": "Not Real Anyway"
+  },
+  {
+   "id": "44",
+   "name": "Behind Children's Eyes"
+  },
+  {
+   "id": "45",
+   "name": "Family Reunion"
+  },
+  {
+   "id": "46",
+   "name": "Patchwork"
+  },
+  {
+   "id": "27",
+   "name": "Variety is Good"
+  },
+  {
+   "id": "29",
+   "name": "Knows No Lullaby"
+  },
+  {
+   "id": "31",
+   "name": "Worst Dad Ever!"
+  },
+  {
+   "id": "25",
+   "name": "Roll credits"
+  }
+ ]
+}

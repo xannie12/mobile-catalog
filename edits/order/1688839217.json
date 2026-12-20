@@ -1,0 +1,306 @@
+{
+ "name": "The Elder Scrolls V: Skyrim Special Edition (PC)",
+ "source": "TrueAchievements Windows 75-achievement list zipped to catalog IDs 1-75. Ordered escape/Blessed/level tiers and early side work, Bleak Falls and first dragon soul, faction joins interleaved with main quest to The Fallen, Dawnguard and Hearthfire, Dragonborn/Solstheim, guild/civil-war completions, exploration/dungeon/book/Daedric collectibles, skill/gold/criminal/property grinds, level 50, Dragonslayer, Dragonrider and Legendary Dragon last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Unbound"
+  },
+  {
+   "id": 29,
+   "name": "Blessed"
+  },
+  {
+   "id": 47,
+   "name": "Apprentice"
+  },
+  {
+   "id": 26,
+   "name": "Hard Worker"
+  },
+  {
+   "id": 24,
+   "name": "Sideways"
+  },
+  {
+   "id": 2,
+   "name": "Bleak Falls Barrow"
+  },
+  {
+   "id": 43,
+   "name": "Dragon Soul"
+  },
+  {
+   "id": 3,
+   "name": "The Way of the Voice"
+  },
+  {
+   "id": 45,
+   "name": "Words of Power"
+  },
+  {
+   "id": 48,
+   "name": "Adept"
+  },
+  {
+   "id": 9,
+   "name": "Take Up Arms"
+  },
+  {
+   "id": 10,
+   "name": "Blood Oath"
+  },
+  {
+   "id": 12,
+   "name": "Gatekeeper"
+  },
+  {
+   "id": 15,
+   "name": "Taking Care of Business"
+  },
+  {
+   "id": 18,
+   "name": "With Friends Like These…"
+  },
+  {
+   "id": 21,
+   "name": "Taking Sides"
+  },
+  {
+   "id": 31,
+   "name": "Citizen"
+  },
+  {
+   "id": 33,
+   "name": "Married"
+  },
+  {
+   "id": 34,
+   "name": "Artificer"
+  },
+  {
+   "id": 28,
+   "name": "Snake Tongue"
+  },
+  {
+   "id": 4,
+   "name": "Diplomatic Immunity"
+  },
+  {
+   "id": 5,
+   "name": "Alduin's Wall"
+  },
+  {
+   "id": 13,
+   "name": "Revealing the Unseen"
+  },
+  {
+   "id": 14,
+   "name": "The Eye of Magnus"
+  },
+  {
+   "id": 11,
+   "name": "Glory of the Dead"
+  },
+  {
+   "id": 57,
+   "name": "Werewolf Mastered"
+  },
+  {
+   "id": 49,
+   "name": "Expert"
+  },
+  {
+   "id": 6,
+   "name": "Elder Knowledge"
+  },
+  {
+   "id": 7,
+   "name": "The Fallen"
+  },
+  {
+   "id": 44,
+   "name": "Dragon Hunter"
+  },
+  {
+   "id": 46,
+   "name": "Thu'um Master"
+  },
+  {
+   "id": 16,
+   "name": "Darkness Returns"
+  },
+  {
+   "id": 19,
+   "name": "Bound Until Death"
+  },
+  {
+   "id": 22,
+   "name": "War Hero"
+  },
+  {
+   "id": 51,
+   "name": "Awakening"
+  },
+  {
+   "id": 52,
+   "name": "Beyond Death"
+  },
+  {
+   "id": 53,
+   "name": "Kindred Judgement"
+  },
+  {
+   "id": 58,
+   "name": "Vampire Mastered"
+  },
+  {
+   "id": 54,
+   "name": "Lost to the Ages"
+  },
+  {
+   "id": 55,
+   "name": "Soul Tear"
+  },
+  {
+   "id": 56,
+   "name": "Auriel's Bow"
+  },
+  {
+   "id": 59,
+   "name": "A New You"
+  },
+  {
+   "id": 62,
+   "name": "Landowner"
+  },
+  {
+   "id": 63,
+   "name": "Architect"
+  },
+  {
+   "id": 61,
+   "name": "Proud Parent"
+  },
+  {
+   "id": 66,
+   "name": "Outlander"
+  },
+  {
+   "id": 67,
+   "name": "The Temple of Miraak"
+  },
+  {
+   "id": 68,
+   "name": "The Path of Knowledge"
+  },
+  {
+   "id": 69,
+   "name": "At the Summit of Apocrypha"
+  },
+  {
+   "id": 70,
+   "name": "Dragon Aspect"
+  },
+  {
+   "id": 72,
+   "name": "Stalhrim Crafter"
+  },
+  {
+   "id": 74,
+   "name": "Raven Rock Owner"
+  },
+  {
+   "id": 75,
+   "name": "Solstheim Explorer"
+  },
+  {
+   "id": 71,
+   "name": "Hidden Knowledge"
+  },
+  {
+   "id": 17,
+   "name": "One with the Shadows"
+  },
+  {
+   "id": 20,
+   "name": "Hail Sithis!"
+  },
+  {
+   "id": 23,
+   "name": "Hero of Skyrim"
+  },
+  {
+   "id": 25,
+   "name": "Hero of the People"
+  },
+  {
+   "id": 27,
+   "name": "Thief"
+  },
+  {
+   "id": 32,
+   "name": "Wanted"
+  },
+  {
+   "id": 30,
+   "name": "Standing Stones"
+  },
+  {
+   "id": 39,
+   "name": "Explorer"
+  },
+  {
+   "id": 37,
+   "name": "Delver"
+  },
+  {
+   "id": 40,
+   "name": "Reader"
+  },
+  {
+   "id": 41,
+   "name": "Daedric Influence"
+  },
+  {
+   "id": 42,
+   "name": "Oblivion Walker"
+  },
+  {
+   "id": 38,
+   "name": "Skill Master"
+  },
+  {
+   "id": 36,
+   "name": "Golden Touch"
+  },
+  {
+   "id": 35,
+   "name": "Master Criminal"
+  },
+  {
+   "id": 64,
+   "name": "Land Baron"
+  },
+  {
+   "id": 65,
+   "name": "Master Architect"
+  },
+  {
+   "id": 50,
+   "name": "Master"
+  },
+  {
+   "id": 8,
+   "name": "Dragonslayer"
+  },
+  {
+   "id": 73,
+   "name": "Dragonrider"
+  },
+  {
+   "id": 60,
+   "name": "Legend"
+  }
+ ]
+}

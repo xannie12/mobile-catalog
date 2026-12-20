@@ -1,0 +1,190 @@
+{
+ "name": "The Amazing Spider-Man 2™",
+ "source": "XboxDB numbered 46-achievement list zipped to catalog IDs 1-46; secret slots identified from TrueAchievements (14 Hunter of Killers, 16-23 Shocker/Kraven/Black Cat/Cletus/Kingpin/Green Goblin/Electro/Carnage, 42 Friendly Fire, 43 Shotgun, 44 Disintegrator, 45 Aerial Break), recipe tokens confirm combo/boss/upgrade/aerial slots. Ordered Shocker and early combat/city feats, hideouts, bosses in story order with Friendly Fire before Carnage, Human/Hero completion, combat and city counters, collectibles/journals/photos/bios/art, suits and combat challenges, max suit levels and Super Hero difficulty last.",
+ "achievements": [
+  {
+   "id": 16,
+   "name": "Shocking!"
+  },
+  {
+   "id": 8,
+   "name": "I'm on a Roll"
+  },
+  {
+   "id": 9,
+   "name": "Stay Down!"
+  },
+  {
+   "id": 28,
+   "name": "Timing Is Everything"
+  },
+  {
+   "id": 29,
+   "name": "Lightweight Champion"
+  },
+  {
+   "id": 35,
+   "name": "True Hero"
+  },
+  {
+   "id": 39,
+   "name": "Vigilante"
+  },
+  {
+   "id": 38,
+   "name": "Guardian Angel"
+  },
+  {
+   "id": 37,
+   "name": "Fireman"
+  },
+  {
+   "id": 36,
+   "name": "Enforcer"
+  },
+  {
+   "id": 40,
+   "name": "Fast-Tracker"
+  },
+  {
+   "id": 46,
+   "name": "Sneaky"
+  },
+  {
+   "id": 25,
+   "name": "Infiltration"
+  },
+  {
+   "id": 17,
+   "name": "The Hunter, Hunted"
+  },
+  {
+   "id": 18,
+   "name": "Lovers' Quarrel"
+  },
+  {
+   "id": 19,
+   "name": "Is It Over?"
+  },
+  {
+   "id": 14,
+   "name": "Hunter of Killers"
+  },
+  {
+   "id": 43,
+   "name": "Shotgun"
+  },
+  {
+   "id": 44,
+   "name": "Disintegrator"
+  },
+  {
+   "id": 20,
+   "name": "You Are Under Arrest"
+  },
+  {
+   "id": 21,
+   "name": "The Green Goblin"
+  },
+  {
+   "id": 22,
+   "name": "Switch Off"
+  },
+  {
+   "id": 42,
+   "name": "Friendly Fire"
+  },
+  {
+   "id": 23,
+   "name": "Now It Is Over"
+  },
+  {
+   "id": 1,
+   "name": "Human"
+  },
+  {
+   "id": 2,
+   "name": "Hero"
+  },
+  {
+   "id": 10,
+   "name": "Breaker"
+  },
+  {
+   "id": 45,
+   "name": "Aerial Break"
+  },
+  {
+   "id": 13,
+   "name": "All Tied Up"
+  },
+  {
+   "id": 15,
+   "name": "Drop It!"
+  },
+  {
+   "id": 27,
+   "name": "Can't Hit Me"
+  },
+  {
+   "id": 41,
+   "name": "Master of the Web"
+  },
+  {
+   "id": 30,
+   "name": "Middleweight Champion"
+  },
+  {
+   "id": 31,
+   "name": "Heavyweight Champion"
+  },
+  {
+   "id": 32,
+   "name": "Hero of the People"
+  },
+  {
+   "id": 4,
+   "name": "Bookworm"
+  },
+  {
+   "id": 5,
+   "name": "Lover"
+  },
+  {
+   "id": 6,
+   "name": "Special Agent"
+  },
+  {
+   "id": 7,
+   "name": "Investigator"
+  },
+  {
+   "id": 12,
+   "name": "Reporter"
+  },
+  {
+   "id": 11,
+   "name": "Know Your Enemies"
+  },
+  {
+   "id": 34,
+   "name": "State of the Art"
+  },
+  {
+   "id": 24,
+   "name": "Fashionista"
+  },
+  {
+   "id": 26,
+   "name": "Luchador!"
+  },
+  {
+   "id": 33,
+   "name": "Ultimate Spider-Man"
+  },
+  {
+   "id": 3,
+   "name": "Super Hero"
+  }
+ ]
+}

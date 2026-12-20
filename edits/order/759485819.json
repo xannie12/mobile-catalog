@@ -1,0 +1,230 @@
+{
+ "name": "The Escapists 2",
+ "source": "XboxDB numbered 58-achievement list mapped to catalog IDs with offsets verified by recipe tokens (stat/craft/escape/favour/dog/versus/band/cake/sword/shower/tea/quest tokens); Crook Of All Trades and The Naked Chef are unsupported. Ordered custom character and first craft, Centre Perks/Rattlesnake escapes, max stats, medic/dog/cake/naked/tea feats, online modes, remaining Classic and transport escapes, artisan/favours/tagging/music/dog/solitary/shower/heat grinds, knockouts, energy-sword duel, Versus wins, all Classic prisons and 7 unique escapes, then Wicked Ward, Big Top Breakout and Dungeons and Duct Tape DLC in order ending Royal Flush.",
+ "achievements": [
+  {
+   "id": 36,
+   "name": "All Mod Cons"
+  },
+  {
+   "id": 7,
+   "name": "Artful Dodger"
+  },
+  {
+   "id": 15,
+   "name": "Holiday Blues"
+  },
+  {
+   "id": 17,
+   "name": "Escaping Is My Forte"
+  },
+  {
+   "id": 1,
+   "name": "Ripped on the Inside"
+  },
+  {
+   "id": 2,
+   "name": "The Olympian"
+  },
+  {
+   "id": 3,
+   "name": "Criminal Mastermind"
+  },
+  {
+   "id": 4,
+   "name": "Statistician"
+  },
+  {
+   "id": 8,
+   "name": "Dr. Love"
+  },
+  {
+   "id": 22,
+   "name": "Man's Worst Friend"
+  },
+  {
+   "id": 34,
+   "name": "The Cake Is A Lie?"
+  },
+  {
+   "id": 39,
+   "name": "Naked Lunch"
+  },
+  {
+   "id": 41,
+   "name": "Pour Us A Brew Will Yer, Love?"
+  },
+  {
+   "id": 30,
+   "name": "Open Prison"
+  },
+  {
+   "id": 29,
+   "name": "Riot Act"
+  },
+  {
+   "id": 27,
+   "name": "To Me, To You"
+  },
+  {
+   "id": 18,
+   "name": "A Camp Departure"
+  },
+  {
+   "id": 14,
+   "name": "Drying Out"
+  },
+  {
+   "id": 38,
+   "name": "Call Of Snooty"
+  },
+  {
+   "id": 19,
+   "name": "Chilled Out"
+  },
+  {
+   "id": 16,
+   "name": "One Pixellated Step..."
+  },
+  {
+   "id": 42,
+   "name": "I want to Believe"
+  },
+  {
+   "id": 23,
+   "name": "The Mobile Escapist"
+  },
+  {
+   "id": 10,
+   "name": "Artisan"
+  },
+  {
+   "id": 21,
+   "name": "Tell Me What's Your Favour"
+  },
+  {
+   "id": 13,
+   "name": "Keep It Clean!"
+  },
+  {
+   "id": 26,
+   "name": "Music Maestro"
+  },
+  {
+   "id": 32,
+   "name": "Man's Best Friend"
+  },
+  {
+   "id": 33,
+   "name": "Are You Lonesome Tonight?"
+  },
+  {
+   "id": 37,
+   "name": "Soap On A Rope"
+  },
+  {
+   "id": 28,
+   "name": "Good Intentions"
+  },
+  {
+   "id": 5,
+   "name": "Bad Intentions"
+  },
+  {
+   "id": 6,
+   "name": "Bad Intentions Part 2"
+  },
+  {
+   "id": 12,
+   "name": "I'm The Daddy"
+  },
+  {
+   "id": 35,
+   "name": "I Am Your Father..."
+  },
+  {
+   "id": 24,
+   "name": "Online Enforcer"
+  },
+  {
+   "id": 9,
+   "name": "The Great Escape"
+  },
+  {
+   "id": 11,
+   "name": "I've Got A Cunning Plan"
+  },
+  {
+   "id": 44,
+   "name": "Scared Stiff"
+  },
+  {
+   "id": 45,
+   "name": "A Grave Affair"
+  },
+  {
+   "id": 46,
+   "name": "Monster Mash"
+  },
+  {
+   "id": 47,
+   "name": "Coffin Dodger"
+  },
+  {
+   "id": 48,
+   "name": "I ain’t afraid of no Ghost"
+  },
+  {
+   "id": 49,
+   "name": "Almost Haunted"
+  },
+  {
+   "id": 50,
+   "name": "Are You Not Entertained?!"
+  },
+  {
+   "id": 51,
+   "name": "It’s A Long Shot"
+  },
+  {
+   "id": 52,
+   "name": "Wind Up Merchant"
+  },
+  {
+   "id": 53,
+   "name": "Clowning Around"
+  },
+  {
+   "id": 54,
+   "name": "It’s An Illusion, Not A Trick"
+  },
+  {
+   "id": 55,
+   "name": "Stage Fright"
+  },
+  {
+   "id": 56,
+   "name": "Oh What A Knight!"
+  },
+  {
+   "id": 57,
+   "name": "‘Tis But A Scratch"
+  },
+  {
+   "id": 58,
+   "name": "Siege The Day"
+  },
+  {
+   "id": 59,
+   "name": "\"Yo Dawg, I heard you like Exhibits\""
+  },
+  {
+   "id": 60,
+   "name": "To Antiquity And Beyond"
+  },
+  {
+   "id": 61,
+   "name": "Royal Flush"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "name": "SkyKeepers",
+ "source": "TrueAchievements 10-achievement list; catalog has 7, recipe tokens fix IDs: 1 Combo50=50's the new 100?, 2 AllBuildingsUpgraded=A Village Rebuilt, 4 EnemyInPit=Whoops, 6 ForestBeastDefeated=Forest Guardian Lost?, 7 ConstructDefeated=A bad deal, 8 ImposterDefeated=That's not my son, 9 TotalTeleports=Tele... I mean Spirit Walk. Excluded: Mask Collection, Everything breaks, SkyKeeper. Ordered Whoops/combo, boss defeats in story order, Spirit Walk grind, all shops maxed last.",
+ "achievements": [
+  {
+   "id": "4",
+   "name": "Whoops"
+  },
+  {
+   "id": "1",
+   "name": "50's the new 100?"
+  },
+  {
+   "id": "6",
+   "name": "Forest Guardian Lost?"
+  },
+  {
+   "id": "7",
+   "name": "A bad deal"
+  },
+  {
+   "id": "8",
+   "name": "That's not my son"
+  },
+  {
+   "id": "9",
+   "name": "Tele... I mean Spirit Walk"
+  },
+  {
+   "id": "2",
+   "name": "A Village Rebuilt"
+  }
+ ]
+}

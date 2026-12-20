@@ -1,0 +1,234 @@
+{
+ "name": "Slime Rancher",
+ "source": "TrueAchievements 57 list matched to catalog IDs 44-101 (71 absent) by recipe tokens (SELL-PLORTS-A..E, INCINERATE-CHICK, DISCOVERED-QUARRY/MOSS/DESERT/RUINS, FABRICATE-GADGETS-A..C, TIME-LIMIT-CURRENCY-A..C, COMPLETE-SLIMEPEDIA, etc.). Ordered early ranch feats and plort/currency tiers ascending, area discoveries, corral/largo setups, Glass Desert and Hobson content, silo/science/rewards grinds, Rush Mode tiers, Adventure completion, Slimepedia last.",
+ "achievements": [
+  {
+   "id": "60",
+   "name": "Catch!"
+  },
+  {
+   "id": "45",
+   "name": "You... Monster!"
+  },
+  {
+   "id": "44",
+   "name": "Plort Peddler"
+  },
+  {
+   "id": "53",
+   "name": "Fortunate"
+  },
+  {
+   "id": "51",
+   "name": "Fruit Cocktail"
+  },
+  {
+   "id": "52",
+   "name": "Salad Bar"
+  },
+  {
+   "id": "78",
+   "name": "Boop!"
+  },
+  {
+   "id": "67",
+   "name": "Jelly Belly Burst"
+  },
+  {
+   "id": "68",
+   "name": "Open Says Me"
+  },
+  {
+   "id": "63",
+   "name": "Mine, All Mine"
+  },
+  {
+   "id": "64",
+   "name": "On The Other Side"
+  },
+  {
+   "id": "50",
+   "name": "Buck Buck Bagu-"
+  },
+  {
+   "id": "62",
+   "name": "Tasty!"
+  },
+  {
+   "id": "61",
+   "name": "Omnivorous"
+  },
+  {
+   "id": "46",
+   "name": "Transplorter"
+  },
+  {
+   "id": "56",
+   "name": "A Quick Newbuck"
+  },
+  {
+   "id": "57",
+   "name": "Up All Night"
+  },
+  {
+   "id": "58",
+   "name": "Not My Morning"
+  },
+  {
+   "id": "59",
+   "name": "While You Were Away"
+  },
+  {
+   "id": "69",
+   "name": "Carousel"
+  },
+  {
+   "id": "73",
+   "name": "Hasty Exchange"
+  },
+  {
+   "id": "74",
+   "name": "Free Rangin'"
+  },
+  {
+   "id": "85",
+   "name": "Ball Pit"
+  },
+  {
+   "id": "81",
+   "name": "Six Pack"
+  },
+  {
+   "id": "82",
+   "name": "Risky Business"
+  },
+  {
+   "id": "83",
+   "name": "Pool Party"
+  },
+  {
+   "id": "84",
+   "name": "Diversification"
+  },
+  {
+   "id": "80",
+   "name": "Controlling the Chaos"
+  },
+  {
+   "id": "79",
+   "name": "Fireworks"
+  },
+  {
+   "id": "76",
+   "name": "That Only Works in Comic Books"
+  },
+  {
+   "id": "77",
+   "name": "Once Bitten, Twice... Bitten"
+  },
+  {
+   "id": "75",
+   "name": "Hat Trick"
+  },
+  {
+   "id": "66",
+   "name": "Into the Past"
+  },
+  {
+   "id": "65",
+   "name": "Smoke, Fire, and Mirrors"
+  },
+  {
+   "id": "99",
+   "name": "Renewal"
+  },
+  {
+   "id": "98",
+   "name": "The Hunter Has Become.. The Other Thing"
+  },
+  {
+   "id": "97",
+   "name": "Doors Like These"
+  },
+  {
+   "id": "47",
+   "name": "Plort Authority"
+  },
+  {
+   "id": "54",
+   "name": "Well-Off Rancher"
+  },
+  {
+   "id": "48",
+   "name": "Plort Powerhouse"
+  },
+  {
+   "id": "70",
+   "name": "Burstin' at the Seams"
+  },
+  {
+   "id": "72",
+   "name": "Fully Loaded"
+  },
+  {
+   "id": "89",
+   "name": "Onward... to SCIENCE!"
+  },
+  {
+   "id": "90",
+   "name": "Bea the Builder"
+  },
+  {
+   "id": "94",
+   "name": "One Person at a Time"
+  },
+  {
+   "id": "95",
+   "name": "Color Me Impressed"
+  },
+  {
+   "id": "96",
+   "name": "Mint in Box"
+  },
+  {
+   "id": "49",
+   "name": "Plort Tycoon"
+  },
+  {
+   "id": "55",
+   "name": "Upper Crust"
+  },
+  {
+   "id": "91",
+   "name": "Never Stop Creating"
+  },
+  {
+   "id": "92",
+   "name": "Best of the Worst"
+  },
+  {
+   "id": "93",
+   "name": "She's on Fire!"
+  },
+  {
+   "id": "86",
+   "name": "Rush Challenger"
+  },
+  {
+   "id": "87",
+   "name": "Rush Champion"
+  },
+  {
+   "id": "88",
+   "name": "Rush Plortmaster"
+  },
+  {
+   "id": "100",
+   "name": "The Adventure Continues!"
+  },
+  {
+   "id": "101",
+   "name": "Pro Style"
+  }
+ ]
+}

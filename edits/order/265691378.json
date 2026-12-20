@@ -1,0 +1,194 @@
+{
+ "name": "STEEP",
+ "source": "TrueAchievements canonical 47 list (base 29 + Winterfest/Extreme/Road to the Olympics DLC 18) mapped to catalog IDs 1-51 with gaps; recipe event tokens name each achievement in catalog ID order (OnboardingCompleted, Reputation10/25, Rookie, Legend1/3/6, medal/memorable/story/POI/dropzone counters, DLC boss and event tokens). Ordered onboarding and first tricks, reputation and rookie rank, exploration and mountain stories, medal tiers ascending, legend ranks, DLC packs in release order, No more secrets and Legendary legend last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "You're ready now"
+  },
+  {
+   "id": "25",
+   "name": "Upside down"
+  },
+  {
+   "id": "26",
+   "name": "You spin around"
+  },
+  {
+   "id": "28",
+   "name": "Scoring master"
+  },
+  {
+   "id": "27",
+   "name": "Crash Test"
+  },
+  {
+   "id": "29",
+   "name": "Shaked by the bell"
+  },
+  {
+   "id": "4",
+   "name": "Baby steps"
+  },
+  {
+   "id": "15",
+   "name": "Once upon a time"
+  },
+  {
+   "id": "18",
+   "name": "Tourist"
+  },
+  {
+   "id": "20",
+   "name": "Seek..."
+  },
+  {
+   "id": "23",
+   "name": "Like the back of your hand"
+  },
+  {
+   "id": "13",
+   "name": "The memory remains"
+  },
+  {
+   "id": "2",
+   "name": "Halfway there"
+  },
+  {
+   "id": "9",
+   "name": "Gold-plated challenger"
+  },
+  {
+   "id": "8",
+   "name": "Challenge accepted!"
+  },
+  {
+   "id": "16",
+   "name": "Road to mountain knowledge"
+  },
+  {
+   "id": "22",
+   "name": "The end of the World"
+  },
+  {
+   "id": "14",
+   "name": "Red-letter day"
+  },
+  {
+   "id": "10",
+   "name": "14 carats Gold challenger"
+  },
+  {
+   "id": "3",
+   "name": "The legend starts here"
+  },
+  {
+   "id": "5",
+   "name": "Legend"
+  },
+  {
+   "id": "19",
+   "name": "Tour guide"
+  },
+  {
+   "id": "21",
+   "name": "... and you shall find"
+  },
+  {
+   "id": "17",
+   "name": "Mountain legend"
+  },
+  {
+   "id": "12",
+   "name": "Shinier than Gold"
+  },
+  {
+   "id": "11",
+   "name": "24 carats Gold challenger"
+  },
+  {
+   "id": "31",
+   "name": "King of the Winterfest"
+  },
+  {
+   "id": "37",
+   "name": "Mush!"
+  },
+  {
+   "id": "32",
+   "name": "The Dragon"
+  },
+  {
+   "id": "34",
+   "name": "The Fratelli Twins"
+  },
+  {
+   "id": "35",
+   "name": "Super Savoyard"
+  },
+  {
+   "id": "36",
+   "name": "Lincoln Black"
+  },
+  {
+   "id": "40",
+   "name": "The Extreme Five"
+  },
+  {
+   "id": "39",
+   "name": "The Extreme Ten"
+  },
+  {
+   "id": "43",
+   "name": "Riding Rabbit"
+  },
+  {
+   "id": "41",
+   "name": "Are you ready for this?"
+  },
+  {
+   "id": "44",
+   "name": "I am an eagle!"
+  },
+  {
+   "id": "45",
+   "name": "I can see my house from up there"
+  },
+  {
+   "id": "46",
+   "name": "The adventure of a lifetime"
+  },
+  {
+   "id": "48",
+   "name": "Rising Sun Challenger"
+  },
+  {
+   "id": "49",
+   "name": "A little bit of tourism"
+  },
+  {
+   "id": "50",
+   "name": "The floor is lava"
+  },
+  {
+   "id": "47",
+   "name": "The pride of the nation"
+  },
+  {
+   "id": "51",
+   "name": "After all these years…"
+  },
+  {
+   "id": "6",
+   "name": "The legend was not enough"
+  },
+  {
+   "id": "24",
+   "name": "No more secrets"
+  },
+  {
+   "id": "7",
+   "name": "Legendary legend!"
+  }
+ ]
+}

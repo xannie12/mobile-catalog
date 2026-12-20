@@ -1,0 +1,106 @@
+{
+ "name": "Sébastien Loeb Rally EVO",
+ "source": "TrueAchievements 25-achievement list zipped in list order to sorted catalog IDs 1-11,15-18,20-29 (count matches catalog). Ordered tutorial/livery/repair and first stage win/podium, first Loeb Experience and Career event, multiplayer debut, 4-day rally wins by location, career event types, halfway and reputation, last Loeb Event and all Loeb Experience events last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Accelerated course!"
+  },
+  {
+   "id": 4,
+   "name": "I want to paint it…"
+  },
+  {
+   "id": 6,
+   "name": "What's that funny noise?"
+  },
+  {
+   "id": 5,
+   "name": "The first thrill!"
+  },
+  {
+   "id": 7,
+   "name": "On the podium!"
+  },
+  {
+   "id": 2,
+   "name": "In Loeb's shoes"
+  },
+  {
+   "id": 21,
+   "name": "Fresh out of school!"
+  },
+  {
+   "id": 3,
+   "name": "International debut"
+  },
+  {
+   "id": 9,
+   "name": "Knight of the Principality"
+  },
+  {
+   "id": 10,
+   "name": "Victory in the midnight sun"
+  },
+  {
+   "id": 11,
+   "name": "Wearing a sombrero on the podium"
+  },
+  {
+   "id": 15,
+   "name": "Something to sing about"
+  },
+  {
+   "id": 16,
+   "name": "A thousand lakes, and one podium"
+  },
+  {
+   "id": 17,
+   "name": "Kangaroo Conquest!"
+  },
+  {
+   "id": 18,
+   "name": "Victory among the vineyards"
+  },
+  {
+   "id": 20,
+   "name": "A podium in the land of castles"
+  },
+  {
+   "id": 25,
+   "name": "King of the sectors"
+  },
+  {
+   "id": 26,
+   "name": "Drift master"
+  },
+  {
+   "id": 27,
+   "name": "Single combat!"
+  },
+  {
+   "id": 28,
+   "name": "Last one left!"
+  },
+  {
+   "id": 23,
+   "name": "Rallycross Ace"
+  },
+  {
+   "id": 22,
+   "name": "Halfway there!"
+  },
+  {
+   "id": 8,
+   "name": "Reputation pays"
+  },
+  {
+   "id": 29,
+   "name": "Rising star!"
+  },
+  {
+   "id": 24,
+   "name": "Sébastien, the legend"
+  }
+ ]
+}

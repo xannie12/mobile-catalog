@@ -1,0 +1,290 @@
+{
+ "name": "The Evil Within (PC)",
+ "source": "TrueAchievements 71-achievement list (41 base + Assignment/Consequence/Executioner DLC) zipped to sorted catalog IDs. Ordered early sneak/torch/bottle/match feats, chapter 2-14 feats and bosses in chapter order with kill counters interleaved, story/difficulty completions, collectibles/lockers/upgrades/Agony Bolt and rocket counters, 400 kills, speed/no-upgrade/Nightmare/AKUMU runs, then Assignment, Consequence and Executioner DLC in order ending no-damage Executioner.",
+ "achievements": [
+  {
+   "id": 21,
+   "name": "Silent Kill"
+  },
+  {
+   "id": 22,
+   "name": "Burn, Baby, Burn!"
+  },
+  {
+   "id": 27,
+   "name": "Bloody Bar Brawl"
+  },
+  {
+   "id": 28,
+   "name": "Drop It Like It's Hot"
+  },
+  {
+   "id": 32,
+   "name": "À la Corvo"
+  },
+  {
+   "id": 33,
+   "name": "Knife Beats Chainsaw"
+  },
+  {
+   "id": 3,
+   "name": "Weapon of Choice"
+  },
+  {
+   "id": 34,
+   "name": "Home is Where the Hospice is"
+  },
+  {
+   "id": 35,
+   "name": "Not Part of the Job Description"
+  },
+  {
+   "id": 23,
+   "name": "...And the Corpses Mount"
+  },
+  {
+   "id": 26,
+   "name": "Ammo Conservationist"
+  },
+  {
+   "id": 4,
+   "name": "Two on Two"
+  },
+  {
+   "id": 36,
+   "name": "Everybody Gets One"
+  },
+  {
+   "id": 1,
+   "name": "What's In The Box?!"
+  },
+  {
+   "id": 37,
+   "name": "I Don't Have Time for This!"
+  },
+  {
+   "id": 38,
+   "name": "Item Management"
+  },
+  {
+   "id": 6,
+   "name": "Arachnophobia"
+  },
+  {
+   "id": 39,
+   "name": "Bathed in Flames"
+  },
+  {
+   "id": 2,
+   "name": "Old Flame"
+  },
+  {
+   "id": 7,
+   "name": "Slither into Oblivion"
+  },
+  {
+   "id": 40,
+   "name": "Not a Scratch on Her!"
+  },
+  {
+   "id": 5,
+   "name": "The First, Not the Last"
+  },
+  {
+   "id": 41,
+   "name": "Entry Level Electrician"
+  },
+  {
+   "id": 24,
+   "name": "Krimson PD Fury"
+  },
+  {
+   "id": 15,
+   "name": "My Best Friend"
+  },
+  {
+   "id": 8,
+   "name": "One of the Many"
+  },
+  {
+   "id": 9,
+   "name": "First Step into Darkness"
+  },
+  {
+   "id": 10,
+   "name": "Another Day on the Job"
+  },
+  {
+   "id": 12,
+   "name": "Every Nook and Cranny"
+  },
+  {
+   "id": 13,
+   "name": "Master of Unlocking"
+  },
+  {
+   "id": 16,
+   "name": "The Power of Three"
+  },
+  {
+   "id": 14,
+   "name": "Hardbody"
+  },
+  {
+   "id": 18,
+   "name": "Why Can't I Hold All This Ammo?"
+  },
+  {
+   "id": 17,
+   "name": "Unstoppable Arsenal"
+  },
+  {
+   "id": 20,
+   "name": "Full House"
+  },
+  {
+   "id": 19,
+   "name": "Blow Up the Playing Field"
+  },
+  {
+   "id": 25,
+   "name": "One Man Army"
+  },
+  {
+   "id": 29,
+   "name": "The Quick and the Dead"
+  },
+  {
+   "id": 30,
+   "name": "It Is What It Is"
+  },
+  {
+   "id": 11,
+   "name": "Master of Horror"
+  },
+  {
+   "id": 31,
+   "name": "You Asked For It"
+  },
+  {
+   "id": 42,
+   "name": "Prank Call"
+  },
+  {
+   "id": 46,
+   "name": "A Different Beginning"
+  },
+  {
+   "id": 47,
+   "name": "Not as it Seems"
+  },
+  {
+   "id": 43,
+   "name": "Clutch!"
+  },
+  {
+   "id": 44,
+   "name": "All You Need is Axe"
+  },
+  {
+   "id": 45,
+   "name": "Death Grip"
+  },
+  {
+   "id": 48,
+   "name": "Doctor's Notes"
+  },
+  {
+   "id": 49,
+   "name": "A Piece of My Past"
+  },
+  {
+   "id": 50,
+   "name": "A Warning"
+  },
+  {
+   "id": 51,
+   "name": "Not Afraid of the Dark"
+  },
+  {
+   "id": 52,
+   "name": "Fumbling in the Dark"
+  },
+  {
+   "id": 56,
+   "name": "Things Fall Apart"
+  },
+  {
+   "id": 53,
+   "name": "A Real Hero"
+  },
+  {
+   "id": 54,
+   "name": "There Will Not Be Blood"
+  },
+  {
+   "id": 55,
+   "name": "Stick to the Script"
+  },
+  {
+   "id": 57,
+   "name": "Where Do We Go From Here?"
+  },
+  {
+   "id": 58,
+   "name": "It's All Your Fault"
+  },
+  {
+   "id": 59,
+   "name": "Becoming an Agent"
+  },
+  {
+   "id": 60,
+   "name": "This is Just the Beginning"
+  },
+  {
+   "id": 61,
+   "name": "None More Dark"
+  },
+  {
+   "id": 68,
+   "name": "Home Invasion"
+  },
+  {
+   "id": 69,
+   "name": "The Craftsman's Tools"
+  },
+  {
+   "id": 65,
+   "name": "Krimson Chainsaw Massacre"
+  },
+  {
+   "id": 66,
+   "name": "Trapper and Keeper"
+  },
+  {
+   "id": 67,
+   "name": "Got to Destroy the Brain"
+  },
+  {
+   "id": 62,
+   "name": "Nosy Parent"
+  },
+  {
+   "id": 63,
+   "name": "Cruel and Unusual"
+  },
+  {
+   "id": 64,
+   "name": "I Might Close Early"
+  },
+  {
+   "id": 71,
+   "name": "You Had This Coming"
+  },
+  {
+   "id": 70,
+   "name": "I've Got Box of Steel"
+  }
+ ]
+}

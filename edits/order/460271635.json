@@ -1,0 +1,126 @@
+{
+ "name": "The Legend of Korra™",
+ "source": "TrueAchievements 30-achievement list mapped to catalog IDs 1-28,30,31, each verified by recipe tokens (chapter clears, shop/equip/use, dodge/counter/clash/finishing/spirit-bend counters, pro-bending, cabbages, jumps). Ordered jump/tutorial feats, chapters 1-8 with first shop/equip/item/treasure and combat counters interleaved, pro-bending face-off/knockouts/highest difficulty, cabbages, talismans, all combos, max bending, all treasures, Extreme difficulty last.",
+ "achievements": [
+  {
+   "id": 31,
+   "name": "Hop Hop Hoppity"
+  },
+  {
+   "id": 28,
+   "name": "Jill of all Trades"
+  },
+  {
+   "id": 1,
+   "name": "Down and Out"
+  },
+  {
+   "id": 10,
+   "name": "More than Hot Leaf Juice"
+  },
+  {
+   "id": 11,
+   "name": "Ready for Battle"
+  },
+  {
+   "id": 12,
+   "name": "Zhu Li! Do the Thing!"
+  },
+  {
+   "id": 13,
+   "name": "Ooooh, Shiny!"
+  },
+  {
+   "id": 2,
+   "name": "Escape from the City"
+  },
+  {
+   "id": 24,
+   "name": "Good Girl!"
+  },
+  {
+   "id": 3,
+   "name": "The Power of Water"
+  },
+  {
+   "id": 18,
+   "name": "Be the Leaf"
+  },
+  {
+   "id": 19,
+   "name": "Right Back At Ya!"
+  },
+  {
+   "id": 20,
+   "name": "Kung Fu Master"
+  },
+  {
+   "id": 4,
+   "name": "To the South!"
+  },
+  {
+   "id": 21,
+   "name": "Buh-bye!"
+  },
+  {
+   "id": 5,
+   "name": "Nowhere Else to Go"
+  },
+  {
+   "id": 22,
+   "name": "Go in Peace"
+  },
+  {
+   "id": 23,
+   "name": "Not a Booster Rocket"
+  },
+  {
+   "id": 6,
+   "name": "Sure, Come On In"
+  },
+  {
+   "id": 7,
+   "name": "That Escalated Quickly"
+  },
+  {
+   "id": 8,
+   "name": "The Aftermath"
+  },
+  {
+   "id": 26,
+   "name": "Face-Off"
+  },
+  {
+   "id": 25,
+   "name": "Knockout!!"
+  },
+  {
+   "id": 27,
+   "name": "The Fire Ferrets Strike Again!"
+  },
+  {
+   "id": 30,
+   "name": "My Cabbages!!"
+  },
+  {
+   "id": 16,
+   "name": "Talisman Collector"
+  },
+  {
+   "id": 14,
+   "name": "Combo Master"
+  },
+  {
+   "id": 15,
+   "name": "Full-Baked Avatar"
+  },
+  {
+   "id": 17,
+   "name": "Biz-Bender"
+  },
+  {
+   "id": 9,
+   "name": "Extreme Avatar"
+  }
+ ]
+}

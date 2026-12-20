@@ -1,0 +1,258 @@
+{
+ "name": "STAR WARS Battlefront",
+ "source": "XboxDB numbered 63 list (base 43 + DLC 20) mapped to catalog IDs 125-193 with gaps; recipe AchievementId ach01-ach63 sequential in catalog ID order. Ordered tutorial and first mission, training/mission stars, multiplayer mode and hero feats, ranks 25/50, mission completion and Master difficulty, then DLC packs Outer Rim, Bespin, Death Star and Rogue One: Scarif in release order, Rank 100 last.",
+ "achievements": [
+  {
+   "id": "126",
+   "name": "Do... or do not. There is no try"
+  },
+  {
+   "id": "152",
+   "name": "New Recruit"
+  },
+  {
+   "id": "137",
+   "name": "Off to a good start"
+  },
+  {
+   "id": "154",
+   "name": "Together we can rule the galaxy"
+  },
+  {
+   "id": "143",
+   "name": "All right, I'll give it a try"
+  },
+  {
+   "id": "161",
+   "name": "Shoot first"
+  },
+  {
+   "id": "136",
+   "name": "Great shot, kid!"
+  },
+  {
+   "id": "149",
+   "name": "The power of the Force"
+  },
+  {
+   "id": "157",
+   "name": "Not bad for a little furball"
+  },
+  {
+   "id": "167",
+   "name": "Collector"
+  },
+  {
+   "id": "153",
+   "name": "Scrap collector"
+  },
+  {
+   "id": "125",
+   "name": "A New Hope"
+  },
+  {
+   "id": "146",
+   "name": "I suggest a new strategy"
+  },
+  {
+   "id": "128",
+   "name": "\"Gonk? Gonk!\""
+  },
+  {
+   "id": "162",
+   "name": "Hold the line!"
+  },
+  {
+   "id": "168",
+   "name": "I've been waiting for you"
+  },
+  {
+   "id": "169",
+   "name": "What's the cargo?"
+  },
+  {
+   "id": "138",
+   "name": "Never tell me the odds!"
+  },
+  {
+   "id": "134",
+   "name": "Walker defender"
+  },
+  {
+   "id": "139",
+   "name": "That got him!"
+  },
+  {
+   "id": "159",
+   "name": "Stay on target"
+  },
+  {
+   "id": "148",
+   "name": "Playing the objective"
+  },
+  {
+   "id": "160",
+   "name": "A tremor in the Force"
+  },
+  {
+   "id": "142",
+   "name": "The Force is strong with this one"
+  },
+  {
+   "id": "164",
+   "name": "Tell Jabba that I've got his money"
+  },
+  {
+   "id": "158",
+   "name": "Judge me by my size, do you?"
+  },
+  {
+   "id": "150",
+   "name": "Determined"
+  },
+  {
+   "id": "170",
+   "name": "Impressive. Most impressive."
+  },
+  {
+   "id": "147",
+   "name": "Survivor"
+  },
+  {
+   "id": "166",
+   "name": "Best star pilot in the galaxy"
+  },
+  {
+   "id": "132",
+   "name": "Safety ain't the point of a joyride"
+  },
+  {
+   "id": "131",
+   "name": "Don't get cocky"
+  },
+  {
+   "id": "130",
+   "name": "Your journey has only started"
+  },
+  {
+   "id": "127",
+   "name": "On the ball"
+  },
+  {
+   "id": "144",
+   "name": "Ackbar's Elite"
+  },
+  {
+   "id": "165",
+   "name": "Master"
+  },
+  {
+   "id": "145",
+   "name": "In a galaxy far, far away...."
+  },
+  {
+   "id": "141",
+   "name": "When 900 years old you reach..."
+  },
+  {
+   "id": "172",
+   "name": "A good blaster at your side"
+  },
+  {
+   "id": "173",
+   "name": "This is a new day, a new beginning"
+  },
+  {
+   "id": "175",
+   "name": "Greed can be a very powerful ally"
+  },
+  {
+   "id": "177",
+   "name": "Do we take prisoners?"
+  },
+  {
+   "id": "174",
+   "name": "Patience you must have"
+  },
+  {
+   "id": "176",
+   "name": "No such thing as luck"
+  },
+  {
+   "id": "178",
+   "name": "City in the Clouds"
+  },
+  {
+   "id": "180",
+   "name": "When surrounded by war..."
+  },
+  {
+   "id": "179",
+   "name": "You have your moments"
+  },
+  {
+   "id": "181",
+   "name": "I’ll take that bet"
+  },
+  {
+   "id": "184",
+   "name": "That's no moon."
+  },
+  {
+   "id": "185",
+   "name": "Stop that Droid"
+  },
+  {
+   "id": "186",
+   "name": "Support the troops"
+  },
+  {
+   "id": "188",
+   "name": "Alternative solution"
+  },
+  {
+   "id": "187",
+   "name": "Stay in attack formation"
+  },
+  {
+   "id": "189",
+   "name": "Onwards!"
+  },
+  {
+   "id": "190",
+   "name": "What will you become?"
+  },
+  {
+   "id": "193",
+   "name": "Disturbed tranquility"
+  },
+  {
+   "id": "192",
+   "name": "I never doubted you!"
+  },
+  {
+   "id": "129",
+   "name": "A cunning warrior"
+  },
+  {
+   "id": "135",
+   "name": "Don't underestimate the Force"
+  },
+  {
+   "id": "151",
+   "name": "Crush them with one swift stroke…"
+  },
+  {
+   "id": "163",
+   "name": "Precision shot"
+  },
+  {
+   "id": "156",
+   "name": "Distinguished"
+  },
+  {
+   "id": "191",
+   "name": "The circle is now complete"
+  }
+ ]
+}

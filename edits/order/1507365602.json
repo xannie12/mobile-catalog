@@ -1,0 +1,54 @@
+{
+ "name": "Sparkle Unleashed",
+ "source": "XboxDB numbered 12 list zipped to catalog IDs 1-12 (recipe AchievementID 1-12). Ordered chain/powerup/close-call feats, orb and pusher counters, four hours, quest completion, survival stars, Hard then Nightmare quest last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Chain 12X"
+  },
+  {
+   "id": "3",
+   "name": "Rapid Powerups"
+  },
+  {
+   "id": "4",
+   "name": "Close Call"
+  },
+  {
+   "id": "2",
+   "name": "Chain 30X"
+  },
+  {
+   "id": "7",
+   "name": "200 Powerups"
+  },
+  {
+   "id": "8",
+   "name": "500 Pushers"
+  },
+  {
+   "id": "5",
+   "name": "Ten Thousand Orbs"
+  },
+  {
+   "id": "6",
+   "name": "Four Hours"
+  },
+  {
+   "id": "10",
+   "name": "Quest Completed"
+  },
+  {
+   "id": "9",
+   "name": "Survival Star"
+  },
+  {
+   "id": "11",
+   "name": "Hard Quest Completed"
+  },
+  {
+   "id": "12",
+   "name": "Nightmare Over"
+  }
+ ]
+}

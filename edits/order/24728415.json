@@ -1,0 +1,86 @@
+{
+ "name": "The Town of Light",
+ "source": "TrueAchievements 20-achievement list zipped to sorted catalog IDs. Ordered first diary page, chapter 5/6a/6b unlocks and cellar, grounds locations, chapter 12a-12d variants and final chapter, truth, all drawings and all diary entries last.",
+ "achievements": [
+  {
+   "id": 19,
+   "name": "The First Page"
+  },
+  {
+   "id": 1,
+   "name": "The First Clues"
+  },
+  {
+   "id": 2,
+   "name": "The Cellar"
+  },
+  {
+   "id": 3,
+   "name": "Alone"
+  },
+  {
+   "id": 4,
+   "name": "Together"
+  },
+  {
+   "id": 10,
+   "name": "Vegetable Garden"
+  },
+  {
+   "id": 11,
+   "name": "The Graveyard"
+  },
+  {
+   "id": 12,
+   "name": "The Little Lake"
+  },
+  {
+   "id": 13,
+   "name": "The Vineyard"
+  },
+  {
+   "id": 14,
+   "name": "The Greenhouse"
+  },
+  {
+   "id": 15,
+   "name": "The Scaffolding"
+  },
+  {
+   "id": 16,
+   "name": "Oreste Bachecco"
+  },
+  {
+   "id": 5,
+   "name": "Rationalism"
+  },
+  {
+   "id": 6,
+   "name": "Depression"
+  },
+  {
+   "id": 7,
+   "name": "Disassociation"
+  },
+  {
+   "id": 8,
+   "name": "Obsession"
+  },
+  {
+   "id": 9,
+   "name": "The End"
+  },
+  {
+   "id": 18,
+   "name": "And what was she called?"
+  },
+  {
+   "id": 17,
+   "name": "A Child's Drawings"
+  },
+  {
+   "id": 20,
+   "name": "The Complete Works of Renée T"
+  }
+ ]
+}

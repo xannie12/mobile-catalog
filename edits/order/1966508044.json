@@ -1,0 +1,98 @@
+{
+ "name": "The Golf Club",
+ "source": "TrueAchievements 24-achievement list; catalog supports 23 (Give Them An Inch unsupported), each ID verified by recipe token name. Ordered publish/favourite/first round, social feats, driving/eagle/tree/pin/ferret feats, comeback and FIR/GIR rounds, near-ace and ace, 1000-yard drive, tour and seven-iron challenges, 500 miles and 100 user courses, 250-yard hole-in-one last.",
+ "achievements": [
+  {
+   "id": 20,
+   "name": "Build It And They Will Come"
+  },
+  {
+   "id": 10,
+   "name": "Playing Favourites"
+  },
+  {
+   "id": 1,
+   "name": "Amateur Golfer"
+  },
+  {
+   "id": 6,
+   "name": "Golf Buddy"
+  },
+  {
+   "id": 11,
+   "name": "Party Planner"
+  },
+  {
+   "id": 4,
+   "name": "I'll Take That…"
+  },
+  {
+   "id": 2,
+   "name": "Driving The Point Home"
+  },
+  {
+   "id": 3,
+   "name": "Eagle"
+  },
+  {
+   "id": 7,
+   "name": "Goldie Bounce"
+  },
+  {
+   "id": 8,
+   "name": "Pinned"
+  },
+  {
+   "id": 5,
+   "name": "Ferret"
+  },
+  {
+   "id": 21,
+   "name": "Golden Ferret"
+  },
+  {
+   "id": 12,
+   "name": "Comeback Kid"
+  },
+  {
+   "id": 17,
+   "name": "FIR Collector"
+  },
+  {
+   "id": 16,
+   "name": "GIR Collector"
+  },
+  {
+   "id": 14,
+   "name": "Close But No Cigar"
+  },
+  {
+   "id": 13,
+   "name": "Ace"
+  },
+  {
+   "id": 19,
+   "name": "KAPOW!"
+  },
+  {
+   "id": 22,
+   "name": "Tour Pro"
+  },
+  {
+   "id": 24,
+   "name": "Lucky Number Seven"
+  },
+  {
+   "id": 15,
+   "name": "I Would Walk…"
+  },
+  {
+   "id": 25,
+   "name": "Explorer"
+  },
+  {
+   "id": 23,
+   "name": "Super Ace"
+  }
+ ]
+}

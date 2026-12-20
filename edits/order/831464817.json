@@ -1,0 +1,198 @@
+{
+ "name": "The Walking Dead: Season 1",
+ "source": "XboxDB numbered list (ID order = episode/chapter story order) zipped to catalog IDs 1-48; Two out of Three moved before Abandoner (rock/paper/scissors happens inside Wyatt's 400 Days chapter, before the separation). 400 Days after Episode 5.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Out of the Frying Pan"
+  },
+  {
+   "id": 2,
+   "name": "Adventures in Babysitting"
+  },
+  {
+   "id": 3,
+   "name": "In Your Charge"
+  },
+  {
+   "id": 4,
+   "name": "Rock and a Hard Place"
+  },
+  {
+   "id": 5,
+   "name": "It's Just One Bullet"
+  },
+  {
+   "id": 6,
+   "name": "Hey, Bud"
+  },
+  {
+   "id": 7,
+   "name": "Two Enter, One Leaves"
+  },
+  {
+   "id": 8,
+   "name": "Everything's Going to be Okay"
+  },
+  {
+   "id": 9,
+   "name": "Going Hungry"
+  },
+  {
+   "id": 10,
+   "name": "Conversation Killer"
+  },
+  {
+   "id": 11,
+   "name": "Thank You for Shopping!"
+  },
+  {
+   "id": 12,
+   "name": "Guess Who's Coming to Dinner"
+  },
+  {
+   "id": 13,
+   "name": "Too Much Salt Will Kill You"
+  },
+  {
+   "id": 14,
+   "name": "Taking Charlotte"
+  },
+  {
+   "id": 15,
+   "name": "You Fight Like A Dairy Farmer"
+  },
+  {
+   "id": 16,
+   "name": "It's Not Stealing If You Need It"
+  },
+  {
+   "id": 17,
+   "name": "Goodbye, She Quietly Says"
+  },
+  {
+   "id": 18,
+   "name": "Bad Blood"
+  },
+  {
+   "id": 19,
+   "name": "Hit the Road"
+  },
+  {
+   "id": 20,
+   "name": "What now?"
+  },
+  {
+   "id": 21,
+   "name": "Handle It"
+  },
+  {
+   "id": 22,
+   "name": "Unexpected Delay"
+  },
+  {
+   "id": 23,
+   "name": "Look Behind You"
+  },
+  {
+   "id": 24,
+   "name": "Lend Me Your Ears"
+  },
+  {
+   "id": 25,
+   "name": "Georgia's First City"
+  },
+  {
+   "id": 26,
+   "name": "Down By The River"
+  },
+  {
+   "id": 27,
+   "name": "Support Group"
+  },
+  {
+   "id": 28,
+   "name": "Bedside Manor"
+  },
+  {
+   "id": 29,
+   "name": "Georgia's Last City"
+  },
+  {
+   "id": 30,
+   "name": "For Whom The Bell Tolls"
+  },
+  {
+   "id": 31,
+   "name": "The Morning After"
+  },
+  {
+   "id": 32,
+   "name": "Penultimate"
+  },
+  {
+   "id": 33,
+   "name": "Into The Fire"
+  },
+  {
+   "id": 34,
+   "name": "Twice Shy"
+  },
+  {
+   "id": 35,
+   "name": "There Ain't No Way"
+  },
+  {
+   "id": 36,
+   "name": "Mercy"
+  },
+  {
+   "id": 37,
+   "name": "The Marsh House"
+  },
+  {
+   "id": 38,
+   "name": "What's in the bag?"
+  },
+  {
+   "id": 39,
+   "name": "Stay Close To Me"
+  },
+  {
+   "id": 40,
+   "name": "What Remains"
+  },
+  {
+   "id": 41,
+   "name": "Chain Gang"
+  },
+  {
+   "id": 47,
+   "name": "Two out of Three"
+  },
+  {
+   "id": 42,
+   "name": "Abandoner"
+  },
+  {
+   "id": 43,
+   "name": "Friends Like These"
+  },
+  {
+   "id": 44,
+   "name": "Who Goes There?"
+  },
+  {
+   "id": 45,
+   "name": "Paradise Lost"
+  },
+  {
+   "id": 46,
+   "name": "Loose Ends"
+  },
+  {
+   "id": 48,
+   "name": "Reunited"
+  }
+ ]
+}

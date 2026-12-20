@@ -1,0 +1,66 @@
+{
+ "name": "The Swindle",
+ "source": "TrueAchievements 15-achievement list zipped to catalog IDs 1-15. Ordered early heist feats, address 1138 and CubeBot mine, 10-heist streak, bank smash-and-grab and ghost run, £5M bank, Christmas Eve feats, then completion variants: within 100 days, without Teleporter, starting thief last.",
+ "achievements": [
+  {
+   "id": 9,
+   "name": "ButterFingers"
+  },
+  {
+   "id": 1,
+   "name": "Affront Door"
+  },
+  {
+   "id": 3,
+   "name": "Caw, Blimey!"
+  },
+  {
+   "id": 2,
+   "name": "So Close"
+  },
+  {
+   "id": 6,
+   "name": "By George!"
+  },
+  {
+   "id": 11,
+   "name": "Mine Over Matter"
+  },
+  {
+   "id": 10,
+   "name": "Lucky Streak"
+  },
+  {
+   "id": 12,
+   "name": "Smash & Grab"
+  },
+  {
+   "id": 7,
+   "name": "The Ghost"
+  },
+  {
+   "id": 8,
+   "name": "MoneyBags"
+  },
+  {
+   "id": 4,
+   "name": "You’re a Mean One"
+  },
+  {
+   "id": 5,
+   "name": "Manners Cost Nothing"
+  },
+  {
+   "id": 14,
+   "name": "Stolen Time"
+  },
+  {
+   "id": 13,
+   "name": "The Hard Way"
+  },
+  {
+   "id": 15,
+   "name": "Spring-Heeled Jack"
+  }
+ ]
+}

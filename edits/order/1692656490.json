@@ -1,0 +1,194 @@
+{
+ "name": "SNIPER Ghost Warrior 3",
+ "source": "XboxDB numbered 47 list mapped to catalog IDs 2-48 (recipe ID_ACHIEV_02..48 sequential, catalog ID = list position + 1). Ordered prologue and early crafting/drone/POI feats, acts in progression with Most Wanted and POI tiers ascending, kill-method feats, Endgame, Marshall and Local Hero side-ops, weapon ownership, collectibles, drone modules, remaining grind feats, No Stone Left Unturned last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "Scout Sniper Basic Course"
+  },
+  {
+   "id": "17",
+   "name": "Manual Labor"
+  },
+  {
+   "id": "22",
+   "name": "Hiker"
+  },
+  {
+   "id": "40",
+   "name": "Crab Walk"
+  },
+  {
+   "id": "39",
+   "name": "Aerial Recon"
+  },
+  {
+   "id": "46",
+   "name": "Shot Down"
+  },
+  {
+   "id": "45",
+   "name": "Point Blank"
+  },
+  {
+   "id": "3",
+   "name": "Ghost Hunt"
+  },
+  {
+   "id": "23",
+   "name": "Trouble Seeker"
+  },
+  {
+   "id": "7",
+   "name": "Bounty Hunter"
+  },
+  {
+   "id": "30",
+   "name": "Assassin"
+  },
+  {
+   "id": "33",
+   "name": "Voyeur"
+  },
+  {
+   "id": "34",
+   "name": "Bullet Sponge"
+  },
+  {
+   "id": "18",
+   "name": "DIY Enthusiast"
+  },
+  {
+   "id": "4",
+   "name": "Enemy of my Enemy"
+  },
+  {
+   "id": "24",
+   "name": "Cat Killer"
+  },
+  {
+   "id": "8",
+   "name": "Deputy"
+  },
+  {
+   "id": "27",
+   "name": "The White Death"
+  },
+  {
+   "id": "26",
+   "name": "You Can Run But You Can't Hide"
+  },
+  {
+   "id": "43",
+   "name": "Long Shot"
+  },
+  {
+   "id": "41",
+   "name": "Pheidippides"
+  },
+  {
+   "id": "5",
+   "name": "The Castling"
+  },
+  {
+   "id": "9",
+   "name": "Sheriff"
+  },
+  {
+   "id": "19",
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": "20",
+   "name": "Archeologist"
+  },
+  {
+   "id": "31",
+   "name": "Third Degree"
+  },
+  {
+   "id": "25",
+   "name": "Survivalist"
+  },
+  {
+   "id": "47",
+   "name": "Blown Up"
+  },
+  {
+   "id": "6",
+   "name": "Endgame"
+  },
+  {
+   "id": "10",
+   "name": "Marshall"
+  },
+  {
+   "id": "13",
+   "name": "Local Hero: Village"
+  },
+  {
+   "id": "12",
+   "name": "Local Hero: Mining Town"
+  },
+  {
+   "id": "11",
+   "name": "Local Hero: Dam"
+  },
+  {
+   "id": "48",
+   "name": "Treasure Island"
+  },
+  {
+   "id": "32",
+   "name": "Drone Warfare"
+  },
+  {
+   "id": "14",
+   "name": "Sharpshooter"
+  },
+  {
+   "id": "15",
+   "name": "Trooper"
+  },
+  {
+   "id": "16",
+   "name": "Gunslinger"
+  },
+  {
+   "id": "28",
+   "name": "Curiosity Killed the Cat"
+  },
+  {
+   "id": "29",
+   "name": "Mark the Prey"
+  },
+  {
+   "id": "35",
+   "name": "Death From Above"
+  },
+  {
+   "id": "36",
+   "name": "Death From Below"
+  },
+  {
+   "id": "37",
+   "name": "Turn On the Wipers"
+  },
+  {
+   "id": "38",
+   "name": "Marksman"
+  },
+  {
+   "id": "42",
+   "name": "Environmentally Unfriendly"
+  },
+  {
+   "id": "44",
+   "name": "Triple Kill"
+  },
+  {
+   "id": "21",
+   "name": "No Stone Left Unturned"
+  }
+ ]
+}

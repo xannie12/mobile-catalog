@@ -1,0 +1,86 @@
+{
+ "name": "The Jackbox Party Pack 4",
+ "source": "TrueAchievements 20-achievement list; catalog IDs 1-20 each verified by recipe tokens naming the game and feat. Ordered setup/player-count/custom/secret-word feats first, then single-round feats, win/perfect feats, and streak, grind and hardest feats last.",
+ "achievements": [
+  {
+   "id": 12,
+   "name": "STI: Stick Pic"
+  },
+  {
+   "id": 19,
+   "name": "Civic Doodle: Civic Doodie"
+  },
+  {
+   "id": 16,
+   "name": "Bracketeering: Split Decision"
+  },
+  {
+   "id": 15,
+   "name": "Bracketeering: Button Masher"
+  },
+  {
+   "id": 1,
+   "name": "Fibbage 3: Crowd Teaser"
+  },
+  {
+   "id": 2,
+   "name": "Fibbage 3: Doubly Impressive"
+  },
+  {
+   "id": 3,
+   "name": "Fibbage 3: Open Book"
+  },
+  {
+   "id": 4,
+   "name": "Fibbage 3: Would You Believe?"
+  },
+  {
+   "id": 5,
+   "name": "MSM: Consolation Prize"
+  },
+  {
+   "id": 6,
+   "name": "MSM: Mob Rule"
+  },
+  {
+   "id": 7,
+   "name": "MSM: I'm Lycan It"
+  },
+  {
+   "id": 9,
+   "name": "STI: Yasss Gene"
+  },
+  {
+   "id": 10,
+   "name": "STI: Second-Degree Burn"
+  },
+  {
+   "id": 11,
+   "name": "STI: Shadow Star"
+  },
+  {
+   "id": 17,
+   "name": "Civic Doodle: Popular Vote"
+  },
+  {
+   "id": 20,
+   "name": "Civic Doodle: Reelection"
+  },
+  {
+   "id": 18,
+   "name": "Civic Doodle: Design by Committee"
+  },
+  {
+   "id": 13,
+   "name": "Bracketeering: Clean Sweep"
+  },
+  {
+   "id": 14,
+   "name": "Bracketeering: Cinderella Story"
+  },
+  {
+   "id": 8,
+   "name": "MSM: MasterDater"
+  }
+ ]
+}

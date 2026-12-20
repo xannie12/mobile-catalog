@@ -1,0 +1,354 @@
+{
+  "name": "Pinball FX2 Windows 10 Edition",
+  "source": "XCT.live exact-title 87-achievement list for 1818736509 zipped to the 87 sorted catalog ids (recipe AchievementId equals catalog id). Ordered account/meta feats first (favorite, profiler, party, explorer), then per-table feats in list order with the high-value Sorcerer's Lair modes in sequence, and the score/table-count/100-hour grinds last.",
+  "achievements": [
+    {
+      "id": "132",
+      "name": "Playing Favorites"
+    },
+    {
+      "id": "136",
+      "name": "Profiler"
+    },
+    {
+      "id": "135",
+      "name": "Party"
+    },
+    {
+      "id": "130",
+      "name": "Pinball Explorer"
+    },
+    {
+      "id": "2",
+      "name": "Notorious smuggler"
+    },
+    {
+      "id": "4",
+      "name": "Sand People! Or worse!"
+    },
+    {
+      "id": "6",
+      "name": "Fix C-3PO"
+    },
+    {
+      "id": "8",
+      "name": "New Master of the Force"
+    },
+    {
+      "id": "10",
+      "name": "Pathfinder"
+    },
+    {
+      "id": "11",
+      "name": "Sharpshooter"
+    },
+    {
+      "id": "13",
+      "name": "New Discovery"
+    },
+    {
+      "id": "15",
+      "name": "Munifex"
+    },
+    {
+      "id": "17",
+      "name": "Cozy Cookie"
+    },
+    {
+      "id": "20",
+      "name": "Legendary Swordsman"
+    },
+    {
+      "id": "21",
+      "name": "A Legend Returns"
+    },
+    {
+      "id": "23",
+      "name": "Surfin' in Space"
+    },
+    {
+      "id": "25",
+      "name": "Hulk's Revenge"
+    },
+    {
+      "id": "27",
+      "name": "Blitzkrieg USA"
+    },
+    {
+      "id": "29",
+      "name": "Party Time"
+    },
+    {
+      "id": "31",
+      "name": "Tony Stark"
+    },
+    {
+      "id": "33",
+      "name": "Golden Hoard"
+    },
+    {
+      "id": "35",
+      "name": "Clever Hand"
+    },
+    {
+      "id": "37",
+      "name": "Did It for the Dowry"
+    },
+    {
+      "id": "39",
+      "name": "Ghost Sighting"
+    },
+    {
+      "id": "41",
+      "name": "Artilleryman"
+    },
+    {
+      "id": "43",
+      "name": "Combo Enthusiast"
+    },
+    {
+      "id": "45",
+      "name": "Clone Training"
+    },
+    {
+      "id": "47",
+      "name": "One more pass"
+    },
+    {
+      "id": "49",
+      "name": "Imperial Mercenary"
+    },
+    {
+      "id": "51",
+      "name": "All wings report in!"
+    },
+    {
+      "id": "53",
+      "name": "Rookie Pilot"
+    },
+    {
+      "id": "55",
+      "name": "The Best Starfighter Pilot"
+    },
+    {
+      "id": "59",
+      "name": "Shuma-Gorath Multiball"
+    },
+    {
+      "id": "70",
+      "name": "Moon Copter"
+    },
+    {
+      "id": "72",
+      "name": "Stunt Rider"
+    },
+    {
+      "id": "74",
+      "name": "Assemble The Team"
+    },
+    {
+      "id": "76",
+      "name": "Shuttle Pilot"
+    },
+    {
+      "id": "78",
+      "name": "Glorious victory"
+    },
+    {
+      "id": "80",
+      "name": "Earth, wind, flood and fire"
+    },
+    {
+      "id": "82",
+      "name": "Ancient trap"
+    },
+    {
+      "id": "84",
+      "name": "Wealthy patron"
+    },
+    {
+      "id": "86",
+      "name": "Highly flammable"
+    },
+    {
+      "id": "102",
+      "name": "The Box"
+    },
+    {
+      "id": "104",
+      "name": "Stockpiler"
+    },
+    {
+      "id": "105",
+      "name": "Secrets of the Lair"
+    },
+    {
+      "id": "106",
+      "name": "Tower Conqueror"
+    },
+    {
+      "id": "107",
+      "name": "Gargoyle's Quest"
+    },
+    {
+      "id": "108",
+      "name": "Master of the Stairs"
+    },
+    {
+      "id": "109",
+      "name": "Afraid of no Ghosts"
+    },
+    {
+      "id": "110",
+      "name": "Perfectionist"
+    },
+    {
+      "id": "111",
+      "name": "Obsidian Obsession"
+    },
+    {
+      "id": "112",
+      "name": "Doomsday"
+    },
+    {
+      "id": "113",
+      "name": "The Cosmic Cube"
+    },
+    {
+      "id": "114",
+      "name": "Heroes imprisoned"
+    },
+    {
+      "id": "115",
+      "name": "Enemies Of Asgard"
+    },
+    {
+      "id": "116",
+      "name": "Orb Bonus"
+    },
+    {
+      "id": "117",
+      "name": "High Five"
+    },
+    {
+      "id": "118",
+      "name": "I'm not your friend, buddy!"
+    },
+    {
+      "id": "119",
+      "name": "Pimped Out"
+    },
+    {
+      "id": "120",
+      "name": "Focused Energy"
+    },
+    {
+      "id": "121",
+      "name": "Crystal Skull"
+    },
+    {
+      "id": "122",
+      "name": "Maximum Carnage"
+    },
+    {
+      "id": "123",
+      "name": "Gunslinger"
+    },
+    {
+      "id": "124",
+      "name": "Unnecessary Rage"
+    },
+    {
+      "id": "125",
+      "name": "Borrowed Time"
+    },
+    {
+      "id": "126",
+      "name": "Path of the Jedi"
+    },
+    {
+      "id": "127",
+      "name": "Escape to the Surface"
+    },
+    {
+      "id": "128",
+      "name": "Sparring Complete"
+    },
+    {
+      "id": "129",
+      "name": "You Have Mail"
+    },
+    {
+      "id": "137",
+      "name": "Deputy Director"
+    },
+    {
+      "id": "138",
+      "name": "Embezzlement"
+    },
+    {
+      "id": "139",
+      "name": "Get That Party Started"
+    },
+    {
+      "id": "140",
+      "name": "Giggity Giggity Goo!"
+    },
+    {
+      "id": "141",
+      "name": "The dark side and the light"
+    },
+    {
+      "id": "142",
+      "name": "Jump into hyperspace!"
+    },
+    {
+      "id": "143",
+      "name": "Bug Hunt"
+    },
+    {
+      "id": "144",
+      "name": "Initiation"
+    },
+    {
+      "id": "145",
+      "name": "Shadow"
+    },
+    {
+      "id": "146",
+      "name": "A Force To Be Reckoned With"
+    },
+    {
+      "id": "147",
+      "name": "Bombs Away"
+    },
+    {
+      "id": "148",
+      "name": "The Wanderer"
+    },
+    {
+      "id": "149",
+      "name": "Dragonslayer"
+    },
+    {
+      "id": "150",
+      "name": "Big Gun"
+    },
+    {
+      "id": "151",
+      "name": "Immeasurable power"
+    },
+    {
+      "id": "131",
+      "name": "Self-Made Millionaire"
+    },
+    {
+      "id": "133",
+      "name": "Pushing the Frontiers"
+    },
+    {
+      "id": "134",
+      "name": "Pinball FX2 Marathon"
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+ "name": "Rare Replay",
+ "source": "XboxDB numbered 200-achievement list zipped to sorted catalog IDs (1-145, 156-183, 185-196, 199-213). Zip verified against recipe events: EmulatorSessionBegin lands exactly on every play-for-the-first-time achievement (IDs 1, 8, 15, 22, 29, 36, 43, 50, 57, 64, 71, 78, 85, 92, 99, 106, 119) and on the six sampled-every-game feats (IDs 166-171), and SnapshotSuccess lands on each game's snapshot pair. Natural order by XboxDB unlock rate: first plays and Theater Patron first, sampled feats and snapshot singles next, per-game completion and counter feats, playlists, player ranks ascending, Rare Revealed sets, Stampers Forever last.",
+ "achievements": [
+  {
+   "id": "201",
+   "name": "The Day is Just Beginning"
+  },
+  {
+   "id": "178",
+   "name": "Theater Patron"
+  },
+  {
+   "id": "71",
+   "name": "Do You Have Battletoads?"
+  },
+  {
+   "id": "156",
+   "name": "No Time For Diplomacy"
+  },
+  {
+   "id": "1",
+   "name": "Join the Jet Set"
+  },
+  {
+   "id": "43",
+   "name": "New Sheriff in Town"
+  },
+  {
+   "id": "119",
+   "name": "Insert Coin"
+  },
+  {
+   "id": "57",
+   "name": "Start Your Engines"
+  },
+  {
+   "id": "64",
+   "name": "Can't Stop the Signal"
+  },
+  {
+   "id": "106",
+   "name": "Over At the Frankenstein Place"
+  },
+  {
+   "id": "136",
+   "name": "Force Feedback"
+  },
+  {
+   "id": "50",
+   "name": "Let the Games Begin"
+  },
+  {
+   "id": "15",
+   "name": "Strange New Worlds"
+  },
+  {
+   "id": "78",
+   "name": "Snakedown Cruise"
+  },
+  {
+   "id": "126",
+   "name": "Forced Apart"
+  },
+  {
+   "id": "171",
+   "name": "The Professor's Memoirs"
+  },
+  {
+   "id": "99",
+   "name": "I Can Dig It"
+  },
+  {
+   "id": "8",
+   "name": "Back in Atic"
+  },
+  {
+   "id": "22",
+   "name": "Sabre Rattling"
+  },
+  {
+   "id": "29",
+   "name": "A Whole New Wurlde"
+  },
+  {
+   "id": "92",
+   "name": "Getting Your Sea Legs"
+  },
+  {
+   "id": "36",
+   "name": "Opening Knight"
+  },
+  {
+   "id": "211",
+   "name": "Conked Out"
+  },
+  {
+   "id": "85",
+   "name": "Lonely Out in Space"
+  },
+  {
+   "id": "166",
+   "name": "The Explorer's Diary"
+  },
+  {
+   "id": "170",
+   "name": "The Operative's Diaries"
+  },
+  {
+   "id": "120",
+   "name": "Finish the Fight"
+  },
+  {
+   "id": "169",
+   "name": "The Honey Bear's Tales"
+  },
+  {
+   "id": "168",
+   "name": "The Gardener's Almanac"
+  },
+  {
+   "id": "122",
+   "name": "A Particular Set of Skills"
+  },
+  {
+   "id": "212",
+   "name": "'Easy' Does It"
+  },
+  {
+   "id": "167",
+   "name": "The Captain's Logs"
+  },
+  {
+   "id": "6",
+   "name": "Unphased"
+  },
+  {
+   "id": "179",
+   "name": "Up in the Gods"
+  },
+  {
+   "id": "54",
+   "name": "How Does One Apply The Brakes?"
+  },
+  {
+   "id": "124",
+   "name": "Rash Action"
+  },
+  {
+   "id": "76",
+   "name": "No Flies On You"
+  },
+  {
+   "id": "20",
+   "name": "The Shoulder of Orion"
+  },
+  {
+   "id": "209",
+   "name": "Conker's Quest"
+  },
+  {
+   "id": "158",
+   "name": "K-Lobb-erative Effort"
+  },
+  {
+   "id": "48",
+   "name": "Take a Look at the Lawman"
+  },
+  {
+   "id": "200",
+   "name": "More Than Just a Meme"
+  },
+  {
+   "id": "27",
+   "name": "Stiff Upper Lip"
+  },
+  {
+   "id": "13",
+   "name": "A.C.G. Whizz"
+  },
+  {
+   "id": "55",
+   "name": "Gate Review"
+  },
+  {
+   "id": "97",
+   "name": "Made a Splash"
+  },
+  {
+   "id": "191",
+   "name": "Curtain Call"
+  },
+  {
+   "id": "69",
+   "name": "Step On the Gas!"
+  },
+  {
+   "id": "83",
+   "name": "Sneaky Snake"
+  },
+  {
+   "id": "2",
+   "name": "Rising Star"
+  },
+  {
+   "id": "34",
+   "name": "Jump To It"
+  },
+  {
+   "id": "104",
+   "name": "Added Depth"
+  },
+  {
+   "id": "112",
+   "name": "Canned Projects"
+  },
+  {
+   "id": "205",
+   "name": "Warmonger"
+  },
+  {
+   "id": "208",
+   "name": "Stop Looking at My Screen!"
+  },
+  {
+   "id": "210",
+   "name": "Long Live The King"
+  },
+  {
+   "id": "7",
+   "name": "They Came From Outer Space"
+  },
+  {
+   "id": "44",
+   "name": "Ask Questions Later"
+  },
+  {
+   "id": "62",
+   "name": "Mechanical Sandwich"
+  },
+  {
+   "id": "75",
+   "name": "Gargantuan Score"
+  },
+  {
+   "id": "90",
+   "name": "Defying Gravity"
+  },
+  {
+   "id": "113",
+   "name": "The Future of Gaming"
+  },
+  {
+   "id": "203",
+   "name": "Out of the Frying Pan..."
+  },
+  {
+   "id": "204",
+   "name": "They Pull You Back In"
+  },
+  {
+   "id": "207",
+   "name": "Hover Bananas"
+  },
+  {
+   "id": "41",
+   "name": "Sheep's Clothing"
+  },
+  {
+   "id": "4",
+   "name": "Pac it Away"
+  },
+  {
+   "id": "5",
+   "name": "Eradic-8"
+  },
+  {
+   "id": "73",
+   "name": "Battlemaniacs"
+  },
+  {
+   "id": "180",
+   "name": "A Gallery Seat"
+  },
+  {
+   "id": "202",
+   "name": "Paws For Fort"
+  },
+  {
+   "id": "3",
+   "name": "Distant Points of Light"
+  },
+  {
+   "id": "111",
+   "name": "The Only Ghoul In The World"
+  },
+  {
+   "id": "115",
+   "name": "Bruised Knuckles"
+  },
+  {
+   "id": "121",
+   "name": "No Three-Toad Sloth"
+  },
+  {
+   "id": "163",
+   "name": "Dojo Mojo"
+  },
+  {
+   "id": "47",
+   "name": "Waging War"
+  },
+  {
+   "id": "206",
+   "name": "Tanks a Lot"
+  },
+  {
+   "id": "24",
+   "name": "Horticultural Icon"
+  },
+  {
+   "id": "117",
+   "name": "Don't Want Any Trouble"
+  },
+  {
+   "id": "125",
+   "name": "Quartermaster"
+  },
+  {
+   "id": "45",
+   "name": "Hi-ho, Panto, Away!"
+  },
+  {
+   "id": "60",
+   "name": "Little Cars, Big Ambitions"
+  },
+  {
+   "id": "61",
+   "name": "Get a Grip!"
+  },
+  {
+   "id": "67",
+   "name": "Can I Borrow Someone's Charger?"
+  },
+  {
+   "id": "74",
+   "name": "De-Bug Mode"
+  },
+  {
+   "id": "79",
+   "name": "Snakes in Space"
+  },
+  {
+   "id": "107",
+   "name": "Eviction Notice"
+  },
+  {
+   "id": "123",
+   "name": "Cruel and Unusual Punishments"
+  },
+  {
+   "id": "128",
+   "name": "There's No \"I\" in Team"
+  },
+  {
+   "id": "165",
+   "name": "Streaky Breakin'"
+  },
+  {
+   "id": "185",
+   "name": "The Director's Chair"
+  },
+  {
+   "id": "189",
+   "name": "The Store Cupboard"
+  },
+  {
+   "id": "195",
+   "name": "Shore Leave"
+  },
+  {
+   "id": "9",
+   "name": "You are the Keymaster"
+  },
+  {
+   "id": "14",
+   "name": "Lofty Goals"
+  },
+  {
+   "id": "16",
+   "name": "No Bug-Eyed Monsters"
+  },
+  {
+   "id": "17",
+   "name": "Space Cowboy"
+  },
+  {
+   "id": "18",
+   "name": "We Were The Invaders"
+  },
+  {
+   "id": "19",
+   "name": "Unbridled Curiosity"
+  },
+  {
+   "id": "21",
+   "name": "Over the Moon"
+  },
+  {
+   "id": "28",
+   "name": "Wulf Down"
+  },
+  {
+   "id": "49",
+   "name": "How the West Was Won"
+  },
+  {
+   "id": "52",
+   "name": "Falling With Style"
+  },
+  {
+   "id": "65",
+   "name": "Touring Car Champion"
+  },
+  {
+   "id": "68",
+   "name": "A Force to be Reckoned With"
+  },
+  {
+   "id": "77",
+   "name": "Child of the 90s"
+  },
+  {
+   "id": "81",
+   "name": "Indigestion"
+  },
+  {
+   "id": "98",
+   "name": "Overboard"
+  },
+  {
+   "id": "159",
+   "name": "Those Who Fight Furthest"
+  },
+  {
+   "id": "160",
+   "name": "Brute Force"
+  },
+  {
+   "id": "162",
+   "name": "Expiration Date"
+  },
+  {
+   "id": "164",
+   "name": "Didn't Break a Sweat"
+  },
+  {
+   "id": "175",
+   "name": "And the Kitchen Sink"
+  },
+  {
+   "id": "176",
+   "name": "Taking Point"
+  },
+  {
+   "id": "199",
+   "name": "A Historic Victory"
+  },
+  {
+   "id": "10",
+   "name": "Inventory Management"
+  },
+  {
+   "id": "11",
+   "name": "Redefine Keys"
+  },
+  {
+   "id": "12",
+   "name": "Three-Pronged Atac"
+  },
+  {
+   "id": "23",
+   "name": "Breaking a Few Eggs"
+  },
+  {
+   "id": "25",
+   "name": "Sabreman Stampede"
+  },
+  {
+   "id": "26",
+   "name": "Sequel Hook"
+  },
+  {
+   "id": "31",
+   "name": "No Pushover"
+  },
+  {
+   "id": "35",
+   "name": "Back From the Abyss"
+  },
+  {
+   "id": "38",
+   "name": "Long in the Tooth"
+  },
+  {
+   "id": "42",
+   "name": "Lycanography"
+  },
+  {
+   "id": "46",
+   "name": "Drawn Out"
+  },
+  {
+   "id": "56",
+   "name": "All Downhill From Here"
+  },
+  {
+   "id": "59",
+   "name": "A White Flag With Black Squares..."
+  },
+  {
+   "id": "63",
+   "name": "Victory Lap"
+  },
+  {
+   "id": "66",
+   "name": "...Or a Black Flag With White Squares?"
+  },
+  {
+   "id": "70",
+   "name": "Life in the Fast Lane"
+  },
+  {
+   "id": "72",
+   "name": "The Dark Queen's Lament"
+  },
+  {
+   "id": "80",
+   "name": "Peckish for Pibbleys"
+  },
+  {
+   "id": "84",
+   "name": "Win Screen Vipers"
+  },
+  {
+   "id": "89",
+   "name": "Salvage Operation"
+  },
+  {
+   "id": "91",
+   "name": "Solar Flair"
+  },
+  {
+   "id": "101",
+   "name": "We Need To Go Deeper"
+  },
+  {
+   "id": "102",
+   "name": "Shovel Nightmare"
+  },
+  {
+   "id": "105",
+   "name": "You Rock"
+  },
+  {
+   "id": "110",
+   "name": "Property is Theft"
+  },
+  {
+   "id": "114",
+   "name": "Over-Baron Attitude"
+  },
+  {
+   "id": "118",
+   "name": "I Don't Want To Go!"
+  },
+  {
+   "id": "135",
+   "name": "Exterminator"
+  },
+  {
+   "id": "137",
+   "name": "Time to Get Movin'!"
+  },
+  {
+   "id": "157",
+   "name": "An Adventure in Time and Space"
+  },
+  {
+   "id": "161",
+   "name": "Ready to Launch"
+  },
+  {
+   "id": "181",
+   "name": "A Spot in the Stalls"
+  },
+  {
+   "id": "190",
+   "name": "1-Upmanship"
+  },
+  {
+   "id": "194",
+   "name": "Easter Eggheads"
+  },
+  {
+   "id": "30",
+   "name": "Unfiended"
+  },
+  {
+   "id": "32",
+   "name": "One out of Three Ain't Bad"
+  },
+  {
+   "id": "33",
+   "name": "All the Time in the Wurlde"
+  },
+  {
+   "id": "37",
+   "name": "Melkhior's Apprentice"
+  },
+  {
+   "id": "39",
+   "name": "Destination: Mire Mare"
+  },
+  {
+   "id": "40",
+   "name": "I Four'd the Lore"
+  },
+  {
+   "id": "51",
+   "name": "Not So Nasty"
+  },
+  {
+   "id": "53",
+   "name": "Ahead in the Poles"
+  },
+  {
+   "id": "58",
+   "name": "The Beaten Track"
+  },
+  {
+   "id": "82",
+   "name": "Tongue Lashing"
+  },
+  {
+   "id": "86",
+   "name": "Heart of Gold"
+  },
+  {
+   "id": "87",
+   "name": "Interstellar Trading"
+  },
+  {
+   "id": "88",
+   "name": "Newton's Revenge"
+  },
+  {
+   "id": "93",
+   "name": "Cobra Commander"
+  },
+  {
+   "id": "94",
+   "name": "Serpentine!"
+  },
+  {
+   "id": "95",
+   "name": "Pod Person"
+  },
+  {
+   "id": "96",
+   "name": "Believe a Boat Can Fly"
+  },
+  {
+   "id": "100",
+   "name": "Mysterious City of Old"
+  },
+  {
+   "id": "103",
+   "name": "Buried Treasures"
+  },
+  {
+   "id": "108",
+   "name": "Twenty/Twenty Vision"
+  },
+  {
+   "id": "109",
+   "name": "Cover to Cover"
+  },
+  {
+   "id": "116",
+   "name": "Amber Warning"
+  },
+  {
+   "id": "127",
+   "name": "No Place Like Home"
+  },
+  {
+   "id": "129",
+   "name": "Jetman's Day Off"
+  },
+  {
+   "id": "130",
+   "name": "Shoot Ants, Save Bears"
+  },
+  {
+   "id": "131",
+   "name": "Totes Amazing"
+  },
+  {
+   "id": "132",
+   "name": "Floyd is Not a Funny Shape"
+  },
+  {
+   "id": "133",
+   "name": "Memento Mori"
+  },
+  {
+   "id": "134",
+   "name": "War Stories"
+  },
+  {
+   "id": "138",
+   "name": "Carrier Bagged"
+  },
+  {
+   "id": "139",
+   "name": "Renegade Dismantler Corps"
+  },
+  {
+   "id": "140",
+   "name": "RDU, ICU"
+  },
+  {
+   "id": "141",
+   "name": "Corps Blimey, Guvnor!"
+  },
+  {
+   "id": "142",
+   "name": "International Rescuers"
+  },
+  {
+   "id": "143",
+   "name": "Pedal to the Medal"
+  },
+  {
+   "id": "144",
+   "name": "Esprit de Corps"
+  },
+  {
+   "id": "145",
+   "name": "Testing Times"
+  },
+  {
+   "id": "172",
+   "name": "A Great Escape"
+  },
+  {
+   "id": "173",
+   "name": "Jewel Thief"
+  },
+  {
+   "id": "174",
+   "name": "Fleet-Footed"
+  },
+  {
+   "id": "177",
+   "name": "Long Lifespan"
+  },
+  {
+   "id": "182",
+   "name": "VIP Box Suite"
+  },
+  {
+   "id": "183",
+   "name": "Backstage Pass"
+  },
+  {
+   "id": "187",
+   "name": "The Production Office"
+  },
+  {
+   "id": "188",
+   "name": "The Writer's Room"
+  },
+  {
+   "id": "192",
+   "name": "Beyond the Impossible"
+  },
+  {
+   "id": "193",
+   "name": "For Science"
+  },
+  {
+   "id": "196",
+   "name": "Now That's Dedication"
+  },
+  {
+   "id": "186",
+   "name": "The Orchestra Pit"
+  },
+  {
+   "id": "213",
+   "name": "Stampers Forever"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "name": "Siegecraft Commander",
+ "source": "XboxDB numbered 12 list zipped to catalog IDs 1-12. Ordered from common tower/unit feats through cow and keg feats to the rarer spell feats (Lockdown, Winter War, Blitzkrieg) last.",
+ "achievements": [
+  {
+   "id": "7",
+   "name": "Spiteful Last Words"
+  },
+  {
+   "id": "8",
+   "name": "Too Many Eggs In This Basket"
+  },
+  {
+   "id": "3",
+   "name": "Booster Shot"
+  },
+  {
+   "id": "6",
+   "name": "Deconstruction"
+  },
+  {
+   "id": "1",
+   "name": "Full Speed Ahead"
+  },
+  {
+   "id": "2",
+   "name": "SAM Site"
+  },
+  {
+   "id": "4",
+   "name": "Got Milk?"
+  },
+  {
+   "id": "9",
+   "name": "Cows Go Moo When They Boom"
+  },
+  {
+   "id": "5",
+   "name": "Gibbed"
+  },
+  {
+   "id": "10",
+   "name": "Lockdown"
+  },
+  {
+   "id": "12",
+   "name": "Winter War"
+  },
+  {
+   "id": "11",
+   "name": "Blitzkrieg"
+  }
+ ]
+}

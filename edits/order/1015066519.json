@@ -1,0 +1,166 @@
+{
+ "name": "The Walking Dead: Season 2",
+ "source": "XboxDB numbered list (ID order = episode/chapter story order) zipped to catalog IDs 1-40; pure story progression, no reordering needed.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "River Runs Cold"
+  },
+  {
+   "id": 2,
+   "name": "Shelter"
+  },
+  {
+   "id": 3,
+   "name": "On the Path"
+  },
+  {
+   "id": 4,
+   "name": "Now What?"
+  },
+  {
+   "id": 5,
+   "name": "Sneaky"
+  },
+  {
+   "id": 6,
+   "name": "Still. Not. Bitten."
+  },
+  {
+   "id": 7,
+   "name": "Headed Out"
+  },
+  {
+   "id": 8,
+   "name": "Split Decision"
+  },
+  {
+   "id": 9,
+   "name": "New Morning"
+  },
+  {
+   "id": 10,
+   "name": "The Intruder"
+  },
+  {
+   "id": 11,
+   "name": "Moving On"
+  },
+  {
+   "id": 12,
+   "name": "Over the Bridge"
+  },
+  {
+   "id": 13,
+   "name": "A Stranger"
+  },
+  {
+   "id": 14,
+   "name": "Old Friends"
+  },
+  {
+   "id": 15,
+   "name": "Past Midnight"
+  },
+  {
+   "id": 16,
+   "name": "Reunion"
+  },
+  {
+   "id": 17,
+   "name": "Fresh Fish"
+  },
+  {
+   "id": 18,
+   "name": "Long Way Down"
+  },
+  {
+   "id": 19,
+   "name": "One Long Day"
+  },
+  {
+   "id": 20,
+   "name": "Always the Quiet Ones"
+  },
+  {
+   "id": 21,
+   "name": "Not in Nottingham"
+  },
+  {
+   "id": 22,
+   "name": "Come Hither"
+  },
+  {
+   "id": 23,
+   "name": "Rehabilitated"
+  },
+  {
+   "id": 24,
+   "name": "Eye of the Storm"
+  },
+  {
+   "id": 25,
+   "name": "Best Laid Plans"
+  },
+  {
+   "id": 26,
+   "name": "Path Less Traveled"
+  },
+  {
+   "id": 27,
+   "name": "A Heavy Burden"
+  },
+  {
+   "id": 28,
+   "name": "History Lesson"
+  },
+  {
+   "id": 29,
+   "name": "Making an Observation"
+  },
+  {
+   "id": 30,
+   "name": "All Fall Down"
+  },
+  {
+   "id": 31,
+   "name": "On Foot"
+  },
+  {
+   "id": 32,
+   "name": "Beyond the Trees"
+  },
+  {
+   "id": 33,
+   "name": "Blood and Iron"
+  },
+  {
+   "id": 34,
+   "name": "Miles To Go"
+  },
+  {
+   "id": 35,
+   "name": "Right of Frost"
+  },
+  {
+   "id": 36,
+   "name": "Center Cannot Hold"
+  },
+  {
+   "id": 37,
+   "name": "All the Dark Night"
+  },
+  {
+   "id": 38,
+   "name": "We Slowly Drove"
+  },
+  {
+   "id": 39,
+   "name": "Kindly Stop for Me"
+  },
+  {
+   "id": 40,
+   "name": "All The Dead Lie Down"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "name": "Shadow Warrior",
+ "source": "XboxDB numbered 53-achievement list with secret names from TrueAchievements (48 Matador, 49 Horse Whisperer, 50 Head Hunter, 51 Alice In Shadowland per recipe token, 52 Cookie Monster); catalog 52 excludes Hoodlum (ID 17 slot absent), recipe tokens confirm other IDs. Ordered: early kills/secrets/upgrades, Gozu/Shaman/Warlord, destructibles and kill tiers, Mezu, weapon-specific counters, Berserk/Xing/rabbits, normal completion, 2500 kills and all powers/skills/weapons, cookies/all secrets, environmental and one-shot grinds, Heroic, unlock-all last.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "Pot Breaker"
+  },
+  {
+   "id": "2",
+   "name": "Tiny Grasshopper"
+  },
+  {
+   "id": "5",
+   "name": "Firestarter"
+  },
+  {
+   "id": "18",
+   "name": "Digger"
+  },
+  {
+   "id": "21",
+   "name": "Enraged"
+  },
+  {
+   "id": "55",
+   "name": "Beheaded"
+  },
+  {
+   "id": "46",
+   "name": "Headshot"
+  },
+  {
+   "id": "40",
+   "name": "Shredder"
+  },
+  {
+   "id": "37",
+   "name": "Massacre"
+  },
+  {
+   "id": "8",
+   "name": "The Touch!"
+  },
+  {
+   "id": "9",
+   "name": "Senpai"
+  },
+  {
+   "id": "11",
+   "name": "Armed And Dangerous"
+  },
+  {
+   "id": "48",
+   "name": "Matador"
+  },
+  {
+   "id": "23",
+   "name": "Spell Breaker"
+  },
+  {
+   "id": "54",
+   "name": "Anarchist"
+  },
+  {
+   "id": "16",
+   "name": "Party Crasher"
+  },
+  {
+   "id": "3",
+   "name": "Crying Assassin"
+  },
+  {
+   "id": "6",
+   "name": "Agent Of Mayhem"
+  },
+  {
+   "id": "22",
+   "name": "Bloodbath"
+  },
+  {
+   "id": "24",
+   "name": "Furious"
+  },
+  {
+   "id": "19",
+   "name": "Treasure Raider"
+  },
+  {
+   "id": "36",
+   "name": "Tranquillizer"
+  },
+  {
+   "id": "38",
+   "name": "Merciless"
+  },
+  {
+   "id": "26",
+   "name": "Nervine"
+  },
+  {
+   "id": "49",
+   "name": "Horse Whisperer"
+  },
+  {
+   "id": "32",
+   "name": "Defused"
+  },
+  {
+   "id": "33",
+   "name": "Toasted"
+  },
+  {
+   "id": "45",
+   "name": "Merciful"
+  },
+  {
+   "id": "35",
+   "name": "Specialist"
+  },
+  {
+   "id": "29",
+   "name": "Detonator"
+  },
+  {
+   "id": "31",
+   "name": "Heart Attack"
+  },
+  {
+   "id": "34",
+   "name": "Headache"
+  },
+  {
+   "id": "39",
+   "name": "Nailed"
+  },
+  {
+   "id": "41",
+   "name": "Aviator"
+  },
+  {
+   "id": "42",
+   "name": "Sleepyhead"
+  },
+  {
+   "id": "43",
+   "name": "Demolished"
+  },
+  {
+   "id": "44",
+   "name": "Raiden"
+  },
+  {
+   "id": "27",
+   "name": "Berserk"
+  },
+  {
+   "id": "25",
+   "name": "Slaughterhouse"
+  },
+  {
+   "id": "50",
+   "name": "Head Hunter"
+  },
+  {
+   "id": "51",
+   "name": "Alice In Shadowland"
+  },
+  {
+   "id": "47",
+   "name": "Shadow Warrior"
+  },
+  {
+   "id": "4",
+   "name": "Cold Blooded Killer"
+  },
+  {
+   "id": "12",
+   "name": "The Power!"
+  },
+  {
+   "id": "13",
+   "name": "Sensei"
+  },
+  {
+   "id": "14",
+   "name": "One Man Army"
+  },
+  {
+   "id": "52",
+   "name": "Cookie Monster"
+  },
+  {
+   "id": "20",
+   "name": "Mr. Jones"
+  },
+  {
+   "id": "7",
+   "name": "Demolition Man"
+  },
+  {
+   "id": "28",
+   "name": "Hell On Earth"
+  },
+  {
+   "id": "53",
+   "name": "No Ordinary Wang"
+  },
+  {
+   "id": "1",
+   "name": "Achievement Hunter"
+  }
+ ]
+}

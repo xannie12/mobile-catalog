@@ -1,0 +1,378 @@
+{
+  "name": "Minecraft for Windows 10 Mobile",
+  "source": "Recipe-signature match against the verified Minecraft for Nintendo Switch catalog payload/order file (2047319603), cross-checked with the XCT.live 134-achievement Minecraft list; unmatched recipes identified by internal AchievementID (50 Map Room, 52 Freight Station, 54 Taste of Your Own Medicine, 56 When Pigs Fly, 58 Inception) and item/mob types (dispenser, hoe, cat). ItemTraded pair distinguished by PlayerEmeraldCount 128=The Haggler vs 1000=Master Trader. Ordered in Switch survival-progression unlock order, extra feats inserted at their progression point, Passing the Time last where present.",
+  "achievements": [
+    {
+      "id": "36",
+      "name": "Taking Inventory"
+    },
+    {
+      "id": "4",
+      "name": "Benchmaking"
+    },
+    {
+      "id": "39",
+      "name": "Time to Mine!"
+    },
+    {
+      "id": "41",
+      "name": "Time to Strike!"
+    },
+    {
+      "id": "38",
+      "name": "Time to Farm!"
+    },
+    {
+      "id": "17",
+      "name": "Hot Topic"
+    },
+    {
+      "id": "13",
+      "name": "Getting an Upgrade"
+    },
+    {
+      "id": "26",
+      "name": "Monster Hunter"
+    },
+    {
+      "id": "8",
+      "name": "Cow Tipper"
+    },
+    {
+      "id": "9",
+      "name": "Delicious Fish"
+    },
+    {
+      "id": "3",
+      "name": "Bake Bread"
+    },
+    {
+      "id": "16",
+      "name": "Have a Shearful Day"
+    },
+    {
+      "id": "32",
+      "name": "Repopulation"
+    },
+    {
+      "id": "31",
+      "name": "Renewable Energy"
+    },
+    {
+      "id": "1",
+      "name": "Acquire Hardware"
+    },
+    {
+      "id": "21",
+      "name": "Iron Man"
+    },
+    {
+      "id": "11",
+      "name": "DIAMONDS!"
+    },
+    {
+      "id": "47",
+      "name": "Freight Station"
+    },
+    {
+      "id": "23",
+      "name": "Librarian"
+    },
+    {
+      "id": "24",
+      "name": "Lion Hunter"
+    },
+    {
+      "id": "22",
+      "name": "Leader of the Pack"
+    },
+    {
+      "id": "28",
+      "name": "Artificial Selection"
+    },
+    {
+      "id": "5",
+      "name": "Body Guard"
+    },
+    {
+      "id": "7",
+      "name": "Chestful of Cobblestone"
+    },
+    {
+      "id": "27",
+      "name": "On A Rail"
+    },
+    {
+      "id": "2",
+      "name": "Archer"
+    },
+    {
+      "id": "34",
+      "name": "Sniper Duel"
+    },
+    {
+      "id": "20",
+      "name": "Iron Belly"
+    },
+    {
+      "id": "37",
+      "name": "The Lie"
+    },
+    {
+      "id": "10",
+      "name": "Diamonds to you!"
+    },
+    {
+      "id": "19",
+      "name": "Into the Nether"
+    },
+    {
+      "id": "18",
+      "name": "Into Fire"
+    },
+    {
+      "id": "25",
+      "name": "Local Brewery"
+    },
+    {
+      "id": "45",
+      "name": "Map Room"
+    },
+    {
+      "id": "50",
+      "name": "Taste of Your Own Medicine"
+    },
+    {
+      "id": "33",
+      "name": "Return to Sender"
+    },
+    {
+      "id": "35",
+      "name": "Stayin' Frosty"
+    },
+    {
+      "id": "42",
+      "name": "Zombie Doctor"
+    },
+    {
+      "id": "6",
+      "name": "Inception"
+    },
+    {
+      "id": "62",
+      "name": "The Haggler"
+    },
+    {
+      "id": "48",
+      "name": "Smelt Everything!"
+    },
+    {
+      "id": "49",
+      "name": "Free Diver"
+    },
+    {
+      "id": "14",
+      "name": "Overpowered"
+    },
+    {
+      "id": "12",
+      "name": "Dry Spell"
+    },
+    {
+      "id": "44",
+      "name": "The Deep End"
+    },
+    {
+      "id": "40",
+      "name": "The Beginning?"
+    },
+    {
+      "id": "54",
+      "name": "The Beginning."
+    },
+    {
+      "id": "53",
+      "name": "The Beaconator"
+    },
+    {
+      "id": "55",
+      "name": "The End?"
+    },
+    {
+      "id": "57",
+      "name": "The End"
+    },
+    {
+      "id": "58",
+      "name": "Beam Me Up"
+    },
+    {
+      "id": "56",
+      "name": "You Need a Mint"
+    },
+    {
+      "id": "60",
+      "name": "Great View From Up Here"
+    },
+    {
+      "id": "61",
+      "name": "Super Sonic"
+    },
+    {
+      "id": "43",
+      "name": "Camouflage"
+    },
+    {
+      "id": "63",
+      "name": "So I Got That Going for Me"
+    },
+    {
+      "id": "64",
+      "name": "Feeling Ill"
+    },
+    {
+      "id": "66",
+      "name": "Organizational Wizard"
+    },
+    {
+      "id": "72",
+      "name": "Treasure Hunter"
+    },
+    {
+      "id": "68",
+      "name": "Atlantis?"
+    },
+    {
+      "id": "71",
+      "name": "Ahoy!"
+    },
+    {
+      "id": "74",
+      "name": "I am a Marine Biologist"
+    },
+    {
+      "id": "77",
+      "name": "Alternative Fuel"
+    },
+    {
+      "id": "76",
+      "name": "Do a Barrel Roll!"
+    },
+    {
+      "id": "78",
+      "name": "One Pickle, Two Pickle, Sea Pickle, Four"
+    },
+    {
+      "id": "80",
+      "name": "Echolocation"
+    },
+    {
+      "id": "79",
+      "name": "Moskstraumen"
+    },
+    {
+      "id": "69",
+      "name": "Sail the 7 Seas"
+    },
+    {
+      "id": "70",
+      "name": "Castaway"
+    },
+    {
+      "id": "75",
+      "name": "Sleep with the Fishes"
+    },
+    {
+      "id": "81",
+      "name": "Zoologist"
+    },
+    {
+      "id": "82",
+      "name": "Top of the World"
+    },
+    {
+      "id": "83",
+      "name": "Where have you been?"
+    },
+    {
+      "id": "85",
+      "name": "Plethora of Cats"
+    },
+    {
+      "id": "84",
+      "name": "Fruit on the Loom"
+    },
+    {
+      "id": "86",
+      "name": "Kill the Beast!"
+    },
+    {
+      "id": "90",
+      "name": "Sound the Alarm!"
+    },
+    {
+      "id": "91",
+      "name": "I've got a bad feeling about this"
+    },
+    {
+      "id": "89",
+      "name": "We're being attacked!"
+    },
+    {
+      "id": "87",
+      "name": "Buy Low, Sell High"
+    },
+    {
+      "id": "88",
+      "name": "Disenchanted"
+    },
+    {
+      "id": "92",
+      "name": "Master Trader"
+    },
+    {
+      "id": "93",
+      "name": "Time for Stew"
+    },
+    {
+      "id": "94",
+      "name": "Bee our guest"
+    },
+    {
+      "id": "95",
+      "name": "Total Beelocation"
+    },
+    {
+      "id": "96",
+      "name": "Oooh, shiny!"
+    },
+    {
+      "id": "98",
+      "name": "The Healing Power of Friendship!"
+    },
+    {
+      "id": "99",
+      "name": "Feels Like Home"
+    },
+    {
+      "id": "100",
+      "name": "Sound of Music"
+    },
+    {
+      "id": "101",
+      "name": "Star trader"
+    },
+    {
+      "id": "102",
+      "name": "Caves and Cliffs"
+    },
+    {
+      "id": "103",
+      "name": "Sneak 100"
+    },
+    {
+      "id": "104",
+      "name": "It Spreads"
+    }
+  ]
+}

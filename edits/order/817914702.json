@@ -1,0 +1,94 @@
+{
+ "name": "Spellspire",
+ "source": "TrueAchievements/XboxDB canonical 22 list zipped to catalog IDs 1-22 (recipe AchievementID 1-22). Ordered word-length feats and Thesaurus interleaved with tower bosses floor 10 to dragon, dungeon descent feats, gear upgrades and all hats, Star Tower all-floors last.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "What's in the Box?"
+  },
+  {
+   "id": "1",
+   "name": "Armored Corpse"
+  },
+  {
+   "id": "2",
+   "name": "Unicorpse"
+  },
+  {
+   "id": "16",
+   "name": "The Dreadful Eight"
+  },
+  {
+   "id": "3",
+   "name": "Carp Knight"
+  },
+  {
+   "id": "19",
+   "name": "Thesaurus"
+  },
+  {
+   "id": "4",
+   "name": "Goblin"
+  },
+  {
+   "id": "5",
+   "name": "Ballistic Gel"
+  },
+  {
+   "id": "17",
+   "name": "Spelled to the Nines"
+  },
+  {
+   "id": "6",
+   "name": "Lard Corpse"
+  },
+  {
+   "id": "7",
+   "name": "Royal Jelly"
+  },
+  {
+   "id": "8",
+   "name": "Prince"
+  },
+  {
+   "id": "9",
+   "name": "Dragon Slayer"
+  },
+  {
+   "id": "11",
+   "name": "Descension"
+  },
+  {
+   "id": "12",
+   "name": "How low can you go?"
+  },
+  {
+   "id": "13",
+   "name": "Here be no dragons"
+  },
+  {
+   "id": "14",
+   "name": "Dungeon Master"
+  },
+  {
+   "id": "18",
+   "name": "10tons of Letters"
+  },
+  {
+   "id": "20",
+   "name": "Wand Up!"
+  },
+  {
+   "id": "21",
+   "name": "Suits you!"
+  },
+  {
+   "id": "22",
+   "name": "Hats off!"
+  },
+  {
+   "id": "10",
+   "name": "Star Tower"
+  }
+ ]
+}

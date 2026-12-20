@@ -1,0 +1,322 @@
+{
+ "name": "The Binding of Isaac: Rebirth",
+ "source": "TrueAchievements 79-achievement list (base 58, Afterbirth 7, Afterbirth+ 7, Repentance 7 in XboxDB DLC order) zipped to catalog IDs 2-80. Ordered character unlocks, Mom and Mom's Heart kill tiers, Eden/Judas, Isaac/Satan kills per character, Polaroid/Negative and Chest/Dark Room, Boss Rush, The Lost and its kills, no-damage floor clears, floor-repeat and Challenges, Golden God, Greed/Lilith/Keeper and Afterbirth+ area/Delirium, Repentance characters, Platinum/Real Platinum/1001%/1000000%, Mega Mush, Death Certificate and Dead God last.",
+ "achievements": [
+  {
+   "id": 2,
+   "name": "Magdalene"
+  },
+  {
+   "id": 3,
+   "name": "Cain"
+  },
+  {
+   "id": 7,
+   "name": "Eve"
+  },
+  {
+   "id": 8,
+   "name": "Lazarus"
+  },
+  {
+   "id": 6,
+   "name": "Samson"
+  },
+  {
+   "id": 26,
+   "name": "Azazel"
+  },
+  {
+   "id": 5,
+   "name": "The Womb"
+  },
+  {
+   "id": 48,
+   "name": "The Halo"
+  },
+  {
+   "id": 54,
+   "name": "The Book of Sin"
+  },
+  {
+   "id": 47,
+   "name": "Little Baggy"
+  },
+  {
+   "id": 9,
+   "name": "Transcendence"
+  },
+  {
+   "id": 49,
+   "name": "Everything Is Terrible"
+  },
+  {
+   "id": 11,
+   "name": "A Quarter"
+  },
+  {
+   "id": 50,
+   "name": "A Fetus in a Jar"
+  },
+  {
+   "id": 51,
+   "name": "Blue Baby"
+  },
+  {
+   "id": 52,
+   "name": "It Lives"
+  },
+  {
+   "id": 31,
+   "name": "Eden"
+  },
+  {
+   "id": 4,
+   "name": "Judas"
+  },
+  {
+   "id": 12,
+   "name": "Isaac's Tears"
+  },
+  {
+   "id": 13,
+   "name": "Mom's Knife"
+  },
+  {
+   "id": 16,
+   "name": "The Relic"
+  },
+  {
+   "id": 17,
+   "name": "Guardian Angel"
+  },
+  {
+   "id": 18,
+   "name": "The Coin Bag"
+  },
+  {
+   "id": 19,
+   "name": "The Bomb Bag"
+  },
+  {
+   "id": 20,
+   "name": "The Guillotine"
+  },
+  {
+   "id": 21,
+   "name": "Judas' Tongue"
+  },
+  {
+   "id": 22,
+   "name": "Eve's Bird Foot"
+  },
+  {
+   "id": 23,
+   "name": "The Razor"
+  },
+  {
+   "id": 24,
+   "name": "Bloody Lust"
+  },
+  {
+   "id": 25,
+   "name": "Blood Rights"
+  },
+  {
+   "id": 27,
+   "name": "The Satanic Bible"
+  },
+  {
+   "id": 28,
+   "name": "Daemon's Tail"
+  },
+  {
+   "id": 29,
+   "name": "Lazarus' Rags"
+  },
+  {
+   "id": 30,
+   "name": "Broken Ankh"
+  },
+  {
+   "id": 32,
+   "name": "A Blank Card"
+  },
+  {
+   "id": 33,
+   "name": "The Book of Secrets"
+  },
+  {
+   "id": 53,
+   "name": "Forget Me Now"
+  },
+  {
+   "id": 55,
+   "name": "The Polaroid"
+  },
+  {
+   "id": 56,
+   "name": "The Negative"
+  },
+  {
+   "id": 45,
+   "name": "The Chest"
+  },
+  {
+   "id": 44,
+   "name": "Dark Room"
+  },
+  {
+   "id": 46,
+   "name": "Lost Poster"
+  },
+  {
+   "id": 43,
+   "name": "Boss Rush"
+  },
+  {
+   "id": 10,
+   "name": "The Lost"
+  },
+  {
+   "id": 14,
+   "name": "Isaac's Heart"
+  },
+  {
+   "id": 15,
+   "name": "The Mind"
+  },
+  {
+   "id": 37,
+   "name": "Basement Boy"
+  },
+  {
+   "id": 38,
+   "name": "Spelunker Boy"
+  },
+  {
+   "id": 39,
+   "name": "Dark Boy"
+  },
+  {
+   "id": 40,
+   "name": "Mama's Boy"
+  },
+  {
+   "id": 41,
+   "name": "Dead Boy"
+  },
+  {
+   "id": 34,
+   "name": "Something from the Future"
+  },
+  {
+   "id": 35,
+   "name": "Something Cute"
+  },
+  {
+   "id": 36,
+   "name": "Something Sticky"
+  },
+  {
+   "id": 42,
+   "name": "Challenges"
+  },
+  {
+   "id": 57,
+   "name": "Golden God"
+  },
+  {
+   "id": 60,
+   "name": "Lilith"
+  },
+  {
+   "id": 63,
+   "name": "Keeper"
+  },
+  {
+   "id": 61,
+   "name": "Cambion Conception"
+  },
+  {
+   "id": 62,
+   "name": "Succubus"
+  },
+  {
+   "id": 64,
+   "name": "Deep Pockets"
+  },
+  {
+   "id": 65,
+   "name": "Karma"
+  },
+  {
+   "id": 71,
+   "name": "Greedier!"
+  },
+  {
+   "id": 67,
+   "name": "New Area"
+  },
+  {
+   "id": 72,
+   "name": "The Gate is Open!"
+  },
+  {
+   "id": 73,
+   "name": "The Forgotten"
+  },
+  {
+   "id": 70,
+   "name": "Apollyon"
+  },
+  {
+   "id": 68,
+   "name": "Delirious"
+  },
+  {
+   "id": 75,
+   "name": "Bethany"
+  },
+  {
+   "id": 76,
+   "name": "Jacob & Esau"
+  },
+  {
+   "id": 74,
+   "name": "A Secret Exit"
+  },
+  {
+   "id": 77,
+   "name": "Red Key"
+  },
+  {
+   "id": 58,
+   "name": "Platinum God"
+  },
+  {
+   "id": 59,
+   "name": "Real Platinum God"
+  },
+  {
+   "id": 66,
+   "name": "1001%"
+  },
+  {
+   "id": 69,
+   "name": "1000000%"
+  },
+  {
+   "id": 78,
+   "name": "Mega Mush"
+  },
+  {
+   "id": 79,
+   "name": "Death Certificate"
+  },
+  {
+   "id": 80,
+   "name": "Dead God"
+  }
+ ]
+}

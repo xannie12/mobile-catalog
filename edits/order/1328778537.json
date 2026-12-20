@@ -1,0 +1,62 @@
+{
+ "name": "SteamWorld Dig",
+ "source": "XboxDB numbered 14 list (secret names from TrueAchievements: Scratching the Surface, Mythical Creatures, It Goes Deeper!?, Assimilated) mapped via recipe UnlockId 0-13 to catalog IDs 1-14. Ordered Archaea, Old World and Vectron discovery, turtle and generator feats, bottom of the world, secret areas, all upgrades, gold/orb/speed/no-death completion runs, Master Prospector last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Scratching the Surface"
+  },
+  {
+   "id": "8",
+   "name": "Mythical Creatures"
+  },
+  {
+   "id": "7",
+   "name": "Turtle Soup, Yum!"
+  },
+  {
+   "id": "6",
+   "name": "Sequence Breaker"
+  },
+  {
+   "id": "9",
+   "name": "It Goes Deeper!?"
+  },
+  {
+   "id": "5",
+   "name": "Rock Bottom"
+  },
+  {
+   "id": "10",
+   "name": "Assimilated"
+  },
+  {
+   "id": "4",
+   "name": "It's a Secret to Everybody"
+  },
+  {
+   "id": "11",
+   "name": "Fully Loaded"
+  },
+  {
+   "id": "12",
+   "name": "Two Kinds of People"
+  },
+  {
+   "id": "14",
+   "name": "Shine on, You Crazy Round Thing"
+  },
+  {
+   "id": "13",
+   "name": "Quicker Than a Tumbleweed"
+  },
+  {
+   "id": "2",
+   "name": "Just Like Real Life"
+  },
+  {
+   "id": "3",
+   "name": "Master Prospector"
+  }
+ ]
+}

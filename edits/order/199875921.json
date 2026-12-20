@@ -1,0 +1,82 @@
+{
+ "name": "The Escapists: The Walking Dead",
+ "source": "XboxDB/TrueAchievements base 19 achievements mapped by recipe tokens (radio, meat, trophy, vendor, melee/weapon, bonus-item counts 12/24 for Hobbyist/Collector; escape MapIDs 201-205 in level order tutorial, Greene Farm, Meriwether, Woodbury, Alexandria). Ordered tutorial and farm, fast/safe/no-casualty level feats, radio/meat/trophy, Meriwether, vendor and weapon/melee kill counters, 12 volumes, Woodbury and Alexandria, riot-gear approach, craft all weapons/extensions and all 24 volumes last.",
+ "achievements": [
+  {
+   "id": 3,
+   "name": "Back From The Dead"
+  },
+  {
+   "id": 14,
+   "name": "Survive Greene Family Farm"
+  },
+  {
+   "id": 12,
+   "name": "On The Move"
+  },
+  {
+   "id": 13,
+   "name": "Safety First"
+  },
+  {
+   "id": 10,
+   "name": "No Casualties!"
+  },
+  {
+   "id": 2,
+   "name": "All I Want Is My Stereo!"
+  },
+  {
+   "id": 6,
+   "name": "Feed The World!"
+  },
+  {
+   "id": 7,
+   "name": "First Place Walker"
+  },
+  {
+   "id": 8,
+   "name": "Get Out Of Jail"
+  },
+  {
+   "id": 17,
+   "name": "Vendor Spender"
+  },
+  {
+   "id": 19,
+   "name": "Weapon Expert"
+  },
+  {
+   "id": 18,
+   "name": "Walker Stalker"
+  },
+  {
+   "id": 5,
+   "name": "Dead Busy!"
+  },
+  {
+   "id": 9,
+   "name": "Hobbyist"
+  },
+  {
+   "id": 16,
+   "name": "Unfinished Business"
+  },
+  {
+   "id": 1,
+   "name": "A Different Approach"
+  },
+  {
+   "id": 11,
+   "name": "No Stone Unturned"
+  },
+  {
+   "id": 4,
+   "name": "Crafty Rick"
+  },
+  {
+   "id": 15,
+   "name": "The Collector"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Spheroids",
+ "source": "XboxDB numbered 16 list mapped to catalog IDs 1-11 and 16-20; recipe tokens confirm (LevelFinished 1-1..8-1 chapters, BallDestroyed tiers, CoinsCollected 1000/500, ItemPurchased, power-up uses). Ordered shopping and coin/ball counters interleaved with chapters 1-8, power-up feats, Ball Genocide last.",
+ "achievements": [
+  {
+   "id": "18",
+   "name": "Gone shopping"
+  },
+  {
+   "id": "9",
+   "name": "Ball Buster"
+  },
+  {
+   "id": "1",
+   "name": "Chapter 1 Finished"
+  },
+  {
+   "id": "17",
+   "name": "Rich boy"
+  },
+  {
+   "id": "2",
+   "name": "Chapter 2 Finished"
+  },
+  {
+   "id": "10",
+   "name": "Ball Anihilation"
+  },
+  {
+   "id": "3",
+   "name": "Chapter 3 Finished"
+  },
+  {
+   "id": "11",
+   "name": "Millionaire"
+  },
+  {
+   "id": "4",
+   "name": "Chapter 4 Finished"
+  },
+  {
+   "id": "5",
+   "name": "Chapter 5 Finished"
+  },
+  {
+   "id": "19",
+   "name": "Demolition man"
+  },
+  {
+   "id": "6",
+   "name": "Chapter 6 Finished"
+  },
+  {
+   "id": "20",
+   "name": "The clock is not ticking"
+  },
+  {
+   "id": "7",
+   "name": "Chapter 7 Finished"
+  },
+  {
+   "id": "8",
+   "name": "Chapter 8 Finished"
+  },
+  {
+   "id": "16",
+   "name": "Ball Genocide"
+  }
+ ]
+}

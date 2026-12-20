@@ -1,0 +1,86 @@
+{
+ "name": "Slender: The Arrival (2015)",
+ "source": "Recipe event names fix IDs 1-20 (MARATHON, CRYBABY, FEARLESS=Hardcore, SLIDE, FIREPROOF, PAUSE1/2, RADIO, ILLTAKEIT, IMFREE, INSTAKILLED, PIANO, RETRO, SPEED1-3, TANGLED, COLLECTOR1-2, YOUTRIED), exact names from TrueAchievements 20 list. Ordered house exploration feats, pause/marathon counters, level feats in story order, collectors, normal completion, speedrun, Hardcore last.",
+ "achievements": [
+  {
+   "id": "7",
+   "name": "I Love Radio"
+  },
+  {
+   "id": "11",
+   "name": "Master Pianist"
+  },
+  {
+   "id": "4",
+   "name": "Fearless Fun"
+  },
+  {
+   "id": "16",
+   "name": "Tangled"
+  },
+  {
+   "id": "6",
+   "name": "Get Me Out of Here!"
+  },
+  {
+   "id": "20",
+   "name": "Why Am I Still Playing This Game?"
+  },
+  {
+   "id": "1",
+   "name": "Marathon Runner"
+  },
+  {
+   "id": "13",
+   "name": "Speed Runner I"
+  },
+  {
+   "id": "2",
+   "name": "Cry Baby"
+  },
+  {
+   "id": "19",
+   "name": "Well At Least You Tried"
+  },
+  {
+   "id": "14",
+   "name": "Speed Runner II"
+  },
+  {
+   "id": "5",
+   "name": "Fire Proof"
+  },
+  {
+   "id": "8",
+   "name": "I...I'll just...take this..I guess?"
+  },
+  {
+   "id": "10",
+   "name": "Insta-Killed"
+  },
+  {
+   "id": "12",
+   "name": "Retro Fan"
+  },
+  {
+   "id": "17",
+   "name": "The Collector I"
+  },
+  {
+   "id": "18",
+   "name": "The Collector II"
+  },
+  {
+   "id": "9",
+   "name": "I'm Free!"
+  },
+  {
+   "id": "15",
+   "name": "Speed Runner III"
+  },
+  {
+   "id": "3",
+   "name": "Fearless"
+  }
+ ]
+}

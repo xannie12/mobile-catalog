@@ -1,0 +1,406 @@
+{
+ "name": "SokoBunny",
+ "source": "TrueAchievements canonical 100 list (base 24 + title updates) zipped to catalog IDs 1-100; recipe tokens confirm (Mini/Midi/Maxi levels, DangerousCargo tiers, KnockdownsCounter, ImUnique tiers, CarUpdate tiers). Ordered training and cancel-move tiers, mini/midi/maxi levels in sequence, kick-collection tiers ascending, color tiers, cargo and knockdown tiers, car crashes and car bodies, swimming, hub feats, chicken/girl feats, speedster last.",
+ "achievements": [
+  {
+   "id": "18",
+   "name": "I tried!"
+  },
+  {
+   "id": "17",
+   "name": "I don't want to do it"
+  },
+  {
+   "id": "44",
+   "name": "I don't want to do it 2"
+  },
+  {
+   "id": "45",
+   "name": "I don't want to do it 3"
+  },
+  {
+   "id": "86",
+   "name": "I don't want to do it 4"
+  },
+  {
+   "id": "87",
+   "name": "I don't want to do it 5"
+  },
+  {
+   "id": "4",
+   "name": "Mini 1"
+  },
+  {
+   "id": "55",
+   "name": "Mini 2"
+  },
+  {
+   "id": "56",
+   "name": "Mini 3"
+  },
+  {
+   "id": "57",
+   "name": "Mini 4"
+  },
+  {
+   "id": "58",
+   "name": "Mini 5"
+  },
+  {
+   "id": "59",
+   "name": "Mini 6"
+  },
+  {
+   "id": "60",
+   "name": "Mini 7"
+  },
+  {
+   "id": "61",
+   "name": "Mini 8"
+  },
+  {
+   "id": "62",
+   "name": "Mini 9"
+  },
+  {
+   "id": "5",
+   "name": "Mini 10"
+  },
+  {
+   "id": "6",
+   "name": "Midi 1"
+  },
+  {
+   "id": "63",
+   "name": "Midi 2"
+  },
+  {
+   "id": "64",
+   "name": "Midi 3"
+  },
+  {
+   "id": "65",
+   "name": "Midi 4"
+  },
+  {
+   "id": "66",
+   "name": "Midi 5"
+  },
+  {
+   "id": "67",
+   "name": "Midi 6"
+  },
+  {
+   "id": "68",
+   "name": "Midi 7"
+  },
+  {
+   "id": "69",
+   "name": "Midi 8"
+  },
+  {
+   "id": "70",
+   "name": "Midi 9"
+  },
+  {
+   "id": "7",
+   "name": "Midi 10"
+  },
+  {
+   "id": "8",
+   "name": "Maxi 1"
+  },
+  {
+   "id": "71",
+   "name": "Maxi 2"
+  },
+  {
+   "id": "72",
+   "name": "Maxi 3"
+  },
+  {
+   "id": "73",
+   "name": "Maxi 4"
+  },
+  {
+   "id": "74",
+   "name": "Maxi 5"
+  },
+  {
+   "id": "75",
+   "name": "Maxi 6"
+  },
+  {
+   "id": "76",
+   "name": "Maxi 7"
+  },
+  {
+   "id": "77",
+   "name": "Maxi 8"
+  },
+  {
+   "id": "78",
+   "name": "Maxi 9"
+  },
+  {
+   "id": "9",
+   "name": "Maxi 10"
+  },
+  {
+   "id": "33",
+   "name": "Watch you move!"
+  },
+  {
+   "id": "79",
+   "name": "Low class"
+  },
+  {
+   "id": "80",
+   "name": "Beginner"
+  },
+  {
+   "id": "81",
+   "name": "Worker"
+  },
+  {
+   "id": "1",
+   "name": "Startup"
+  },
+  {
+   "id": "82",
+   "name": "Hard worker"
+  },
+  {
+   "id": "2",
+   "name": "Middle class"
+  },
+  {
+   "id": "83",
+   "name": "Lower middle class"
+  },
+  {
+   "id": "84",
+   "name": "Higher middle class"
+  },
+  {
+   "id": "85",
+   "name": "Road to wealth"
+  },
+  {
+   "id": "3",
+   "name": "Rich"
+  },
+  {
+   "id": "12",
+   "name": "I'm unique!"
+  },
+  {
+   "id": "97",
+   "name": "I'm unique! 2"
+  },
+  {
+   "id": "98",
+   "name": "I'm unique! 3"
+  },
+  {
+   "id": "99",
+   "name": "I'm unique! 4"
+  },
+  {
+   "id": "100",
+   "name": "I'm unique! 5"
+  },
+  {
+   "id": "10",
+   "name": "Dangerous Cargo"
+  },
+  {
+   "id": "25",
+   "name": "Dangerous Cargo 2"
+  },
+  {
+   "id": "26",
+   "name": "Dangerous Cargo 3"
+  },
+  {
+   "id": "37",
+   "name": "Dangerous Cargo 4"
+  },
+  {
+   "id": "38",
+   "name": "Dangerous Cargo 5"
+  },
+  {
+   "id": "96",
+   "name": "I'm just lying here 10"
+  },
+  {
+   "id": "95",
+   "name": "I'm just lying here 9"
+  },
+  {
+   "id": "94",
+   "name": "I'm just lying here 8"
+  },
+  {
+   "id": "93",
+   "name": "I'm just lying here 7"
+  },
+  {
+   "id": "92",
+   "name": "I'm just lying here 6"
+  },
+  {
+   "id": "91",
+   "name": "I'm just lying here 5"
+  },
+  {
+   "id": "90",
+   "name": "I'm just lying here 4"
+  },
+  {
+   "id": "89",
+   "name": "I'm just lying here 3"
+  },
+  {
+   "id": "88",
+   "name": "I'm just lying here 2"
+  },
+  {
+   "id": "11",
+   "name": "I'm just lying here"
+  },
+  {
+   "id": "13",
+   "name": "I've got a car!"
+  },
+  {
+   "id": "27",
+   "name": "Dangerous Car"
+  },
+  {
+   "id": "28",
+   "name": "Dangerous Car 2"
+  },
+  {
+   "id": "29",
+   "name": "Dangerous Car 3"
+  },
+  {
+   "id": "39",
+   "name": "Dangerous Car 4"
+  },
+  {
+   "id": "40",
+   "name": "Dangerous Car 5"
+  },
+  {
+   "id": "14",
+   "name": "My car is beautiful!"
+  },
+  {
+   "id": "46",
+   "name": "2 Car Update"
+  },
+  {
+   "id": "47",
+   "name": "3 Car Update"
+  },
+  {
+   "id": "48",
+   "name": "4 Car Update"
+  },
+  {
+   "id": "49",
+   "name": "5 Car Update"
+  },
+  {
+   "id": "50",
+   "name": "6 Car Update"
+  },
+  {
+   "id": "51",
+   "name": "7 Car Update"
+  },
+  {
+   "id": "34",
+   "name": "Flying Car"
+  },
+  {
+   "id": "30",
+   "name": "Swimmer"
+  },
+  {
+   "id": "31",
+   "name": "Swimmer 2"
+  },
+  {
+   "id": "32",
+   "name": "Swimmer 3"
+  },
+  {
+   "id": "19",
+   "name": "Toilet?"
+  },
+  {
+   "id": "20",
+   "name": "Grill"
+  },
+  {
+   "id": "21",
+   "name": "Portal"
+  },
+  {
+   "id": "22",
+   "name": "More Bunnies"
+  },
+  {
+   "id": "35",
+   "name": "More Bunnies 2"
+  },
+  {
+   "id": "36",
+   "name": "More Bunnies 3"
+  },
+  {
+   "id": "15",
+   "name": "I don't want to stay here"
+  },
+  {
+   "id": "16",
+   "name": "Goal Hunter"
+  },
+  {
+   "id": "23",
+   "name": "Long change"
+  },
+  {
+   "id": "24",
+   "name": "Summer time!"
+  },
+  {
+   "id": "41",
+   "name": "I'm a chicken"
+  },
+  {
+   "id": "42",
+   "name": "I'm a girl"
+  },
+  {
+   "id": "43",
+   "name": "Chicken vs Chicken"
+  },
+  {
+   "id": "54",
+   "name": "Chicken dance"
+  },
+  {
+   "id": "52",
+   "name": "All girls are mine!"
+  },
+  {
+   "id": "53",
+   "name": "Become a speedster"
+  }
+ ]
+}

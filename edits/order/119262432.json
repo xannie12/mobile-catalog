@@ -1,0 +1,86 @@
+{
+ "name": "The Jackbox Party Pack 3",
+ "source": "TrueAchievements 20-achievement list; catalog IDs 1-20 each verified by recipe tokens naming the game and feat. Ordered setup/player-count/custom/secret-word feats first, then single-round feats, win/perfect feats, and streak, grind and hardest feats last.",
+ "achievements": [
+  {
+   "id": 11,
+   "name": "Quiplash 2: When I Quip You Quip We Quip"
+  },
+  {
+   "id": 12,
+   "name": "Quiplash 2: Gravy Castle"
+  },
+  {
+   "id": 18,
+   "name": "Tee K.O.: I FOLD"
+  },
+  {
+   "id": 17,
+   "name": "Tee K.O.: DYE! DYE! DYE!"
+  },
+  {
+   "id": 8,
+   "name": "Guesspionage: Live Surveillance"
+  },
+  {
+   "id": 5,
+   "name": "Guesspionage: Perfect Surveillance"
+  },
+  {
+   "id": 7,
+   "name": "Guesspionage: Top Agent"
+  },
+  {
+   "id": 6,
+   "name": "Guesspionage: No More Secrets"
+  },
+  {
+   "id": 2,
+   "name": "TMP: Feels Good to Be A-Five"
+  },
+  {
+   "id": 4,
+   "name": "TMP: Murderithmatic"
+  },
+  {
+   "id": 1,
+   "name": "TMP: Deathproof"
+  },
+  {
+   "id": 9,
+   "name": "Quiplash 2: Quip it Good"
+  },
+  {
+   "id": 10,
+   "name": "Quiplash 2: Quipwreck"
+  },
+  {
+   "id": 13,
+   "name": "Fakin' It: World's Greatest Detectives"
+  },
+  {
+   "id": 14,
+   "name": "Fakin' It: Deep Cover"
+  },
+  {
+   "id": 19,
+   "name": "Tee K.O.: SHIRTALITY"
+  },
+  {
+   "id": 20,
+   "name": "Tee K.O.: DOMINATION"
+  },
+  {
+   "id": 3,
+   "name": "TMP: Trilogy Murder Party"
+  },
+  {
+   "id": 15,
+   "name": "Fakin' It: 2 Fake 2 Five-ious"
+  },
+  {
+   "id": 16,
+   "name": "Fakin' It: Pointilism"
+  }
+ ]
+}

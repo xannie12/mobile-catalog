@@ -1,0 +1,90 @@
+{
+ "name": "Seasons after Fall",
+ "source": "XboxDB numbered 21-achievement list (catalog IDs = list position +1; recipe events Story/Dream/Altar/Fresco confirm: 16 Winter fresco, 17 Fall, 18 Spring, 19 Summer, 20 bird, 21 reunion, 22 bouquet). Ordered: awakening/sign, guardian altars with matching frescoes, four dreams, nightmare/prison/return and Seasons after Fall, bird, all flowers, reunion ending last.",
+ "achievements": [
+  {
+   "id": "2",
+   "name": "An awakening"
+  },
+  {
+   "id": "3",
+   "name": "A sign"
+  },
+  {
+   "id": "12",
+   "name": "Misty altar"
+  },
+  {
+   "id": "16",
+   "name": "Winter fresco"
+  },
+  {
+   "id": "13",
+   "name": "Sunken altar"
+  },
+  {
+   "id": "17",
+   "name": "Fall fresco"
+  },
+  {
+   "id": "14",
+   "name": "Obscured altar"
+  },
+  {
+   "id": "18",
+   "name": "Spring fresco"
+  },
+  {
+   "id": "15",
+   "name": "Lofty altar"
+  },
+  {
+   "id": "19",
+   "name": "Summer fresco"
+  },
+  {
+   "id": "8",
+   "name": "Sylvan dream"
+  },
+  {
+   "id": "9",
+   "name": "Muddy dream"
+  },
+  {
+   "id": "10",
+   "name": "Winding dream"
+  },
+  {
+   "id": "11",
+   "name": "Airborne dream"
+  },
+  {
+   "id": "4",
+   "name": "A nightmare"
+  },
+  {
+   "id": "5",
+   "name": "A prison"
+  },
+  {
+   "id": "6",
+   "name": "A return"
+  },
+  {
+   "id": "7",
+   "name": "Seasons after Fall"
+  },
+  {
+   "id": "20",
+   "name": "A bird"
+  },
+  {
+   "id": "22",
+   "name": "A beautiful bouquet"
+  },
+  {
+   "id": "21",
+   "name": "A reunion"
+  }
+ ]
+}

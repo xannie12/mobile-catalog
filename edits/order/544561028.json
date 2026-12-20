@@ -1,0 +1,162 @@
+{
+ "name": "Shadow Warrior 2",
+ "source": "XboxDB numbered 39-achievement list zipped to catalog IDs 1-39, secret boss/Wabbit names from TrueAchievements. Ordered: kill/level/secret tiers and elemental/special counters, boss defeats in story order, casual/normal completion, trials and orb tiers, crafting/collection/money grinds, hard/insane completion, Masamune orbs and unlock-all last.",
+ "achievements": [
+  {
+   "id": "13",
+   "name": "Junior Hitman"
+  },
+  {
+   "id": "10",
+   "name": "Senpai"
+  },
+  {
+   "id": "16",
+   "name": "Shiny!"
+  },
+  {
+   "id": "26",
+   "name": "Trickster"
+  },
+  {
+   "id": "27",
+   "name": "Wang the Impaler"
+  },
+  {
+   "id": "28",
+   "name": "Tiny Little Pieces"
+  },
+  {
+   "id": "29",
+   "name": "Toxic Blast"
+  },
+  {
+   "id": "30",
+   "name": "Living Torch"
+  },
+  {
+   "id": "31",
+   "name": "Short Circuit"
+  },
+  {
+   "id": "32",
+   "name": "Bullseye"
+  },
+  {
+   "id": "33",
+   "name": "Mr. Kosugi"
+  },
+  {
+   "id": "14",
+   "name": "Executioner"
+  },
+  {
+   "id": "11",
+   "name": "Sensei"
+  },
+  {
+   "id": "17",
+   "name": "My Precious"
+  },
+  {
+   "id": "6",
+   "name": "King of the Dragon Mountain"
+  },
+  {
+   "id": "7",
+   "name": "King of Mount Akuma"
+  },
+  {
+   "id": "8",
+   "name": "Unfinished Business"
+  },
+  {
+   "id": "9",
+   "name": "Goddess Slayer"
+  },
+  {
+   "id": "2",
+   "name": "Casual Wang"
+  },
+  {
+   "id": "3",
+   "name": "Normal Wang"
+  },
+  {
+   "id": "35",
+   "name": "Student of The Way of the Wang"
+  },
+  {
+   "id": "37",
+   "name": "Orb Collector"
+  },
+  {
+   "id": "15",
+   "name": "Call me Wang, Lo Wang"
+  },
+  {
+   "id": "19",
+   "name": "That's a Lot of Coins"
+  },
+  {
+   "id": "21",
+   "name": "Ready for Action"
+  },
+  {
+   "id": "24",
+   "name": "Handyman"
+  },
+  {
+   "id": "36",
+   "name": "Master of The Way of the Wang"
+  },
+  {
+   "id": "38",
+   "name": "Experienced Orb Collector"
+  },
+  {
+   "id": "18",
+   "name": "Ancient Chinese Secrets"
+  },
+  {
+   "id": "22",
+   "name": "Unique Collection"
+  },
+  {
+   "id": "25",
+   "name": "Legendary Handyman"
+  },
+  {
+   "id": "34",
+   "name": "I Think I Saw a Wabbit"
+  },
+  {
+   "id": "23",
+   "name": "Legendary Collection"
+  },
+  {
+   "id": "20",
+   "name": "Financial Security"
+  },
+  {
+   "id": "4",
+   "name": "Hard Wang"
+  },
+  {
+   "id": "5",
+   "name": "Insane Wang"
+  },
+  {
+   "id": "12",
+   "name": "Grandmaster"
+  },
+  {
+   "id": "39",
+   "name": "The Way of Masamune"
+  },
+  {
+   "id": "1",
+   "name": "I'm a Collector Myself"
+  }
+ ]
+}

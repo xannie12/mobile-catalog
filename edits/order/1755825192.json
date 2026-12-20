@@ -1,0 +1,198 @@
+{
+ "name": "The LEGO Movie Videogame",
+ "source": "TrueAchievements 48-achievement list mapped to catalog IDs 1-48, each verified by recipe tokens (story levels 1-15, collectibles, character feats). Ordered prologue and levels 1-15 with dance, hacking, fire, cowboy/sheriff and Unikitty feats in place, free-play character feats, Kragle/Metal Beard counters, instruction builds, red bricks, pants, golden manuals/builds, master builders and all characters, The Special in every level, billion studs, 100% last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Cover Your Butt!"
+  },
+  {
+   "id": 36,
+   "name": "First Try!"
+  },
+  {
+   "id": 2,
+   "name": "Lets Get Craaazzzyyyy"
+  },
+  {
+   "id": 33,
+   "name": "I Could Sing This Song For Hours"
+  },
+  {
+   "id": 30,
+   "name": "Building Bad"
+  },
+  {
+   "id": 3,
+   "name": "Darn Darn Darn Darny Darn!"
+  },
+  {
+   "id": 37,
+   "name": "I Am The Computer"
+  },
+  {
+   "id": 4,
+   "name": "Are you a DJ?"
+  },
+  {
+   "id": 35,
+   "name": "Firestarter"
+  },
+  {
+   "id": 5,
+   "name": "Freeze, Turkeys!"
+  },
+  {
+   "id": 31,
+   "name": "Pow Pow! Bullet Bullet! Gun!"
+  },
+  {
+   "id": 32,
+   "name": "Ayayaya!"
+  },
+  {
+   "id": 6,
+   "name": "Rest In Pieces"
+  },
+  {
+   "id": 7,
+   "name": "No Frowny Faces"
+  },
+  {
+   "id": 28,
+   "name": "The Opposite of Happiness"
+  },
+  {
+   "id": 8,
+   "name": "Every Man For Himself!"
+  },
+  {
+   "id": 9,
+   "name": "You Can't Build 'Em All At Once"
+  },
+  {
+   "id": 10,
+   "name": "Why Are My Pants Cold And Wet?"
+  },
+  {
+   "id": 11,
+   "name": "This Bedoubled Land Couch"
+  },
+  {
+   "id": 34,
+   "name": "No Way, This Is My Jam"
+  },
+  {
+   "id": 40,
+   "name": "SPACESHIP SPACESHIP!"
+  },
+  {
+   "id": 12,
+   "name": "See You Later Alligator"
+  },
+  {
+   "id": 13,
+   "name": "Found Your Pants, Series is Over"
+  },
+  {
+   "id": 14,
+   "name": "I Am A Master Builder!"
+  },
+  {
+   "id": 15,
+   "name": "Release Every Micro Manager!"
+  },
+  {
+   "id": 16,
+   "name": "You Can Still Change Everything"
+  },
+  {
+   "id": 38,
+   "name": "Wear Clothes… Check!"
+  },
+  {
+   "id": 48,
+   "name": "Too Bad!"
+  },
+  {
+   "id": 47,
+   "name": "Grrrg!"
+  },
+  {
+   "id": 43,
+   "name": "The Prophecy, I Made It Up!"
+  },
+  {
+   "id": 39,
+   "name": "A House Divided"
+  },
+  {
+   "id": 41,
+   "name": "I Super Hate You Right Now"
+  },
+  {
+   "id": 42,
+   "name": "It's Just Business"
+  },
+  {
+   "id": 44,
+   "name": "END OF THE LINE!"
+  },
+  {
+   "id": 45,
+   "name": "Glues Your Daddy?"
+  },
+  {
+   "id": 46,
+   "name": "To The Invisible Jet!"
+  },
+  {
+   "id": 29,
+   "name": "Ah! The Kragle!"
+  },
+  {
+   "id": 27,
+   "name": "Really hard? This be Impossible!"
+  },
+  {
+   "id": 23,
+   "name": "Always Read The Instructions!"
+  },
+  {
+   "id": 19,
+   "name": "Welcome To Bricksburg"
+  },
+  {
+   "id": 17,
+   "name": "Honey, Where Are My Pants?"
+  },
+  {
+   "id": 20,
+   "name": "Build Things Only You Can Build"
+  },
+  {
+   "id": 24,
+   "name": "Midas Touch"
+  },
+  {
+   "id": 21,
+   "name": "Including, But Not Limited To"
+  },
+  {
+   "id": 22,
+   "name": "The Special People In Your Life"
+  },
+  {
+   "id": 18,
+   "name": "You Are The Special"
+  },
+  {
+   "id": 25,
+   "name": "Business Business Business"
+  },
+  {
+   "id": 26,
+   "name": "Everything Is Awesome!"
+  }
+ ]
+}

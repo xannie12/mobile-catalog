@@ -1,0 +1,154 @@
+{
+ "name": "Thief",
+ "source": "TrueAchievements base list zipped to catalog IDs 1,39-74; verified by recipe codename tokens (1 ObsessiveCompulsive, 39 HandPulse=Sleight of Hand, 40 FastFingers=Quickly Pick a Lucky Lock, 44 Unscathed=Mint Condition, 45 PocketsAndTumblers=Focus on the Tasks at Hand, 51 GhostAspect=Child of the Shadows, 52 HailOfGlass, 64 TwoFacey=Two Faced, 70 EscapingTheMadness=The Forsaken, 73 BreakingDawn=The Dawn's Light, 74 PredatoryDrive=More Heist Less Speed). Natural order: prologue/chapters interleaved with early feats, then jobs/collectibles/secrets, challenge and difficulty/custom-difficulty achievements last.",
+ "achievements": [
+  {
+   "id": 65,
+   "name": "The Drop"
+  },
+  {
+   "id": 45,
+   "name": "Focus on the Tasks at Hand"
+  },
+  {
+   "id": 40,
+   "name": "Quickly Pick a Lucky Lock"
+  },
+  {
+   "id": 51,
+   "name": "Child of the Shadows"
+  },
+  {
+   "id": 66,
+   "name": "Lockdown"
+  },
+  {
+   "id": 64,
+   "name": "Two Faced"
+  },
+  {
+   "id": 62,
+   "name": "All That Glitters"
+  },
+  {
+   "id": 67,
+   "name": "Dust to Dust"
+  },
+  {
+   "id": 56,
+   "name": "Happy Birthday"
+  },
+  {
+   "id": 68,
+   "name": "Dirty Secrets"
+  },
+  {
+   "id": 69,
+   "name": "A Friend in Need"
+  },
+  {
+   "id": 52,
+   "name": "Hail of Glass"
+  },
+  {
+   "id": 70,
+   "name": "The Forsaken"
+  },
+  {
+   "id": 63,
+   "name": "Old Habits Die Hard"
+  },
+  {
+   "id": 71,
+   "name": "A Man Apart"
+  },
+  {
+   "id": 72,
+   "name": "The Hidden City"
+  },
+  {
+   "id": 73,
+   "name": "The Dawn's Light"
+  },
+  {
+   "id": 74,
+   "name": "More Heist Less Speed"
+  },
+  {
+   "id": 39,
+   "name": "Sleight of Hand"
+  },
+  {
+   "id": 47,
+   "name": "One Step Ahead"
+  },
+  {
+   "id": 53,
+   "name": "Health Hazard"
+  },
+  {
+   "id": 42,
+   "name": "Dark Archer"
+  },
+  {
+   "id": 43,
+   "name": "Legend in Leather"
+  },
+  {
+   "id": 60,
+   "name": "Working Overtime"
+  },
+  {
+   "id": 61,
+   "name": "Dastardly Deeds"
+  },
+  {
+   "id": 54,
+   "name": "Priceless"
+  },
+  {
+   "id": 55,
+   "name": "What's Yours is Mine"
+  },
+  {
+   "id": 57,
+   "name": "Hidden Agenda"
+  },
+  {
+   "id": 58,
+   "name": "Finders Keepers"
+  },
+  {
+   "id": 59,
+   "name": "Cache Dispenser"
+  },
+  {
+   "id": 1,
+   "name": "Obsessive Compulsive"
+  },
+  {
+   "id": 44,
+   "name": "Mint Condition"
+  },
+  {
+   "id": 50,
+   "name": "Modesty Denied"
+  },
+  {
+   "id": 48,
+   "name": "Clear Headed"
+  },
+  {
+   "id": 46,
+   "name": "A Moral Victory"
+  },
+  {
+   "id": 49,
+   "name": "Hard Times"
+  },
+  {
+   "id": 41,
+   "name": "Something to Prove"
+  }
+ ]
+}

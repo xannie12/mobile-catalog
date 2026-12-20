@@ -1,0 +1,102 @@
+{
+ "name": "SUPERHOT",
+ "source": "TrueAchievements 25-achievement list; catalog is a 24-subset with IDs 1,2,4-10,14,15,17-25,27-30, mapping confirmed by recipe tokens (1 GameProgress, 2 AllEndlless, 4 Headshots, 5-9 WeaponKills, 10 katana MultiKill, 14 AllSecrets, 15 AllHackings, 17 ReplayUploaded, 25 Subway, 27 AllApps, 28 ChallengesProgress, 29/30 SPEEDRUN). Ordered SERV/SUBWAY and combat feats, weapon 100-kill tiers, campaign completion, terminals/apps/replay, endless unlock, challenges and SPEEDRUN RED endings last.",
+ "achievements": [
+  {
+   "id": 24,
+   "name": "We Can See You"
+  },
+  {
+   "id": 25,
+   "name": "Access Denied"
+  },
+  {
+   "id": 22,
+   "name": "It's a me, Mario!"
+  },
+  {
+   "id": 10,
+   "name": "Shishkebap"
+  },
+  {
+   "id": 19,
+   "name": "No they didn't"
+  },
+  {
+   "id": 20,
+   "name": "So it is possible!"
+  },
+  {
+   "id": 18,
+   "name": "Conserve Ammo"
+  },
+  {
+   "id": 21,
+   "name": "Ratatatata!"
+  },
+  {
+   "id": 4,
+   "name": "Pointless but cool"
+  },
+  {
+   "id": 5,
+   "name": "Just"
+  },
+  {
+   "id": 6,
+   "name": "Killing"
+  },
+  {
+   "id": 7,
+   "name": "Red"
+  },
+  {
+   "id": 8,
+   "name": "Dudes"
+  },
+  {
+   "id": 9,
+   "name": "With Katana"
+  },
+  {
+   "id": 23,
+   "name": "We Told You To Leave"
+  },
+  {
+   "id": 1,
+   "name": "One of us"
+  },
+  {
+   "id": 14,
+   "name": "Charted"
+  },
+  {
+   "id": 15,
+   "name": "Deep Web"
+  },
+  {
+   "id": 27,
+   "name": "Bored"
+  },
+  {
+   "id": 17,
+   "name": "Spread the system"
+  },
+  {
+   "id": 2,
+   "name": "Full Package"
+  },
+  {
+   "id": 28,
+   "name": "Hercules"
+  },
+  {
+   "id": 29,
+   "name": "Stand REDy"
+  },
+  {
+   "id": 30,
+   "name": "Get REDy"
+  }
+ ]
+}

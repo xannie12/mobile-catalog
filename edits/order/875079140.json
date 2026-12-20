@@ -1,0 +1,42 @@
+{
+ "name": "Tapping Skill Test",
+ "source": "TrueAchievements 11-achievement list; catalog subset IDs 1-7,10,11 (8 Excellent reaction and 9 Perfect unsupported), tokens confirm 10 rapid taps and 11 LongTimeNoSee. Ordered reach goal and bronze time, reflex/agility/finger results, silver time, 300 taps, gold time, play after some time last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Escaped"
+  },
+  {
+   "id": 2,
+   "name": "Not so bad"
+  },
+  {
+   "id": 5,
+   "name": "Excellent reflexes"
+  },
+  {
+   "id": 6,
+   "name": "Excellent physical agility"
+  },
+  {
+   "id": 7,
+   "name": "Excellent finger work"
+  },
+  {
+   "id": 3,
+   "name": "Pretty fast"
+  },
+  {
+   "id": 10,
+   "name": "Rapid-fire Champion"
+  },
+  {
+   "id": 4,
+   "name": "Unbelievably fast"
+  },
+  {
+   "id": 11,
+   "name": "Long Time No See"
+  }
+ ]
+}

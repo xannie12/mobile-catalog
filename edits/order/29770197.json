@@ -1,0 +1,206 @@
+{
+ "name": "Teenage Mutant Ninja Turtles: Mutants in Manhattan",
+ "source": "TrueAchievements/XboxDB 50-achievement list mapped to catalog IDs 1-50 by recipe tokens (1 WhiteBelt, 4 Veteran/ClearHard, 8 Maniac/GetAllCollection, 16 ForARainyDay, 19 UtromBuster, 32 GoinUp, 41 TraitorInTheirMidst, 49 NextTimeTakeACab, 50 ILikeTheGreenOne). Ordered tutorial/online/emblem and combat feats, traversal and collectibles, stage-specific feats, mission-type counters, charm/pizza grinds, collectible and distance tiers, Easy/Normal then Hard completion, all collectibles and 50 character uses last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "White Belt"
+  },
+  {
+   "id": 2,
+   "name": "Nice to meet you!"
+  },
+  {
+   "id": 5,
+   "name": "Wear it with Pride"
+  },
+  {
+   "id": 40,
+   "name": "Turtle Power!"
+  },
+  {
+   "id": 44,
+   "name": "Group Hug"
+  },
+  {
+   "id": 33,
+   "name": "BOOM!"
+  },
+  {
+   "id": 45,
+   "name": "Grind the Grind"
+  },
+  {
+   "id": 48,
+   "name": "Eavesdropper"
+  },
+  {
+   "id": 22,
+   "name": "Red means Stop"
+  },
+  {
+   "id": 25,
+   "name": "Look out Below!"
+  },
+  {
+   "id": 24,
+   "name": "When Turtles Fly"
+  },
+  {
+   "id": 6,
+   "name": "Collector"
+  },
+  {
+   "id": 9,
+   "name": "The Green Way"
+  },
+  {
+   "id": 23,
+   "name": "Hype Training"
+  },
+  {
+   "id": 26,
+   "name": "Let There be Light"
+  },
+  {
+   "id": 27,
+   "name": "On Top of Things"
+  },
+  {
+   "id": 28,
+   "name": "Soooooaaaaap"
+  },
+  {
+   "id": 29,
+   "name": "Night Vision"
+  },
+  {
+   "id": 30,
+   "name": "Explorer"
+  },
+  {
+   "id": 31,
+   "name": "Hard Hitter"
+  },
+  {
+   "id": 32,
+   "name": "Goin' Up!"
+  },
+  {
+   "id": 35,
+   "name": "Double K.O."
+  },
+  {
+   "id": 36,
+   "name": "Pizza Poser"
+  },
+  {
+   "id": 37,
+   "name": "Showoff"
+  },
+  {
+   "id": 38,
+   "name": "Sorry not Sorry"
+  },
+  {
+   "id": 49,
+   "name": "Next time, take a cab"
+  },
+  {
+   "id": 41,
+   "name": "Traitor in their midst"
+  },
+  {
+   "id": 42,
+   "name": "Out of this World"
+  },
+  {
+   "id": 39,
+   "name": "Hit Fast, Hit Hard"
+  },
+  {
+   "id": 47,
+   "name": "Stealth Master"
+  },
+  {
+   "id": 46,
+   "name": "Bodyguard"
+  },
+  {
+   "id": 43,
+   "name": "Party Crasher"
+  },
+  {
+   "id": 14,
+   "name": "Bomb Squad"
+  },
+  {
+   "id": 15,
+   "name": "Gold Rush"
+  },
+  {
+   "id": 16,
+   "name": "For a Rainy Day"
+  },
+  {
+   "id": 17,
+   "name": "Detoxicator"
+  },
+  {
+   "id": 19,
+   "name": "Utrom Buster"
+  },
+  {
+   "id": 20,
+   "name": "Virtuous Vigilante"
+  },
+  {
+   "id": 21,
+   "name": "Pie Protector"
+  },
+  {
+   "id": 13,
+   "name": "Everybody Loves Explosions"
+  },
+  {
+   "id": 18,
+   "name": "No Respect for Machinery"
+  },
+  {
+   "id": 11,
+   "name": "Tinkerer"
+  },
+  {
+   "id": 12,
+   "name": "637 IQ"
+  },
+  {
+   "id": 34,
+   "name": "One Month's Dinner"
+  },
+  {
+   "id": 7,
+   "name": "Enthusiast"
+  },
+  {
+   "id": 10,
+   "name": "North Hampton"
+  },
+  {
+   "id": 3,
+   "name": "The End?"
+  },
+  {
+   "id": 4,
+   "name": "Veteran"
+  },
+  {
+   "id": 8,
+   "name": "Maniac"
+  },
+  {
+   "id": 50,
+   "name": "I Like the Green One"
+  }
+ ]
+}

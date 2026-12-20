@@ -1,0 +1,66 @@
+{
+ "name": "T-Kara Puzzles",
+ "source": "GameFAQs/TrueAchievements 15-achievement numbered list zipped to catalog IDs 1-15. Ordered first combo and picture puzzle, score/time/limited-moves mode feats, locks, picture-puzzle tiers, then battle wins 1 and 10 last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Multi [Score mode]"
+  },
+  {
+   "id": 10,
+   "name": "Puzzled"
+  },
+  {
+   "id": 4,
+   "name": "Direct digger [Direct Hit]"
+  },
+  {
+   "id": 2,
+   "name": "Multi More [Score mode]"
+  },
+  {
+   "id": 8,
+   "name": "Crosser [Limited moves]"
+  },
+  {
+   "id": 9,
+   "name": "Survivor [Limited moves]"
+  },
+  {
+   "id": 6,
+   "name": "Squared [Time Attack]"
+  },
+  {
+   "id": 5,
+   "name": "Time digger [Time Attack]"
+  },
+  {
+   "id": 7,
+   "name": "Moves digger [Limited Moves]"
+  },
+  {
+   "id": 3,
+   "name": "Lock you up [Score mode]"
+  },
+  {
+   "id": 11,
+   "name": "More Puzzled"
+  },
+  {
+   "id": 12,
+   "name": "Just enough"
+  },
+  {
+   "id": 13,
+   "name": "More is more"
+  },
+  {
+   "id": 14,
+   "name": "I challenge you"
+  },
+  {
+   "id": 15,
+   "name": "Challenger"
+  }
+ ]
+}

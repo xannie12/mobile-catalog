@@ -1,0 +1,146 @@
+{
+ "name": "The Wolf Among Us - A Telltale Games Series",
+ "source": "TrueAchievements base list (ID order = episode/chapter story order, Book of Fables librarian achievement after each episode) zipped to catalog IDs 1-35; pure story progression, Grand Master Librarian last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Welcome to Fabletown"
+  },
+  {
+   "id": 2,
+   "name": "Wolf in Sheriff's Clothing"
+  },
+  {
+   "id": 3,
+   "name": "The Long Goodbye"
+  },
+  {
+   "id": 4,
+   "name": "The Frog or the Prince?"
+  },
+  {
+   "id": 5,
+   "name": "Panic in the Parlours"
+  },
+  {
+   "id": 6,
+   "name": "A Light Snowfall"
+  },
+  {
+   "id": 7,
+   "name": "Novice Librarian"
+  },
+  {
+   "id": 8,
+   "name": "Right to an Attorney"
+  },
+  {
+   "id": 9,
+   "name": "Breaking Point"
+  },
+  {
+   "id": 10,
+   "name": "Sisters"
+  },
+  {
+   "id": 11,
+   "name": "Made Them Cry"
+  },
+  {
+   "id": 12,
+   "name": "Can I Get a Fresh Set of Towels?"
+  },
+  {
+   "id": 13,
+   "name": "No Respect for the Dead"
+  },
+  {
+   "id": 14,
+   "name": "Apprentice Librarian"
+  },
+  {
+   "id": 15,
+   "name": "Promising Leads"
+  },
+  {
+   "id": 16,
+   "name": "Belly Full of Stones"
+  },
+  {
+   "id": 17,
+   "name": "What Big Eyes You Have"
+  },
+  {
+   "id": 18,
+   "name": "Huff and Puff"
+  },
+  {
+   "id": 19,
+   "name": "Severe Case of Lycanthropy"
+  },
+  {
+   "id": 20,
+   "name": "Enchanted Land of NYC"
+  },
+  {
+   "id": 21,
+   "name": "Journeyman Librarian"
+  },
+  {
+   "id": 22,
+   "name": "Once Upon a Time"
+  },
+  {
+   "id": 23,
+   "name": "There Was a Wolf"
+  },
+  {
+   "id": 24,
+   "name": "Who Ruled The Land"
+  },
+  {
+   "id": 25,
+   "name": "He Was Much Feared"
+  },
+  {
+   "id": 26,
+   "name": "But Soon He Mended His Evil Ways"
+  },
+  {
+   "id": 27,
+   "name": "And All Were Happy"
+  },
+  {
+   "id": 28,
+   "name": "Master Librarian"
+  },
+  {
+   "id": 29,
+   "name": "Beginning of the End"
+  },
+  {
+   "id": 30,
+   "name": "This House of Straw"
+  },
+  {
+   "id": 31,
+   "name": "A Silver Bullet"
+  },
+  {
+   "id": 32,
+   "name": "My Last Cigarette"
+  },
+  {
+   "id": 33,
+   "name": "The North Wind Blows"
+  },
+  {
+   "id": 34,
+   "name": "Happily Ever After"
+  },
+  {
+   "id": 35,
+   "name": "Grand Master Librarian"
+  }
+ ]
+}

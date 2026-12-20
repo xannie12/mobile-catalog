@@ -1,0 +1,426 @@
+{
+ "name": "Shovel Knight: Treasure Trove",
+ "source": "XboxDB numbered 105 list zipped to catalog IDs 1-105 (base 1-45, Plague Knight 46-65, Specter Knight 66-85, King Knight 86-105). Ordered campaign by campaign: early feats and first purchase, relic feats, upgrades/collections, Victory, challenge runs and New Game Plus per campaign, King Knight Again! last.",
+ "achievements": [
+  {
+   "id": "19",
+   "name": "First Purchase"
+  },
+  {
+   "id": "45",
+   "name": "Only You"
+  },
+  {
+   "id": "44",
+   "name": "Troupple Acolyte"
+  },
+  {
+   "id": "41",
+   "name": "Juggler"
+  },
+  {
+   "id": "43",
+   "name": "Hooper"
+  },
+  {
+   "id": "40",
+   "name": "Pungent"
+  },
+  {
+   "id": "7",
+   "name": "Nice Hat..."
+  },
+  {
+   "id": "3",
+   "name": "Master Angler"
+  },
+  {
+   "id": "12",
+   "name": "Halfway"
+  },
+  {
+   "id": "11",
+   "name": "Well Met"
+  },
+  {
+   "id": "10",
+   "name": "Hall Champion"
+  },
+  {
+   "id": "39",
+   "name": "You're Fired"
+  },
+  {
+   "id": "30",
+   "name": "I'm Alive!"
+  },
+  {
+   "id": "14",
+   "name": "No Damage!"
+  },
+  {
+   "id": "35",
+   "name": "Untouched"
+  },
+  {
+   "id": "38",
+   "name": "Sparker"
+  },
+  {
+   "id": "36",
+   "name": "Shovel Economy"
+  },
+  {
+   "id": "37",
+   "name": "On a Diet"
+  },
+  {
+   "id": "42",
+   "name": "Dirt Poor"
+  },
+  {
+   "id": "34",
+   "name": "Get the Point"
+  },
+  {
+   "id": "21",
+   "name": "Flare Wander"
+  },
+  {
+   "id": "22",
+   "name": "Another Dimension"
+  },
+  {
+   "id": "23",
+   "name": "Super Sphere"
+  },
+  {
+   "id": "24",
+   "name": "Knuckle Down"
+  },
+  {
+   "id": "25",
+   "name": "Reflected Riches"
+  },
+  {
+   "id": "26",
+   "name": "Arc of Iron"
+  },
+  {
+   "id": "27",
+   "name": "Flying Feat"
+  },
+  {
+   "id": "28",
+   "name": "Boom!"
+  },
+  {
+   "id": "29",
+   "name": "Clearing a Path"
+  },
+  {
+   "id": "8",
+   "name": "Reflect Lord"
+  },
+  {
+   "id": "6",
+   "name": "I Scream For Ichor"
+  },
+  {
+   "id": "13",
+   "name": "Hey Big Spender"
+  },
+  {
+   "id": "20",
+   "name": "Master Shoveler"
+  },
+  {
+   "id": "4",
+   "name": "Decked Out"
+  },
+  {
+   "id": "5",
+   "name": "Relic Roundtable"
+  },
+  {
+   "id": "2",
+   "name": "Music Lover"
+  },
+  {
+   "id": "33",
+   "name": "Order of Hoarders"
+  },
+  {
+   "id": "1",
+   "name": "Victory!"
+  },
+  {
+   "id": "31",
+   "name": "True Shovelry"
+  },
+  {
+   "id": "16",
+   "name": "Penny Pincher"
+  },
+  {
+   "id": "18",
+   "name": "Checkpointless"
+  },
+  {
+   "id": "17",
+   "name": "Perfect Platformer"
+  },
+  {
+   "id": "32",
+   "name": "Hurry Up!"
+  },
+  {
+   "id": "15",
+   "name": "Impossible!"
+  },
+  {
+   "id": "9",
+   "name": "Again!"
+  },
+  {
+   "id": "65",
+   "name": "Get Out Of My Room! (Plague Knight)"
+  },
+  {
+   "id": "62",
+   "name": "Creep (Plague Knight)"
+  },
+  {
+   "id": "61",
+   "name": "Poor Oolong (Plague Knight)"
+  },
+  {
+   "id": "59",
+   "name": "Hang Time (Plague Knight)"
+  },
+  {
+   "id": "58",
+   "name": "Trading Up (Plague Knight)"
+  },
+  {
+   "id": "57",
+   "name": "Defend the Lab! (Plague Knight)"
+  },
+  {
+   "id": "56",
+   "name": "Untouched (Plague Knight)"
+  },
+  {
+   "id": "60",
+   "name": "Bomb Jump Blitz (Plague Knight)"
+  },
+  {
+   "id": "63",
+   "name": "Bomb Economy (Plague Knight)"
+  },
+  {
+   "id": "50",
+   "name": "Hall Villain (Plague Knight)"
+  },
+  {
+   "id": "51",
+   "name": "No Damage! (Plague Knight)"
+  },
+  {
+   "id": "48",
+   "name": "Maxed Out (Plague Knight)"
+  },
+  {
+   "id": "47",
+   "name": "Mint Condition (Plague Knight)"
+  },
+  {
+   "id": "46",
+   "name": "Victory! (Plague Knight)"
+  },
+  {
+   "id": "52",
+   "name": "Penny Pincher (Plague Knight)"
+  },
+  {
+   "id": "53",
+   "name": "Naked Plague (Plague Knight)"
+  },
+  {
+   "id": "64",
+   "name": "Teetotaler (Plague Knight)"
+  },
+  {
+   "id": "55",
+   "name": "Checkpointless (Plague Knight)"
+  },
+  {
+   "id": "54",
+   "name": "Hurry Up! (Plague Knight)"
+  },
+  {
+   "id": "49",
+   "name": "Again! (Plague Knight)"
+  },
+  {
+   "id": "75",
+   "name": "Melancholy (Specter Knight)"
+  },
+  {
+   "id": "70",
+   "name": "Get Out Of My Room! (Specter Knight)"
+  },
+  {
+   "id": "69",
+   "name": "Darkslide (Specter Knight)"
+  },
+  {
+   "id": "71",
+   "name": "Harvest of Heights (Specter Knight)"
+  },
+  {
+   "id": "73",
+   "name": "Inhuman Resources (Specter Knight)"
+  },
+  {
+   "id": "81",
+   "name": "Spirit of Giving (Specter Knight)"
+  },
+  {
+   "id": "83",
+   "name": "Vector Victor (Specter Knight)"
+  },
+  {
+   "id": "68",
+   "name": "Curio Conquest (Specter Knight)"
+  },
+  {
+   "id": "82",
+   "name": "Untouched (Specter Knight)"
+  },
+  {
+   "id": "77",
+   "name": "No Damage! (Specter Knight)"
+  },
+  {
+   "id": "78",
+   "name": "Scythe Economy (Specter Knight)"
+  },
+  {
+   "id": "80",
+   "name": "Spec'd Out (Specter Knight)"
+  },
+  {
+   "id": "85",
+   "name": "Wisp Whisperer (Specter Knight)"
+  },
+  {
+   "id": "79",
+   "name": "Skull Seeker (Specter Knight)"
+  },
+  {
+   "id": "84",
+   "name": "Victory! (Specter Knight)"
+  },
+  {
+   "id": "76",
+   "name": "Naked Specter (Specter Knight)"
+  },
+  {
+   "id": "74",
+   "name": "Make A Killing (Specter Knight)"
+  },
+  {
+   "id": "67",
+   "name": "Checkpointless (Specter Knight)"
+  },
+  {
+   "id": "72",
+   "name": "Hurry Up! (Specter Knight)"
+  },
+  {
+   "id": "66",
+   "name": "Again! (Specter Knight)"
+  },
+  {
+   "id": "105",
+   "name": "Gem Sweep (King Knight)"
+  },
+  {
+   "id": "100",
+   "name": "That's Mine! (King Knight)"
+  },
+  {
+   "id": "98",
+   "name": "Patron of the Arts (King Knight)"
+  },
+  {
+   "id": "99",
+   "name": "Get Out Of My Room! (King Knight)"
+  },
+  {
+   "id": "92",
+   "name": "House Champ (King Knight)"
+  },
+  {
+   "id": "97",
+   "name": "King of Cards (King Knight)"
+  },
+  {
+   "id": "101",
+   "name": "I'm a Cheater! (King Knight)"
+  },
+  {
+   "id": "102",
+   "name": "Heirlooms Only! (King Knight)"
+  },
+  {
+   "id": "103",
+   "name": "Jump Economy (King Knight)"
+  },
+  {
+   "id": "104",
+   "name": "Heartless (King Knight)"
+  },
+  {
+   "id": "90",
+   "name": "Cartography King (King Knight)"
+  },
+  {
+   "id": "88",
+   "name": "Decked Out (King Knight)"
+  },
+  {
+   "id": "87",
+   "name": "Merit Badge (King Knight)"
+  },
+  {
+   "id": "86",
+   "name": "Victory! (King Knight)"
+  },
+  {
+   "id": "91",
+   "name": "Card Completionist (King Knight)"
+  },
+  {
+   "id": "96",
+   "name": "Fearless Champ (King Knight)"
+  },
+  {
+   "id": "93",
+   "name": "Beeline (King Knight)"
+  },
+  {
+   "id": "94",
+   "name": "Naked King (King Knight)"
+  },
+  {
+   "id": "95",
+   "name": "Hurry Up! (King Knight)"
+  },
+  {
+   "id": "89",
+   "name": "Again! (King Knight)"
+  }
+ ]
+}

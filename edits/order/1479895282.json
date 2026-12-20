@@ -1,0 +1,446 @@
+{
+  "name": "PAYDAY 2: CRIMEWAVE EDITION",
+  "source": "TrueAchievements full 110-achievement list (42 base + 68 DLC) zipped to sorted catalog ids; recipe events Trophy_01..Trophy_110 in sorted-key order confirm the mapping. Ordered first-mask/mask-modify and early milestones first, then base heist feats, DLC heist/weapon feats in pack order, all-contracts difficulty ladder ascending, and Infamy 25 last.",
+  "achievements": [
+    {
+      "id": "8",
+      "name": "No One Cared Who I Was..."
+    },
+    {
+      "id": "7",
+      "name": "Masked Villain"
+    },
+    {
+      "id": "9",
+      "name": "I Got It, I Got It!"
+    },
+    {
+      "id": "10",
+      "name": "Going Places"
+    },
+    {
+      "id": "42",
+      "name": "Most Wanted"
+    },
+    {
+      "id": "39",
+      "name": "Becoming Infamous"
+    },
+    {
+      "id": "1",
+      "name": "Coming in Hot"
+    },
+    {
+      "id": "2",
+      "name": "Fish A.I."
+    },
+    {
+      "id": "3",
+      "name": "Caribbean Pirate"
+    },
+    {
+      "id": "4",
+      "name": "Doctor Fantastic"
+    },
+    {
+      "id": "5",
+      "name": "Let's Do Th..."
+    },
+    {
+      "id": "6",
+      "name": "Lord Of War"
+    },
+    {
+      "id": "11",
+      "name": "But Wait - There's More!"
+    },
+    {
+      "id": "12",
+      "name": "Killin's As Easy As Breathing"
+    },
+    {
+      "id": "13",
+      "name": "In Town You're the Law, Out Here It's Me"
+    },
+    {
+      "id": "14",
+      "name": "I'm a Swinger"
+    },
+    {
+      "id": "15",
+      "name": "Hot Lava 2.0"
+    },
+    {
+      "id": "16",
+      "name": "Triple Kill"
+    },
+    {
+      "id": "17",
+      "name": "F in Chemistry"
+    },
+    {
+      "id": "18",
+      "name": "Yeah He's a Gold Digger"
+    },
+    {
+      "id": "19",
+      "name": "I Will Fade To Dark"
+    },
+    {
+      "id": "20",
+      "name": "It Takes A Pig To Kill A Pig"
+    },
+    {
+      "id": "21",
+      "name": "Police Brutality"
+    },
+    {
+      "id": "22",
+      "name": "You Owe Me One"
+    },
+    {
+      "id": "23",
+      "name": "Swing Dancing"
+    },
+    {
+      "id": "24",
+      "name": "Big Bada Boom"
+    },
+    {
+      "id": "25",
+      "name": "Phew!"
+    },
+    {
+      "id": "26",
+      "name": "Sounds of Animals Fighting"
+    },
+    {
+      "id": "27",
+      "name": "I Will Walk Faceless Among Men"
+    },
+    {
+      "id": "28",
+      "name": "Walk Faster"
+    },
+    {
+      "id": "29",
+      "name": "Breaking Dead"
+    },
+    {
+      "id": "30",
+      "name": "Bullet Hell"
+    },
+    {
+      "id": "31",
+      "name": "Cat Burglar"
+    },
+    {
+      "id": "32",
+      "name": "Culture Vultures"
+    },
+    {
+      "id": "33",
+      "name": "Pump It Up"
+    },
+    {
+      "id": "34",
+      "name": "I've Got the Power"
+    },
+    {
+      "id": "38",
+      "name": "Don't Bring the Heat"
+    },
+    {
+      "id": "41",
+      "name": "Tabula Rasa"
+    },
+    {
+      "id": "43",
+      "name": "Red Snow"
+    },
+    {
+      "id": "44",
+      "name": "Blackout"
+    },
+    {
+      "id": "45",
+      "name": "The Pacifist"
+    },
+    {
+      "id": "46",
+      "name": "Sound of Silence"
+    },
+    {
+      "id": "47",
+      "name": "Forget It, We're Walking"
+    },
+    {
+      "id": "48",
+      "name": "We Built This City on Electric House Music"
+    },
+    {
+      "id": "49",
+      "name": "Even Steven"
+    },
+    {
+      "id": "50",
+      "name": "Commando Crew"
+    },
+    {
+      "id": "51",
+      "name": "Juggernauts"
+    },
+    {
+      "id": "52",
+      "name": "No Blood on the Carpet"
+    },
+    {
+      "id": "53",
+      "name": "1... 2... 3... JUMP!"
+    },
+    {
+      "id": "54",
+      "name": "Skewer"
+    },
+    {
+      "id": "55",
+      "name": "Black Knight"
+    },
+    {
+      "id": "56",
+      "name": "Their Armor Is Thick and Their Shields Broad"
+    },
+    {
+      "id": "57",
+      "name": "Swiss Cheese"
+    },
+    {
+      "id": "58",
+      "name": "Shuriken Shenanigans"
+    },
+    {
+      "id": "59",
+      "name": "Names Are for Friends, so I Don't Need One"
+    },
+    {
+      "id": "72",
+      "name": "Fugu Fighter"
+    },
+    {
+      "id": "73",
+      "name": "Not Invited"
+    },
+    {
+      "id": "74",
+      "name": "OVERGRILL"
+    },
+    {
+      "id": "75",
+      "name": "Disco Inferno"
+    },
+    {
+      "id": "76",
+      "name": "Stick a Fork in Me, I'm Done"
+    },
+    {
+      "id": "77",
+      "name": "High Roller"
+    },
+    {
+      "id": "78",
+      "name": "Blind Eye in the Sky"
+    },
+    {
+      "id": "79",
+      "name": "How the Heck Can You Grin?"
+    },
+    {
+      "id": "80",
+      "name": "$1.8M Speedrun"
+    },
+    {
+      "id": "81",
+      "name": "Hey Mr. DJ"
+    },
+    {
+      "id": "83",
+      "name": "Private Party"
+    },
+    {
+      "id": "84",
+      "name": "Hedgehog"
+    },
+    {
+      "id": "87",
+      "name": "Fastest Gun in the West"
+    },
+    {
+      "id": "88",
+      "name": "Becoming Mean"
+    },
+    {
+      "id": "89",
+      "name": "Becoming Monstrous"
+    },
+    {
+      "id": "91",
+      "name": "Goat In 60 Seconds"
+    },
+    {
+      "id": "92",
+      "name": "Hazzard County"
+    },
+    {
+      "id": "93",
+      "name": "Coffee Stain"
+    },
+    {
+      "id": "94",
+      "name": "Basement Dwellers"
+    },
+    {
+      "id": "95",
+      "name": "Not Even Once"
+    },
+    {
+      "id": "96",
+      "name": "Keep Clear of the Windows"
+    },
+    {
+      "id": "97",
+      "name": "Let the Man Work"
+    },
+    {
+      "id": "98",
+      "name": "Scavenger"
+    },
+    {
+      "id": "99",
+      "name": "Full Throttle"
+    },
+    {
+      "id": "100",
+      "name": "All Cloakers Eve"
+    },
+    {
+      "id": "101",
+      "name": "A Long Night of Horrors"
+    },
+    {
+      "id": "102",
+      "name": "Salem Asylum"
+    },
+    {
+      "id": "103",
+      "name": "Snowstorm"
+    },
+    {
+      "id": "104",
+      "name": "The Grinch"
+    },
+    {
+      "id": "105",
+      "name": "Christmas Party"
+    },
+    {
+      "id": "106",
+      "name": "I Felt Bad For Him"
+    },
+    {
+      "id": "107",
+      "name": "Back to Prison"
+    },
+    {
+      "id": "108",
+      "name": "Zookeeper"
+    },
+    {
+      "id": "109",
+      "name": "Patience Is Key"
+    },
+    {
+      "id": "110",
+      "name": "Great White"
+    },
+    {
+      "id": "111",
+      "name": "Thalassophobia"
+    },
+    {
+      "id": "112",
+      "name": "Pacifish"
+    },
+    {
+      "id": "113",
+      "name": "Vengeful Rain"
+    },
+    {
+      "id": "114",
+      "name": "A Rendezvous with Destiny"
+    },
+    {
+      "id": "115",
+      "name": "Pass the Ammo"
+    },
+    {
+      "id": "116",
+      "name": "Every Dog Has His Day"
+    },
+    {
+      "id": "117",
+      "name": "Say Hello to My Big Friend"
+    },
+    {
+      "id": "118",
+      "name": "Look at These Pelicans Fall"
+    },
+    {
+      "id": "119",
+      "name": "What? You Want Me to Dance?"
+    },
+    {
+      "id": "120",
+      "name": "Russian Arsenal"
+    },
+    {
+      "id": "121",
+      "name": "Spray Control"
+    },
+    {
+      "id": "122",
+      "name": "Sneaky Beaky Like"
+    },
+    {
+      "id": "123",
+      "name": "Ducking Awesome"
+    },
+    {
+      "id": "124",
+      "name": "The Reconing"
+    },
+    {
+      "id": "125",
+      "name": "Celsius or Fahrenheit?"
+    },
+    {
+      "id": "35",
+      "name": "Tough Act to Follow"
+    },
+    {
+      "id": "36",
+      "name": "Things Just Got Real"
+    },
+    {
+      "id": "37",
+      "name": "Completely OVERKILL!"
+    },
+    {
+      "id": "40",
+      "name": "OVERKILL Salutes You!"
+    },
+    {
+      "id": "86",
+      "name": "The Nobel Prize"
+    }
+  ]
+}

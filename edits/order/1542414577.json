@@ -1,0 +1,754 @@
+{
+  "name": "Plague Inc: Evolved",
+  "source": "XCT.live list for title 1542414577 (209 with later Cure additions); catalog holds the first 187 achievements, ids 11-199 excl 111/137 zipped in list order. Mapping verified from recipe event names (11=A_WormFood, 39=A_ItsATrap, 112=A_WhoNeedsScience, 138=A_attackofthedrones, 199=A_doomsdaysave). Ordered first-game basics and disease-type victories in unlock sequence, then combo/event feats, scenario completions, mega-brutal masters, Simian Flu and Shadow Plague sets, Brexit/board-game sets and The Cure feats last.",
+  "achievements": [
+    {
+      "id": "33",
+      "name": "Evolve your disease"
+    },
+    {
+      "id": "50",
+      "name": "RMS Watch List"
+    },
+    {
+      "id": "24",
+      "name": "Bottle Smasher"
+    },
+    {
+      "id": "58",
+      "name": "The End Plague"
+    },
+    {
+      "id": "15",
+      "name": "Bacteria Victory"
+    },
+    {
+      "id": "16",
+      "name": "Virus Victory"
+    },
+    {
+      "id": "17",
+      "name": "Fungus Victory"
+    },
+    {
+      "id": "18",
+      "name": "Parasite Victory"
+    },
+    {
+      "id": "19",
+      "name": "Prion Victory"
+    },
+    {
+      "id": "20",
+      "name": "Nano-Virus Victory"
+    },
+    {
+      "id": "66",
+      "name": "Neurax Worm Victory"
+    },
+    {
+      "id": "67",
+      "name": "Bio-Weapon Victory"
+    },
+    {
+      "id": "13",
+      "name": "The Glorious Dead"
+    },
+    {
+      "id": "65",
+      "name": "Assuming Direct Control"
+    },
+    {
+      "id": "11",
+      "name": "Worm Food"
+    },
+    {
+      "id": "21",
+      "name": "Unlock Cheatmodes"
+    },
+    {
+      "id": "14",
+      "name": "Insane Bolt"
+    },
+    {
+      "id": "12",
+      "name": "Not Another Zombie Game"
+    },
+    {
+      "id": "22",
+      "name": "Banana Skin"
+    },
+    {
+      "id": "23",
+      "name": "Big Bang"
+    },
+    {
+      "id": "25",
+      "name": "Brainzzzz"
+    },
+    {
+      "id": "26",
+      "name": "Breathe Deep"
+    },
+    {
+      "id": "27",
+      "name": "Brown Streets"
+    },
+    {
+      "id": "28",
+      "name": "Chinese Nuclear Retaliation"
+    },
+    {
+      "id": "29",
+      "name": "Contaminated Package"
+    },
+    {
+      "id": "30",
+      "name": "Dead End"
+    },
+    {
+      "id": "31",
+      "name": "Don't Ask Me"
+    },
+    {
+      "id": "32",
+      "name": "Due Diligence"
+    },
+    {
+      "id": "34",
+      "name": "Flash Mob"
+    },
+    {
+      "id": "35",
+      "name": "Getting Colder"
+    },
+    {
+      "id": "36",
+      "name": "Hide and Seek"
+    },
+    {
+      "id": "37",
+      "name": "I'll Be Back"
+    },
+    {
+      "id": "38",
+      "name": "Is it a bird?"
+    },
+    {
+      "id": "39",
+      "name": "It's a Trap!"
+    },
+    {
+      "id": "40",
+      "name": "Jaws"
+    },
+    {
+      "id": "41",
+      "name": "Long Shot"
+    },
+    {
+      "id": "42",
+      "name": "Non Starter"
+    },
+    {
+      "id": "43",
+      "name": "Oink oink"
+    },
+    {
+      "id": "44",
+      "name": "Olympic Spoiler"
+    },
+    {
+      "id": "45",
+      "name": "Patient Who?"
+    },
+    {
+      "id": "46",
+      "name": "Peer Pressure"
+    },
+    {
+      "id": "47",
+      "name": "Plague in Space"
+    },
+    {
+      "id": "48",
+      "name": "Red Rain"
+    },
+    {
+      "id": "49",
+      "name": "Revenge of Osiris"
+    },
+    {
+      "id": "51",
+      "name": "Runner"
+    },
+    {
+      "id": "52",
+      "name": "Russian Nuclear Retaliation"
+    },
+    {
+      "id": "53",
+      "name": "Spitter"
+    },
+    {
+      "id": "54",
+      "name": "STALKERs delight"
+    },
+    {
+      "id": "55",
+      "name": "Tank"
+    },
+    {
+      "id": "56",
+      "name": "Tasty"
+    },
+    {
+      "id": "57",
+      "name": "Test This!"
+    },
+    {
+      "id": "59",
+      "name": "Touchscreen Trash"
+    },
+    {
+      "id": "60",
+      "name": "Uh Oh"
+    },
+    {
+      "id": "61",
+      "name": "Use your head"
+    },
+    {
+      "id": "62",
+      "name": "Walking Contradiction"
+    },
+    {
+      "id": "63",
+      "name": "Who needs DEET"
+    },
+    {
+      "id": "64",
+      "name": "Z Com: Enemy Undead"
+    },
+    {
+      "id": "68",
+      "name": "Complete Black Death"
+    },
+    {
+      "id": "69",
+      "name": "Complete Created Equal"
+    },
+    {
+      "id": "70",
+      "name": "Complete Global Warming"
+    },
+    {
+      "id": "71",
+      "name": "Complete Golden Age"
+    },
+    {
+      "id": "72",
+      "name": "Complete Ice Age"
+    },
+    {
+      "id": "73",
+      "name": "Complete Mirror Earth"
+    },
+    {
+      "id": "74",
+      "name": "Complete Pirate Plague"
+    },
+    {
+      "id": "75",
+      "name": "Complete Shut Down Everything"
+    },
+    {
+      "id": "76",
+      "name": "Complete Smallpox"
+    },
+    {
+      "id": "77",
+      "name": "Complete Sovereign Default"
+    },
+    {
+      "id": "78",
+      "name": "Complete Swine Flu"
+    },
+    {
+      "id": "79",
+      "name": "Complete Volcanic Ash"
+    },
+    {
+      "id": "80",
+      "name": "Complete Who Cares"
+    },
+    {
+      "id": "81",
+      "name": "Complete Xenophobia"
+    },
+    {
+      "id": "82",
+      "name": "Super Sparrow"
+    },
+    {
+      "id": "83",
+      "name": "Lava God"
+    },
+    {
+      "id": "84",
+      "name": "Mr President"
+    },
+    {
+      "id": "85",
+      "name": "Complete Unknown Origin"
+    },
+    {
+      "id": "86",
+      "name": "Complete Nipah Virus"
+    },
+    {
+      "id": "87",
+      "name": "Complete Frozen Virus"
+    },
+    {
+      "id": "88",
+      "name": "Complete Artificial Organs"
+    },
+    {
+      "id": "89",
+      "name": "Call PETA"
+    },
+    {
+      "id": "90",
+      "name": "Contagion Cancelled"
+    },
+    {
+      "id": "91",
+      "name": "Who needs brains"
+    },
+    {
+      "id": "92",
+      "name": "I never asked for this"
+    },
+    {
+      "id": "93",
+      "name": "Bacteria Master"
+    },
+    {
+      "id": "94",
+      "name": "Virus Master"
+    },
+    {
+      "id": "95",
+      "name": "Fungus Master"
+    },
+    {
+      "id": "96",
+      "name": "Parasite Master"
+    },
+    {
+      "id": "97",
+      "name": "Prion Master"
+    },
+    {
+      "id": "98",
+      "name": "Nano-Virus Master"
+    },
+    {
+      "id": "99",
+      "name": "Bioweapon Master"
+    },
+    {
+      "id": "100",
+      "name": "Neurax Master"
+    },
+    {
+      "id": "101",
+      "name": "Necroa Master"
+    },
+    {
+      "id": "102",
+      "name": "Normal Shuffle"
+    },
+    {
+      "id": "103",
+      "name": "Bingo!"
+    },
+    {
+      "id": "104",
+      "name": "Boomer"
+    },
+    {
+      "id": "105",
+      "name": "Trojan Horse"
+    },
+    {
+      "id": "106",
+      "name": "On The Naughty List"
+    },
+    {
+      "id": "107",
+      "name": "Ultimate Christmas"
+    },
+    {
+      "id": "108",
+      "name": "Complete Teleportation"
+    },
+    {
+      "id": "109",
+      "name": "Complete Santa's Little Helper"
+    },
+    {
+      "id": "110",
+      "name": "GLaDOS Says Hi"
+    },
+    {
+      "id": "112",
+      "name": "Who needs Science"
+    },
+    {
+      "id": "113",
+      "name": "Mega-Brutal Shuffle"
+    },
+    {
+      "id": "114",
+      "name": "Lottery Winner!"
+    },
+    {
+      "id": "115",
+      "name": "Apes will Rise!"
+    },
+    {
+      "id": "116",
+      "name": "Not Just a Pretty Face"
+    },
+    {
+      "id": "117",
+      "name": "Film Fanatic"
+    },
+    {
+      "id": "118",
+      "name": "Great EscApe"
+    },
+    {
+      "id": "119",
+      "name": "Did I mean to do that?"
+    },
+    {
+      "id": "120",
+      "name": "Family. Future."
+    },
+    {
+      "id": "121",
+      "name": "Go Simian-faeces"
+    },
+    {
+      "id": "122",
+      "name": "The Traveller"
+    },
+    {
+      "id": "123",
+      "name": "EvacuApe"
+    },
+    {
+      "id": "124",
+      "name": "Apes. Together. Strong."
+    },
+    {
+      "id": "125",
+      "name": "ExterminApe"
+    },
+    {
+      "id": "126",
+      "name": "Shouldn't Keep Pets"
+    },
+    {
+      "id": "127",
+      "name": "An Ape is for Life…"
+    },
+    {
+      "id": "128",
+      "name": "Simian Master"
+    },
+    {
+      "id": "129",
+      "name": "No Idea"
+    },
+    {
+      "id": "130",
+      "name": "Do it like they do"
+    },
+    {
+      "id": "131",
+      "name": "Ape's Creed"
+    },
+    {
+      "id": "132",
+      "name": "Like flies round…"
+    },
+    {
+      "id": "133",
+      "name": "Rude Awakening"
+    },
+    {
+      "id": "134",
+      "name": "Red Ape Redemption"
+    },
+    {
+      "id": "135",
+      "name": "Blind Genius"
+    },
+    {
+      "id": "136",
+      "name": "Not Necroa"
+    },
+    {
+      "id": "138",
+      "name": "Attack of the Drones"
+    },
+    {
+      "id": "139",
+      "name": "The Future is Bright"
+    },
+    {
+      "id": "140",
+      "name": "Luck of the Devil"
+    },
+    {
+      "id": "141",
+      "name": "Heart of Darkness"
+    },
+    {
+      "id": "142",
+      "name": "Batmobile"
+    },
+    {
+      "id": "143",
+      "name": "Vampire Master"
+    },
+    {
+      "id": "144",
+      "name": "Blood Pets"
+    },
+    {
+      "id": "145",
+      "name": "Purity of the Chosen"
+    },
+    {
+      "id": "146",
+      "name": "Home Sweet Home"
+    },
+    {
+      "id": "147",
+      "name": "Van Helsing's Doom"
+    },
+    {
+      "id": "148",
+      "name": "Twilight Lied"
+    },
+    {
+      "id": "149",
+      "name": "Rock Bottom"
+    },
+    {
+      "id": "150",
+      "name": "Chiroptophobia"
+    },
+    {
+      "id": "151",
+      "name": "Watery Grave"
+    },
+    {
+      "id": "152",
+      "name": "Pus Explosion"
+    },
+    {
+      "id": "153",
+      "name": "Wolf Pack"
+    },
+    {
+      "id": "154",
+      "name": "I am your Father"
+    },
+    {
+      "id": "155",
+      "name": "Making Amends"
+    },
+    {
+      "id": "156",
+      "name": "Greyscale"
+    },
+    {
+      "id": "157",
+      "name": "Power Overwhelming"
+    },
+    {
+      "id": "158",
+      "name": "Sadomasicist"
+    },
+    {
+      "id": "159",
+      "name": "Count Countula"
+    },
+    {
+      "id": "160",
+      "name": "Mr. Universe"
+    },
+    {
+      "id": "161",
+      "name": "Dark Night"
+    },
+    {
+      "id": "162",
+      "name": "Silent but Deadly"
+    },
+    {
+      "id": "163",
+      "name": "Dentist's Dream"
+    },
+    {
+      "id": "164",
+      "name": "Uphill Ice Skating"
+    },
+    {
+      "id": "165",
+      "name": "Evil is a point of view"
+    },
+    {
+      "id": "166",
+      "name": "Blood Trumps All"
+    },
+    {
+      "id": "167",
+      "name": "Carpe Jugulum"
+    },
+    {
+      "id": "168",
+      "name": "Welcome to Hellmouth"
+    },
+    {
+      "id": "169",
+      "name": "Diamond Skin"
+    },
+    {
+      "id": "170",
+      "name": "Bat Cave"
+    },
+    {
+      "id": "171",
+      "name": "Essential Vitamins"
+    },
+    {
+      "id": "172",
+      "name": "Plague Dogs"
+    },
+    {
+      "id": "173",
+      "name": "No Brexit"
+    },
+    {
+      "id": "174",
+      "name": "Soft Brexit"
+    },
+    {
+      "id": "175",
+      "name": "Hard Brexit"
+    },
+    {
+      "id": "176",
+      "name": "Brutal Brexit"
+    },
+    {
+      "id": "177",
+      "name": "Complete Mad Cow Disease"
+    },
+    {
+      "id": "178",
+      "name": "Sushi Crisis"
+    },
+    {
+      "id": "179",
+      "name": "Complete Flight Club"
+    },
+    {
+      "id": "180",
+      "name": "Complete Where is Everyone?"
+    },
+    {
+      "id": "181",
+      "name": "Kind Of A Big Deal"
+    },
+    {
+      "id": "182",
+      "name": "A Colt Classic"
+    },
+    {
+      "id": "183",
+      "name": "Infecting Tabletops"
+    },
+    {
+      "id": "184",
+      "name": "Sinking Feelings"
+    },
+    {
+      "id": "185",
+      "name": "Party Hard"
+    },
+    {
+      "id": "186",
+      "name": "Taking Risks"
+    },
+    {
+      "id": "187",
+      "name": "Catan You Believe It?"
+    },
+    {
+      "id": "188",
+      "name": "Spelling Out Success"
+    },
+    {
+      "id": "189",
+      "name": "Killer Combo"
+    },
+    {
+      "id": "190",
+      "name": "Anything But Trivial"
+    },
+    {
+      "id": "191",
+      "name": "Welcome To The Jungle!"
+    },
+    {
+      "id": "192",
+      "name": "Plague-opoly"
+    },
+    {
+      "id": "193",
+      "name": "Awkward!"
+    },
+    {
+      "id": "194",
+      "name": "Complete Ultimate Board Games"
+    },
+    {
+      "id": "195",
+      "name": "Complete Science Denial"
+    },
+    {
+      "id": "196",
+      "name": "The Cure Is A Lie"
+    },
+    {
+      "id": "197",
+      "name": "Anti Vaxxer"
+    },
+    {
+      "id": "198",
+      "name": "Humans weren't meant to fly"
+    },
+    {
+      "id": "199",
+      "name": "Doomsday Save"
+    }
+  ]
+}

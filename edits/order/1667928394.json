@@ -1,0 +1,498 @@
+{
+  "name": "Halo Wars 2",
+  "source": "XCT.live 126-achievement list for title 1667928394; catalog holds 123 recipes zipped to sorted catalog ids in list order (first 123 achievements; recipe events confirm head of list: MissionComplete campaign, BlitzFirefightWaveCompleted for It just keeps going). Ordered tutorials, campaign missions in sequence with skull/log collectibles, campaign difficulty/gold cleanup, multiplayer/skirmish and Blitz, DLC leaders, Spearbreaker and Awakening the Nightmare, Terminus Firefight last.",
+  "achievements": [
+    {
+      "id": "23",
+      "name": "Learn the ropes"
+    },
+    {
+      "id": "24",
+      "name": "Know the ropes"
+    },
+    {
+      "id": "60",
+      "name": "Ante-up"
+    },
+    {
+      "id": "10",
+      "name": "Wake up"
+    },
+    {
+      "id": "11",
+      "name": "A history of decimation"
+    },
+    {
+      "id": "12",
+      "name": "Dominated"
+    },
+    {
+      "id": "13",
+      "name": "Guerilla tactics"
+    },
+    {
+      "id": "14",
+      "name": "Stirring the pot"
+    },
+    {
+      "id": "15",
+      "name": "All travel is suspended"
+    },
+    {
+      "id": "16",
+      "name": "Behind enemy lines"
+    },
+    {
+      "id": "17",
+      "name": "The setup …"
+    },
+    {
+      "id": "18",
+      "name": "And the knockout punch"
+    },
+    {
+      "id": "20",
+      "name": "Fifth floor: Tools, Guns, Super Weapons"
+    },
+    {
+      "id": "21",
+      "name": "Sentinel size matters"
+    },
+    {
+      "id": "22",
+      "name": "Last stop, this town"
+    },
+    {
+      "id": "90",
+      "name": "Some light reading"
+    },
+    {
+      "id": "34",
+      "name": "Alas, poor Yorick!"
+    },
+    {
+      "id": "29",
+      "name": "Gold rush"
+    },
+    {
+      "id": "25",
+      "name": "Two heads are better than one"
+    },
+    {
+      "id": "6",
+      "name": "This war is over"
+    },
+    {
+      "id": "88",
+      "name": "Just the facts"
+    },
+    {
+      "id": "35",
+      "name": "Morbid curiosities"
+    },
+    {
+      "id": "32",
+      "name": "A little bit extra"
+    },
+    {
+      "id": "89",
+      "name": "The full story"
+    },
+    {
+      "id": "36",
+      "name": "Collecting a dream"
+    },
+    {
+      "id": "33",
+      "name": "A lot extra"
+    },
+    {
+      "id": "26",
+      "name": "The hard fight"
+    },
+    {
+      "id": "27",
+      "name": "Surviving the long war"
+    },
+    {
+      "id": "28",
+      "name": "Palmer's Pure Gold"
+    },
+    {
+      "id": "30",
+      "name": "Lone Wolf"
+    },
+    {
+      "id": "31",
+      "name": "Comrades in arms"
+    },
+    {
+      "id": "40",
+      "name": "The Scrappy Six"
+    },
+    {
+      "id": "41",
+      "name": "First steps"
+    },
+    {
+      "id": "42",
+      "name": "Natural intelligence"
+    },
+    {
+      "id": "43",
+      "name": "Two heads are better than none"
+    },
+    {
+      "id": "44",
+      "name": "You've got a case of the Birley"
+    },
+    {
+      "id": "45",
+      "name": "The rank and file"
+    },
+    {
+      "id": "46",
+      "name": "The tribe"
+    },
+    {
+      "id": "47",
+      "name": "Trash compactor"
+    },
+    {
+      "id": "48",
+      "name": "Flyswatter"
+    },
+    {
+      "id": "49",
+      "name": "Meat grinder"
+    },
+    {
+      "id": "50",
+      "name": "Spare change"
+    },
+    {
+      "id": "51",
+      "name": "Big Spender"
+    },
+    {
+      "id": "52",
+      "name": "Space Healer"
+    },
+    {
+      "id": "53",
+      "name": "Overkill"
+    },
+    {
+      "id": "54",
+      "name": "The hand that feeds"
+    },
+    {
+      "id": "55",
+      "name": "Making the most of the day"
+    },
+    {
+      "id": "56",
+      "name": "A strong showing for the week"
+    },
+    {
+      "id": "57",
+      "name": "Short-term commitment"
+    },
+    {
+      "id": "58",
+      "name": "Long-term commitment"
+    },
+    {
+      "id": "59",
+      "name": "Duellist"
+    },
+    {
+      "id": "61",
+      "name": "Card shark"
+    },
+    {
+      "id": "62",
+      "name": "Full house"
+    },
+    {
+      "id": "63",
+      "name": "All or nothing"
+    },
+    {
+      "id": "64",
+      "name": "Stacked the chips"
+    },
+    {
+      "id": "66",
+      "name": "Jackpot"
+    },
+    {
+      "id": "67",
+      "name": "Firefighter"
+    },
+    {
+      "id": "68",
+      "name": "On fire"
+    },
+    {
+      "id": "69",
+      "name": "Paint it red"
+    },
+    {
+      "id": "76",
+      "name": "Our big green style"
+    },
+    {
+      "id": "77",
+      "name": "Bear necessities"
+    },
+    {
+      "id": "78",
+      "name": "Hunter/Hunted"
+    },
+    {
+      "id": "79",
+      "name": "For a brick, he flew pretty good!"
+    },
+    {
+      "id": "80",
+      "name": "Heroes never die"
+    },
+    {
+      "id": "81",
+      "name": "…and I don't do bits and pieces"
+    },
+    {
+      "id": "82",
+      "name": "I don't want to set the world on fire"
+    },
+    {
+      "id": "83",
+      "name": "Man-to-freak communication"
+    },
+    {
+      "id": "84",
+      "name": "The roof is on fire"
+    },
+    {
+      "id": "85",
+      "name": "Turrets everywhere"
+    },
+    {
+      "id": "86",
+      "name": "Twisted Firestarter"
+    },
+    {
+      "id": "87",
+      "name": "Two minds are better than one"
+    },
+    {
+      "id": "91",
+      "name": "You've been busy"
+    },
+    {
+      "id": "92",
+      "name": "And my shadow"
+    },
+    {
+      "id": "93",
+      "name": "Alpha and Omega"
+    },
+    {
+      "id": "94",
+      "name": "Trials of the Arbiter"
+    },
+    {
+      "id": "95",
+      "name": "None shall escape"
+    },
+    {
+      "id": "96",
+      "name": "Time and place"
+    },
+    {
+      "id": "97",
+      "name": "Nothing too difficult, then?"
+    },
+    {
+      "id": "98",
+      "name": "Freeze!"
+    },
+    {
+      "id": "99",
+      "name": "Insult upon injury"
+    },
+    {
+      "id": "100",
+      "name": "You met me on Reach!"
+    },
+    {
+      "id": "101",
+      "name": "Piggyback!"
+    },
+    {
+      "id": "102",
+      "name": "That sweet smell of home"
+    },
+    {
+      "id": "103",
+      "name": "Vidmaster Challenge: 100 drops"
+    },
+    {
+      "id": "104",
+      "name": "Vidmaster Challenge: No fly zone"
+    },
+    {
+      "id": "105",
+      "name": "Spear: Broken"
+    },
+    {
+      "id": "106",
+      "name": "Send in the experts"
+    },
+    {
+      "id": "107",
+      "name": "We go feet first!"
+    },
+    {
+      "id": "108",
+      "name": "Spreading Darkness"
+    },
+    {
+      "id": "109",
+      "name": "Cataclysmic"
+    },
+    {
+      "id": "110",
+      "name": "Revel in Destruction"
+    },
+    {
+      "id": "111",
+      "name": "Unbreakable"
+    },
+    {
+      "id": "112",
+      "name": "Marked for Death"
+    },
+    {
+      "id": "113",
+      "name": "The Long Game"
+    },
+    {
+      "id": "114",
+      "name": "Smash!"
+    },
+    {
+      "id": "115",
+      "name": "Serving a New Master"
+    },
+    {
+      "id": "116",
+      "name": "Hold the Line(s)"
+    },
+    {
+      "id": "117",
+      "name": "The Wave Breaks"
+    },
+    {
+      "id": "118",
+      "name": "Hidden Power"
+    },
+    {
+      "id": "119",
+      "name": "Tapped"
+    },
+    {
+      "id": "122",
+      "name": "We Got This"
+    },
+    {
+      "id": "124",
+      "name": "Nimble, for a Big Fella"
+    },
+    {
+      "id": "125",
+      "name": "Have You Tried Rebooting?"
+    },
+    {
+      "id": "126",
+      "name": "Before This Gets Out of Hand"
+    },
+    {
+      "id": "127",
+      "name": "Clean up your Mess"
+    },
+    {
+      "id": "128",
+      "name": "Banished Prowess"
+    },
+    {
+      "id": "129",
+      "name": "The Brute Side"
+    },
+    {
+      "id": "130",
+      "name": "Awake"
+    },
+    {
+      "id": "131",
+      "name": "Again with the Tentacles"
+    },
+    {
+      "id": "132",
+      "name": "The Ancient Enemy"
+    },
+    {
+      "id": "133",
+      "name": "Watch My Six"
+    },
+    {
+      "id": "134",
+      "name": "Outflood the Flood"
+    },
+    {
+      "id": "135",
+      "name": "Ka-Ching!"
+    },
+    {
+      "id": "136",
+      "name": "High Maintenance"
+    },
+    {
+      "id": "137",
+      "name": "Turret Farmer"
+    },
+    {
+      "id": "138",
+      "name": "Pristine"
+    },
+    {
+      "id": "139",
+      "name": "Walled In"
+    },
+    {
+      "id": "140",
+      "name": "Survivor"
+    },
+    {
+      "id": "141",
+      "name": "Terminus Defender"
+    },
+    {
+      "id": "142",
+      "name": "Terminus Tactician"
+    },
+    {
+      "id": "143",
+      "name": "Terminus Teamwork"
+    },
+    {
+      "id": "144",
+      "name": "Terminus MVPs"
+    },
+    {
+      "id": "7",
+      "name": "It just keeps going"
+    }
+  ]
+}

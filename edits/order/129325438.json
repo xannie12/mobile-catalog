@@ -1,0 +1,198 @@
+{
+ "name": "Sonic Forces",
+ "source": "XboxDB numbered 48 list (base 45 + Episode Shadow DLC 3) mapped to catalog IDs 1-45 and 48/51/54; recipe tokens confirm (StageClear story IDs, CreateAvators, WorldBalance, Red/Number/Silver ring counters, TakeRingCount and DefeatEnemy tiers, Wispon/parts/daily/SOS/challenge counters, Episode Shadow ring counters at 48/51/54). Ordered story stages and bosses, avatar/Wispon/closet feats, ring and enemy tiers ascending, secret/EX stages, daily and SOS missions, collectible completion, Episode Shadow rings, all parts, all challenges, Ring King last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "A New Story Begins"
+  },
+  {
+   "id": "2",
+   "name": "Your Own Story"
+  },
+  {
+   "id": "3",
+   "name": "Sextuple Trouble"
+  },
+  {
+   "id": "4",
+   "name": "Infinite Possibilities"
+  },
+  {
+   "id": "5",
+   "name": "Mean Egg Machine"
+  },
+  {
+   "id": "6",
+   "name": "For the Future"
+  },
+  {
+   "id": "7",
+   "name": "Courage in Hand"
+  },
+  {
+   "id": "8",
+   "name": "Hope"
+  },
+  {
+   "id": "9",
+   "name": "Bonds of Friendship"
+  },
+  {
+   "id": "10",
+   "name": "Saved the World"
+  },
+  {
+   "id": "18",
+   "name": "Ring Enthusiast"
+  },
+  {
+   "id": "21",
+   "name": "Fighter"
+  },
+  {
+   "id": "24",
+   "name": "Hooked on Wispons"
+  },
+  {
+   "id": "26",
+   "name": "Running in Style"
+  },
+  {
+   "id": "29",
+   "name": "Global Allies"
+  },
+  {
+   "id": "30",
+   "name": "Rivalry Begins"
+  },
+  {
+   "id": "39",
+   "name": "Everyday Enthusiast"
+  },
+  {
+   "id": "42",
+   "name": "Super Sonic Rescue"
+  },
+  {
+   "id": "14",
+   "name": "Sonic Teaches Numbers"
+  },
+  {
+   "id": "16",
+   "name": "Silver Moon Mania"
+  },
+  {
+   "id": "11",
+   "name": "Sonic and the Secret Stages"
+  },
+  {
+   "id": "12",
+   "name": "Sonic EXtreme"
+  },
+  {
+   "id": "27",
+   "name": "On a Roll"
+  },
+  {
+   "id": "31",
+   "name": "A New Beginning"
+  },
+  {
+   "id": "32",
+   "name": "Sonic Blaster"
+  },
+  {
+   "id": "35",
+   "name": "Outfitter"
+  },
+  {
+   "id": "40",
+   "name": "Daily Devotee"
+  },
+  {
+   "id": "43",
+   "name": "Freedom Fighter"
+  },
+  {
+   "id": "15",
+   "name": "Don't Lose Count"
+  },
+  {
+   "id": "17",
+   "name": "Our Rings are Your Rings"
+  },
+  {
+   "id": "22",
+   "name": "Warrior"
+  },
+  {
+   "id": "33",
+   "name": "Sonic Jammer"
+  },
+  {
+   "id": "36",
+   "name": "Style Hog"
+  },
+  {
+   "id": "28",
+   "name": "Honor Roll"
+  },
+  {
+   "id": "44",
+   "name": "Nameless Hero"
+  },
+  {
+   "id": "41",
+   "name": "Constant Connoisseur"
+  },
+  {
+   "id": "19",
+   "name": "Ring Collector"
+  },
+  {
+   "id": "23",
+   "name": "General"
+  },
+  {
+   "id": "34",
+   "name": "Sonic Battler"
+  },
+  {
+   "id": "37",
+   "name": "Fashion Unleashed"
+  },
+  {
+   "id": "48",
+   "name": "Chaos Spear!"
+  },
+  {
+   "id": "51",
+   "name": "Chaos Blast!"
+  },
+  {
+   "id": "54",
+   "name": "Chaos Control!"
+  },
+  {
+   "id": "13",
+   "name": "Reach for the Red Stars"
+  },
+  {
+   "id": "25",
+   "name": "Way Past Cool"
+  },
+  {
+   "id": "38",
+   "name": "You Got Them All"
+  },
+  {
+   "id": "45",
+   "name": "Up for Any Challenge"
+  },
+  {
+   "id": "20",
+   "name": "Ring King"
+  }
+ ]
+}

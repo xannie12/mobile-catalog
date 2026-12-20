@@ -1,0 +1,166 @@
+{
+ "name": "The Technomancer",
+ "source": "TrueAchievements 40-achievement list mapped to catalog IDs 7-46, each verified by recipe token (chapters, endings, alliances, romances, skill trees, counters). Ordered prologue and first skill, chapters 1-4 with arena, alliances and romances in place, secondary/companion quests, KO/creature/chest/lock/craft and weapon counters ascending, full skill trees, bad karma, three endings, normal/hard/extreme completions last.",
+ "achievements": [
+  {
+   "id": 21,
+   "name": "It's a secret"
+  },
+  {
+   "id": 23,
+   "name": "You have to start somewhere"
+  },
+  {
+   "id": 10,
+   "name": "Treason"
+  },
+  {
+   "id": 45,
+   "name": "Expert"
+  },
+  {
+   "id": 9,
+   "name": "Champion!"
+  },
+  {
+   "id": 11,
+   "name": "On the run"
+  },
+  {
+   "id": 37,
+   "name": "The Godfather"
+  },
+  {
+   "id": 38,
+   "name": "Noctis merchants"
+  },
+  {
+   "id": 40,
+   "name": "Opponents of the regime"
+  },
+  {
+   "id": 44,
+   "name": "With my captain"
+  },
+  {
+   "id": 12,
+   "name": "The fall"
+  },
+  {
+   "id": 41,
+   "name": "A clockwork heart"
+  },
+  {
+   "id": 42,
+   "name": "Soulmate"
+  },
+  {
+   "id": 43,
+   "name": "The spy who loved me"
+  },
+  {
+   "id": 22,
+   "name": "Obliging"
+  },
+  {
+   "id": 14,
+   "name": "Best friend"
+  },
+  {
+   "id": 13,
+   "name": "Hello, Earth?"
+  },
+  {
+   "id": 33,
+   "name": "Lightweight"
+  },
+  {
+   "id": 34,
+   "name": "Middleweight"
+  },
+  {
+   "id": 35,
+   "name": "Heavyweight"
+  },
+  {
+   "id": 32,
+   "name": "Monster hunter"
+  },
+  {
+   "id": 28,
+   "name": "Trapper"
+  },
+  {
+   "id": 36,
+   "name": "Raider"
+  },
+  {
+   "id": 46,
+   "name": "Burglar"
+  },
+  {
+   "id": 8,
+   "name": "DIY freak"
+  },
+  {
+   "id": 29,
+   "name": "Sharpshooter"
+  },
+  {
+   "id": 30,
+   "name": "Like lightning"
+  },
+  {
+   "id": 31,
+   "name": "Ace of staves"
+  },
+  {
+   "id": 39,
+   "name": "Without fail"
+  },
+  {
+   "id": 24,
+   "name": "Guardian"
+  },
+  {
+   "id": 25,
+   "name": "Rogue"
+  },
+  {
+   "id": 26,
+   "name": "Technomancer"
+  },
+  {
+   "id": 27,
+   "name": "Warrior"
+  },
+  {
+   "id": 7,
+   "name": "Bad Karma"
+  },
+  {
+   "id": 15,
+   "name": "Grand Master of the secret"
+  },
+  {
+   "id": 16,
+   "name": "Goodbye paradise."
+  },
+  {
+   "id": 17,
+   "name": "Martian forever..."
+  },
+  {
+   "id": 20,
+   "name": "Traveler"
+  },
+  {
+   "id": 19,
+   "name": "Tough to beat"
+  },
+  {
+   "id": 18,
+   "name": "Extreme survivor"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "name": "The Banner Saga 2",
+ "source": "XboxDB numbered 54-achievement list zipped to sorted catalog IDs 1-29,31-55. Ordered godstones and class-kill unlocks, trainings and battle feats, Bolverk/Ravens story beats, Rook/Alette journeys, caravan size/condition completions, Normal/Hard/Master Tactician/Challenge, then Survival Mode DLC Easy to Hard with restriction variants and Krumr's Mentor last.",
+ "achievements": [
+  {
+   "id": 31,
+   "name": "Aselei"
+  },
+  {
+   "id": 32,
+   "name": "Irynx"
+  },
+  {
+   "id": 33,
+   "name": "Baldringr"
+  },
+  {
+   "id": 34,
+   "name": "Vez'nan"
+  },
+  {
+   "id": 35,
+   "name": "Geirraðr"
+  },
+  {
+   "id": 36,
+   "name": "Bygglaerer"
+  },
+  {
+   "id": 37,
+   "name": "Lauga"
+  },
+  {
+   "id": 12,
+   "name": "Berserker"
+  },
+  {
+   "id": 13,
+   "name": "Shieldmaiden"
+  },
+  {
+   "id": 14,
+   "name": "Poet"
+  },
+  {
+   "id": 15,
+   "name": "Cantref"
+  },
+  {
+   "id": 16,
+   "name": "Teulu"
+  },
+  {
+   "id": 17,
+   "name": "Axe Thrower"
+  },
+  {
+   "id": 18,
+   "name": "Wanderer"
+  },
+  {
+   "id": 19,
+   "name": "Zefr"
+  },
+  {
+   "id": 20,
+   "name": "Slaughterer"
+  },
+  {
+   "id": 21,
+   "name": "Tracker"
+  },
+  {
+   "id": 22,
+   "name": "War Bear"
+  },
+  {
+   "id": 9,
+   "name": "Sven's Training"
+  },
+  {
+   "id": 10,
+   "name": "Holfi's Training"
+  },
+  {
+   "id": 7,
+   "name": "Sneaky"
+  },
+  {
+   "id": 6,
+   "name": "Culling Frenzy"
+  },
+  {
+   "id": 11,
+   "name": "Demolition"
+  },
+  {
+   "id": 41,
+   "name": "Varl Dregs"
+  },
+  {
+   "id": 42,
+   "name": "Keep Your Wits"
+  },
+  {
+   "id": 43,
+   "name": "Sundr Slayer"
+  },
+  {
+   "id": 5,
+   "name": "Against all Odds"
+  },
+  {
+   "id": 8,
+   "name": "Alliance of Convenience"
+  },
+  {
+   "id": 40,
+   "name": "Intense Repossession"
+  },
+  {
+   "id": 28,
+   "name": "Rook's Journey"
+  },
+  {
+   "id": 29,
+   "name": "Alette's Journey"
+  },
+  {
+   "id": 1,
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": 38,
+   "name": "Leader of Clans"
+  },
+  {
+   "id": 39,
+   "name": "Fighting Force"
+  },
+  {
+   "id": 26,
+   "name": "Quartermaster"
+  },
+  {
+   "id": 27,
+   "name": "High Spirits"
+  },
+  {
+   "id": 2,
+   "name": "Forced March"
+  },
+  {
+   "id": 4,
+   "name": "Warmonger"
+  },
+  {
+   "id": 23,
+   "name": "Normal Difficulty"
+  },
+  {
+   "id": 24,
+   "name": "Hard Difficulty"
+  },
+  {
+   "id": 3,
+   "name": "Master Tactician"
+  },
+  {
+   "id": 25,
+   "name": "Challenge"
+  },
+  {
+   "id": 44,
+   "name": "The Skirmisher (Survival Mode)"
+  },
+  {
+   "id": 45,
+   "name": "The Professional (Survival Mode)"
+  },
+  {
+   "id": 46,
+   "name": "The Berserk (Survival Mode)"
+  },
+  {
+   "id": 47,
+   "name": "A Fallen Few (Survival Mode)"
+  },
+  {
+   "id": 48,
+   "name": "Together or Not At All (Survival Mode)"
+  },
+  {
+   "id": 49,
+   "name": "No Outsiders (Survival Mode)"
+  },
+  {
+   "id": 50,
+   "name": "Example to Others (Survival Mode)"
+  },
+  {
+   "id": 51,
+   "name": "Not Some Fantasy (Survival Mode)"
+  },
+  {
+   "id": 52,
+   "name": "Quad-Core Hardcore (Survival Mode)"
+  },
+  {
+   "id": 53,
+   "name": "On Wings of Ravens (Survival Mode)"
+  },
+  {
+   "id": 54,
+   "name": "Inner Fire (Survival Mode)"
+  },
+  {
+   "id": 55,
+   "name": "Krumr's Mentor (Survival Mode)"
+  }
+ ]
+}

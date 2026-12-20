@@ -1,0 +1,86 @@
+{
+ "name": "The Jackbox Party Pack",
+ "source": "TrueAchievements 20-achievement list; catalog IDs 1-20 each verified by recipe tokens naming the game and feat. Ordered setup/player-count/custom/secret-word feats first, then single-round feats, win/perfect feats, and streak, grind and hardest feats last.",
+ "achievements": [
+  {
+   "id": 16,
+   "name": "Lie Swatter: \"What's My Name?\" ft. Bugs"
+  },
+  {
+   "id": 20,
+   "name": "Word Spud: Golden Nugget"
+  },
+  {
+   "id": 14,
+   "name": "Lie Swatter: Blufforgy"
+  },
+  {
+   "id": 17,
+   "name": "Word Spud: Word Herd"
+  },
+  {
+   "id": 7,
+   "name": "Fibbage XL: Copycatfishers"
+  },
+  {
+   "id": 8,
+   "name": "Fibbage XL: Don't Know What To Believe..."
+  },
+  {
+   "id": 6,
+   "name": "Fibbage XL: Truth Fairies"
+  },
+  {
+   "id": 5,
+   "name": "Fibbage XL: Politician"
+  },
+  {
+   "id": 9,
+   "name": "Drawful: Goodfinger"
+  },
+  {
+   "id": 11,
+   "name": "Drawful: Schmuck of the Draw"
+  },
+  {
+   "id": 3,
+   "name": "YDKJ 2015: Dat'll Do"
+  },
+  {
+   "id": 2,
+   "name": "YDKJ 2015: Take It From Behind"
+  },
+  {
+   "id": 13,
+   "name": "Lie Swatter: Squish, Nothing But Wet"
+  },
+  {
+   "id": 18,
+   "name": "Word Spud: Group Hug"
+  },
+  {
+   "id": 10,
+   "name": "Drawful: Show Me The Monet"
+  },
+  {
+   "id": 19,
+   "name": "Word Spud: Spud Stud"
+  },
+  {
+   "id": 15,
+   "name": "Lie Swatter: Tri-Swatter"
+  },
+  {
+   "id": 4,
+   "name": "YDKJ 2015: Winventory"
+  },
+  {
+   "id": 12,
+   "name": "Drawful: \"Art\" Connoisseur"
+  },
+  {
+   "id": 1,
+   "name": "YDKJ 2015: Drain the Main Brain"
+  }
+ ]
+}

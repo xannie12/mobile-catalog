@@ -1,0 +1,50 @@
+{
+ "name": "Stealth Inc 2: A Game of Clones",
+ "source": "XboxDB 11-achievement list for this title (12-achievement list minus Connoisseur Club) mapped to catalog IDs 1,2,4-12; recipe Achievement006/007/003/009/000/008/004/011/001/010/002 tokens confirm each ID, Achievement005 absent. Ordered first clone rescue, gadget and level feats, skeleton army and Inflate-A-Mate, secret chamber, clothing and map completion, all clones rescued, S-Rank all chambers last.",
+ "achievements": [
+  {
+   "id": "6",
+   "name": "Scarlett Pimperhell"
+  },
+  {
+   "id": "4",
+   "name": "Freedom Fighter"
+  },
+  {
+   "id": "8",
+   "name": "Sore Back"
+  },
+  {
+   "id": "12",
+   "name": "Undead Army"
+  },
+  {
+   "id": "10",
+   "name": "Suicide Pact"
+  },
+  {
+   "id": "2",
+   "name": "Cloaked in Triumph"
+  },
+  {
+   "id": "1",
+   "name": "Boast Protocol"
+  },
+  {
+   "id": "7",
+   "name": "Snappy Threads"
+  },
+  {
+   "id": "5",
+   "name": "Gone Walkabout"
+  },
+  {
+   "id": "11",
+   "name": "The Thomas Riker Award"
+  },
+  {
+   "id": "9",
+   "name": "Stealth Lord"
+  }
+ ]
+}

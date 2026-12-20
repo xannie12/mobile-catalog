@@ -1,0 +1,562 @@
+{
+ "name": "The Walking Dead Collection - The Telltale Series",
+ "source": "TrueAchievements base list gives ID grouping: Season 1 IDs 1-48, Season 2 49-88, Season 3 (A New Frontier) 89-118, Michonne 119-139. Natural order = story chronology S1 (+400 Days, Two out of Three before Abandoner) -> S2 -> Michonne -> S3, so Michonne block placed before Season 3 block.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Out of the Frying Pan"
+  },
+  {
+   "id": 2,
+   "name": "Adventures in Babysitting"
+  },
+  {
+   "id": 3,
+   "name": "In Your Charge"
+  },
+  {
+   "id": 4,
+   "name": "Rock and a Hard Place"
+  },
+  {
+   "id": 5,
+   "name": "It's Just One Bullet"
+  },
+  {
+   "id": 6,
+   "name": "Hey, Bud"
+  },
+  {
+   "id": 7,
+   "name": "Two Enter, One Leaves"
+  },
+  {
+   "id": 8,
+   "name": "Everything's Going to be Okay"
+  },
+  {
+   "id": 9,
+   "name": "Going Hungry"
+  },
+  {
+   "id": 10,
+   "name": "Conversation Killer"
+  },
+  {
+   "id": 11,
+   "name": "Thank You for Shopping!"
+  },
+  {
+   "id": 12,
+   "name": "Guess Who's Coming to Dinner"
+  },
+  {
+   "id": 13,
+   "name": "Too Much Salt Will Kill You"
+  },
+  {
+   "id": 14,
+   "name": "Taking Charlotte"
+  },
+  {
+   "id": 15,
+   "name": "You Fight Like A Dairy Farmer"
+  },
+  {
+   "id": 16,
+   "name": "It's Not Stealing If You Need It"
+  },
+  {
+   "id": 17,
+   "name": "Goodbye, She Quietly Says"
+  },
+  {
+   "id": 18,
+   "name": "Bad Blood"
+  },
+  {
+   "id": 19,
+   "name": "Hit the Road"
+  },
+  {
+   "id": 20,
+   "name": "What now?"
+  },
+  {
+   "id": 21,
+   "name": "Handle It"
+  },
+  {
+   "id": 22,
+   "name": "Unexpected Delay"
+  },
+  {
+   "id": 23,
+   "name": "Look Behind You"
+  },
+  {
+   "id": 24,
+   "name": "Lend Me Your Ears"
+  },
+  {
+   "id": 25,
+   "name": "Georgia's First City"
+  },
+  {
+   "id": 26,
+   "name": "Down By The River"
+  },
+  {
+   "id": 27,
+   "name": "Support Group"
+  },
+  {
+   "id": 28,
+   "name": "Bedside Manor"
+  },
+  {
+   "id": 29,
+   "name": "Georgia's Last City"
+  },
+  {
+   "id": 30,
+   "name": "For Whom The Bell Tolls"
+  },
+  {
+   "id": 31,
+   "name": "The Morning After"
+  },
+  {
+   "id": 32,
+   "name": "Penultimate"
+  },
+  {
+   "id": 33,
+   "name": "Into The Fire"
+  },
+  {
+   "id": 34,
+   "name": "Twice Shy"
+  },
+  {
+   "id": 35,
+   "name": "There Ain't No Way"
+  },
+  {
+   "id": 36,
+   "name": "Mercy"
+  },
+  {
+   "id": 37,
+   "name": "The Marsh House"
+  },
+  {
+   "id": 38,
+   "name": "What's in the bag?"
+  },
+  {
+   "id": 39,
+   "name": "Stay Close To Me"
+  },
+  {
+   "id": 40,
+   "name": "What Remains"
+  },
+  {
+   "id": 41,
+   "name": "Chain Gang"
+  },
+  {
+   "id": 47,
+   "name": "Two out of Three"
+  },
+  {
+   "id": 42,
+   "name": "Abandoner"
+  },
+  {
+   "id": 43,
+   "name": "Friends Like These"
+  },
+  {
+   "id": 44,
+   "name": "Who Goes There?"
+  },
+  {
+   "id": 45,
+   "name": "Paradise Lost"
+  },
+  {
+   "id": 46,
+   "name": "Loose Ends"
+  },
+  {
+   "id": 48,
+   "name": "Reunited"
+  },
+  {
+   "id": 49,
+   "name": "River Runs Cold"
+  },
+  {
+   "id": 50,
+   "name": "Shelter"
+  },
+  {
+   "id": 51,
+   "name": "On the Path"
+  },
+  {
+   "id": 52,
+   "name": "Now What?"
+  },
+  {
+   "id": 53,
+   "name": "Sneaky"
+  },
+  {
+   "id": 54,
+   "name": "Still. Not. Bitten."
+  },
+  {
+   "id": 55,
+   "name": "Headed Out"
+  },
+  {
+   "id": 56,
+   "name": "Split Decision"
+  },
+  {
+   "id": 57,
+   "name": "New Morning"
+  },
+  {
+   "id": 58,
+   "name": "The Intruder"
+  },
+  {
+   "id": 59,
+   "name": "Moving On"
+  },
+  {
+   "id": 60,
+   "name": "Over the Bridge"
+  },
+  {
+   "id": 61,
+   "name": "A Stranger"
+  },
+  {
+   "id": 62,
+   "name": "Old Friends"
+  },
+  {
+   "id": 63,
+   "name": "Past Midnight"
+  },
+  {
+   "id": 64,
+   "name": "Reunion"
+  },
+  {
+   "id": 65,
+   "name": "Fresh Fish"
+  },
+  {
+   "id": 66,
+   "name": "Long Way Down"
+  },
+  {
+   "id": 67,
+   "name": "One Long Day"
+  },
+  {
+   "id": 68,
+   "name": "Always the Quiet Ones"
+  },
+  {
+   "id": 69,
+   "name": "Not in Nottingham"
+  },
+  {
+   "id": 70,
+   "name": "Come Hither"
+  },
+  {
+   "id": 71,
+   "name": "Rehabilitated"
+  },
+  {
+   "id": 72,
+   "name": "Eye of the Storm"
+  },
+  {
+   "id": 73,
+   "name": "Best Laid Plans"
+  },
+  {
+   "id": 74,
+   "name": "Path Less Traveled"
+  },
+  {
+   "id": 75,
+   "name": "A Heavy Burden"
+  },
+  {
+   "id": 76,
+   "name": "History Lesson"
+  },
+  {
+   "id": 77,
+   "name": "Making an Observation"
+  },
+  {
+   "id": 78,
+   "name": "All Fall Down"
+  },
+  {
+   "id": 79,
+   "name": "On Foot"
+  },
+  {
+   "id": 80,
+   "name": "Beyond the Trees"
+  },
+  {
+   "id": 81,
+   "name": "Blood and Iron"
+  },
+  {
+   "id": 82,
+   "name": "Miles To Go"
+  },
+  {
+   "id": 83,
+   "name": "Right of Frost"
+  },
+  {
+   "id": 84,
+   "name": "Center Cannot Hold"
+  },
+  {
+   "id": 85,
+   "name": "All the Dark Night"
+  },
+  {
+   "id": 86,
+   "name": "We Slowly Drove"
+  },
+  {
+   "id": 87,
+   "name": "Kindly Stop for Me"
+  },
+  {
+   "id": 88,
+   "name": "All The Dead Lie Down"
+  },
+  {
+   "id": 119,
+   "name": "Remember Me"
+  },
+  {
+   "id": 120,
+   "name": "Companionship"
+  },
+  {
+   "id": 121,
+   "name": "Dead in the Water"
+  },
+  {
+   "id": 122,
+   "name": "Stolen Goods"
+  },
+  {
+   "id": 123,
+   "name": "Community"
+  },
+  {
+   "id": 124,
+   "name": "Lies"
+  },
+  {
+   "id": 125,
+   "name": "Landfall"
+  },
+  {
+   "id": 126,
+   "name": "Burning Bridges"
+  },
+  {
+   "id": 127,
+   "name": "Herd Mentality"
+  },
+  {
+   "id": 128,
+   "name": "Steep Climb"
+  },
+  {
+   "id": 129,
+   "name": "Emergency Room"
+  },
+  {
+   "id": 130,
+   "name": "Distant Memories"
+  },
+  {
+   "id": 131,
+   "name": "Party Crashers"
+  },
+  {
+   "id": 132,
+   "name": "Quiet Time"
+  },
+  {
+   "id": 133,
+   "name": "Fun on the Shore"
+  },
+  {
+   "id": 134,
+   "name": "Unexpected Visitors"
+  },
+  {
+   "id": 135,
+   "name": "Charred Memory"
+  },
+  {
+   "id": 136,
+   "name": "Dark Sacrifice"
+  },
+  {
+   "id": 137,
+   "name": "A Storm is Brewing"
+  },
+  {
+   "id": 138,
+   "name": "Hell Hath No Fury"
+  },
+  {
+   "id": 139,
+   "name": "Farewell"
+  },
+  {
+   "id": 89,
+   "name": "Family Road Trip"
+  },
+  {
+   "id": 90,
+   "name": "Unexpected Guests"
+  },
+  {
+   "id": 91,
+   "name": "In Her Charge"
+  },
+  {
+   "id": 92,
+   "name": "Deal Gone Bad"
+  },
+  {
+   "id": 93,
+   "name": "A Hard Goodbye"
+  },
+  {
+   "id": 94,
+   "name": "To the Rescue"
+  },
+  {
+   "id": 95,
+   "name": "Bloody Business"
+  },
+  {
+   "id": 96,
+   "name": "Enemy at the Gates"
+  },
+  {
+   "id": 97,
+   "name": "On the Road Again"
+  },
+  {
+   "id": 98,
+   "name": "Breaking Through"
+  },
+  {
+   "id": 99,
+   "name": "Rough Justice"
+  },
+  {
+   "id": 100,
+   "name": "In the City"
+  },
+  {
+   "id": 101,
+   "name": "Southern Hospitality"
+  },
+  {
+   "id": 102,
+   "name": "Building for Tomorrow"
+  },
+  {
+   "id": 103,
+   "name": "Shots Fired"
+  },
+  {
+   "id": 104,
+   "name": "Divine Intervention"
+  },
+  {
+   "id": 105,
+   "name": "Crime and Punishment"
+  },
+  {
+   "id": 106,
+   "name": "Close to the Edge"
+  },
+  {
+   "id": 107,
+   "name": "Faces in the Crowd"
+  },
+  {
+   "id": 108,
+   "name": "Across the Water"
+  },
+  {
+   "id": 109,
+   "name": "Prayers for the Dead"
+  },
+  {
+   "id": 110,
+   "name": "Blood for Blood"
+  },
+  {
+   "id": 111,
+   "name": "Smoke and Fire"
+  },
+  {
+   "id": 112,
+   "name": "The Price of Justice"
+  },
+  {
+   "id": 113,
+   "name": "Sole Survivors"
+  },
+  {
+   "id": 114,
+   "name": "Promises and Lies"
+  },
+  {
+   "id": 115,
+   "name": "Family Values"
+  },
+  {
+   "id": 116,
+   "name": "Dark Victory"
+  },
+  {
+   "id": 117,
+   "name": "Second Chances"
+  },
+  {
+   "id": 118,
+   "name": "The Dawn Breaks"
+  }
+ ]
+}

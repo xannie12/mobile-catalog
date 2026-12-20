@@ -1,0 +1,190 @@
+{
+ "name": "Skylanders Trap Team",
+ "source": "TrueAchievements canonical 46 list mapped to catalog IDs 3-32 and 34-49 (33 absent); recipe tokens confirm: 3-20 ChapterCompleted = Chapters 1-18, 21-22 CompletedGameplay = Savior/Nightmare, 23 KaosModeEnemyKilled, 24 StarsEarned, 25 BrockArenaUnlocked, 26 AllArenaLevelsCompleted, 27 ElementalZoneUnlocked, 28 VillainCaptured, 29 SkystoneCollected, 30 LevelReached, 31 AchievedPortalMasterRank, 32 VillainQuestCompleted, 34-49 ScriptedAchivementChapter = Chapter 3-18 feats. Ordered chapter feats with their chapters, story completion, elemental/villain/skystone/level/arena/Kaos grinds, Portal Master Rank, Nightmare last.",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Soda Saver"
+  },
+  {
+   "id": "4",
+   "name": "Now YOU Know It All"
+  },
+  {
+   "id": "34",
+   "name": "Statue Smasher"
+  },
+  {
+   "id": "5",
+   "name": "Chompy Champ"
+  },
+  {
+   "id": "35",
+   "name": "Preemptive Power"
+  },
+  {
+   "id": "6",
+   "name": "Bird Buddy"
+  },
+  {
+   "id": "36",
+   "name": "Cannon Completest"
+  },
+  {
+   "id": "7",
+   "name": "Master of Chefs"
+  },
+  {
+   "id": "37",
+   "name": "Pipe Down"
+  },
+  {
+   "id": "8",
+   "name": "Squid Seeker"
+  },
+  {
+   "id": "38",
+   "name": "No Coins Left Behind"
+  },
+  {
+   "id": "9",
+   "name": "Swamp Survivor"
+  },
+  {
+   "id": "39",
+   "name": "Ball Sprawler"
+  },
+  {
+   "id": "10",
+   "name": "Dreamcatcher Catcher"
+  },
+  {
+   "id": "40",
+   "name": "Evilikin Eliminator"
+  },
+  {
+   "id": "11",
+   "name": "Lumber Liberator"
+  },
+  {
+   "id": "41",
+   "name": "No Goo For You!"
+  },
+  {
+   "id": "12",
+   "name": "Aroma Avenger"
+  },
+  {
+   "id": "42",
+   "name": "Ride the Rails"
+  },
+  {
+   "id": "13",
+   "name": "Krankcase Kapturer"
+  },
+  {
+   "id": "43",
+   "name": "Da Pinchy Defacer"
+  },
+  {
+   "id": "14",
+   "name": "Clock Crusader"
+  },
+  {
+   "id": "44",
+   "name": "Just to be Safe"
+  },
+  {
+   "id": "15",
+   "name": "Back From the Future"
+  },
+  {
+   "id": "45",
+   "name": "Exhaust All Possibilities"
+  },
+  {
+   "id": "16",
+   "name": "Rocket Recoverer"
+  },
+  {
+   "id": "46",
+   "name": "Look Ma, No Rockets!"
+  },
+  {
+   "id": "17",
+   "name": "Squadron Star"
+  },
+  {
+   "id": "47",
+   "name": "Garden Gladiator"
+  },
+  {
+   "id": "18",
+   "name": "Desert Dominator"
+  },
+  {
+   "id": "48",
+   "name": "Highwire Act"
+  },
+  {
+   "id": "19",
+   "name": "Royal Flusher"
+  },
+  {
+   "id": "49",
+   "name": "Do a Barrel Roll"
+  },
+  {
+   "id": "20",
+   "name": "Kaos Komeuppance"
+  },
+  {
+   "id": "21",
+   "name": "Savior of Skylands IV"
+  },
+  {
+   "id": "27",
+   "name": "Not Out of Your Element"
+  },
+  {
+   "id": "28",
+   "name": "Hero Hunter"
+  },
+  {
+   "id": "32",
+   "name": "Road to Redemption"
+  },
+  {
+   "id": "29",
+   "name": "Skystones Scavenger"
+  },
+  {
+   "id": "30",
+   "name": "All the Way Up!"
+  },
+  {
+   "id": "25",
+   "name": "Arena Mogul"
+  },
+  {
+   "id": "26",
+   "name": "Chairman of the Rumble Club"
+  },
+  {
+   "id": "23",
+   "name": "Kaos Mode Master"
+  },
+  {
+   "id": "24",
+   "name": "Star Star"
+  },
+  {
+   "id": "31",
+   "name": "Wow, That's Tough!"
+  },
+  {
+   "id": "22",
+   "name": "Dream a Little Nightmare"
+  }
+ ]
+}

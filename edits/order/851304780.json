@@ -1,0 +1,74 @@
+{
+ "name": "Tetraminos",
+ "source": "TrueAchievements 17-achievement list zipped to catalog IDs 1-17. Ordered 1-line strike and Endless score tiers with Puzzle/Challenge milestones interleaved, color-strike tiers, speed x10 and danger clears, multiplayer lines, 50 puzzles with 3 stars last.",
+ "achievements": [
+  {
+   "id": 12,
+   "name": "Good Play"
+  },
+  {
+   "id": 1,
+   "name": "Beginner"
+  },
+  {
+   "id": 8,
+   "name": "Puzzle Beginner"
+  },
+  {
+   "id": 5,
+   "name": "Challenge Beginner"
+  },
+  {
+   "id": 13,
+   "name": "Excellent Play"
+  },
+  {
+   "id": 2,
+   "name": "Amateur"
+  },
+  {
+   "id": 10,
+   "name": "Puzzle Master"
+  },
+  {
+   "id": 6,
+   "name": "Challenge Amateur"
+  },
+  {
+   "id": 14,
+   "name": "Superb Play"
+  },
+  {
+   "id": 3,
+   "name": "Elite"
+  },
+  {
+   "id": 4,
+   "name": "Speed King"
+  },
+  {
+   "id": 16,
+   "name": "Die Hard"
+  },
+  {
+   "id": 9,
+   "name": "Puzzle Amateur"
+  },
+  {
+   "id": 7,
+   "name": "Challenge Master"
+  },
+  {
+   "id": 15,
+   "name": "Unbelievable Play"
+  },
+  {
+   "id": 17,
+   "name": "Noob Killer"
+  },
+  {
+   "id": 11,
+   "name": "Puzzle Elite"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "name": "The Walking Dead: Michonne - Ep. 1, In Too Deep",
+ "source": "XboxDB numbered list (ID order = chapter order, 3 episodes) zipped to catalog IDs 1-21; pure story progression.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Remember Me"
+  },
+  {
+   "id": 2,
+   "name": "Companionship"
+  },
+  {
+   "id": 3,
+   "name": "Dead in the Water"
+  },
+  {
+   "id": 4,
+   "name": "Stolen Goods"
+  },
+  {
+   "id": 5,
+   "name": "Community"
+  },
+  {
+   "id": 6,
+   "name": "Lies"
+  },
+  {
+   "id": 7,
+   "name": "Landfall"
+  },
+  {
+   "id": 8,
+   "name": "Burning Bridges"
+  },
+  {
+   "id": 9,
+   "name": "Herd Mentality"
+  },
+  {
+   "id": 10,
+   "name": "Steep Climb"
+  },
+  {
+   "id": 11,
+   "name": "Emergency Room"
+  },
+  {
+   "id": 12,
+   "name": "Distant Memories"
+  },
+  {
+   "id": 13,
+   "name": "Party Crashers"
+  },
+  {
+   "id": 14,
+   "name": "Quiet Time"
+  },
+  {
+   "id": 15,
+   "name": "Fun on the Shore"
+  },
+  {
+   "id": 16,
+   "name": "Unexpected Guests"
+  },
+  {
+   "id": 17,
+   "name": "Charred Memory"
+  },
+  {
+   "id": 18,
+   "name": "Dark Sacrifice"
+  },
+  {
+   "id": 19,
+   "name": "A Storm is Brewing"
+  },
+  {
+   "id": 20,
+   "name": "Hell Hath No Fury"
+  },
+  {
+   "id": 21,
+   "name": "Farewell"
+  }
+ ]
+}

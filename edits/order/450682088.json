@@ -1,0 +1,62 @@
+{
+ "name": "Sparkle 2",
+ "source": "XboxDB numbered 14 list zipped to catalog IDs 1-14 (recipe AchievementID 1-14). Ordered chain and powerup feats, orb/match/pusher counters, four hours, all enchantments, quest completion, survival and challenge modes, Hard then Nightmare quest last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Chain 12X"
+  },
+  {
+   "id": "8",
+   "name": "Rapid Powerups"
+  },
+  {
+   "id": "2",
+   "name": "Chain 24X"
+  },
+  {
+   "id": "7",
+   "name": "Hundred Pushers"
+  },
+  {
+   "id": "5",
+   "name": "200 Powerups"
+  },
+  {
+   "id": "6",
+   "name": "2000 Matches"
+  },
+  {
+   "id": "3",
+   "name": "Ten Thousand Orbs"
+  },
+  {
+   "id": "4",
+   "name": "Four Hours"
+  },
+  {
+   "id": "9",
+   "name": "Fully Enchanted"
+  },
+  {
+   "id": "10",
+   "name": "Quest Completed"
+  },
+  {
+   "id": "11",
+   "name": "Survival Star"
+  },
+  {
+   "id": "12",
+   "name": "Challenge Master"
+  },
+  {
+   "id": "13",
+   "name": "Hard Quest Completed"
+  },
+  {
+   "id": "14",
+   "name": "Nightmare Over"
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "name": "Surviving Mars",
+ "source": "TrueAchievements 80-achievement list (base 50 + DLC 30) mapped to catalog IDs 1-80 by recipe tokens Ach_CompletedMystery1-6, Ach_BuiltSpaceElevator etc. through Ach_IntotheUnknown (DLC order resolved by tokens, e.g. 61 landscaping, 70 capital city, 71 asteroid return, 75 perfect run). Ordered first dome/rocket/harvest and colony approval, population and sponsor goals, Space Race sponsors, terraforming stages, asteroid/underground DLC, mysteries, wonders, androids, then research/funding/building/rocket/population grinds and Watney Challenge last.",
+ "achievements": [
+  {
+   "id": 17,
+   "name": "Where No Man has Gone Before"
+  },
+  {
+   "id": 14,
+   "name": "Bubble Wrap"
+  },
+  {
+   "id": 15,
+   "name": "There and Back Again"
+  },
+  {
+   "id": 16,
+   "name": "Spacey Food"
+  },
+  {
+   "id": 19,
+   "name": "Good News, Everyone!"
+  },
+  {
+   "id": 18,
+   "name": "Marvin the Martian"
+  },
+  {
+   "id": 29,
+   "name": "Open the Pod Bay Doors"
+  },
+  {
+   "id": 28,
+   "name": "In the High Tower"
+  },
+  {
+   "id": 30,
+   "name": "A Shooting Star"
+  },
+  {
+   "id": 32,
+   "name": "Marsopolis"
+  },
+  {
+   "id": 20,
+   "name": "Space Communism"
+  },
+  {
+   "id": 31,
+   "name": "Dream of a Green Mars"
+  },
+  {
+   "id": 33,
+   "name": "Assisted Self-Improvement"
+  },
+  {
+   "id": 42,
+   "name": "Perfect Moment"
+  },
+  {
+   "id": 43,
+   "name": "A Better Planet"
+  },
+  {
+   "id": 44,
+   "name": "Posthuman"
+  },
+  {
+   "id": 46,
+   "name": "S.P.E.C.I.A.L."
+  },
+  {
+   "id": 23,
+   "name": "Can't Stop the Signal"
+  },
+  {
+   "id": 24,
+   "name": "The Final Frontier"
+  },
+  {
+   "id": 34,
+   "name": "For the Benefit of All"
+  },
+  {
+   "id": 36,
+   "name": "Interesting Times"
+  },
+  {
+   "id": 37,
+   "name": "In the Service of Humankind"
+  },
+  {
+   "id": 38,
+   "name": "Because we Care"
+  },
+  {
+   "id": 39,
+   "name": "Aren't they Cute?"
+  },
+  {
+   "id": 40,
+   "name": "Gagarin's Legacy"
+  },
+  {
+   "id": 41,
+   "name": "The New Ark"
+  },
+  {
+   "id": 35,
+   "name": "Building a Better Future"
+  },
+  {
+   "id": 51,
+   "name": "Space Shopping"
+  },
+  {
+   "id": 52,
+   "name": "Tao"
+  },
+  {
+   "id": 53,
+   "name": "Space Capitalism"
+  },
+  {
+   "id": 54,
+   "name": "Europa Universalis"
+  },
+  {
+   "id": 55,
+   "name": "Waste Not, Want Not"
+  },
+  {
+   "id": 59,
+   "name": "Bushido"
+  },
+  {
+   "id": 60,
+   "name": "Gold Rush"
+  },
+  {
+   "id": 58,
+   "name": "The Garden of Eden"
+  },
+  {
+   "id": 57,
+   "name": "No Pain, No Gain"
+  },
+  {
+   "id": 56,
+   "name": "The Pace of Progress"
+  },
+  {
+   "id": 61,
+   "name": "Move this Mountain!"
+  },
+  {
+   "id": 62,
+   "name": "Seeds of Life"
+  },
+  {
+   "id": 65,
+   "name": "Fear my Botany Powers!"
+  },
+  {
+   "id": 64,
+   "name": "Tears of Joy"
+  },
+  {
+   "id": 66,
+   "name": "Now we need ducks"
+  },
+  {
+   "id": 63,
+   "name": "Red Button"
+  },
+  {
+   "id": 67,
+   "name": "Detox"
+  },
+  {
+   "id": 68,
+   "name": "Skies of Blue"
+  },
+  {
+   "id": 69,
+   "name": "Creator of Worlds"
+  },
+  {
+   "id": 70,
+   "name": "Capital Achievement"
+  },
+  {
+   "id": 71,
+   "name": "Mission Success"
+  },
+  {
+   "id": 72,
+   "name": "Multitasking"
+  },
+  {
+   "id": 79,
+   "name": "Asteroid Hopping"
+  },
+  {
+   "id": 75,
+   "name": "The Perfect Run"
+  },
+  {
+   "id": 74,
+   "name": "Space Explorer"
+  },
+  {
+   "id": 73,
+   "name": "Mysteries of Mars"
+  },
+  {
+   "id": 77,
+   "name": "Will they hold?"
+  },
+  {
+   "id": 78,
+   "name": "Space Dwarves"
+  },
+  {
+   "id": 76,
+   "name": "Job’s done"
+  },
+  {
+   "id": 80,
+   "name": "Into the Unknown"
+  },
+  {
+   "id": 1,
+   "name": "Cubism"
+  },
+  {
+   "id": 2,
+   "name": "Space Invaders"
+  },
+  {
+   "id": 3,
+   "name": "Mirror, mirror..."
+  },
+  {
+   "id": 4,
+   "name": "Swan Song"
+  },
+  {
+   "id": 5,
+   "name": "Sentience 2.0"
+  },
+  {
+   "id": 6,
+   "name": "Whistleblower"
+  },
+  {
+   "id": 7,
+   "name": "The Beanstalk"
+  },
+  {
+   "id": 8,
+   "name": "Snow Globe"
+  },
+  {
+   "id": 9,
+   "name": "It's Always Sunny on Mars"
+  },
+  {
+   "id": 10,
+   "name": "Alpha Scientist"
+  },
+  {
+   "id": 11,
+   "name": "The Rabbit Hole"
+  },
+  {
+   "id": 12,
+   "name": "Cast in Concrete"
+  },
+  {
+   "id": 13,
+   "name": "What is Real?"
+  },
+  {
+   "id": 47,
+   "name": "The New Wonders of the World"
+  },
+  {
+   "id": 48,
+   "name": "The Positronic Man"
+  },
+  {
+   "id": 49,
+   "name": "Do Androids Dream of Electric Sheep?"
+  },
+  {
+   "id": 50,
+   "name": "Immortality of a Kind"
+  },
+  {
+   "id": 22,
+   "name": "The Boundaries of Knowledge"
+  },
+  {
+   "id": 25,
+   "name": "How Much is a Googol?"
+  },
+  {
+   "id": 26,
+   "name": "Wubba, lubba, dub, dub!"
+  },
+  {
+   "id": 27,
+   "name": "You can't take the Sky from Me!"
+  },
+  {
+   "id": 21,
+   "name": "Multiplanet Species"
+  },
+  {
+   "id": 45,
+   "name": "The Watney Challenge"
+  }
+ ]
+}

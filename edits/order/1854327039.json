@@ -1,0 +1,162 @@
+{
+ "name": "The Banner Saga",
+ "source": "TrueAchievements 39-achievement list zipped to sorted catalog IDs 2-40; recipe tokens confirm mapping (internal AcvClassAxemaster = Raidmaster slot, AcvGodstoneHatteberg = Godstone Hadrborg slot). Ordered caravan journey with godstones and class-kill unlocks in progression, treasure/innocent/Egil and caravan-condition completions, forced march and warmonger, Normal then Hard completion, Master Tactician and Hard no-loss Challenge last.",
+ "achievements": [
+  {
+   "id": 2,
+   "name": "Grudgewielder"
+  },
+  {
+   "id": 3,
+   "name": "Diplomat"
+  },
+  {
+   "id": 5,
+   "name": "Godstone Ingrid"
+  },
+  {
+   "id": 4,
+   "name": "Provoker"
+  },
+  {
+   "id": 6,
+   "name": "Godstone Marek"
+  },
+  {
+   "id": 7,
+   "name": "Warmaster"
+  },
+  {
+   "id": 9,
+   "name": "Backbiter"
+  },
+  {
+   "id": 11,
+   "name": "Skystriker"
+  },
+  {
+   "id": 12,
+   "name": "Godstone Dundr"
+  },
+  {
+   "id": 14,
+   "name": "Eagle Eye"
+  },
+  {
+   "id": 15,
+   "name": "Warden"
+  },
+  {
+   "id": 17,
+   "name": "Bowmaster"
+  },
+  {
+   "id": 19,
+   "name": "Mender"
+  },
+  {
+   "id": 20,
+   "name": "Godstone Hridvaldyr"
+  },
+  {
+   "id": 21,
+   "name": "Warleader"
+  },
+  {
+   "id": 22,
+   "name": "Godstone Stravhs"
+  },
+  {
+   "id": 23,
+   "name": "Raidmaster"
+  },
+  {
+   "id": 25,
+   "name": "Siege Archer"
+  },
+  {
+   "id": 26,
+   "name": "Warhawk"
+  },
+  {
+   "id": 28,
+   "name": "Godstone Bjorulf"
+  },
+  {
+   "id": 29,
+   "name": "Hunter"
+  },
+  {
+   "id": 31,
+   "name": "Thrasher"
+  },
+  {
+   "id": 33,
+   "name": "Shieldmaster"
+  },
+  {
+   "id": 34,
+   "name": "Strongarm"
+  },
+  {
+   "id": 35,
+   "name": "Godstone Hadrborg"
+  },
+  {
+   "id": 37,
+   "name": "Godstone Denglr"
+  },
+  {
+   "id": 39,
+   "name": "Spearmaster"
+  },
+  {
+   "id": 40,
+   "name": "Godstone Radormyr"
+  },
+  {
+   "id": 18,
+   "name": "Treasure Hunter"
+  },
+  {
+   "id": 10,
+   "name": "Innocent"
+  },
+  {
+   "id": 27,
+   "name": "Beat the Odds"
+  },
+  {
+   "id": 13,
+   "name": "Quartermaster"
+  },
+  {
+   "id": 24,
+   "name": "High Spirits"
+  },
+  {
+   "id": 32,
+   "name": "Forced March"
+  },
+  {
+   "id": 36,
+   "name": "Warmonger"
+  },
+  {
+   "id": 8,
+   "name": "Normal Difficulty"
+  },
+  {
+   "id": 30,
+   "name": "Hard Difficulty"
+  },
+  {
+   "id": 38,
+   "name": "Master Tactician"
+  },
+  {
+   "id": 16,
+   "name": "Challenge"
+  }
+ ]
+}

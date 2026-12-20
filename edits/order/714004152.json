@@ -1,0 +1,210 @@
+{
+ "name": "Soul Axiom",
+ "source": "TrueAchievements/XboxDB canonical 51 list zipped to catalog IDs 1-51. Ordered level completions in progression with powers, monkey/eye first finds and level-specific secrets interleaved, volcano and no-death feats, collectible completion, three endings, There and Back Again and Master Reboot, Ouroboros all-endings last.",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "Maiden Voyage"
+  },
+  {
+   "id": "41",
+   "name": "Out of Phase"
+  },
+  {
+   "id": "35",
+   "name": "Going Ape?"
+  },
+  {
+   "id": "38",
+   "name": "Eye of the Beholder"
+  },
+  {
+   "id": "2",
+   "name": "Death Valley"
+  },
+  {
+   "id": "3",
+   "name": "Blast From The Past"
+  },
+  {
+   "id": "46",
+   "name": "Indy Developer"
+  },
+  {
+   "id": "42",
+   "name": "Play Time"
+  },
+  {
+   "id": "4",
+   "name": "Field Of Dreams"
+  },
+  {
+   "id": "5",
+   "name": "Soul Train"
+  },
+  {
+   "id": "48",
+   "name": "Short Attention Span"
+  },
+  {
+   "id": "6",
+   "name": "Monkeying Around"
+  },
+  {
+   "id": "49",
+   "name": "Monkey See Monkey Don't"
+  },
+  {
+   "id": "7",
+   "name": "Soul Survivor"
+  },
+  {
+   "id": "8",
+   "name": "Washed Up"
+  },
+  {
+   "id": "50",
+   "name": "This Shark Still Looks Fake..."
+  },
+  {
+   "id": "9",
+   "name": "An Evening at the Museum"
+  },
+  {
+   "id": "51",
+   "name": "Raiders of the Lost Shark"
+  },
+  {
+   "id": "10",
+   "name": "Flat Liners"
+  },
+  {
+   "id": "30",
+   "name": "David Age 6"
+  },
+  {
+   "id": "11",
+   "name": "Snow Blind"
+  },
+  {
+   "id": "34",
+   "name": "Time Flies"
+  },
+  {
+   "id": "12",
+   "name": "School's Out"
+  },
+  {
+   "id": "13",
+   "name": "Least Haunted"
+  },
+  {
+   "id": "14",
+   "name": "In Space, No One Can Hear You..."
+  },
+  {
+   "id": "15",
+   "name": "Soul Salvation"
+  },
+  {
+   "id": "16",
+   "name": "Winter Is Coming"
+  },
+  {
+   "id": "17",
+   "name": "Home Alone"
+  },
+  {
+   "id": "18",
+   "name": "If You Go Down To The Woods Today..."
+  },
+  {
+   "id": "19",
+   "name": "Zero Corruption"
+  },
+  {
+   "id": "43",
+   "name": "Seek and Destroy"
+  },
+  {
+   "id": "44",
+   "name": "Touching Evil"
+  },
+  {
+   "id": "45",
+   "name": "Crowmageddon"
+  },
+  {
+   "id": "28",
+   "name": "Hell Hath No Fury..."
+  },
+  {
+   "id": "23",
+   "name": "Hell's Angel"
+  },
+  {
+   "id": "20",
+   "name": "Rush Hour"
+  },
+  {
+   "id": "21",
+   "name": "Visitation Rights"
+  },
+  {
+   "id": "22",
+   "name": "Killing Time"
+  },
+  {
+   "id": "27",
+   "name": "Power Meeting"
+  },
+  {
+   "id": "29",
+   "name": "10,000 BC"
+  },
+  {
+   "id": "33",
+   "name": "Ducktective"
+  },
+  {
+   "id": "36",
+   "name": "Gone Ape!"
+  },
+  {
+   "id": "37",
+   "name": "Prime Ape"
+  },
+  {
+   "id": "39",
+   "name": "The King and Eye"
+  },
+  {
+   "id": "40",
+   "name": "Eye Flyer"
+  },
+  {
+   "id": "24",
+   "name": "Resurrection"
+  },
+  {
+   "id": "25",
+   "name": "Acceptance"
+  },
+  {
+   "id": "26",
+   "name": "Vengeance"
+  },
+  {
+   "id": "31",
+   "name": "There and Back Again"
+  },
+  {
+   "id": "47",
+   "name": "Master Reboot"
+  },
+  {
+   "id": "32",
+   "name": "Ouroboros"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "name": "The Bunker",
+ "source": "TrueAchievements 28-achievement list zipped to catalog IDs 1-28. Ordered Chapters 2-12, all toys and missing piece, books/cassettes/computers/documents collectibles, Stay and Leave endings last.",
+ "achievements": [
+  {
+   "id": 1,
+   "name": "Last Goodbye"
+  },
+  {
+   "id": 2,
+   "name": "The Routine"
+  },
+  {
+   "id": 3,
+   "name": "Failure"
+  },
+  {
+   "id": 4,
+   "name": "Replace Fuse"
+  },
+  {
+   "id": 5,
+   "name": "Alarm"
+  },
+  {
+   "id": 6,
+   "name": "Air Filtration"
+  },
+  {
+   "id": 7,
+   "name": "Broken"
+  },
+  {
+   "id": 8,
+   "name": "Radiation"
+  },
+  {
+   "id": 9,
+   "name": "Descent"
+  },
+  {
+   "id": 10,
+   "name": "Awakenings"
+  },
+  {
+   "id": 11,
+   "name": "Cold Storage"
+  },
+  {
+   "id": 14,
+   "name": "Churchill"
+  },
+  {
+   "id": 15,
+   "name": "Commissioner"
+  },
+  {
+   "id": 16,
+   "name": "Doctor"
+  },
+  {
+   "id": 17,
+   "name": "Engineer"
+  },
+  {
+   "id": 18,
+   "name": "General"
+  },
+  {
+   "id": 19,
+   "name": "Mother"
+  },
+  {
+   "id": 20,
+   "name": "Nurse"
+  },
+  {
+   "id": 21,
+   "name": "Sam"
+  },
+  {
+   "id": 22,
+   "name": "Soldier"
+  },
+  {
+   "id": 23,
+   "name": "The Missing Piece"
+  },
+  {
+   "id": 24,
+   "name": "Friends"
+  },
+  {
+   "id": 25,
+   "name": "Bookworm"
+  },
+  {
+   "id": 26,
+   "name": "Press Play"
+  },
+  {
+   "id": 27,
+   "name": "Floppy Disk Finder"
+  },
+  {
+   "id": 28,
+   "name": "No Page Unturned"
+  },
+  {
+   "id": 12,
+   "name": "Stay"
+  },
+  {
+   "id": 13,
+   "name": "Leave"
+  }
+ ]
+}

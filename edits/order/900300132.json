@@ -1,0 +1,86 @@
+{
+ "name": "Super Night Riders",
+ "source": "TrueAchievements 20-achievement list zipped to catalog IDs 1-20 (recipe ID 1 EventID course1 confirms mapping). Ordered first checkpoint and near-miss, Courses 1-6 with their stages in progression, game-over/retry and score feats, music tracks, all-courses clear and All Cleared last.",
+ "achievements": [
+  {
+   "id": 14,
+   "name": "1st Stage Cleared"
+  },
+  {
+   "id": 19,
+   "name": "That was Close!"
+  },
+  {
+   "id": 1,
+   "name": "Course 1 Cleared"
+  },
+  {
+   "id": 8,
+   "name": "Forest Stage Cleared"
+  },
+  {
+   "id": 2,
+   "name": "Course 2 Cleared"
+  },
+  {
+   "id": 9,
+   "name": "Desert Stage Cleared"
+  },
+  {
+   "id": 16,
+   "name": "Hang On!"
+  },
+  {
+   "id": 17,
+   "name": "Hang On and Pass!"
+  },
+  {
+   "id": 3,
+   "name": "Course 3 Cleared"
+  },
+  {
+   "id": 10,
+   "name": "City Stage Cleared"
+  },
+  {
+   "id": 4,
+   "name": "Course 4 Cleared"
+  },
+  {
+   "id": 11,
+   "name": "Canyon Stage Cleared"
+  },
+  {
+   "id": 5,
+   "name": "Course 5 Cleared"
+  },
+  {
+   "id": 12,
+   "name": "Valley Stage Cleared"
+  },
+  {
+   "id": 6,
+   "name": "Course 6 Cleared"
+  },
+  {
+   "id": 13,
+   "name": "Hanami Stage Cleared"
+  },
+  {
+   "id": 18,
+   "name": "Max Score"
+  },
+  {
+   "id": 15,
+   "name": "Mélomane"
+  },
+  {
+   "id": 7,
+   "name": "Course 1 to 6 Cleared"
+  },
+  {
+   "id": 20,
+   "name": "All Cleared!"
+  }
+ ]
+}

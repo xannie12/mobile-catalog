@@ -1,0 +1,142 @@
+{
+ "name": "Snake Pass",
+ "source": "Catalog IDs 14-47 with recipe criteria 0-33 sequential = 34-item list: XboxDB/TrueAchievements 33 Xbox achievements in numbered order plus Platinum Snake at the head, matching the 34-trophy list order exactly. Ordered first gate and early feats, gatekeeper gifts in world order, collectible tiers, level feats, lift/death counters, wisp sets and coins, no-death completion, 100% Total Snakeage, Platinum Snake last.",
+ "achievements": [
+  {
+   "id": "15",
+   "name": "Gated Progress"
+  },
+  {
+   "id": "28",
+   "name": "Can't You Read?"
+  },
+  {
+   "id": "29",
+   "name": "Terminal Velocity"
+  },
+  {
+   "id": "39",
+   "name": "Rocket Snake"
+  },
+  {
+   "id": "16",
+   "name": "Gate Crasher"
+  },
+  {
+   "id": "31",
+   "name": "Pedantic Progress"
+  },
+  {
+   "id": "22",
+   "name": "Snake Wrangler"
+  },
+  {
+   "id": "38",
+   "name": "Expressionism"
+  },
+  {
+   "id": "45",
+   "name": "Snakey Wakey"
+  },
+  {
+   "id": "17",
+   "name": "Snakes On A Plain"
+  },
+  {
+   "id": "34",
+   "name": "Hole In One"
+  },
+  {
+   "id": "30",
+   "name": "Do You Even Lift, Bro?"
+  },
+  {
+   "id": "32",
+   "name": "Short Haul Flight"
+  },
+  {
+   "id": "18",
+   "name": "Blowing Bubbles"
+  },
+  {
+   "id": "35",
+   "name": "No Diving"
+  },
+  {
+   "id": "23",
+   "name": "Danger Is My Middle Name"
+  },
+  {
+   "id": "21",
+   "name": "Snake Eyes"
+  },
+  {
+   "id": "25",
+   "name": "Switch It Up"
+  },
+  {
+   "id": "46",
+   "name": "Halfway Hero"
+  },
+  {
+   "id": "19",
+   "name": "Hot Topic"
+  },
+  {
+   "id": "36",
+   "name": "Floor Is Molten Rock"
+  },
+  {
+   "id": "20",
+   "name": "Easy Breezy"
+  },
+  {
+   "id": "33",
+   "name": "Need A Lift?"
+  },
+  {
+   "id": "26",
+   "name": "Snake? SNAKE? SNAAAAKE!"
+  },
+  {
+   "id": "37",
+   "name": "Punished Snake"
+  },
+  {
+   "id": "40",
+   "name": "Rocky Beginnings"
+  },
+  {
+   "id": "41",
+   "name": "Wet Wisp Wonderland"
+  },
+  {
+   "id": "42",
+   "name": "Hot Potatoes"
+  },
+  {
+   "id": "43",
+   "name": "Breezy Bonus"
+  },
+  {
+   "id": "24",
+   "name": "Archaeologist"
+  },
+  {
+   "id": "44",
+   "name": "Totally Minted"
+  },
+  {
+   "id": "47",
+   "name": "Total Snakeage"
+  },
+  {
+   "id": "27",
+   "name": "Quetzalcoatl"
+  },
+  {
+   "id": "14",
+   "name": "Platinum Snake"
+  }
+ ]
+}
