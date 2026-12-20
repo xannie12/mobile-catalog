@@ -1,0 +1,58 @@
+{
+ "name": "Hue",
+ "source": "TrueAchievements Hue walkthrough colour progression order",
+ "achievements": [
+  {
+   "id": "1",
+   "name": "A Yellow Streak"
+  },
+  {
+   "id": "2",
+   "name": "Back to the Fuchsia"
+  },
+  {
+   "id": "3",
+   "name": "Like Clockwork"
+  },
+  {
+   "id": "4",
+   "name": "Shrinking Violet"
+  },
+  {
+   "id": "5",
+   "name": "Into the Limelight"
+  },
+  {
+   "id": "6",
+   "name": "In a Blue Moon"
+  },
+  {
+   "id": "7",
+   "name": "Caught Red Handed"
+  },
+  {
+   "id": "8",
+   "name": "Aquacadabra"
+  },
+  {
+   "id": "9",
+   "name": "Showing True Colours"
+  },
+  {
+   "id": "10",
+   "name": "With Flying Colours"
+  },
+  {
+   "id": "11",
+   "name": "Cyantific Apparatus"
+  },
+  {
+   "id": "12",
+   "name": "Pigment of Your Imagination"
+  },
+  {
+   "id": "13",
+   "name": "With Compliments"
+  }
+ ]
+}

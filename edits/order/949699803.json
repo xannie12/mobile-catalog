@@ -1,0 +1,54 @@
+{
+ "name": "ABZU",
+ "source": "TrueAchievements ABZU walkthrough progression; pack order matches route (Breach first, Collector last)",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Breach"
+  },
+  {
+   "id": "4",
+   "name": "Ballet"
+  },
+  {
+   "id": "5",
+   "name": "Jetstream"
+  },
+  {
+   "id": "6",
+   "name": "Food Chain"
+  },
+  {
+   "id": "7",
+   "name": "Kraken"
+  },
+  {
+   "id": "8",
+   "name": "Connection"
+  },
+  {
+   "id": "9",
+   "name": "Leviathan"
+  },
+  {
+   "id": "10",
+   "name": "Arctic Explorer"
+  },
+  {
+   "id": "11",
+   "name": "Ecosystem"
+  },
+  {
+   "id": "12",
+   "name": "Zen Master"
+  },
+  {
+   "id": "13",
+   "name": "Reflection"
+  },
+  {
+   "id": "14",
+   "name": "Collector"
+  }
+ ]
+}

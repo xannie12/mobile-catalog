@@ -1,0 +1,54 @@
+{
+ "name": "ABZU",
+ "source": "Same ABZU route as 949699803, IDs remapped by achievement name",
+ "achievements": [
+  {
+   "id": "3",
+   "name": "Breach"
+  },
+  {
+   "id": "2",
+   "name": "Ballet"
+  },
+  {
+   "id": "8",
+   "name": "Jetstream"
+  },
+  {
+   "id": "7",
+   "name": "Food Chain"
+  },
+  {
+   "id": "9",
+   "name": "Kraken"
+  },
+  {
+   "id": "5",
+   "name": "Connection"
+  },
+  {
+   "id": "10",
+   "name": "Leviathan"
+  },
+  {
+   "id": "1",
+   "name": "Arctic Explorer"
+  },
+  {
+   "id": "6",
+   "name": "Ecosystem"
+  },
+  {
+   "id": "12",
+   "name": "Zen Master"
+  },
+  {
+   "id": "11",
+   "name": "Reflection"
+  },
+  {
+   "id": "4",
+   "name": "Collector"
+  }
+ ]
+}
