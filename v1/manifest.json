@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 50,
+  "revision": 51,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -83,17 +83,17 @@
     },
     "1026198597": {
       "name": "ACA NEOGEO MAGICIAN LORD",
-      "path": "titles/1026198597.22c4d2fa320a.json",
+      "path": "titles/1026198597.e8b382e0272a.json",
       "revision": 2,
-      "sha256": "22c4d2fa320a04f56092879b075d5bddc738895d471b1db3a2043d88ecbe29df",
-      "size": 3341
+      "sha256": "e8b382e0272a899411a7a04ab7b40bff7009200129717d1363d3a0e74fa91a92",
+      "size": 3953
     },
     "1028912261": {
       "name": "ACA NEOGEO Money Puzzle Exchanger",
-      "path": "titles/1028912261.9bbaf79572b8.json",
+      "path": "titles/1028912261.7f4b04432c42.json",
       "revision": 2,
-      "sha256": "9bbaf79572b8f331ef1c011c0984cb94374a4bd5a50bf7a3640941f260be66e6",
-      "size": 3350
+      "sha256": "7f4b04432c4281fbd84459db51f3d4383fa6d2e3f195d675cf74ff024fcb5d9c",
+      "size": 3962
     },
     "1029188769": {
       "name": "Marvel\u2019s Guardians of the Galaxy: The Telltale Series - Episode 1",
@@ -279,10 +279,10 @@
     },
     "1117499725": {
       "name": "Just Dance 2015",
-      "path": "titles/1117499725.7bc879205761.json",
+      "path": "titles/1117499725.7e963d1f1460.json",
       "revision": 2,
-      "sha256": "7bc87920576132897f59f5326cf5137adfa679c8013918cfb1662c2cd9a8f0e2",
-      "size": 3219
+      "sha256": "7e963d1f1460ff90806c064b43e55f030e8c6109cbe479664a0a6343ce368f5e",
+      "size": 3817
     },
     "1128640842": {
       "name": "The Escapists",
@@ -321,10 +321,10 @@
     },
     "1147123126": {
       "name": "Skylanders Trap Team",
-      "path": "titles/1147123126.7022983a290e.json",
+      "path": "titles/1147123126.2fa011766c73.json",
       "revision": 2,
-      "sha256": "7022983a290e976c17beb83793fb97ee5bb4d642c74e5dcd44bf1a861fb6b9c7",
-      "size": 5534
+      "sha256": "2fa011766c730f4f5da1b0af7e365257ac79e28b3925f71a235a4083639b2b98",
+      "size": 6689
     },
     "1147540192": {
       "name": "Shape Up",
@@ -475,10 +475,10 @@
     },
     "1270951403": {
       "name": "Dead Rising 4",
-      "path": "titles/1270951403.ecb0e3d49c5a.json",
+      "path": "titles/1270951403.8d4d43e36314.json",
       "revision": 2,
-      "sha256": "ecb0e3d49c5a86b4e0bd025fd5ff3f52b3f4db3098ed9669b311057c581d9624",
-      "size": 5433
+      "sha256": "8d4d43e36314b9e846510f4d28a8abc79fbc747213b386f0d1b3f7fedbd83d72",
+      "size": 6524
     },
     "1271641024": {
       "name": "Lords of the Fallen (2014)",
@@ -496,10 +496,10 @@
     },
     "1285166951": {
       "name": "The Elder Scrolls Online",
-      "path": "titles/1285166951.8202f40d5e89.json",
+      "path": "titles/1285166951.f59c8df494e7.json",
       "revision": 7,
-      "sha256": "8202f40d5e890975913c1254be8a587b6e77fa6216eddc87d32b1685c83eaf81",
-      "size": 9089
+      "sha256": "f59c8df494e77a5a4172d9120470a3f64ca5aa1d39f3efcbb65b7a68e0307b97",
+      "size": 10414
     },
     "1289871275": {
       "name": "Forza Horizon 3",
@@ -552,10 +552,10 @@
     },
     "133113455": {
       "name": "Voodoo Vince: Remastered",
-      "path": "titles/133113455.af4d673580d0.json",
+      "path": "titles/133113455.6a9a8e7b8d56.json",
       "revision": 15,
-      "sha256": "af4d673580d0d83616d1110a34be3b89034548b61dc628d696c419119e2274bd",
-      "size": 3822
+      "sha256": "6a9a8e7b8d56c5504bc5c8dd9ebbb151202afd1a079c508921a415f8c47984bb",
+      "size": 4095
     },
     "1342420348": {
       "name": "FINAL FANTASY \u96f6\u5f0f HD [JP]",
@@ -853,10 +853,10 @@
     },
     "1653696130": {
       "name": "Microsoft Mahjong",
-      "path": "titles/1653696130.a64b716c5ec5.json",
+      "path": "titles/1653696130.376c7f8a704f.json",
       "revision": 2,
-      "sha256": "a64b716c5ec57a27997b57c5527fb5a0aa40faf5c3963db583626b73ca16fae6",
-      "size": 7058
+      "sha256": "376c7f8a704fb11abe252db1a84c159139d7ad7e0541c7fda734a2cc1c0787ec",
+      "size": 8562
     },
     "1665590945": {
       "name": "Infinity Blade: Saga",
@@ -867,10 +867,10 @@
     },
     "1667928394": {
       "name": "Halo Wars 2",
-      "path": "titles/1667928394.cd2cd6b6333a.json",
+      "path": "titles/1667928394.547b52021640.json",
       "revision": 2,
-      "sha256": "cd2cd6b6333a9178a5784ce818724a92784212aa71853ab0e15211a956e9ee1c",
-      "size": 9300
+      "sha256": "547b520216405947f043c643354dee48f78212274a29414f1df696b9b9f975ab",
+      "size": 10387
     },
     "1669996905": {
       "name": "Train Sim World\u00ae 3",
@@ -1035,10 +1035,10 @@
     },
     "1778348973": {
       "name": "Grand Theft Auto Online (Xbox Series X|S)",
-      "path": "titles/1778348973.f9ac3308d091.json",
+      "path": "titles/1778348973.211aa4c0864e.json",
       "revision": 2,
-      "sha256": "f9ac3308d091575aa448453fbdd2bdba2e9a67e34b26b130c801ca2808889fac",
-      "size": 6960
+      "sha256": "211aa4c0864e244b37d5cdaa7f57c814631ad5922a6bb6f1b3011787b4d71951",
+      "size": 7751
     },
     "1787967632": {
       "name": "\u30d6\u30ea\u30c3\u30b8\u30b3\u30f3\u30b9\u30c8\u30e9\u30af\u30bf\u30fc\uff1a\u30a6\u30a9\u30fc\u30ad\u30f3\u30b0\u30fb\u30c7\u30c3\u30c9",
@@ -1126,10 +1126,10 @@
     },
     "1818736509": {
       "name": "Pinball FX2 Windows 10 Edition",
-      "path": "titles/1818736509.f0c0ac3a53cb.json",
+      "path": "titles/1818736509.ff5aea47cfd7.json",
       "revision": 2,
-      "sha256": "f0c0ac3a53cbdd9ea9a0082843585815dfb5b4c6b5383bfaef53d9d38784b8be",
-      "size": 3896
+      "sha256": "ff5aea47cfd78d31044d6eaf37ea3bb2ece1ed36a33765c1675b8755b4801a8d",
+      "size": 4709
     },
     "1824138520": {
       "name": "Mirror's Edge Catalyst",
@@ -1182,17 +1182,17 @@
     },
     "1840996916": {
       "name": "Kinect Sports Rivals",
-      "path": "titles/1840996916.855f5b3be3f5.json",
+      "path": "titles/1840996916.436c96e46637.json",
       "revision": 2,
-      "sha256": "855f5b3be3f591c0d4cbf5488afba99b77c7f2123336120bc41caf135b586269",
-      "size": 12798
+      "sha256": "436c96e46637fce2a266df00a7fd0e32c23872114873a012de7390cb0ad61bc8",
+      "size": 15214
     },
     "1847402697": {
       "name": "ScreamRide",
-      "path": "titles/1847402697.7a0b3698742d.json",
+      "path": "titles/1847402697.c793c80d2d88.json",
       "revision": 2,
-      "sha256": "7a0b3698742d6eb2992e22945266554d4994e2e42217412d18636aad44d41964",
-      "size": 4852
+      "sha256": "c793c80d2d884e726596fbc7f491ae2403fa0a6f314f4eacb46b655ac08ede49",
+      "size": 5840
     },
     "1847979820": {
       "name": "FIFA 22 Xbox Series X|S",
@@ -1266,10 +1266,10 @@
     },
     "1907381044": {
       "name": "Project Cars",
-      "path": "titles/1907381044.5175c2fd58c9.json",
+      "path": "titles/1907381044.5b8dd1b9d024.json",
       "revision": 2,
-      "sha256": "5175c2fd58c95c71733d1d7e83dd065567952fe826a32c14d009006293826593",
-      "size": 5586
+      "sha256": "5b8dd1b9d024fb8a5bc5685e017021b5e696a98c484df5320fd2dee796d45275",
+      "size": 6885
     },
     "1909043648": {
       "name": "Minecraft for Gear VR",
@@ -1595,10 +1595,10 @@
     },
     "2076385443": {
       "name": "Train Sim World\u00ae 2020",
-      "path": "titles/2076385443.fd7df952aa9b.json",
+      "path": "titles/2076385443.a09b06afed61.json",
       "revision": 2,
-      "sha256": "fd7df952aa9b1f0fc62962b9c137a99181d52a87ae6f4cc97eee1866a16c2470",
-      "size": 4010
+      "sha256": "a09b06afed61ad710c88ba028baf6bf19c54b6fd864b0e0b7a17b52050ba9e6d",
+      "size": 4815
     },
     "208741763": {
       "name": "SUBJECT 13",
@@ -2078,10 +2078,10 @@
     },
     "33936946": {
       "name": "Zoo Tycoon: Ultimate Animal Collection",
-      "path": "titles/33936946.fff25e4bac65.json",
+      "path": "titles/33936946.223c80a1dbea.json",
       "revision": 2,
-      "sha256": "fff25e4bac65987574df8289f1db0d3c81ff67c742b080bbc910b5cc3c347980",
-      "size": 15304
+      "sha256": "223c80a1dbea2db13b1d701788dcc99fbde00824c142f99925cfc21087309ec5",
+      "size": 18213
     },
     "340920273": {
       "name": "Overcooked",
@@ -2253,10 +2253,10 @@
     },
     "407534069": {
       "name": "Neverwinter",
-      "path": "titles/407534069.8bd309cbcf6f.json",
+      "path": "titles/407534069.f512529a6bf2.json",
       "revision": 2,
-      "sha256": "8bd309cbcf6f36d6e772b2785c719e176cb199d934d9b6f8bf4f142d32ae8ca3",
-      "size": 3206
+      "sha256": "f512529a6bf215329a80c14bee94394070ba6f647b5f3019c7002faa553a2570",
+      "size": 3815
     },
     "412294483": {
       "name": "Boom Ball 2 for Kinect",
@@ -2435,10 +2435,10 @@
     },
     "453395486": {
       "name": "Ultimate Chicken Horse",
-      "path": "titles/453395486.599453745060.json",
+      "path": "titles/453395486.6ee86e22ee1c.json",
       "revision": 2,
-      "sha256": "599453745060dcaab5c69c81fdd2d69a4d048306a6976648b38bff789a204c80",
-      "size": 5453
+      "sha256": "6ee86e22ee1c892689ba043fa0ef950e0407be419f7f7f687327db0f9766297f",
+      "size": 6585
     },
     "453673951": {
       "name": "Guitar Hero Live",
@@ -2456,10 +2456,10 @@
     },
     "461173340": {
       "name": "Crimson Dragon",
-      "path": "titles/461173340.3a5bd313299d.json",
+      "path": "titles/461173340.6f180721a346.json",
       "revision": 2,
-      "sha256": "3a5bd313299d063fd5f5a0f97fb92723c514f3f1895e81a8e92979f65b296eba",
-      "size": 3995
+      "sha256": "6f180721a346446f5c2461a693e3658c006d057717a5726d24c63ee748c310c8",
+      "size": 4788
     },
     "465979625": {
       "name": "UFC\u00ae 4",
@@ -2778,10 +2778,10 @@
     },
     "556718860": {
       "name": "Assassin's Creed IV Black Flag",
-      "path": "titles/556718860.f8187d97e77a.json",
+      "path": "titles/556718860.d1856ea8dbca.json",
       "revision": 2,
-      "sha256": "f8187d97e77a43304d5c9347b10a5e1e5723cdf02ce8082469faadf8d27e72ff",
-      "size": 3983
+      "sha256": "d1856ea8dbcae343fa8c363018f1eb0ff26c0899190899195f4709d18f3b8e48",
+      "size": 4795
     },
     "558708272": {
       "name": "ACA NEOGEO SENGOKU",
@@ -2855,10 +2855,10 @@
     },
     "572268056": {
       "name": "Little Nightmares",
-      "path": "titles/572268056.155dc77ca741.json",
+      "path": "titles/572268056.a63364ad9269.json",
       "revision": 2,
-      "sha256": "155dc77ca741060e80af7b98b583e6c513e7434fc8947e2038d5bed899a7e511",
-      "size": 4014
+      "sha256": "a63364ad92698daf485b94ad69ed03cb0505756dee328210833f05312bfb3acd",
+      "size": 4820
     },
     "572802557": {
       "name": "Call of Duty\u00ae: Ghosts",
@@ -3135,10 +3135,10 @@
     },
     "682562723": {
       "name": "Halo: Spartan Assault",
-      "path": "titles/682562723.e8629ff4a494.json",
+      "path": "titles/682562723.45238c8e31ef.json",
       "revision": 2,
-      "sha256": "e8629ff4a4945881a6b662f8272ea89b05b80230c10319bc1f0d3771be6e63d1",
-      "size": 5513
+      "sha256": "45238c8e31ef271c5ce8df4dbd93277e0943a44015068ae4fb207d381eb2cee0",
+      "size": 6638
     },
     "686748290": {
       "name": "Atari Flashback Classics Vol. 1",
@@ -3212,10 +3212,10 @@
     },
     "711381438": {
       "name": "Zoo Tycoon",
-      "path": "titles/711381438.53f73cd7f97c.json",
+      "path": "titles/711381438.473774577941.json",
       "revision": 2,
-      "sha256": "53f73cd7f97ca6afb106a053f7e3f8e0ea2dc8d05a7b121114bd3969a9ce904b",
-      "size": 15251
+      "sha256": "4737745779416a5356544ce619f61c88277481b0911f4a98d605bc4a0278badf",
+      "size": 17981
     },
     "71300661": {
       "name": "ACA NEOGEO THE KING OF FIGHTERS 2002",
@@ -3324,10 +3324,10 @@
     },
     "749916287": {
       "name": "Dead Rising 4 (PC)",
-      "path": "titles/749916287.ea25a3aa731e.json",
+      "path": "titles/749916287.7f7203bc10a3.json",
       "revision": 2,
-      "sha256": "ea25a3aa731e3286cd8309a11482a8afddcd2608ac29b4d04c57ee3133d3a97c",
-      "size": 5388
+      "sha256": "7f7203bc10a31dfac9cf89ce0a0d35178654d5fb8378b9bf3a13390433c720dd",
+      "size": 6479
     },
     "750338097": {
       "name": "Fable Fortune",
@@ -3352,10 +3352,10 @@
     },
     "759485819": {
       "name": "The Escapists 2",
-      "path": "titles/759485819.da96044355ca.json",
+      "path": "titles/759485819.b61abf040184.json",
       "revision": 2,
-      "sha256": "da96044355cadab1f57c757977153d4fee898d7e8cff2f3572b730be11869f82",
-      "size": 8441
+      "sha256": "b61abf040184e355432820991b4160bfa5d1fa82153bb180fec5b4da193e23f9",
+      "size": 10171
     },
     "766737132": {
       "name": "Halo 5: Forge",
@@ -3541,10 +3541,10 @@
     },
     "836467065": {
       "name": "Disney Infinity 3.0 Edition",
-      "path": "titles/836467065.8859841409f8.json",
+      "path": "titles/836467065.251bee7a4cfb.json",
       "revision": 2,
-      "sha256": "8859841409f89c209a89eb255e99f9cb87896ef352fef239861d43efbeddf05d",
-      "size": 20730
+      "sha256": "251bee7a4cfb81b7842ab30bd02bf43e86808f4cb8117bb6ab8be52867784f09",
+      "size": 23409
     },
     "848717329": {
       "name": "Peggle 2",
@@ -3625,10 +3625,10 @@
     },
     "875079140": {
       "name": "Tapping Skill Test",
-      "path": "titles/875079140.5e9d6101bfca.json",
+      "path": "titles/875079140.5fe7fdda3c2b.json",
       "revision": 2,
-      "sha256": "5e9d6101bfcae5e7de35b99035319d915385285397aad2ddf6f63f11845b568c",
-      "size": 7108
+      "sha256": "5fe7fdda3c2b5cf0777e6c0a733b1ec945ccf933a84d82f79cc686a5a95456f3",
+      "size": 8019
     },
     "875417719": {
       "name": "Call of Duty\u00ae: Advanced Warfare",
@@ -3800,10 +3800,10 @@
     },
     "928096970": {
       "name": "Happy Dungeons",
-      "path": "titles/928096970.efe81e1d19b0.json",
+      "path": "titles/928096970.e63d1eaacf7b.json",
       "revision": 2,
-      "sha256": "efe81e1d19b0e45e386107de06ce821ceb7544ff8b9d7940b72430543f3b2c3f",
-      "size": 3948
+      "sha256": "e63d1eaacf7b44d5057614bc84efac3ef93e34eef274886bb7d910fed9499945",
+      "size": 4731
     },
     "930893366": {
       "name": "Late Shift",
@@ -3947,10 +3947,10 @@
     },
     "972249091": {
       "name": "Grand Theft Auto V (Xbox One)",
-      "path": "titles/972249091.5882e0616175.json",
+      "path": "titles/972249091.058741dbc080.json",
       "revision": 2,
-      "sha256": "5882e0616175da2296b963e6083af9cef023b97aca2ffca2b89c4df9a5e72c9a",
-      "size": 6931
+      "sha256": "058741dbc080cd3408a17e52b4ad783e83ef08a265e040bfcdbe3682556154ec",
+      "size": 7722
     },
     "974586226": {
       "name": "We Happy Few",
@@ -3968,10 +3968,10 @@
     },
     "974917521": {
       "name": "Train Sim World\u00ae 2020",
-      "path": "titles/974917521.2963c1c21418.json",
+      "path": "titles/974917521.228901c1d294.json",
       "revision": 2,
-      "sha256": "2963c1c21418ed5a241665efdf52bdfba0defb38e9bed67f83cd93a165beca59",
-      "size": 4008
+      "sha256": "228901c1d294b6dea2f094d3911c2b59677af18346d5a3168a24456a189f461a",
+      "size": 4813
     },
     "975485641": {
       "name": "Back to the Future: The Game - 30th Anniversary Edition",
