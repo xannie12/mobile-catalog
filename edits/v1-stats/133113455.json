@@ -1,0 +1,93 @@
+{
+ "titleId": "133113455",
+ "revision": 15,
+ "template": "{\n  \"ver\": \"4.0\",\n  \"name\": \"Microsoft.XboxLive.T133113455.REPLACEEVENTNAME\",\n  \"time\": \"REPLACETIME\",\n  \"iKey\": \"o:0890af88a9ed4cc886a14f5e174a2827\",\n  \"ext\": {\n    \"utc\": {\n      \"shellId\": 1,\n      \"eventFlags\": 1,\n      \"pgName\": \"XBOX\",\n      \"flags\": 1,\n      \"epoch\": \"1\",\n      \"seq\": REPLACESEQ\n    },\n    \"privacy\": {\n      \"dataType\": 1,\n      \"isRequired\": false\n    },\n    REPLACEMETADATA\n    \"os\": {\n      \"bootId\": 1,\n      \"name\": \"Windows\",\n      \"ver\": \"1\",\n      \"expId\": \"1\"\n    },\n    \"app\": {\n      \"id\": \"U:6DA520A3.1673586F56C6C_1.12.11.2_x86__ykvmsk3s73586!App\"\n    },\n    \"device\": {\n      \"localId\": \"s:11111111-1111-1111-1111-111111111111\",\n      \"deviceClass\": \"Windows.Desktop\"\n    },\n    \"protocol\": {\n      \"devMake\": \"1\",\n      \"devModel\": \"1\",\n      \"ticketKeys\": [\n        \"1\"\n      ]\n    },\n    \"user\": {\n      \"localId\": \"m:1111111111111111\"\n    },\n    \"loc\": {\n      \"tz\": \"00:00\"\n    }\n  },\n  \"data\": REPLACEDATA\n}\n",
+ "stats": {
+  "TitleName": "Voodoo Vince: Remastered",
+  "ServiceConfigId": "64750100-1443-41de-84b8-7cd907ef266f",
+  "StatsMode": "EventBased",
+  "Stats": {
+   "percentDustBags": {
+    "Type": "Integer",
+    "PayloadField": "Count",
+    "SuggestedValue": "",
+    "DisplayName": "Percent of Dust Bags [Count]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "AllDustBags"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Count\":4}}}}},\"policies\":0},"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AllDustBags\",\"serviceConfigId\":\"64750100-1443-41de-84b8-7cd907ef266f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":133113455,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Count\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "Source": "RecipeJoinOracle",
+    "OracleConfidence": "C4-ambiguous/weak",
+    "OracleMatch": "token-overlap-event"
+   },
+   "percentVoodooPowers": {
+    "Type": "Integer",
+    "PayloadField": "Pct",
+    "SuggestedValue": "",
+    "DisplayName": "Percent of Voodoo Powers [Pct]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "PercentVoodooPowers"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Pct\":4}}}}},\"policies\":0},"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PercentVoodooPowers\",\"serviceConfigId\":\"64750100-1443-41de-84b8-7cd907ef266f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":133113455,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Pct\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "Source": "RecipeJoinOracle",
+    "OracleConfidence": "C2-token/exact-field",
+    "OracleMatch": "normalized-event"
+   },
+   "AllSkulls": {
+    "Type": "Integer",
+    "PayloadField": "Pct",
+    "SuggestedValue": "",
+    "DisplayName": "Skulls Collected [Pct]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "AllPowerSkulls"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Pct\":4}}}}},\"policies\":0},"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AllPowerSkulls\",\"serviceConfigId\":\"64750100-1443-41de-84b8-7cd907ef266f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":133113455,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Pct\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "Source": "RecipeJoinOracle",
+    "OracleConfidence": "C3-weak-oracle",
+    "OracleMatch": "token-subset-event"
+   }
+  },
+  "OracleSchema": true,
+  "ManifestSchema": false,
+  "ManifestSource": "RecipeJoinOracle"
+ }
+}
