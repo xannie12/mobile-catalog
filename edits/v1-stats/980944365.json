@@ -1,0 +1,123 @@
+{
+ "titleId": "980944365",
+ "revision": 25,
+ "stats": {
+  "TitleName": "Need for Speed",
+  "ServiceConfigId": "5d960100-a04c-4b80-b3c3-b62d3a7805ed",
+  "StatsMode": "EventBased",
+  "Stats": {
+   "NamedStatReplace.StatName.RepLevel": {
+    "Type": "Integer",
+    "TitleId": "980944365",
+    "ServiceConfigId": "5d960100-a04c-4b80-b3c3-b62d3a7805ed",
+    "DisplayName": "REP Level [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "NamedStatReplace"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatName\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NamedStatReplace\",\"serviceConfigId\":\"5d960100-a04c-4b80-b3c3-b62d3a7805ed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":980944365,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatName\":\"RepLevel\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "NamedStatReplace.StatName.TotalDistanceDriven": {
+    "Type": "Integer",
+    "TitleId": "980944365",
+    "ServiceConfigId": "5d960100-a04c-4b80-b3c3-b62d3a7805ed",
+    "DisplayName": "Total Distance Driven (miles) [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "NamedStatReplace"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatName\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NamedStatReplace\",\"serviceConfigId\":\"5d960100-a04c-4b80-b3c3-b62d3a7805ed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":980944365,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatName\":\"TotalDistanceDriven\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "NamedStatReplace.StatName.TotalDistanceDrivenKm": {
+    "Type": "Integer",
+    "TitleId": "980944365",
+    "ServiceConfigId": "5d960100-a04c-4b80-b3c3-b62d3a7805ed",
+    "DisplayName": "Total Distance Driven (km) [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "NamedStatReplace"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatName\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NamedStatReplace\",\"serviceConfigId\":\"5d960100-a04c-4b80-b3c3-b62d3a7805ed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":980944365,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatName\":\"TotalDistanceDrivenKm\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "NamedStatReplace.StatName.TotalLikes": {
+    "Type": "Integer",
+    "TitleId": "980944365",
+    "ServiceConfigId": "5d960100-a04c-4b80-b3c3-b62d3a7805ed",
+    "DisplayName": "Total Likes [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "NamedStatReplace"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatName\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NamedStatReplace\",\"serviceConfigId\":\"5d960100-a04c-4b80-b3c3-b62d3a7805ed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":980944365,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatName\":\"TotalLikes\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   }
+  },
+  "OracleSchema": true,
+  "ManifestSchema": false,
+  "ManifestSource": "RecipeJoinOracle"
+ },
+ "template": "{\n\n  \"ver\": \"4.0\",\n\n  \"name\": \"Microsoft.XboxLive.T980944365.REPLACEEVENTNAME\",\n\n  \"time\": \"REPLACETIME\",\n\n  \"iKey\": \"o:0890af88a9ed4cc886a14f5e174a2827\",\n\n  \"ext\": {\n\n    \"utc\": {\n\n      \"shellId\": 1,\n\n      \"eventFlags\": 1,\n\n      \"pgName\": \"XBOX\",\n\n      \"flags\": 1,\n\n      \"epoch\": \"1\",\n\n      \"seq\": REPLACESEQ\n\n    },\n\n    \"privacy\": {\n\n      \"dataType\": 1,\n\n      \"isRequired\": false\n\n    },\n\n    \"metadata\": REPLACEMETADATA,\n\n    \"os\": {\n\n      \"bootId\": 1,\n\n      \"name\": \"Windows\",\n\n      \"ver\": \"1\",\n\n      \"expId\": \"1\"\n\n    },\n\n    \"app\": {\n\n      \"id\": \"U:ElectronicArtsMobile.NFS16_q5ha1ztykcgvj!App\",\n\n      \"ver\": \"1\",\n\n      \"is1P\": 1,\n\n      \"asId\": 1\n\n    },\n\n    \"device\": {\n\n      \"localId\": \"s:11111111-1111-1111-1111-111111111111\",\n\n      \"deviceClass\": \"Windows.Desktop\"\n\n    },\n\n    \"protocol\": {\n\n      \"devMake\": \"1\",\n\n      \"devModel\": \"1\",\n\n      \"ticketKeys\": [\n\n        \"1\"\n\n      ]\n\n    },\n\n    \"user\": {\n\n      \"localId\": \"m:1111111111111111\"\n\n    },\n\n    \"loc\": {\n\n      \"tz\": \"00:00\"\n\n    }\n\n  },\n\n  \"data\": REPLACEDATA\n\n}\n"
+}
