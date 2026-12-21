@@ -1,0 +1,93 @@
+{
+ "titleId": "173777692",
+ "revision": 2,
+ "stats": {
+  "TitleName": "Alto's Adventure",
+  "ServiceConfigId": "2f900100-b07f-4b70-9f70-2ade0a5ba31c",
+  "StatsMode": "EventBased",
+  "Stats": {
+   "DaysPassedStatRule": {
+    "Type": "Integer",
+    "PayloadField": "DaysPassed",
+    "SuggestedValue": "",
+    "DisplayName": "In game days passed [DaysPassed]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "RunCompleted"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"DaysPassed\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RunCompleted\",\"serviceConfigId\":\"2f900100-b07f-4b70-9f70-2ade0a5ba31c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":173777692,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"DaysPassed\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "Source": "RecipeJoinOracle",
+    "OracleConfidence": "C2-token/exact-field",
+    "OracleMatch": "token-set-field"
+   },
+   "MultiplierStatRule": {
+    "Type": "Integer",
+    "PayloadField": "Multiplier",
+    "SuggestedValue": "",
+    "DisplayName": "Highest multiplier [Multiplier]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "RunCompleted"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Multiplier\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RunCompleted\",\"serviceConfigId\":\"2f900100-b07f-4b70-9f70-2ade0a5ba31c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":173777692,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Multiplier\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "Source": "RecipeJoinOracle",
+    "OracleConfidence": "C2-token/exact-field",
+    "OracleMatch": "token-set-field"
+   },
+   "ScoreStatRule": {
+    "Type": "Integer",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "DisplayName": "High score [Value]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Score"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Score\",\"serviceConfigId\":\"2f900100-b07f-4b70-9f70-2ade0a5ba31c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":173777692,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "Source": "RecipeJoinOracle",
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-producer-stat/root+Value"
+   }
+  },
+  "StatTemplate": "{\"ver\":\"4.0\",\"name\":\"REPLACEEVENTNAME\",\"time\":\"REPLACETIME\",\"iKey\":\"o:0890af88a9ed4cc886a14f5e174a2827\",\"ext\":{\"utc\":{\"shellId\":1,\"eventFlags\":1,\"pgName\":\"XBOX\",\"flags\":1,\"epoch\":\"1\",\"seq\":REPLACESEQ},\"privacy\":{\"isRequired\":false},\"metadata\":REPLACEMETADATA,\"os\":{\"bootId\":1,\"name\":\"Windows\",\"ver\":\"1\",\"expId\":\"1\"},\"app\":{\"id\":\"U:20200LooksLikeLemonade.AltosAdventure_1.1.96.0_x64__yqc0j44vp3h64!App\",\"ver\":\"1.1.96.0_x64_!2016/08/09:09:06:16!0!alto.exe\",\"is1P\":1,\"asId\":1},\"device\":{\"localId\":\"s:7A8A7134-E2F6-472B-A375-A39935EF3FAD\",\"deviceClass\":\"Windows.Desktop\"},\"protocol\":{\"devMake\":\"1\",\"devModel\":\"1\",\"ticketKeys\":[\"1\"]},\"user\":{\"localId\":\"m:1111111111111111\"},\"loc\":{\"tz\":\"00:00\"}},\"data\":REPLACEDATA}",
+  "OracleSchema": true,
+  "ManifestSchema": false,
+  "ManifestSource": "RecipeJoinOracle"
+ }
+}
