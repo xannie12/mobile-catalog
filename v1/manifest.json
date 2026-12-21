@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 49,
+  "revision": 50,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -118,17 +118,17 @@
     },
     "1029888556": {
       "name": "LEGO Jurassic World",
-      "path": "titles/1029888556.605e6106c5bf.json",
+      "path": "titles/1029888556.9c798e3abd4c.json",
       "revision": 2,
-      "sha256": "605e6106c5bf7aec7dbff43de387ded86ceada671e9a2f03739267309744c5d1",
-      "size": 3908
+      "sha256": "9c798e3abd4c164cbafe418bbb360ece60b6afbaf372c3b6064d86cab0def15d",
+      "size": 3824
     },
     "1030018025": {
       "name": "Halo Wars: Definitive Edition (PC)",
-      "path": "titles/1030018025.0ffd0ade8da0.json",
+      "path": "titles/1030018025.89630a58f3dc.json",
       "revision": 2,
-      "sha256": "0ffd0ade8da027a1030a650102ea142ca7da1af6e076ded711d311f2eb4097d8",
-      "size": 22876
+      "sha256": "89630a58f3dcb3f1dfb20b905aeb75fb3744695dd43b914660c8be489996ab29",
+      "size": 22520
     },
     "1030370884": {
       "name": "Battle Of The Bulge",
@@ -146,10 +146,10 @@
     },
     "1033012343": {
       "name": "D4: Dark Dreams Don't Die",
-      "path": "titles/1033012343.7bec8c4ff486.json",
+      "path": "titles/1033012343.baab0e6f85fe.json",
       "revision": 2,
-      "sha256": "7bec8c4ff4864b4e871d9669935a9e4dc1a9e48ab5ffe22fb60c02fa5816fe7e",
-      "size": 3824
+      "sha256": "baab0e6f85fe4c0f51a00953797f5b5422d2a03e999c945622724b7b455ba700",
+      "size": 3788
     },
     "1033937373": {
       "name": "Don't Starve Together: Console Edition",
@@ -195,10 +195,10 @@
     },
     "1047964830": {
       "name": "Microsoft Bingo",
-      "path": "titles/1047964830.348390a0d259.json",
+      "path": "titles/1047964830.4def3b2af123.json",
       "revision": 2,
-      "sha256": "348390a0d259ebff64aa6d0dd32a14ac3a4f7465b78e6e3b175d55cc6fc0858b",
-      "size": 60838
+      "sha256": "4def3b2af123ecd8b49e5a3079f5928988d51ec109e6f38146808ddd9ca4e4a4",
+      "size": 60618
     },
     "1048340327": {
       "name": "ACA NEOGEO NEO GEO CUP '98: THE ROAD TO THE VICTORY",
@@ -223,10 +223,10 @@
     },
     "1053016727": {
       "name": "Air Guitar Warrior for Kinect",
-      "path": "titles/1053016727.9adc83b2d1a0.json",
+      "path": "titles/1053016727.e05df101c59a.json",
       "revision": 2,
-      "sha256": "9adc83b2d1a0b15c1c4401843832450b24331b78278a553313825e38234d84f6",
-      "size": 3866
+      "sha256": "e05df101c59adc6033ce4a0463d161279bb76fa0c4b2573963a078b68c28e0c7",
+      "size": 3806
     },
     "1056122017": {
       "name": "Bedlam",
@@ -286,10 +286,10 @@
     },
     "1128640842": {
       "name": "The Escapists",
-      "path": "titles/1128640842.6f0a67f414e9.json",
+      "path": "titles/1128640842.bf26121b284c.json",
       "revision": 2,
-      "sha256": "6f0a67f414e9a1d293e92e1ce8c9feb0170cbb128ad5cbb4bb6057534faaa542",
-      "size": 5769
+      "sha256": "bf26121b284c725faa02f33ab8b67d07ce1040e557947e1f793150215d6cf02e",
+      "size": 5701
     },
     "113676173": {
       "name": "NOT A HERO: SUPER SNAZZY EDITION",
@@ -356,10 +356,10 @@
     },
     "1175562227": {
       "name": "Just Cause 3",
-      "path": "titles/1175562227.ba4cf07842b9.json",
+      "path": "titles/1175562227.5745a497ff24.json",
       "revision": 2,
-      "sha256": "ba4cf07842b90cbd529b8039b29223d2f922df9fea99cd24504ccc52f39e6ca9",
-      "size": 3749
+      "sha256": "5745a497ff24179271d06e44d54ba8cecb98aae5a5eba1463a41ced9734a5630",
+      "size": 3713
     },
     "1181281124": {
       "name": "Thief",
@@ -825,10 +825,10 @@
     },
     "1624350228": {
       "name": "Project Spark",
-      "path": "titles/1624350228.c71c90fb2ca1.json",
+      "path": "titles/1624350228.84759e03b46a.json",
       "revision": 2,
-      "sha256": "c71c90fb2ca1061a05e745d07b289aa1c17a3d5ca5171011e13647d1aaf7ed69",
-      "size": 5617
+      "sha256": "84759e03b46ac4ec2ce5dd863656ea02f660abc6cb32c05d2713ad5c7ac69c81",
+      "size": 5549
     },
     "1627819535": {
       "name": "Dishonored\u00ae Definitive Edition (PC)",
@@ -881,10 +881,10 @@
     },
     "1674561712": {
       "name": "KALIMBA",
-      "path": "titles/1674561712.5461eca675be.json",
+      "path": "titles/1674561712.7ddf385c7881.json",
       "revision": 2,
-      "sha256": "5461eca675bea0fd86a75b8b57dfc322b6fd64fdb0c93fb23a451705a0896ec1",
-      "size": 4823
+      "sha256": "7ddf385c788174afba65c66086b4e23631acd23517390d729ca732c20641d182",
+      "size": 4711
     },
     "1677025209": {
       "name": "Wolfenstein: The New Order (PC)",
@@ -965,10 +965,10 @@
     },
     "173777692": {
       "name": "Alto's Adventure",
-      "path": "titles/173777692.ebd3eb1e4fb7.json",
+      "path": "titles/173777692.d155ac0c0a47.json",
       "revision": 2,
-      "sha256": "ebd3eb1e4fb72e26e8b7b25a68bd212de6646e2c865fd1fefc155248960c065a",
-      "size": 3829
+      "sha256": "d155ac0c0a471bacd0e06dcbf7919ef406aed4189ab9fb17f96abdd86004a8d5",
+      "size": 3793
     },
     "1739947436": {
       "name": "Minecraft for Android",
@@ -1308,10 +1308,10 @@
     },
     "1923160643": {
       "name": "Dead Rising 3",
-      "path": "titles/1923160643.18713089fb3b.json",
+      "path": "titles/1923160643.f49f918d55b7.json",
       "revision": 2,
-      "sha256": "18713089fb3b78dc825ac736af4ecf49dfa2dab109472c2b677f64462ecfb0b0",
-      "size": 3752
+      "sha256": "f49f918d55b717d82fbd20759f3b2fa6f437fcda400534480bb5c43873f9987a",
+      "size": 3668
     },
     "192928167": {
       "name": "Rocksmith 2014",
@@ -1364,10 +1364,10 @@
     },
     "1945255835": {
       "name": "Bunny Factory",
-      "path": "titles/1945255835.44a3d1494bf5.json",
+      "path": "titles/1945255835.3f3a55f09456.json",
       "revision": 2,
-      "sha256": "44a3d1494bf57c8f0ea5ef06106529738a642abfee1b68d898ed23b0aa2fb71e",
-      "size": 3894
+      "sha256": "3f3a55f09456319fd61f7191e275daa7816d359842a1de4181ee777f348b5df4",
+      "size": 3882
     },
     "195304463": {
       "name": "ACA NEOGEO PUZZLED",
@@ -1462,10 +1462,10 @@
     },
     "1999574456": {
       "name": "Forza Motorsport 7",
-      "path": "titles/1999574456.0b396a196b80.json",
+      "path": "titles/1999574456.9ffadbaf211c.json",
       "revision": 2,
-      "sha256": "0b396a196b8020fae6bf2a7128048f71a1db429effdb0a157fcc477ddc1bd640",
-      "size": 7133
+      "sha256": "9ffadbaf211c09bf44b472a5fa95b3c73a95343af3d27ff3ac42fb9066135fd0",
+      "size": 7089
     },
     "1999803984": {
       "name": "The Amazing Spider-Man 2\u2122",
@@ -1679,10 +1679,10 @@
     },
     "2142027917": {
       "name": "Fallout Shelter",
-      "path": "titles/2142027917.763b10e81fb5.json",
+      "path": "titles/2142027917.e18e23f58889.json",
       "revision": 20,
-      "sha256": "763b10e81fb5a894752e681134b43fa7eb9df2b53b1300092b8a71ada7e4d3cb",
-      "size": 5936
+      "sha256": "e18e23f58889bc69095199d7493f755aca97fc8224e48d10249ca257ca69c8d4",
+      "size": 5844
     },
     "2143725369": {
       "name": "ABZU",
@@ -1742,10 +1742,10 @@
     },
     "231858691": {
       "name": "Bomber Crew",
-      "path": "titles/231858691.72c851806c06.json",
+      "path": "titles/231858691.c2bbd8ab1521.json",
       "revision": 2,
-      "sha256": "72c851806c06782bbc09694c5d9a3ccc9c79e03a40c00086d88c77d84904b2da",
-      "size": 4706
+      "sha256": "c2bbd8ab1521035abdfed45571e7543f23751e4fc7f2de3b8ad327063c0d1561",
+      "size": 4690
     },
     "234402163": {
       "name": "ACA NEOGEO RAGNAGARD",
@@ -1938,10 +1938,10 @@
     },
     "286890904": {
       "name": "TRANSFORMERS: Fall of Cybertron",
-      "path": "titles/286890904.3d4117ee77b8.json",
+      "path": "titles/286890904.b554220c844f.json",
       "revision": 2,
-      "sha256": "3d4117ee77b85a7a5a598763ef9239bdf4934d127645ff216b2afcf53eae6e65",
-      "size": 4017
+      "sha256": "b554220c844f0e9b200966f3b562460589eed30ac7e1c5e915c583dd638eb522",
+      "size": 3933
     },
     "297019183": {
       "name": "ACA NEOGEO ROBO ARMY",
@@ -2029,10 +2029,10 @@
     },
     "32122245": {
       "name": "Tony Hawk's Pro Skater 5",
-      "path": "titles/32122245.614519cd57c3.json",
+      "path": "titles/32122245.e85dd910c721.json",
       "revision": 2,
-      "sha256": "614519cd57c3505292c8d7e5c6d2a5ede12f08213294706598c2e3025b1ae902",
-      "size": 5600
+      "sha256": "e85dd910c7210e42695b3337abd8d66234141d961d35430b0b3e916ada73a34a",
+      "size": 5556
     },
     "326835485": {
       "name": "Rise of Nations: Extended Edition",
@@ -2099,10 +2099,10 @@
     },
     "345903534": {
       "name": "Minecraft: Xbox One Edition",
-      "path": "titles/345903534.03f6fda7f41a.json",
+      "path": "titles/345903534.8b76a67225b5.json",
       "revision": 2,
-      "sha256": "03f6fda7f41a464d1922a91f3c6d3fc8842539cf0b7b083af68740ccec614630",
-      "size": 3740
+      "sha256": "8b76a67225b55f10540852a60bd47c217423b4ea150e8c064ab4ee102ef39d50",
+      "size": 3680
     },
     "346683864": {
       "name": "Tom Clancy's Ghost Recon Wildlands",
@@ -2120,10 +2120,10 @@
     },
     "349397095": {
       "name": "Train Simulator World",
-      "path": "titles/349397095.c12f6ee26b6d.json",
+      "path": "titles/349397095.c0b9fcd1cd03.json",
       "revision": 2,
-      "sha256": "c12f6ee26b6d4e0975387db78a3f2b97f6b033ff3f8e8c6adef7d800096328c1",
-      "size": 6692
+      "sha256": "c0b9fcd1cd03577d5d7c83a0e4cd196e12da15610724c1549f02056ac976ff60",
+      "size": 6644
     },
     "356219446": {
       "name": "ACA NEOGEO REAL BOUT FATAL FURY",
@@ -2134,10 +2134,10 @@
     },
     "35717019": {
       "name": "Oxenfree",
-      "path": "titles/35717019.a6a67456fb92.json",
+      "path": "titles/35717019.56f4edc3cd5e.json",
       "revision": 2,
-      "sha256": "a6a67456fb9225f67662ad05d6fde72cb1bbe20a1bdda53c3c9621d4f3fa9152",
-      "size": 3819
+      "sha256": "56f4edc3cd5e91db36d0b5a7ce025dbb8612658f6b04ce2833f7b911d1097805",
+      "size": 3735
     },
     "357771563": {
       "name": "ChromaGun",
@@ -2260,10 +2260,10 @@
     },
     "412294483": {
       "name": "Boom Ball 2 for Kinect",
-      "path": "titles/412294483.398132171558.json",
+      "path": "titles/412294483.5cb08deb3bc3.json",
       "revision": 2,
-      "sha256": "398132171558b6f3a76310d6f711fa781cc5e04c897d47a6a831f60f21128f73",
-      "size": 6796
+      "sha256": "5cb08deb3bc358993b11b7a97a0b4dfd916a78ef28d0bf98e0e1b4e5b9653639",
+      "size": 6676
     },
     "413691677": {
       "name": "ACA NEOGEO CYBER-LIP",
@@ -2414,10 +2414,10 @@
     },
     "446059611": {
       "name": "Forza Horizon 2",
-      "path": "titles/446059611.61d3e86dbe6f.json",
+      "path": "titles/446059611.7b4ed723a04c.json",
       "revision": 20,
-      "sha256": "61d3e86dbe6f299776ed71a62940e83be754478284ce62cfa48e279f9fafcdd7",
-      "size": 14541
+      "sha256": "7b4ed723a04ca04f9621acaace17c82910344ff33faeaa6b358097808c571f08",
+      "size": 14337
     },
     "45083076": {
       "name": "Injustice 2",
@@ -2449,10 +2449,10 @@
     },
     "456990021": {
       "name": "Gimme Five",
-      "path": "titles/456990021.43cbf33217ea.json",
+      "path": "titles/456990021.31ec85603e13.json",
       "revision": 2,
-      "sha256": "43cbf33217eadf6a43eb963784e5ac2834e9563474b9332e850ab03c265f50e5",
-      "size": 9314
+      "sha256": "31ec85603e130cb832ed7c471e4b5e8d8f29304942de17acc58773abb2dfb78d",
+      "size": 9206
     },
     "461173340": {
       "name": "Crimson Dragon",
@@ -2491,10 +2491,10 @@
     },
     "480844745": {
       "name": "Boom Ball for Kinect",
-      "path": "titles/480844745.8453f2eaa3c7.json",
+      "path": "titles/480844745.bc3763a3f344.json",
       "revision": 2,
-      "sha256": "8453f2eaa3c760befe2953c0992b90efe3b44b105276aa0ebda2db4c31092397",
-      "size": 7571
+      "sha256": "bc3763a3f3440dadd2aced216c3f27d87cbd09d5c4391abf57c08320ad6189ba",
+      "size": 7423
     },
     "483384785": {
       "name": "ACA NEOGEO PUZZLE BOBBLE 2",
@@ -2736,10 +2736,10 @@
     },
     "548573603": {
       "name": "Boom Ball 3 for Kinect",
-      "path": "titles/548573603.35529179fb36.json",
+      "path": "titles/548573603.ead88081577e.json",
       "revision": 2,
-      "sha256": "35529179fb36cc8b87de30141bd7c0c80ad75e9d74b0277ba8119fab9d900add",
-      "size": 6826
+      "sha256": "ead88081577e64f79e17fcd605614d72eb6e9bcd523c41a67990a6f247cef6d3",
+      "size": 6706
     },
     "551470178": {
       "name": "ACA NEOGEO TOP PLAYERS GOLF",
@@ -2841,10 +2841,10 @@
     },
     "571417442": {
       "name": "Gigantic",
-      "path": "titles/571417442.dc832615a425.json",
+      "path": "titles/571417442.b18fe56b86d1.json",
       "revision": 2,
-      "sha256": "dc832615a425433c8e665a290086acbdeaab80d9af95e685dc963a7f4518f226",
-      "size": 46915
+      "sha256": "b18fe56b86d1095f9bbd7c41ae64e48505306e62d166fdc28171c40e6423b8a3",
+      "size": 46243
     },
     "572033429": {
       "name": "The Walking Dead: Michonne",
@@ -3548,10 +3548,10 @@
     },
     "848717329": {
       "name": "Peggle 2",
-      "path": "titles/848717329.e577610c9ee7.json",
+      "path": "titles/848717329.84119cc5d61a.json",
       "revision": 2,
-      "sha256": "e577610c9ee724ec9c0a05990efbc4521c30a701b870065b6335fd5b20d288a0",
-      "size": 3838
+      "sha256": "84119cc5d61a518efc36ad7b6147c58bedd673dd5e18e793693c6767f5c8969b",
+      "size": 3826
     },
     "849609009": {
       "name": "Minecraft: Story Mode - A Telltale Games Series",
@@ -3597,10 +3597,10 @@
     },
     "86184092": {
       "name": "Squid Hero for Kinect",
-      "path": "titles/86184092.dbdec8e4c1ca.json",
+      "path": "titles/86184092.bb1d18c79bea.json",
       "revision": 2,
-      "sha256": "dbdec8e4c1ca43af57ea32ba6211048e6406232649d46f7e2b004cb5a0ec561a",
-      "size": 8322
+      "sha256": "bb1d18c79beadbd4a25862784c17c5a38790fb6666be2b1ce766076aa1e843a0",
+      "size": 8242
     },
     "861949148": {
       "name": "What Remains of Edith Finch",
@@ -3807,10 +3807,10 @@
     },
     "930893366": {
       "name": "Late Shift",
-      "path": "titles/930893366.f8414b16e228.json",
+      "path": "titles/930893366.75db6d9b0c52.json",
       "revision": 2,
-      "sha256": "f8414b16e2289c641ac191530cde0e7170b7f999de58c262df01520e7c9cb4ba",
-      "size": 3830
+      "sha256": "75db6d9b0c5292d513f60743d7498fd26189725bfec60db4e5671c10facc87db",
+      "size": 3770
     },
     "931272630": {
       "name": "ACA NEOGEO THE LAST BLADE",
@@ -4003,10 +4003,10 @@
     },
     "981972052": {
       "name": "Forza Motorsport 6: Apex",
-      "path": "titles/981972052.1a588f8e2084.json",
+      "path": "titles/981972052.837c3461d4ef.json",
       "revision": 2,
-      "sha256": "1a588f8e2084ead0a931e3bcd862307ad5f93a12fcf7a299b595b541f251f50f",
-      "size": 5752
+      "sha256": "837c3461d4efade22e4c66698aac672681dddf82fa00c7ba838be50c6ed46850",
+      "size": 5708
     },
     "983730484": {
       "name": "ARK: Survival Evolved",
