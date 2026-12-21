@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LevelReached\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Level\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "token-subset-field"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VillainCaptured\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"VillainCount\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -80,7 +78,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalDistanceTraveled\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -106,7 +103,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KaosModeEnemyKilled\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"KaosModeEnemyKilled\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+field"
    },
@@ -132,7 +128,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalLootEarned\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -158,7 +153,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SkystoneCollected\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SkystoneCount\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    }

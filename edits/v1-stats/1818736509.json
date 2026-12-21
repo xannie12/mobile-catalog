@@ -28,7 +28,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Achievement\",\"serviceConfigId\":\"36d70100-472b-47ec-9a55-a44b6c67b77d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1818736509,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event"
    },
@@ -54,7 +54,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NumberOfTables\",\"serviceConfigId\":\"36d70100-472b-47ec-9a55-a44b6c67b77d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1818736509,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -80,7 +80,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SuperScore\",\"serviceConfigId\":\"36d70100-472b-47ec-9a55-a44b6c67b77d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1818736509,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -106,7 +106,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TeamScore\",\"serviceConfigId\":\"36d70100-472b-47ec-9a55-a44b6c67b77d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1818736509,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

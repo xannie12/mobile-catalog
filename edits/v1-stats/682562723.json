@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SinglePlayerEnemyDefeated\",\"serviceConfigId\":\"ed240100-924b-4ccc-8f0d-411e28af14a3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":682562723,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Weapon\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-overlap-event"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OperationsComplete\",\"serviceConfigId\":\"ed240100-924b-4ccc-8f0d-411e28af14a3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":682562723,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Operation\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -80,7 +78,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MissionSuccess\",\"serviceConfigId\":\"ed240100-924b-4ccc-8f0d-411e28af14a3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":682562723,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SpartanPoints\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "exact-field"
    },
@@ -106,7 +104,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CoopMissionSuccess\",\"serviceConfigId\":\"ed240100-924b-4ccc-8f0d-411e28af14a3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":682562723,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Result\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-overlap-event"
    },
@@ -132,7 +130,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ProfileUpdate\",\"serviceConfigId\":\"ed240100-924b-4ccc-8f0d-411e28af14a3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":682562723,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GoldStarsCount\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -158,7 +155,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ProfileUpdate\",\"serviceConfigId\":\"ed240100-924b-4ccc-8f0d-411e28af14a3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":682562723,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GoldStarsCount\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    }

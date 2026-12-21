@@ -42,7 +42,6 @@
     },
     "PayloadField": "BuddyUnlocked",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -123,7 +122,6 @@
     },
     "PayloadField": "InteriorTutorialComplete",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -147,7 +145,6 @@
     },
     "PayloadField": "ToyboxTutorialsComplete",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -266,7 +263,6 @@
     },
     "PayloadField": "RacingWorldsVisited",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -290,7 +286,6 @@
     },
     "PayloadField": "CombatWorldsVisited",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -314,7 +309,6 @@
     },
     "PayloadField": "LogicWorldsVisited",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -338,7 +332,6 @@
     },
     "PayloadField": "PlatformingWorldsVisited",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -362,7 +355,6 @@
     },
     "PayloadField": "BuddyWorldsVisited",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -386,7 +378,6 @@
     },
     "PayloadField": "PlayDownloadedUGCTheater",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "token-overlap-event"
    },
@@ -410,7 +401,6 @@
     },
     "PayloadField": "ACH_INTERIOR_ROOMS",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-overlap-event+field"
    },
@@ -434,7 +424,6 @@
     },
     "PayloadField": "HubTerrainRevealed",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -458,7 +447,6 @@
     },
     "PayloadField": "PartyRoomPlayed",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -482,7 +470,6 @@
     },
     "PayloadField": "ToyPresentEarned",
     "SuggestedValue": "",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -508,7 +495,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numEnemiesDefeated\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -534,7 +520,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numSkillPointsEarned\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -560,7 +545,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numSparksInInventory\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -586,7 +570,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayDownloadedUGCTheater\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlayDownloadedUGCTheater\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    }

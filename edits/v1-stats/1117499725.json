@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MapCompleted\",\"serviceConfigId\":\"79720100-5f32-4077-b6e3-1dda429bb14d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1117499725,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumPlayers\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalStarsEarned\",\"serviceConfigId\":\"79720100-5f32-4077-b6e3-1dda429bb14d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1117499725,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -80,7 +78,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WDFMapCompleted\",\"serviceConfigId\":\"79720100-5f32-4077-b6e3-1dda429bb14d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1117499725,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WDFRank\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    }

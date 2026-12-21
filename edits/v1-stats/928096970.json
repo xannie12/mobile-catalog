@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementMission\",\"serviceConfigId\":\"b32e0100-8014-44fb-a4c5-eb943751a2ca\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":928096970,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EquipItem\",\"serviceConfigId\":\"b32e0100-8014-44fb-a4c5-eb943751a2ca\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":928096970,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -80,7 +78,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillCountSpecies\",\"serviceConfigId\":\"b32e0100-8014-44fb-a4c5-eb943751a2ca\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":928096970,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SpeciesId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    },
@@ -106,7 +103,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MoveDistanceTotal\",\"serviceConfigId\":\"b32e0100-8014-44fb-a4c5-eb943751a2ca\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":928096970,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

@@ -51,7 +51,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HighestRankMP\",\"serviceConfigId\":\"b7b6df83-54f9-46ee-b1ec-95bbae5171db\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":972249091,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Rank\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -100,7 +100,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MPPLYKILLDEATHRATIO\",\"serviceConfigId\":\"b7b6df83-54f9-46ee-b1ec-95bbae5171db\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":972249091,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -149,7 +148,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NUMBERSTOLENCARS\",\"serviceConfigId\":\"b7b6df83-54f9-46ee-b1ec-95bbae5171db\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":972249091,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -175,7 +173,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"STARSATTAINED\",\"serviceConfigId\":\"b7b6df83-54f9-46ee-b1ec-95bbae5171db\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":972249091,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },

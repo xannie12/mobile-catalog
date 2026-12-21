@@ -26,7 +26,6 @@
     "SuggestedValue": 1,
     "Confidence": "WEAK: achievement event carrying SkyshardsFound",
     "PayloadField": "SkyshardsFound",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -72,7 +71,7 @@
     "SuggestedValue": 1,
     "Confidence": "WEAK: achievement event, zero-field; 1 event = +1 (no value field)",
     "PayloadField": "",
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "token-subset-event+count-of-event"
    },
@@ -98,7 +97,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AVAKills\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -124,7 +122,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BattlegroundMatchWon\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -150,7 +148,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HoursPlayed\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -176,7 +173,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NumDarkAnchorsClosed\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -202,7 +198,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TamerielSkyshardHunter\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SkyshardsFound\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -228,7 +223,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ICGainTelVarStones\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "token-subset-event+count-of-event"
    },
@@ -254,7 +249,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VeteranDungeonsCompleted\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

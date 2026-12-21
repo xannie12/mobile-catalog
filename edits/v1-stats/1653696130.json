@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"badgeearned\",\"serviceConfigId\":\"00000000-0000-0000-0000-000062916682\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1653696130,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"badgetype\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"badgeearned\",\"serviceConfigId\":\"00000000-0000-0000-0000-000062916682\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1653696130,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"badgetype\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    },
@@ -80,7 +78,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"badgeearned\",\"serviceConfigId\":\"00000000-0000-0000-0000-000062916682\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1653696130,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"badgetype\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    },
@@ -106,7 +103,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"dcgameswon\",\"serviceConfigId\":\"00000000-0000-0000-0000-000062916682\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1653696130,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -132,7 +129,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"gameswon\",\"serviceConfigId\":\"00000000-0000-0000-0000-000062916682\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1653696130,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"difficulty\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    },
@@ -158,7 +154,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"gameswon\",\"serviceConfigId\":\"00000000-0000-0000-0000-000062916682\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1653696130,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"difficulty\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    },
@@ -184,7 +179,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"gameswon\",\"serviceConfigId\":\"00000000-0000-0000-0000-000062916682\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1653696130,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"difficulty\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    },
@@ -210,7 +204,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"gameswon\",\"serviceConfigId\":\"00000000-0000-0000-0000-000062916682\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1653696130,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"difficulty\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+dimension-count"
    }

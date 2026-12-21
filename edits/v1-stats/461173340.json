@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PDBossDefeated\",\"serviceConfigId\":\"a1edbbbe-392e-4cc6-97ba-cfaabea26dcf\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":461173340,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"GameplayModeId\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "token-subset-field"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ObjectivesCompleted\",\"serviceConfigId\":\"a1edbbbe-392e-4cc6-97ba-cfaabea26dcf\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":461173340,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -80,7 +78,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PDPlayerLevel\",\"serviceConfigId\":\"a1edbbbe-392e-4cc6-97ba-cfaabea26dcf\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":461173340,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Level\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -106,7 +104,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PDBossDefeated\",\"serviceConfigId\":\"a1edbbbe-392e-4cc6-97ba-cfaabea26dcf\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":461173340,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"GameplayModeId\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "token-subset-field"
    }

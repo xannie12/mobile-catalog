@@ -89,7 +89,6 @@
     "SuggestedValue": 1,
     "Confidence": "block shape (ach 63); 1 event = 1 card; 1 event = +1 (no value field)",
     "PayloadField": "CardId",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -114,7 +113,6 @@
     "SuggestedValue": 25,
     "Confidence": "block shape (ach 7)",
     "PayloadField": "Wave",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -140,7 +138,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlitzPlayCard\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CardId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -166,7 +164,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FirefightMatchEnd\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Wave\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -192,7 +189,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlitzMatchEnd\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"IsWin\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-field+dimension-count"
    },
@@ -218,7 +214,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MPUnitKilledWithPowerCount\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -244,7 +239,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RoundsCompleted\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ExitStatusId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-root+dimension-count"
    }

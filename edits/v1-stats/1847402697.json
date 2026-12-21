@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UGCDownloaded\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ContentType\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "token-subset-event"
    },
@@ -54,7 +53,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EventEnded\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EventScore\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -80,7 +79,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ThingsDestroyedThisLevel\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ThingName\":\"Barrels\",\"ThingCount\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field+dimension-static"
    },
@@ -106,7 +105,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalTrackLengthPlaced\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -132,7 +130,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TwoWheelTilt\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TiltTime\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    }

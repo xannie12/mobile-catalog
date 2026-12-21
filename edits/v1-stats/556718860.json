@@ -28,7 +28,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CompleteAbstergoChallenge\",\"serviceConfigId\":\"1658e0c0-e7b7-47a1-9043-60d3a65ea14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":556718860,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ChallengeCount\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "normalized-event"
    },
@@ -54,7 +54,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"globalSynch\",\"serviceConfigId\":\"1658e0c0-e7b7-47a1-9043-60d3a65ea14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":556718860,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -80,7 +79,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CommitedToTheCause\",\"serviceConfigId\":\"1658e0c0-e7b7-47a1-9043-60d3a65ea14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":556718860,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Level\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C4-ambiguous/weak",
     "OracleMatch": "token-subset-field"
    },
@@ -106,7 +104,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SuperShipDefeated\",\"serviceConfigId\":\"1658e0c0-e7b7-47a1-9043-60d3a65ea14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":556718860,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    }

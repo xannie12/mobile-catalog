@@ -68,7 +68,6 @@
     "SuggestedValue": 1,
     "Confidence": "block shape measurements{CompletionPercent double}",
     "PayloadField": "CompletionPercent",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "normalized-event"
    },
@@ -115,7 +114,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"JumpPercent\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -141,7 +140,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Order\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -167,7 +165,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Reflexes\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -193,7 +190,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SyaBestRecord\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

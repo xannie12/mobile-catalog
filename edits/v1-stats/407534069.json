@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DungeonCompleted\",\"serviceConfigId\":\"8dd60100-6cc0-42f2-bb3e-c47b184a79f5\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":407534069,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"IsEpic\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event+dimension-count"
    },
@@ -54,7 +53,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyKilled\",\"serviceConfigId\":\"8dd60100-6cc0-42f2-bb3e-c47b184a79f5\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":407534069,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -80,7 +79,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyKilled\",\"serviceConfigId\":\"8dd60100-6cc0-42f2-bb3e-c47b184a79f5\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":407534069,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"IsPlayer\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event+dimension-count"
    }

@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MetricAccoladeWon\",\"serviceConfigId\":\"73940100-ce28-4018-8964-96c471b05334\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1907381044,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AccoladesWon_Metric\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"73940100-ce28-4018-8964-96c471b05334\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1907381044,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-root+dimension-count"
    },
@@ -80,7 +78,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"73940100-ce28-4018-8964-96c471b05334\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1907381044,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-root+dimension-count"
    },
@@ -106,7 +103,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"73940100-ce28-4018-8964-96c471b05334\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1907381044,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-root+dimension-count"
    },
@@ -132,7 +128,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MultiplayerRoundEnd\",\"serviceConfigId\":\"73940100-ce28-4018-8964-96c471b05334\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1907381044,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"OnlineRacesCompleted\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-field"
    },
@@ -158,7 +153,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MultiplayerRoundEnd\",\"serviceConfigId\":\"73940100-ce28-4018-8964-96c471b05334\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1907381044,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"OnlinePodiumFinishes\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    }
