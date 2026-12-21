@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 47,
+  "revision": 48,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -62,10 +62,10 @@
     },
     "1019460860": {
       "name": "DRAGON BALL XENOVERSE 2",
-      "path": "titles/1019460860.7aa27cafeed4.json",
+      "path": "titles/1019460860.5c9eb9d19b2b.json",
       "revision": 2,
-      "sha256": "7aa27cafeed4bafb390aa0045b00fc7a52d9f78ad3f24eacb7776e67708f317b",
-      "size": 7376
+      "sha256": "5c9eb9d19b2be11a96b57de4c6510026fc51057467eb4ae60443daedddc8843e",
+      "size": 7356
     },
     "1019936697": {
       "name": "#IDARB",
@@ -517,10 +517,10 @@
     },
     "129325438": {
       "name": "Sonic Forces",
-      "path": "titles/129325438.f314fecc5923.json",
+      "path": "titles/129325438.a525b9552164.json",
       "revision": 12,
-      "sha256": "f314fecc592397ed637fb683620bb3ad2e7ba0db973b5b447f638ac9968705f9",
-      "size": 5638
+      "sha256": "a525b9552164e7321c998eff26fcc54b08fa24ec6790b804505cbd63abda4caa",
+      "size": 5630
     },
     "129773809": {
       "name": "The Disney Afternoon Collection",
@@ -538,10 +538,10 @@
     },
     "1327376519": {
       "name": "DOOM",
-      "path": "titles/1327376519.80fb7b750f6f.json",
+      "path": "titles/1327376519.a21c37bfa871.json",
       "revision": 25,
-      "sha256": "80fb7b750f6f4e07775355341bd87f7ea16b7801e15a66ccc28f25dd499da721",
-      "size": 3872
+      "sha256": "a21c37bfa87100fd0e1da3fdbe58a2e5f1dfe03fdfd69a7a2e1952d790514fe5",
+      "size": 3860
     },
     "1328778537": {
       "name": "SteamWorld Dig",
@@ -874,10 +874,10 @@
     },
     "1669996905": {
       "name": "Train Sim World\u00ae 3",
-      "path": "titles/1669996905.90d279cf59c7.json",
+      "path": "titles/1669996905.695840055e55.json",
       "revision": 2,
-      "sha256": "90d279cf59c79539aafe38d35744b68b517781e2efb41278d7c1b52a316cf423",
-      "size": 2921
+      "sha256": "695840055e5541b16097de59244fc78e67292024f169476c5f43bb0eeb6a66e2",
+      "size": 2909
     },
     "1674561712": {
       "name": "KALIMBA",
@@ -1014,10 +1014,10 @@
     },
     "1763742865": {
       "name": "Train Sim World\u00ae 2",
-      "path": "titles/1763742865.dc8aaab6304d.json",
+      "path": "titles/1763742865.278e87a169bf.json",
       "revision": 2,
-      "sha256": "dc8aaab6304d9fd263ef8459a1515792d3d91805e8508f09995733c9bf61ec32",
-      "size": 4420
+      "sha256": "278e87a169bf540472c620c7752a57804c782275b7d340c63dfe682bf8a08786",
+      "size": 4408
     },
     "1764536463": {
       "name": "LEGO The Hobbit",
@@ -1329,10 +1329,10 @@
     },
     "1935604508": {
       "name": "Train Sim World\u00ae 5: Free Starter Pack",
-      "path": "titles/1935604508.61f5e59c1a24.json",
+      "path": "titles/1935604508.49d94c09b19e.json",
       "revision": 2,
-      "sha256": "61f5e59c1a24513ab88f0b41ea1f2c50308a4dd36e8fd49f7363eb875c49bca4",
-      "size": 5490
+      "sha256": "49d94c09b19e354f62246759d9f3b181b9bed1a6c8e8edd92e3b83fb9485cded",
+      "size": 5478
     },
     "1935747145": {
       "name": "PROTOTYPE 2",
@@ -1350,10 +1350,10 @@
     },
     "1938834516": {
       "name": "State of Decay 2: Juggernaut Edition",
-      "path": "titles/1938834516.2a03d4697f0f.json",
+      "path": "titles/1938834516.e7365e2c19d5.json",
       "revision": 2,
-      "sha256": "2a03d4697f0f71c6b618c4acf8a7e4557e576784abca4d17929e6b9309beb873",
-      "size": 14191
+      "sha256": "e7365e2c19d5997eb944e1149c6ba85188390efb84e94cb31c2d70e42b7210b6",
+      "size": 14175
     },
     "1944307183": {
       "name": "Minecraft for Kindle Fire",
@@ -1567,10 +1567,10 @@
     },
     "2063484815": {
       "name": "Train Sim World\u00ae 6: Free Starter Pack",
-      "path": "titles/2063484815.c3042e834f67.json",
+      "path": "titles/2063484815.312a3c99728d.json",
       "revision": 2,
-      "sha256": "c3042e834f67742313f5cb5c8cf29e7398552ab142339cd9780847fcb20901b0",
-      "size": 2943
+      "sha256": "312a3c99728da002c195a722459d92599861cca5dfcacc9026bddcfd1b179f94",
+      "size": 2931
     },
     "2067126551": {
       "name": "Forza Motorsport 5",
@@ -1581,10 +1581,10 @@
     },
     "2067761315": {
       "name": "EA SPORTS\u2122 NBA LIVE 16",
-      "path": "titles/2067761315.5f43d8634f9b.json",
+      "path": "titles/2067761315.e9cbdb963dd7.json",
       "revision": 3,
-      "sha256": "5f43d8634f9bba892cea3ac2b21f02133035a58ede775dbf3a15360c4decafd6",
-      "size": 3502
+      "sha256": "e9cbdb963dd70b77d3bf522d2a27761f7a79fad72c91c4064dfa5840120416a2",
+      "size": 3494
     },
     "2071676002": {
       "name": "EA SPORTS\u2122 FIFA 23 Standard Edition Xbox Series X|S",
@@ -1910,10 +1910,10 @@
     },
     "274219762": {
       "name": "Dead Rising 2 Off the Record",
-      "path": "titles/274219762.0b98cc1aa3a5.json",
+      "path": "titles/274219762.2d7a9f88ae5d.json",
       "revision": 2,
-      "sha256": "0b98cc1aa3a5a93b4008fb03021f4b7bbaf223ad1dbf10c0a59468cca44b9e82",
-      "size": 4299
+      "sha256": "2d7a9f88ae5d04be70e0b7d1123045a64f32012c3d565f073f2a85a3b6ee774e",
+      "size": 4287
     },
     "278981929": {
       "name": "[PROTOTYPE]",
@@ -2057,10 +2057,10 @@
     },
     "333628240": {
       "name": "Quantum Break",
-      "path": "titles/333628240.8ade2ce02956.json",
+      "path": "titles/333628240.f17a793d3cc0.json",
       "revision": 2,
-      "sha256": "8ade2ce0295638814059146416de5de2cb09b985588e1ad1a8d37f7171d02a4a",
-      "size": 19527
+      "sha256": "f17a793d3cc0bb64c63fadac8b22724220e87f2e325c3663890672952a11cc98",
+      "size": 19519
     },
     "333693662": {
       "name": "The Walking Dead: A New Frontier",
@@ -2176,10 +2176,10 @@
     },
     "383880849": {
       "name": "Transference\u2122",
-      "path": "titles/383880849.1068807b1151.json",
+      "path": "titles/383880849.b6948b6253b1.json",
       "revision": 2,
-      "sha256": "1068807b11513a03a58135b856230cd4bb04dd24f86457f67d7417b3a7b54b3d",
-      "size": 3456
+      "sha256": "b6948b6253b1053fcd6335d3239f47a207b419f1697db873ae8904d8ab8d523e",
+      "size": 3448
     },
     "386788672": {
       "name": "Cars 3: Driven to Win",
@@ -3338,10 +3338,10 @@
     },
     "753024882": {
       "name": "Red Faction Guerrilla Re-Mars-tered",
-      "path": "titles/753024882.a4be3af19c07.json",
+      "path": "titles/753024882.019bbe0f464f.json",
       "revision": 2,
-      "sha256": "a4be3af19c07a4d4eb7fcf3435dfb7414b1f5b32b1d5dca9569244c31cc9d728",
-      "size": 8945
+      "sha256": "019bbe0f464ff856fcd101d104520acac81b159f065bee296356e4b715bb0552",
+      "size": 8937
     },
     "754791096": {
       "name": "Call of Duty\u00ae: Infinite Warfare",
@@ -3373,10 +3373,10 @@
     },
     "779561878": {
       "name": "Dungeons and Dragons: Sword Coast Legends",
-      "path": "titles/779561878.428899f8d947.json",
+      "path": "titles/779561878.1c5abfe0cfa3.json",
       "revision": 2,
-      "sha256": "428899f8d94746dc1a220891b23a8ab3edd3af571df0a62dd4da75cae298b605",
-      "size": 3829
+      "sha256": "1c5abfe0cfa3a38ce63ede47771fe3bbe358222144769bb87092d0e8c1673e78",
+      "size": 3813
     },
     "780447366": {
       "name": "ACA NEOGEO 2020 SUPER BASEBALL",
@@ -3485,10 +3485,10 @@
     },
     "83029588": {
       "name": "NBA LIVE 18: The One Edition",
-      "path": "titles/83029588.6ca2d0fb9ed8.json",
+      "path": "titles/83029588.cb8d8042dfb2.json",
       "revision": 3,
-      "sha256": "6ca2d0fb9ed8314347c23dfae721088d14059624030f765a3caac293daf6a764",
-      "size": 3442
+      "sha256": "cb8d8042dfb21aa45fee3f5751a91dba6782ccae1a5ea54d66d81f62410fc7f8",
+      "size": 3434
     },
     "830649354": {
       "name": "Dying Light",
@@ -3660,10 +3660,10 @@
     },
     "886146124": {
       "name": "Goat Simulator: Mmore Goatz Edition",
-      "path": "titles/886146124.2f8d9eacebea.json",
+      "path": "titles/886146124.ca46527dc98f.json",
       "revision": 2,
-      "sha256": "2f8d9eacebea8105ba2af151ea9c6545aa010f2b5c1d0a0235029f97ac1be745",
-      "size": 3540
+      "sha256": "ca46527dc98f1be1391c9be135e493a6c03d18beda42106587323f18eb43d606",
+      "size": 3532
     },
     "886999858": {
       "name": "Duke Nukem 3D: 20th Anniversary World Tour",
@@ -3954,10 +3954,10 @@
     },
     "974586226": {
       "name": "We Happy Few",
-      "path": "titles/974586226.1e3f0eaa7355.json",
+      "path": "titles/974586226.343898fba6c3.json",
       "revision": 2,
-      "sha256": "1e3f0eaa7355eb85d68dd82b9954f8ee0ef3f4de7ddf66f2aebc1f0f17640e42",
-      "size": 3516
+      "sha256": "343898fba6c334a4d4eb5800a20622d828e170a231c23809a3483f645b001f72",
+      "size": 3508
     },
     "974778520": {
       "name": "ACA NEOGEO SUPER SIDEKICKS",
