@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChallengeCountTag\",\"serviceConfigId\":\"d3d00100-7976-472f-a3f7-bc1760d19e14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1624350228,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Category\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-root+dimension-count"
    },
@@ -54,7 +53,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LevelRated\",\"serviceConfigId\":\"d3d00100-7976-472f-a3f7-bc1760d19e14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1624350228,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -80,7 +79,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LevelShared\",\"serviceConfigId\":\"d3d00100-7976-472f-a3f7-bc1760d19e14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1624350228,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -106,7 +105,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Client_Svc_SparkLevelAward\",\"serviceConfigId\":\"d3d00100-7976-472f-a3f7-bc1760d19e14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1624350228,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event"
    },
@@ -132,7 +131,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalWorldDownloads\",\"serviceConfigId\":\"d3d00100-7976-472f-a3f7-bc1760d19e14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1624350228,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

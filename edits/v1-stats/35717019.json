@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DistanceTraveled\",\"serviceConfigId\":\"f99c0100-9e18-4701-8d29-3dc50220ff9b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":35717019,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NoteCollected\",\"serviceConfigId\":\"f99c0100-9e18-4701-8d29-3dc50220ff9b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":35717019,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NoteCollected\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -80,7 +78,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SecretFound\",\"serviceConfigId\":\"f99c0100-9e18-4701-8d29-3dc50220ff9b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":35717019,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"SecretFound\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    }

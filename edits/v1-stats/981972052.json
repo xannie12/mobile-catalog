@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacesCompleted\",\"serviceConfigId\":\"9bb50100-c0d7-4041-b98e-7e4a3a87b454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":981972052,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -54,7 +53,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RaceEnd\",\"serviceConfigId\":\"9bb50100-c0d7-4041-b98e-7e4a3a87b454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":981972052,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CompletedObjective\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-field"
    },
@@ -80,7 +79,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RaceEnd\",\"serviceConfigId\":\"9bb50100-c0d7-4041-b98e-7e4a3a87b454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":981972052,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MedalsEarned\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -106,7 +105,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RaceEnd\",\"serviceConfigId\":\"9bb50100-c0d7-4041-b98e-7e4a3a87b454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":981972052,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PerfectScoreEarned\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -132,7 +131,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RaceEnd\",\"serviceConfigId\":\"9bb50100-c0d7-4041-b98e-7e4a3a87b454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":981972052,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"RacePoints\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    }

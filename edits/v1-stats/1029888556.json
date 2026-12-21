@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"StudsCollected\",\"serviceConfigId\":\"7d3b0100-dc71-41ad-afc0-24593d62da2c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1029888556,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StudCount\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalDinosaursCollected\",\"serviceConfigId\":\"7d3b0100-dc71-41ad-afc0-24593d62da2c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1029888556,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -80,7 +78,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalGoldBricksCollected\",\"serviceConfigId\":\"7d3b0100-dc71-41ad-afc0-24593d62da2c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1029888556,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

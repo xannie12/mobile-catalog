@@ -28,7 +28,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AnimalFriend\",\"serviceConfigId\":\"e70d0100-60a8-4b46-939e-6b6d0523109c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":86184092,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-event+count-of-event"
    },
@@ -54,7 +54,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ArtfulDodger\",\"serviceConfigId\":\"e70d0100-60a8-4b46-939e-6b6d0523109c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":86184092,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-event+count-of-event"
    },
@@ -80,7 +80,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BestMineChainReaction\",\"serviceConfigId\":\"e70d0100-60a8-4b46-939e-6b6d0523109c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":86184092,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -106,7 +105,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChunkBroken\",\"serviceConfigId\":\"e70d0100-60a8-4b46-939e-6b6d0523109c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":86184092,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumberOfChunksBroken\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -132,7 +131,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HighestComboCount\",\"serviceConfigId\":\"e70d0100-60a8-4b46-939e-6b6d0523109c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":86184092,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -158,7 +156,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LongShotBonus\",\"serviceConfigId\":\"e70d0100-60a8-4b46-939e-6b6d0523109c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":86184092,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumberOfBonuses\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -184,7 +182,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SuperLongShotBonus\",\"serviceConfigId\":\"e70d0100-60a8-4b46-939e-6b6d0523109c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":86184092,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumberOfBonuses\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -210,7 +208,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WorldsRichestSquid\",\"serviceConfigId\":\"e70d0100-60a8-4b46-939e-6b6d0523109c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":86184092,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MoneyAmountEarned\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    }

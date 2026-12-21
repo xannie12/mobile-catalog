@@ -47,7 +47,6 @@
     "SuggestedValue": 100000,
     "Confidence": "credited FH2 block shape (ach 80)",
     "PayloadField": "NumChainedSkills",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-overlap-event"
    },
@@ -135,7 +134,7 @@
     "SuggestedValue": 326,
     "Confidence": "credited FH2 block shape (ach 42)",
     "PayloadField": "CarId",
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -160,7 +159,6 @@
     "SuggestedValue": 1,
     "Confidence": "credited FH2 block shape (ach 43)",
     "PayloadField": "TotalWon",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -186,7 +184,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BarnFindRestored\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CarId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -212,7 +210,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CarPurchased\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCarsInGarage\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-field"
    },
@@ -238,7 +235,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChampionshipsCompleted\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -287,7 +283,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HighScore\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -336,7 +331,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RoadTripsCompleted\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -362,7 +356,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"XPGained\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

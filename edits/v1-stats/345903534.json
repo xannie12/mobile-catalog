@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlockPlaced\",\"serviceConfigId\":\"05c20100-6e60-45d5-878a-4903149e11ae\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":345903534,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Block\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MobKilled\",\"serviceConfigId\":\"05c20100-6e60-45d5-878a-4903149e11ae\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":345903534,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"DistanceTravelled\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -80,7 +78,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MobKilled\",\"serviceConfigId\":\"05c20100-6e60-45d5-878a-4903149e11ae\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":345903534,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event"
    }

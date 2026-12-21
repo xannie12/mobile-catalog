@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalDecisions\",\"serviceConfigId\":\"95430100-cb84-41b9-be81-7a4f377c4e36\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":930893366,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EndingViewed\",\"serviceConfigId\":\"95430100-cb84-41b9-be81-7a4f377c4e36\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":930893366,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Endings\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -80,7 +78,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeViewed\",\"serviceConfigId\":\"95430100-cb84-41b9-be81-7a4f377c4e36\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":930893366,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Episodes\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    }

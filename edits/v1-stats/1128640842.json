@@ -28,7 +28,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FavourCompleted\",\"serviceConfigId\":\"712c0100-2a0c-4dd1-93be-16574345b14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1128640842,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MoneyEarned\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -54,7 +54,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KnockedOutGuard\",\"serviceConfigId\":\"712c0100-2a0c-4dd1-93be-16574345b14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1128640842,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MapId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-set-event"
    },
@@ -80,7 +80,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItemsCrafted\",\"serviceConfigId\":\"712c0100-2a0c-4dd1-93be-16574345b14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1128640842,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -106,7 +105,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FavourCompleted\",\"serviceConfigId\":\"712c0100-2a0c-4dd1-93be-16574345b14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1128640842,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MoneyEarned\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -132,7 +131,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SuccessfulEscapes\",\"serviceConfigId\":\"712c0100-2a0c-4dd1-93be-16574345b14a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1128640842,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

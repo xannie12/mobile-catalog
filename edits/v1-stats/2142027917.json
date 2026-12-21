@@ -26,7 +26,6 @@
     "SuggestedValue": 1,
     "Confidence": "block shape (credited progress 30->31); 1 event = +1 (no value field)",
     "PayloadField": "TotalUniqueRoomsBuiltInVault",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -51,7 +50,7 @@
     "SuggestedValue": 1,
     "Confidence": "block shape (credited ach 5); props+measurements",
     "PayloadField": "CapsCollected",
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event+field"
    },
@@ -77,7 +76,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MaxDwellersInVault\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -103,7 +101,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectedCaps\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"CapsCollected\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event+field"
    },
@@ -129,7 +127,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewRoomBuilt\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalUniqueRoomsBuiltInVault\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    }

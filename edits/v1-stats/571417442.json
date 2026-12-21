@@ -24,7 +24,6 @@
     "SuggestedValue": 5,
     "Confidence": "static candidate",
     "PayloadField": "PlayerAccountRank",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -196,7 +195,6 @@
     "SuggestedValue": 7,
     "Confidence": "static candidate",
     "PayloadField": "RXAC_MEDAL_RANK",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -242,7 +240,6 @@
     "SuggestedValue": 10,
     "Confidence": "static candidate",
     "PayloadField": "totalcomebackbadges",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -309,7 +306,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "CompleteCardSet",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -355,7 +351,6 @@
     "SuggestedValue": 100,
     "Confidence": "static candidate",
     "PayloadField": "Win100Matches",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -401,7 +396,6 @@
     "SuggestedValue": 7,
     "Confidence": "static candidate",
     "PayloadField": "FortuneCardRare7",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -447,7 +441,6 @@
     "SuggestedValue": 7,
     "Confidence": "static candidate",
     "PayloadField": "FortuneCardLegendary7",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -493,7 +486,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "ShootingStar",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -539,7 +531,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "SummonMinion",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -585,7 +576,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "Comeback",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -631,7 +621,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "totalepicreversalbadges",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -677,7 +666,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "TripleKill",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -723,7 +711,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "QuadKill",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -769,7 +756,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "PentaKill",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -815,7 +801,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "KillingBlow",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -861,7 +846,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "PowerThief",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -907,7 +891,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "Ringout",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -953,7 +936,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "Tutorial",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -999,7 +981,6 @@
     "SuggestedValue": 1,
     "Confidence": "static candidate",
     "PayloadField": "FortuneCardHeroComplete",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event+field"
    },
@@ -1046,7 +1027,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerAccountRank\",\"serviceConfigId\":\"ec3b0100-a302-41f8-a925-99cc220f2362\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":571417442,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlayerAccountRank\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event+field"
    },
@@ -1072,7 +1052,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RxDirectUnlockAchievement\",\"serviceConfigId\":\"ec3b0100-a302-41f8-a925-99cc220f2362\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":571417442,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementID\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-overlap-event+dimension-count"
    },
@@ -1098,7 +1077,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RxDirectUnlockAchievement\",\"serviceConfigId\":\"ec3b0100-a302-41f8-a925-99cc220f2362\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":571417442,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementID\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-overlap-event+dimension-count"
    },
@@ -1124,7 +1102,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RxDirectUnlockAchievement\",\"serviceConfigId\":\"ec3b0100-a302-41f8-a925-99cc220f2362\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":571417442,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementID\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-overlap-event+dimension-count"
    },
@@ -1150,7 +1127,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RxDirectUnlockAchievement\",\"serviceConfigId\":\"ec3b0100-a302-41f8-a925-99cc220f2362\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":571417442,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementID\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-overlap-event+dimension-count"
    }

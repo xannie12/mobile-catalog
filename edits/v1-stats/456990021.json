@@ -28,7 +28,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GameCompleted\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"GamesPlayed\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -54,7 +54,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Highscore\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -80,7 +79,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HintsUsed\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -106,7 +104,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"QuestionCompleted\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Level\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -132,7 +130,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OustUsed\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"OustsUsed\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "token-set-event+field"
    },
@@ -158,7 +156,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SkipUsed\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"SkipsUsed\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "token-set-event+field"
    },
@@ -184,7 +182,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ContinueGame\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalContinues\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -210,7 +208,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KudosItemUnlocked\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"KudosItemsUnlockedQuantity\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -236,7 +233,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"QuestionCompleted\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalQuestions\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    }

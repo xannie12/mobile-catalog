@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ExKillStreak\",\"serviceConfigId\":\"058e45a1-7402-4700-96d0-6389c9a8db77\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1923160643,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Maximum\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -54,7 +53,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PPAwarded\",\"serviceConfigId\":\"058e45a1-7402-4700-96d0-6389c9a8db77\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1923160643,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -80,7 +78,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ZombieKilled\",\"serviceConfigId\":\"058e45a1-7402-4700-96d0-6389c9a8db77\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1923160643,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "root-event"
    }

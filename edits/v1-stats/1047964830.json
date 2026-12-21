@@ -75,7 +75,6 @@
     "SuggestedValue": 25,
     "Confidence": "static dump workflow; multi-shape test",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -223,7 +222,6 @@
     "SuggestedValue": 50,
     "Confidence": "static dump workflow; multi-shape test",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "normalized-event"
    },
@@ -299,7 +297,6 @@
     "SuggestedValue": 20,
     "Confidence": "static dump workflow; multi-shape test",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-set-event"
    },
@@ -375,7 +372,6 @@
     "SuggestedValue": 500,
     "Confidence": "static dump workflow; multi-shape test",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -451,7 +447,6 @@
     "SuggestedValue": 30,
     "Confidence": "static dump workflow; multi-shape test",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -599,7 +594,6 @@
     "SuggestedValue": 1000,
     "Confidence": "static dump workflow; multi-shape test",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -963,7 +957,6 @@
     "SuggestedValue": 1,
     "Confidence": "static dump workflow; multi-shape test",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -1060,7 +1053,7 @@
     "SuggestedValue": 1,
     "Confidence": "block Stats.MatchCompleted R1 (FullySupported false, untested); alt GameCompletion snapshot",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -1085,7 +1078,7 @@
     "SuggestedValue": 1,
     "Confidence": "block Stats.Currency_Xp R1 shape (untested); GameCompletion also carries PlayerLevel",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -1110,7 +1103,7 @@
     "SuggestedValue": 1,
     "Confidence": "block Stats.CoinSpent R1 (untested)",
     "PayloadField": "Max",
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -1136,7 +1129,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CoinSpent\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -1162,7 +1155,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamePlayed\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -1188,7 +1181,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerLeveledUp\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    }

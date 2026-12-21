@@ -28,7 +28,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"completedEvent\",\"serviceConfigId\":\"00000000-0000-0000-0000-000073f23f9b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1945255835,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -54,7 +54,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"kickblocksEvent\",\"serviceConfigId\":\"00000000-0000-0000-0000-000073f23f9b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1945255835,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"kickblocks\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -80,7 +80,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"teleportEvent\",\"serviceConfigId\":\"00000000-0000-0000-0000-000073f23f9b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1945255835,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"teleport\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    }

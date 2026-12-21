@@ -28,7 +28,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BallsThrown\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -54,7 +53,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SecretLevelScore\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Score\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event"
    },
@@ -80,7 +79,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CubeHit\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumberOfCubesHit\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "exact-event"
    },
@@ -106,7 +105,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GoldMedalEarned\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelIndex\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-overlap-event"
    },
@@ -132,7 +130,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LeftRightLeftRight\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumberOfAlternatingPaddleHits\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -158,7 +155,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SilverMedalOnly\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelIndex\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-overlap-event"
    },
@@ -184,7 +180,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalBallAirTime\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }

@@ -47,7 +47,7 @@
     "SuggestedValue": 0,
     "Confidence": "FM7 block shape (ach 361), event Microsoft.XboxLive.T1999574456.RaceEnd",
     "PayloadField": "DriverLevel",
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -72,7 +72,6 @@
     "SuggestedValue": 100,
     "Confidence": "FM7 block shape (ach 364), event Microsoft.XboxLive.T1999574456.CarCollectionScore",
     "PayloadField": "NumCarsOwned",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-field"
    },
@@ -98,7 +97,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CarCollectionScore\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000772f15b8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1999574456,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CollectionTier\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -124,7 +123,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RaceEnd\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000772f15b8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1999574456,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"DriverLevel\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -150,7 +149,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CarCollectionScore\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000772f15b8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1999574456,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCarsOwned\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    }

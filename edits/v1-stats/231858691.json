@@ -28,7 +28,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncAchievement000\",\"serviceConfigId\":\"088b0100-0d0e-4584-96a7-9cec0dd1e203\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":231858691,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event"
    },
@@ -54,7 +54,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncAchievement001\",\"serviceConfigId\":\"088b0100-0d0e-4584-96a7-9cec0dd1e203\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":231858691,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event"
    },
@@ -80,7 +80,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncAchievement002\",\"serviceConfigId\":\"088b0100-0d0e-4584-96a7-9cec0dd1e203\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":231858691,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-subset-event"
    },
@@ -106,7 +106,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncAchievement003\",\"serviceConfigId\":\"088b0100-0d0e-4584-96a7-9cec0dd1e203\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":231858691,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    }

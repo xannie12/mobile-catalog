@@ -41,7 +41,6 @@
      }
     },
     "PayloadField": "Skulls",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -64,7 +63,6 @@
      }
     },
     "PayloadField": "Skulls",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -149,7 +147,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CampaignHeroStats\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Completed\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -252,7 +249,6 @@
     "SuggestedValue": 1,
     "Confidence": "exe strings only: SkirmishHeroStats{Units,Kills,Buildings,Wins,Games}; never sent",
     "PayloadField": "Completed",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -277,7 +273,6 @@
     "SuggestedValue": 1,
     "Confidence": "block Stats shape (CampaignHeroStats); fields=exe strings",
     "PayloadField": "Legendary",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -302,7 +297,6 @@
     "SuggestedValue": 1,
     "Confidence": "block Stats shape (CampaignHeroStats); fields=exe strings",
     "PayloadField": "Score",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-set-event"
    },
@@ -327,7 +321,6 @@
     "SuggestedValue": 1,
     "Confidence": "block Stats shape (CampaignHeroStats); fields=exe strings",
     "PayloadField": "GoldMedals",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -352,7 +345,6 @@
     "SuggestedValue": 1,
     "Confidence": "block Stats shape (CampaignHeroStats); fields=exe strings",
     "PayloadField": "Blackboxes",
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -378,7 +370,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BuildingsDestroyed\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -404,7 +395,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CampaignHeroStats\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Blackboxes\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -430,7 +421,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MissionCompleted\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Score\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-event"
    },
@@ -456,7 +447,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CampaignHeroStats\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GoldMedals\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -482,7 +473,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CampaignHeroStats\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Completed\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -508,7 +499,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CampaignHeroStats\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Skulls\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C3-weak-oracle",
     "OracleMatch": "token-subset-field"
    },
@@ -534,7 +525,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SkirmishGames\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -560,7 +550,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SkirmishWins\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    },
@@ -586,7 +575,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnitsDestroyed\",\"serviceConfigId\":\"6fa90100-88a3-442b-a8b1-8cf53d64d3e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1030018025,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C3-inferred-pattern",
     "OracleMatch": "pattern-producer-stat/root+Value"
    }
