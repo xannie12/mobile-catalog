@@ -1,0 +1,293 @@
+{
+ "titleId": "85494077",
+ "revision": 2,
+ "stats": {
+  "TitleName": "Microsoft Solitaire Collection",
+  "ServiceConfigId": "2eba0100-c9de-47f7-bfaa-6def0518893d",
+  "StatsMode": "EventBased",
+  "Stats": {
+   "BronzeBadgesEarned": {
+    "Type": "Integer",
+    "PayloadField": "Bronze",
+    "SuggestedValue": "",
+    "DisplayName": "Bronze Daily Challenge Badges Earned [Bronze]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "BadgeEarned"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Bronze\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BadgeEarned\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Bronze\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "Source": "ProvenSchema",
+    "OracleConfidence": "C3-weak-oracle",
+    "OracleMatch": "token-subset-event"
+   },
+   "GamePlayed.GameMode.0": {
+    "Type": "Integer",
+    "PayloadField": "GameMode",
+    "SuggestedValue": 0,
+    "DisplayName": "Klondike Games Played [GameMode]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "GamePlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameMode\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamePlayed\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GameMode\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C1-exact/root-event",
+    "OracleMatch": "root-event+dimension-count"
+   },
+   "GamePlayed.GameMode.1": {
+    "Type": "Integer",
+    "PayloadField": "GameMode",
+    "SuggestedValue": 1,
+    "DisplayName": "Spider Games Played [GameMode]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "GamePlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameMode\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamePlayed\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GameMode\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C1-exact/root-event",
+    "OracleMatch": "root-event+dimension-count"
+   },
+   "GamePlayed.GameMode.2": {
+    "Type": "Integer",
+    "PayloadField": "GameMode",
+    "SuggestedValue": 2,
+    "DisplayName": "Freecell Games Played [GameMode]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "GamePlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameMode\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamePlayed\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GameMode\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C1-exact/root-event",
+    "OracleMatch": "root-event+dimension-count"
+   },
+   "GamePlayed.GameMode.3": {
+    "Type": "Integer",
+    "PayloadField": "GameMode",
+    "SuggestedValue": 3,
+    "DisplayName": "Pyramid Games Played [GameMode]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "GamePlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameMode\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamePlayed\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GameMode\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C1-exact/root-event",
+    "OracleMatch": "root-event+dimension-count"
+   },
+   "GamePlayed.GameMode.4": {
+    "Type": "Integer",
+    "PayloadField": "GameMode",
+    "SuggestedValue": 4,
+    "DisplayName": "TriPeaks Games Played [GameMode]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "GamePlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameMode\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamePlayed\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GameMode\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C1-exact/root-event",
+    "OracleMatch": "root-event+dimension-count"
+   },
+   "GamesWon.GameMode.5.Variant.0": {
+    "Type": "Integer",
+    "PayloadField": "GameMode",
+    "SuggestedValue": 5,
+    "DisplayName": "Lifetime Challenges Completed [GameMode]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "GameWon"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameMode\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GameWon\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GameMode\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C2-token/exact-field",
+    "OracleMatch": "token-subset-event+dimension-count"
+   },
+   "GoldBadgesEarned": {
+    "Type": "Integer",
+    "PayloadField": "Gold",
+    "SuggestedValue": "",
+    "DisplayName": "Gold Daily Challenge Badge Earned [Gold]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "BadgeEarned"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Gold\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BadgeEarned\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Gold\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "Source": "ProvenSchema",
+    "OracleConfidence": "C3-weak-oracle",
+    "OracleMatch": "token-subset-event"
+   },
+   "SilverBadgesEarned": {
+    "Type": "Integer",
+    "PayloadField": "Silver",
+    "SuggestedValue": "",
+    "DisplayName": "Silver Daily Challenge Badges Earned [Silver]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "BadgeEarned"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Silver\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BadgeEarned\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Silver\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "Source": "ProvenSchema",
+    "OracleConfidence": "C3-weak-oracle",
+    "OracleMatch": "token-subset-event"
+   },
+   "StarClubTotalStars": {
+    "Type": "Integer",
+    "PayloadField": "Count",
+    "SuggestedValue": "",
+    "DisplayName": "Number of Star Club Stars Earned [Count]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "CompletedStarClubPack"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CompletedStarClubPack\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C4-ambiguous/weak",
+    "OracleMatch": "token-subset-event"
+   },
+   "GamesWon.GameMode.5.Variant.0 [Variant]": {
+    "Type": "Integer",
+    "PayloadField": "GameMode",
+    "SuggestedValue": 0,
+    "DisplayName": "Lifetime Challenges Completed [GameMode]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "GameWon"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameMode\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GameWon\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GameMode\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C2-token/exact-field",
+    "OracleMatch": "token-subset-event+dimension-count"
+   }
+  },
+  "StatTemplate": "{\"ver\":\"4.0\",\"name\":\"REPLACEEVENTNAME\",\"time\":\"REPLACETIME\",\"iKey\":\"o:0890af88a9ed4cc886a14f5e174a2827\",\"ext\":{\"utc\":{\"shellId\":1,\"eventFlags\":1,\"pgName\":\"XBOX\",\"flags\":1,\"epoch\":\"1\",\"seq\":REPLACESEQ},\"privacy\":{\"isRequired\":false},\"metadata\":REPLACEMETADATA,\"os\":{\"bootId\":1,\"name\":\"Windows\",\"ver\":\"1\",\"expId\":\"1\"},\"app\":{\"id\":\"U:Microsoft.MicrosoftSolitaireCollection_4.23.7100.0_x64__8wekyb3d8bbwe!App\",\"ver\":\"4.23.7100.0_x64_!2025/07/11:01:04:47!0!solitaire.exe\",\"is1P\":1,\"asId\":1},\"device\":{\"localId\":\"s:5F885A49-7DE3-47FE-8CFD-B9E228D065FE\",\"deviceClass\":\"Windows.Desktop\"},\"protocol\":{\"devMake\":\"1\",\"devModel\":\"1\",\"ticketKeys\":[\"1\",\"1\"]},\"user\":{\"localId\":\"m:1111111111111111\"},\"loc\":{\"tz\":\"00:00\"}},\"data\":REPLACEDATA}",
+  "OracleSchema": true,
+  "ManifestSchema": false,
+  "ManifestSource": "RecipeJoinOracle"
+ }
+}

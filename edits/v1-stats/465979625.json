@@ -1,0 +1,65 @@
+{
+ "titleId": "465979625",
+ "revision": 20,
+ "stats": {
+  "TitleName": "UFC\u00ae 4",
+  "ServiceConfigId": "30fc0100-65ae-4183-99d9-9e2e1bc648e9",
+  "StatsMode": "EventBased",
+  "Stats": {
+   "RoundsCompleted.GameplayModeId.1.ExitStatusId.2": {
+    "Type": "Integer",
+    "PayloadField": "GameplayModeId",
+    "SuggestedValue": 1,
+    "DisplayName": "Online World Championships Wins [GameplayModeId]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "RoundsCompleted"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameplayModeId\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RoundsCompleted\",\"serviceConfigId\":\"30fc0100-65ae-4183-99d9-9e2e1bc648e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":465979625,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GameplayModeId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-count"
+   },
+   "RoundsCompleted.GameplayModeId.1.ExitStatusId.2 [ExitStatusId]": {
+    "Type": "Integer",
+    "PayloadField": "ExitStatusId",
+    "SuggestedValue": 2,
+    "DisplayName": "Online World Championships Wins [ExitStatusId]",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "RoundsCompleted"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ExitStatusId\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RoundsCompleted\",\"serviceConfigId\":\"30fc0100-65ae-4183-99d9-9e2e1bc648e9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":465979625,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ExitStatusId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-count"
+   }
+  },
+  "StatTemplate": "{\"ver\":\"4.0\",\"name\":\"REPLACEEVENTNAME\",\"time\":\"REPLACETIME\",\"iKey\":\"o:0890af88a9ed4cc886a14f5e174a2827\",\"ext\":{\"utc\":{\"shellId\":1,\"eventFlags\":514,\"pgName\":\"XBOX\",\"flags\":1,\"epoch\":\"1\",\"seq\":REPLACESEQ},\"privacy\":{\"dataType\":33554432,\"isRequired\":false},\"metadata\":REPLACEMETADATA,\"os\":{\"bootId\":1,\"name\":\"Windows\",\"ver\":\"1\",\"expId\":\"1\"},\"app\":{\"id\":\"U:ElectronicArtsMobile.UFCX_q5ha1ztykcgvj!Game\",\"ver\":\"1\",\"is1P\":2,\"asId\":1},\"device\":{\"localId\":\"s:REPLACESESSIONGUID\",\"deviceClass\":\"Windows.Desktop\"},\"protocol\":{\"devMake\":\"1\",\"devModel\":\"1\",\"ticketKeys\":[\"1\"]},\"user\":{\"localId\":\"m:REPLACEXUID\"},\"loc\":{\"tz\":\"00:00\"}},\"data\":REPLACEDATA}",
+  "OracleSchema": true,
+  "ManifestSchema": false,
+  "ManifestSource": "RecipeJoinOracle"
+ }
+}
