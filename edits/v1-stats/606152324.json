@@ -1,0 +1,285 @@
+{
+ "titleId": "606152324",
+ "revision": 3,
+ "template": "{\n  \"ver\": \"4.0\",\n  \"name\": \"Microsoft.XboxLive.T606152324.REPLACEEVENTNAME\",\n  \"time\": \"REPLACETIME\",\n  \"iKey\": \"o:0890af88a9ed4cc886a14f5e174a2827\",\n  \"ext\": {\n    \"utc\": {\n      \"shellId\": 1,\n      \"eventFlags\": 514,\n      \"pgName\": \"XBOX\",\n      \"flags\": 1,\n      \"epoch\": \"1\",\n      \"seq\": REPLACESEQ\n    },\n    \"privacy\": {\n      \"isRequired\": false\n    },\n    \"metadata\": REPLACEMETADATA,\n    \"os\": {\n      \"bootId\": 1,\n      \"name\": \"Windows\",\n      \"ver\": \"1\",\n      \"expId\": \"1\"\n    },\n    \"app\": {\n      \"id\": \"U:CDPROJEKTSA.GwentTheWitcherCardGame_0xkrdv0gjmk28!App\",\n      \"ver\": \"1\",\n      \"is1P\": 0,\n      \"asId\": 1\n    },\n    \"device\": {\n      \"localId\": \"s:11111111-1111-1111-1111-111111111111\",\n      \"deviceClass\": \"Windows.Xbox\"\n    },\n    \"protocol\": {\n      \"devMake\": \"1\",\n      \"devModel\": \"1\",\n      \"ticketKeys\": [\n        \"1\"\n      ]\n    },\n    \"user\": {\n      \"localId\": \"w:11111111-1111-1111-1111-111111111111\"\n    },\n    \"loc\": {\n      \"tz\": \"00:00\"\n    }\n  },\n  \"data\": REPLACEDATA\n}\n",
+ "stats": {
+  "TitleName": "GWENT: The Witcher Card Game",
+  "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+  "StatsMode": "EventBased",
+  "Stats": {
+   "ArenaMatchesPlayed": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Matches Played in Arena Mode [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "ArenaMatchesPlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ArenaMatchesPlayed\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-producer-stat/root+Value"
+   },
+   "CardsCrafted": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Cards Crafted [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "CardsCrafted"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CardsCrafted\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-producer-stat/root+Value"
+   },
+   "KegsSmashed": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Kegs Smashed [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "KegsSmashed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KegsSmashed\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-producer-stat/root+Value"
+   },
+   "MatchPlayed.FactionId.Monsters": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Multiplayer Matches Played as Monsters [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "MatchPlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FactionId\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MatchPlayed\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FactionId\":\"Monsters\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "MatchPlayed.FactionId.Nilfgaard": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Multiplayer Matches Played as Nilfgaard [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "MatchPlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FactionId\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MatchPlayed\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FactionId\":\"Nilfgaard\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "MatchPlayed.FactionId.NorthernRealms": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Multiplayer Matches Played as Northern Realms [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "MatchPlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FactionId\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MatchPlayed\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FactionId\":\"NorthernRealms\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "MatchPlayed.FactionId.Scoiatael": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Multiplayer Matches Played as Scoia\u2019tael [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "MatchPlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FactionId\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MatchPlayed\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FactionId\":\"Scoiatael\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "MatchPlayed.FactionId.Skellige": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Multiplayer Matches Played as Skellige [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "MatchPlayed"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FactionId\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MatchPlayed\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FactionId\":\"Skellige\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "TotalCurrencyAcquired.Type.Gold": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Ore Collected [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "TotalCurrencyAcquired"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalCurrencyAcquired\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":\"Gold\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   },
+   "TotalCurrencyAcquired.Type.Scraps": {
+    "Type": "Integer",
+    "TitleId": "606152324",
+    "ServiceConfigId": "8ab00100-4272-4e9d-9753-467624212684",
+    "DisplayName": "Scraps Collected [Value]",
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "TotalCurrencyAcquired"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalCurrencyAcquired\",\"serviceConfigId\":\"8ab00100-4272-4e9d-9753-467624212684\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":606152324,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":\"Scraps\"},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "OracleConfidence": "C3-inferred-pattern",
+    "OracleMatch": "pattern-root+dimension-static+Value"
+   }
+  },
+  "OracleSchema": true,
+  "ManifestSchema": false,
+  "ManifestSource": "RecipeJoinOracle"
+ }
+}
