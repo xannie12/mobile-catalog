@@ -15,40 +15,43 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"SkyshardsFound\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TamerielSkyshardHunter\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SkyshardsFound\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TamerielSkyshardHunter\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "WEAK: achievement event carrying SkyshardsFound",
-    "PayloadField": "SkyshardsFound",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Number of Dark Anchors Closed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1285166951.EXPDAAnchorDestroyAll"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Number of Dark Anchors Closed"
      },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"EXPDAAnchorDestroyAll\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{},\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
-     },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Number of Dark Anchors Closed\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "WEAK: achievement event, zero-field; 1 event = +1 (no value field)"
+    "Confidence": "WEAK: achievement event, zero-field; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Tel Var Stones Gained": {
     "Request1": {
@@ -77,7 +80,7 @@
    },
    "AVAKills": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Alliance VS Alliance Kills [Value]",
     "Request1": {
@@ -89,16 +92,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AVAKills\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AVAKills\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "BattlegroundMatchWon": {
     "Type": "Integer",
@@ -128,7 +131,7 @@
    },
    "HoursPlayed": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Hours Played [Value]",
     "Request1": {
@@ -140,20 +143,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HoursPlayed\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HoursPlayed\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "NumDarkAnchorsClosed": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Number of Dark Anchors Closed [Value]",
     "Request1": {
@@ -165,20 +168,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NumDarkAnchorsClosed\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NumDarkAnchorsClosed\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "NumSkyshardsFound": {
     "Type": "Integer",
-    "PayloadField": "SkyshardsFound",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Number of Skyshards Found [SkyshardsFound]",
     "Request1": {
@@ -190,16 +193,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"SkyshardsFound\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TamerielSkyshardHunter\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SkyshardsFound\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TamerielSkyshardHunter\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "exact-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TelVarStonesGained": {
     "Type": "Integer",
@@ -229,7 +232,7 @@
    },
    "VeteranDungeonsCompleted": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Veteran Dungeons Completed [Value]",
     "Request1": {
@@ -241,16 +244,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VeteranDungeonsCompleted\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VeteranDungeonsCompleted\",\"serviceConfigId\":\"dd7a0100-915c-4cc6-935b-f67e4c9a1767\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1285166951,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    }
   },
   "StatsMode": "EventBased",

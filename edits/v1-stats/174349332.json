@@ -8,53 +8,53 @@
   "Stats": {
    "CaravanMode2": {
     "Type": "Integer",
-    "PayloadField": "CaravanModeA",
+    "PayloadField": "CaravanModeB",
     "SuggestedValue": "",
     "DisplayName": "CARAVAN MODE [CaravanModeA]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CaravanModeA"
+      "Replacement": "CaravanModeB"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CaravanModeA\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"CaravanModeB\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CaravanModeA\",\"serviceConfigId\":\"854b0100-c32e-4952-b012-86180a645c14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":174349332,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CaravanModeA\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CaravanModeB\",\"serviceConfigId\":\"854b0100-c32e-4952-b012-86180a645c14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":174349332,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"CaravanModeB\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "HighScoreMode2": {
     "Type": "Integer",
-    "PayloadField": "ScoreA",
+    "PayloadField": "HIScoreModeA",
     "SuggestedValue": "",
     "DisplayName": "HI SCORE MODE [ScoreA]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ScoreA"
+      "Replacement": "HIScoreModeA"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ScoreA\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"HIScoreModeA\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ScoreA\",\"serviceConfigId\":\"854b0100-c32e-4952-b012-86180a645c14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":174349332,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScoreA\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HIScoreModeA\",\"serviceConfigId\":\"854b0100-c32e-4952-b012-86180a645c14\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":174349332,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"HIScoreModeA\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "OriginalMode2": {
     "Type": "Integer",

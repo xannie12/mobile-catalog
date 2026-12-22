@@ -8,7 +8,7 @@
   "Stats": {
    "TotalPlayerSharedVideosViewed": {
     "Type": "Integer",
-    "PayloadField": "NumPlayers",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Autodance views received [NumPlayers]",
     "Request1": {
@@ -20,41 +20,42 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumPlayers\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MapCompleted\",\"serviceConfigId\":\"79720100-5f32-4077-b6e3-1dda429bb14d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1117499725,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumPlayers\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MapCompleted\",\"serviceConfigId\":\"79720100-5f32-4077-b6e3-1dda429bb14d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1117499725,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalStarsEarned": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "TotalStars",
     "SuggestedValue": "",
     "DisplayName": "Stars earned [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "TotalStarsEarned"
+      "Replacement": "MapCompleted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"TotalStars\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalStarsEarned\",\"serviceConfigId\":\"79720100-5f32-4077-b6e3-1dda429bb14d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1117499725,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MapCompleted\",\"serviceConfigId\":\"79720100-5f32-4077-b6e3-1dda429bb14d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1117499725,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalStars\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "WDFRank": {
     "Type": "Integer",

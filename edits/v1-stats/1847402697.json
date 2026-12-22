@@ -85,7 +85,7 @@
    },
    "TotalTrackLengthPlaced": {
     "Type": "Double",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Length of Track Built (meters) [Value]",
     "Request1": {
@@ -97,16 +97,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalTrackLengthPlaced\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalTrackLengthPlaced\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalTwoWheelTiltLength": {
     "Type": "Double",

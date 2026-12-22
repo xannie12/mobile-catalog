@@ -10,24 +10,25 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "NewRoomBuilt"
+      "Replacement": "PlayerBuiltRoom"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"TotalUniqueRoomsBuiltInVault\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewRoomBuilt\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalUniqueRoomsBuiltInVault\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerBuiltRoom\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block shape (credited progress 30->31); 1 event = +1 (no value field)",
-    "PayloadField": "TotalUniqueRoomsBuiltInVault",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up",
+    "Source": "ProvenSchema"
    },
    "Total Caps Collected": {
     "Request1": {
@@ -56,28 +57,28 @@
    },
    "MaxDwellersInVault": {
     "Type": "Double",
-    "PayloadField": "Value",
+    "PayloadField": "TotalThemesCraftedInVault",
     "SuggestedValue": "",
     "DisplayName": "Total Dwellers in Vault [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "MaxDwellersInVault"
+      "Replacement": "ThemeCrafted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"TotalThemesCraftedInVault\":6}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MaxDwellersInVault\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ThemeCrafted\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalThemesCraftedInVault\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "TotalCapsCollected": {
     "Type": "Double",
@@ -107,28 +108,29 @@
    },
    "TotalRoomsBuilt": {
     "Type": "Double",
-    "PayloadField": "TotalUniqueRoomsBuiltInVault",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Total Rooms Built [TotalUniqueRoomsBuiltInVault]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "NewRoomBuilt"
+      "Replacement": "PlayerBuiltRoom"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"TotalUniqueRoomsBuiltInVault\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewRoomBuilt\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalUniqueRoomsBuiltInVault\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerBuiltRoom\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007facc08d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2142027917,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up",
+    "Source": "ProvenSchema"
    }
   },
   "StatsMode": "EventBased",

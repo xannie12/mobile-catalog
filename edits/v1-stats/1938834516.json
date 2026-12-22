@@ -7,171 +7,195 @@
   "Stats": {
    "Zombies Killed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ZombieKilled"
+      "Replacement": "Zombies Killed"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ZOMBIETYPEID\":4,\"WASHEADSHOT\":4,\"WASBLOODPLAGUE\":4,\"WEAPONTYPEID\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ZombieKilled\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ZOMBIETYPEID\":1,\"WASHEADSHOT\":false,\"WASBLOODPLAGUE\":false,\"WEAPONTYPEID\":0}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Zombies Killed\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 10); 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block shape (ach 10); 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Ferals Outwitted": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "KillFeral"
+      "Replacement": "Ferals Outwitted"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillFeral\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ferals Outwitted\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 34); 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block shape (ach 34); 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Juggernauts Brought Down": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "KillJuggernaut"
+      "Replacement": "Juggernauts Brought Down"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillJuggernaut\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Juggernauts Brought Down\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 36); 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block shape (ach 36); 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Plague Hearts Destroyed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "DestroyPlagueHeart"
+      "Replacement": "Plague Hearts Destroyed"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NIGHTTIME\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DestroyPlagueHeart\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NIGHTTIME\":false}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Plague Hearts Destroyed\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 19); 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block shape (ach 19); 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Survivors Recruited": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "RecruitSurvivor"
+      "Replacement": "Survivors Recruited"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RecruitSurvivor\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Survivors Recruited\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 21); 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block shape (ach 21); 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Tragic Deaths": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CommunityMemberDied"
+      "Replacement": "Tragic Deaths"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"REASON\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CommunityMemberDied\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"REASON\":0}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Tragic Deaths\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 11); 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block shape (ach 11); 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Legacies Achieved": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "WinGame"
+      "Replacement": "Legacies Achieved"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"LEADERTYPE\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WinGame\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LEADERTYPE\":3}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Legacies Achieved\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 52); 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block shape (ach 52); 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Daybreak Victories": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "DaybreakVictory"
+      "Replacement": "Daybreak Victories"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ANYDEATHS\":4,\"ANYWALLSDESTROYED\":4,\"NUMCLEODROPSOPENED\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DaybreakVictory\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ANYDEATHS\":true,\"ANYWALLSDESTROYED\":true,\"NUMCLEODROPSOPENED\":0}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Daybreak Victories\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 87); 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block shape (ach 87); 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "CommunityMembersDied": {
     "Type": "Integer",
@@ -243,7 +267,8 @@
       "Target": "REPLACEDATA",
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DestroyPlagueHeart\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NIGHTTIME\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
-    }
+    },
+    "Source": "ProvenSchema"
    },
    "KillFeral": {
     "Type": "Integer",
@@ -266,7 +291,8 @@
       "Target": "REPLACEDATA",
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillFeral\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "Source": "ProvenSchema"
    },
    "KillJuggernaut": {
     "Type": "Integer",
@@ -289,7 +315,8 @@
       "Target": "REPLACEDATA",
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillJuggernaut\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "Source": "ProvenSchema"
    },
    "RecruitSurvivor": {
     "Type": "Integer",
@@ -312,7 +339,8 @@
       "Target": "REPLACEDATA",
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RecruitSurvivor\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1938834516\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "Source": "ProvenSchema"
    },
    "WinGame": {
     "Type": "Integer",

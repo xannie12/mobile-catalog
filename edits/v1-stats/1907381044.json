@@ -108,28 +108,28 @@
    },
    "CompletedOnlineRaces": {
     "Type": "Integer",
-    "PayloadField": "OnlineRacesCompleted",
+    "PayloadField": "RaceHoursCompleted",
     "SuggestedValue": "",
     "DisplayName": "Online Races Completed [OnlineRacesCompleted]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "MultiplayerRoundEnd"
+      "Replacement": "RaceEnd"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"OnlineRacesCompleted\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"RaceHoursCompleted\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MultiplayerRoundEnd\",\"serviceConfigId\":\"73940100-ce28-4018-8964-96c471b05334\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1907381044,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"OnlineRacesCompleted\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RaceEnd\",\"serviceConfigId\":\"73940100-ce28-4018-8964-96c471b05334\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1907381044,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"RaceHoursCompleted\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-set-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "OnlinePublicPodiumFinishes": {
     "Type": "Integer",

@@ -55,7 +55,8 @@
      }
     },
     "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-root+dimension-count"
+    "OracleMatch": "pattern-root+dimension-count",
+    "Source": "ProvenSchema"
    },
    "PlayerRevived.IsMP.1.ReviveType.0": {
     "Type": "Integer",

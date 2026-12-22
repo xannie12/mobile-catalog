@@ -29,7 +29,8 @@
      }
     },
     "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-root+dimension-count"
+    "OracleMatch": "pattern-root+dimension-count",
+    "Source": "ProvenSchema"
    },
    "EnemyDefeated.IsMP.1": {
     "Type": "Integer",

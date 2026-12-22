@@ -8,10 +8,30 @@
   "Stats": {
    "BFGKill": {
     "Type": "Integer",
-    "Source": "Hero scan",
     "TitleId": "1327376519",
     "ServiceConfigId": "5c5b0100-69c4-40bd-8971-ba0f4f1e2887",
-    "DisplayName": "BFG Kills"
+    "DisplayName": "BFG Kills",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "BFGKill"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BFGKill\",\"serviceConfigId\":\"5c5b0100-69c4-40bd-8971-ba0f4f1e2887\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1327376519,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "ExplodingBarrelKills": {
     "Type": "Integer",
@@ -69,17 +89,59 @@
    },
    "SecretFound": {
     "Type": "Integer",
-    "Source": "Hero scan",
+    "Source": "ProvenSchema",
     "TitleId": "1327376519",
     "ServiceConfigId": "5c5b0100-69c4-40bd-8971-ba0f4f1e2887",
-    "DisplayName": "Secrets Found"
+    "DisplayName": "Secrets Found",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "SecretFound"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SecretFound\",\"serviceConfigId\":\"5c5b0100-69c4-40bd-8971-ba0f4f1e2887\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1327376519,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "TotalKills": {
     "Type": "Integer",
-    "Source": "Hero scan",
+    "Source": "ProvenSchema",
     "TitleId": "1327376519",
     "ServiceConfigId": "5c5b0100-69c4-40bd-8971-ba0f4f1e2887",
-    "DisplayName": "Total Kills"
+    "DisplayName": "Total Kills",
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "TotalKills"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalKills\",\"serviceConfigId\":\"5c5b0100-69c4-40bd-8971-ba0f4f1e2887\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1327376519,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent sibling transfer"
    }
   },
   "ManifestSchema": false,

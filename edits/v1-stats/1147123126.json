@@ -8,28 +8,29 @@
   "Stats": {
    "TotalArenaLevelsCompleted": {
     "Type": "Integer",
-    "PayloadField": "Level",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Arena matches won [Level]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "LevelReached"
+      "Replacement": "ArenaLevelCompleted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Level\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LevelReached\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Level\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ArenaLevelCompleted\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up",
+    "Source": "ProvenSchema"
    },
    "TotalDamageDealtAsVillain": {
     "Type": "Integer",
@@ -83,28 +84,28 @@
    },
    "TotalKaosModeEnemyKilled": {
     "Type": "Integer",
-    "PayloadField": "KaosModeEnemyKilled",
+    "PayloadField": "Mode",
     "SuggestedValue": "",
     "DisplayName": "Kaos mode enemies defeated [KaosModeEnemyKilled]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "KaosModeEnemyKilled"
+      "Replacement": "CompletedGameplay"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"KaosModeEnemyKilled\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Mode\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KaosModeEnemyKilled\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"KaosModeEnemyKilled\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CompletedGameplay\",\"serviceConfigId\":\"40860100-8281-4d40-a482-5abe445fb5b6\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1147123126,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Mode\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "root-event+field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "TotalLootEarned": {
     "Type": "Integer",

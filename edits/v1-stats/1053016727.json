@@ -8,7 +8,7 @@
   "Stats": {
    "MonstersKilled.GuitarId.7": {
     "Type": "Integer",
-    "PayloadField": "GuitarId",
+    "PayloadField": "",
     "SuggestedValue": 7,
     "DisplayName": "Monsters Killed with The Legend [GuitarId]",
     "Request1": {
@@ -20,20 +20,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GuitarId\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FrequentEvent\",\"serviceConfigId\":\"98e00100-c223-46e0-84a2-2e693ec3c297\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1053016727,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GuitarId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FrequentEvent\",\"serviceConfigId\":\"98e00100-c223-46e0-84a2-2e693ec3c297\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1053016727,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-subset-field+dimension-count"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "PercentageLevelsCompleted": {
     "Type": "Double",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Levels Completed [Value]",
     "Request1": {
@@ -45,16 +45,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PercentageLevelsCompleted\",\"serviceConfigId\":\"98e00100-c223-46e0-84a2-2e693ec3c297\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1053016727,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PercentageLevelsCompleted\",\"serviceConfigId\":\"98e00100-c223-46e0-84a2-2e693ec3c297\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1053016727,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "PlayerRank": {
     "Type": "Integer",

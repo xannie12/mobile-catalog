@@ -8,7 +8,7 @@
   "Stats": {
    "ArmWrestlesWon": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Arm Wrestles Won [Value]",
     "Request1": {
@@ -20,16 +20,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ArmWrestlesWon\",\"serviceConfigId\":\"6b2f0100-5fb5-43ea-a46d-deee3cedf9c5\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1022228933,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ArmWrestlesWon\",\"serviceConfigId\":\"6b2f0100-5fb5-43ea-a46d-deee3cedf9c5\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1022228933,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "LearnedCombatSkill": {
     "Type": "Integer",

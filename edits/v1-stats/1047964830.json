@@ -13,12 +13,12 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Max\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MatchCompleted\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MatchCompleted\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "Request2": {
@@ -74,9 +74,9 @@
     },
     "SuggestedValue": 25,
     "Confidence": "static dump workflow; multi-shape test",
-    "PayloadField": "Max",
-    "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "exact-event"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "SurpriseBoxOpened": {
     "Request1": {
@@ -160,12 +160,12 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Max\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PowerUpUsed\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PowerUpUsed\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "Request2": {
@@ -221,9 +221,9 @@
     },
     "SuggestedValue": 50,
     "Confidence": "static dump workflow; multi-shape test",
-    "PayloadField": "Max",
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "normalized-event"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "BingoCornerCalled": {
     "Request1": {
@@ -235,12 +235,12 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Max\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CallBingoCorners\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CallBingoCorners\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "Request2": {
@@ -296,9 +296,9 @@
     },
     "SuggestedValue": 20,
     "Confidence": "static dump workflow; multi-shape test",
-    "PayloadField": "Max",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-set-event"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "CellDaubed": {
     "Request1": {
@@ -310,12 +310,12 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Max\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DaubCells\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DaubCells\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "Request2": {
@@ -371,26 +371,26 @@
     },
     "SuggestedValue": 500,
     "Confidence": "static dump workflow; multi-shape test",
-    "PayloadField": "Max",
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-set-event"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "PowerBingoCalled": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "PowerBingo"
+      "Replacement": "CallBingoCorners"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Max\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Max\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PowerBingo\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CallBingoCorners\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Max\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "Request2": {
@@ -447,8 +447,8 @@
     "SuggestedValue": 30,
     "Confidence": "static dump workflow; multi-shape test",
     "PayloadField": "Max",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "PowerMeterChargedWithin10Seconds": {
     "Request1": {
@@ -532,12 +532,12 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Max\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CoinSpent\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CoinSpent\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "Request2": {
@@ -593,9 +593,9 @@
     },
     "SuggestedValue": 1000,
     "Confidence": "static dump workflow; multi-shape test",
-    "PayloadField": "Max",
-    "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "exact-event"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Currency_Xp": {
     "Request1": {
@@ -667,7 +667,8 @@
      }
     },
     "SuggestedValue": 1386,
-    "Confidence": "static dump workflow; multi-shape test"
+    "Confidence": "static dump workflow; multi-shape test",
+    "Source": "ProvenSchema"
    },
    "Completed_Collection_Count": {
     "Request1": {
@@ -895,12 +896,12 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Max\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TravelPattern\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Max\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TravelPattern\",\"serviceConfigId\":\"06430100-7c3e-4160-b1d1-68ab3e76ac9e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1047964830,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "Request2": {
@@ -956,9 +957,9 @@
     },
     "SuggestedValue": 1,
     "Confidence": "static dump workflow; multi-shape test",
-    "PayloadField": "Max",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Had5BallThatCouldNotBeDaubed": {
     "Request1": {

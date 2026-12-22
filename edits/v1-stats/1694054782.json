@@ -15,7 +15,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "LinkToHub"
+      "Replacement": "TrackSpecialistModUsed"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -25,11 +25,11 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LinkToHub\",\"serviceConfigId\":\"417d0100-b230-41cf-975d-3eaa64f9397e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1694054782,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumCredits\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TrackSpecialistModUsed\",\"serviceConfigId\":\"417d0100-b230-41cf-975d-3eaa64f9397e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1694054782,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumCredits\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "CreditsSpent": {
     "Type": "Integer",
@@ -40,7 +40,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "LinkToHub"
+      "Replacement": "TrackSpecialistModUsed"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -50,11 +50,11 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LinkToHub\",\"serviceConfigId\":\"417d0100-b230-41cf-975d-3eaa64f9397e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1694054782,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumCredits\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TrackSpecialistModUsed\",\"serviceConfigId\":\"417d0100-b230-41cf-975d-3eaa64f9397e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1694054782,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumCredits\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "UserLevel": {
     "Type": "Integer",
@@ -65,7 +65,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "LinkToHub"
+      "Replacement": "TrackSpecialistModUsed"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -75,11 +75,11 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LinkToHub\",\"serviceConfigId\":\"417d0100-b230-41cf-975d-3eaa64f9397e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1694054782,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"UserLevel\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TrackSpecialistModUsed\",\"serviceConfigId\":\"417d0100-b230-41cf-975d-3eaa64f9397e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1694054782,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"UserLevel\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "exact-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    }
   },
   "StatTemplate": "{\"ver\":\"4.0\",\"name\":\"REPLACEEVENTNAME\",\"time\":\"REPLACETIME\",\"iKey\":\"o:0890af88a9ed4cc886a14f5e174a2827\",\"ext\":{\"utc\":{\"shellId\":1,\"eventFlags\":1,\"pgName\":\"XBOX\",\"flags\":1,\"epoch\":\"1\",\"seq\":REPLACESEQ},\"privacy\":{\"isRequired\":false},\"metadata\":REPLACEMETADATA,\"os\":{\"bootId\":1,\"name\":\"Windows\",\"ver\":\"1\",\"expId\":\"1\"},\"app\":{\"id\":\"U:Microsoft.MonumentBaseGame_8wekyb3d8bbwe!ReleaseFinal\",\"ver\":\"1\",\"is1P\":1,\"asId\":1},\"device\":{\"localId\":\"s:11111111-1111-1111-1111-111111111111\",\"deviceClass\":\"Windows.Desktop\"},\"protocol\":{\"devMake\":\"1\",\"devModel\":\"1\",\"ticketKeys\":[\"1\"]},\"user\":{\"localId\":\"m:11111111111111111\"},\"loc\":{\"tz\":\"00:00\"}},\"data\":REPLACEDATA}",

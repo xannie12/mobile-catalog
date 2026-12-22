@@ -79,7 +79,8 @@
      }
     },
     "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-root+dimension-count"
+    "OracleMatch": "pattern-root+dimension-count",
+    "Source": "ProvenSchema"
    },
    "HighestVehicleLevel": {
     "Type": "Integer",

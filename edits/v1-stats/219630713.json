@@ -54,7 +54,8 @@
      }
     },
     "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "root-event+dimension-count"
+    "OracleMatch": "root-event+dimension-count",
+    "Source": "ProvenSchema"
    },
    "PlatformStatsImpulse.Impulse.SpartanKill": {
     "Type": "String",
@@ -79,7 +80,8 @@
      }
     },
     "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "root-event+dimension-count"
+    "OracleMatch": "root-event+dimension-count",
+    "Source": "ProvenSchema"
    },
    "MultiplayerGameComplete.IsMatchmaking.1.Won.1 [Won]": {
     "Type": "Integer",

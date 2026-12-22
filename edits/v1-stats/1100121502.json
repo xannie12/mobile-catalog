@@ -33,7 +33,7 @@
    },
    "Headshot-Amount": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Headshots [Value]",
     "Request1": {
@@ -45,16 +45,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Headshot-Amount\",\"serviceConfigId\":\"88940100-b0a6-495b-9f60-d06b4192859e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1100121502,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Headshot-Amount\",\"serviceConfigId\":\"88940100-b0a6-495b-9f60-d06b4192859e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1100121502,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Kills.AwarenessLevel.InCombat": {
     "Type": "String",
@@ -108,7 +108,7 @@
    },
    "Killstreak-Highest": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Highest Killstreak [Value]",
     "Request1": {
@@ -120,16 +120,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Killstreak-Highest\",\"serviceConfigId\":\"88940100-b0a6-495b-9f60-d06b4192859e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1100121502,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Killstreak-Highest\",\"serviceConfigId\":\"88940100-b0a6-495b-9f60-d06b4192859e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1100121502,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "NPCAlerted": {
     "Type": "Integer",
@@ -185,7 +185,7 @@
    },
    "TotalStars": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Trials Stars [Value]",
     "Request1": {
@@ -197,16 +197,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalStars\",\"serviceConfigId\":\"88940100-b0a6-495b-9f60-d06b4192859e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1100121502,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalStars\",\"serviceConfigId\":\"88940100-b0a6-495b-9f60-d06b4192859e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1100121502,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "DunwallTrial.TrialName.GlobalNormalPlusExpert.ExpertMode.0 [ExpertMode]": {
     "Type": "Integer",

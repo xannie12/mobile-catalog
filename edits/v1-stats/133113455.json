@@ -9,28 +9,28 @@
   "Stats": {
    "percentDustBags": {
     "Type": "Integer",
-    "PayloadField": "Count",
+    "PayloadField": "Percent",
     "SuggestedValue": "",
     "DisplayName": "Percent of Dust Bags [Count]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "AllDustBags"
+      "Replacement": "AllPagesCollected"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Count\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Percent\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AllDustBags\",\"serviceConfigId\":\"64750100-1443-41de-84b8-7cd907ef266f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":133113455,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Count\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AllPagesCollected\",\"serviceConfigId\":\"64750100-1443-41de-84b8-7cd907ef266f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":133113455,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Percent\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-overlap-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "percentVoodooPowers": {
     "Type": "Integer",

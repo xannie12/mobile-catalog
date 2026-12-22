@@ -8,7 +8,7 @@
   "Stats": {
    "HasAchievedPlayerLevel": {
     "Type": "Integer",
-    "PayloadField": "NumPlayers",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Just Dance level [NumPlayers]",
     "Request1": {
@@ -20,20 +20,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumPlayers\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MapCompleted\",\"serviceConfigId\":\"a5c60100-9858-47d7-86de-8fa33bc9fd06\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1003093254,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumPlayers\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MapCompleted\",\"serviceConfigId\":\"a5c60100-9858-47d7-86de-8fa33bc9fd06\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1003093254,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "NbDifferentScoreChallengesBeaten": {
     "Type": "Integer",
-    "PayloadField": "ScoreChallengeBeaten",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Challengers beaten [ScoreChallengeBeaten]",
     "Request1": {
@@ -45,20 +45,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ScoreChallengeBeaten\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MapCompleted\",\"serviceConfigId\":\"a5c60100-9858-47d7-86de-8fa33bc9fd06\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1003093254,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScoreChallengeBeaten\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MapCompleted\",\"serviceConfigId\":\"a5c60100-9858-47d7-86de-8fa33bc9fd06\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1003093254,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalNumberOfAutoDanceVideosViewed": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Autodance views received [Value]",
     "Request1": {
@@ -70,16 +70,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalNumberOfAutoDanceVideosViewed\",\"serviceConfigId\":\"a5c60100-9858-47d7-86de-8fa33bc9fd06\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1003093254,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalNumberOfAutoDanceVideosViewed\",\"serviceConfigId\":\"a5c60100-9858-47d7-86de-8fa33bc9fd06\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1003093254,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalStarsEarned": {
     "Type": "Integer",

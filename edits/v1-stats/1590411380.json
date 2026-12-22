@@ -8,28 +8,29 @@
   "Stats": {
    "EnemyDefeats": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "PlayerWeaponId",
     "SuggestedValue": "",
     "DisplayName": "Total Enemies Killed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "EnemyDefeats"
+      "Replacement": "EnemyDefeated"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"PlayerWeaponId\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeats\",\"serviceConfigId\":\"286f0100-6f0e-466d-a793-f6455ecbc074\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1590411380,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeated\",\"serviceConfigId\":\"286f0100-6f0e-466d-a793-f6455ecbc074\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1590411380,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"PlayerWeaponId\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "EnemyDefeats.WeakPoint.1": {
     "Type": "Integer",
@@ -54,7 +55,8 @@
      }
     },
     "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-root+dimension-count"
+    "OracleMatch": "pattern-root+dimension-count",
+    "Source": "ProvenSchema"
    },
    "ItemsAcquired.ItemType.9": {
     "Type": "Integer",
@@ -83,28 +85,29 @@
    },
    "ItemsCrafted": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "ItemID",
     "SuggestedValue": "",
     "DisplayName": "Number Of Items Crafted [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ItemsCrafted"
+      "Replacement": "ItemCrafted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"ItemID\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItemsCrafted\",\"serviceConfigId\":\"286f0100-6f0e-466d-a793-f6455ecbc074\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1590411380,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItemCrafted\",\"serviceConfigId\":\"286f0100-6f0e-466d-a793-f6455ecbc074\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1590411380,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ItemID\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "PlayerExperience": {
     "Type": "Integer",

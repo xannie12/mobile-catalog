@@ -40,21 +40,21 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "TotalChallengeRoomScore"
+      "Replacement": "TotemTotalChallengeRoomScore"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Score\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Score\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalChallengeRoomScore\",\"serviceConfigId\":\"f17a0100-3841-40d4-a04f-954863cfc8b0\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1674561712,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Score\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotemTotalChallengeRoomScore\",\"serviceConfigId\":\"f17a0100-3841-40d4-a04f-954863cfc8b0\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1674561712,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Score\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "exact-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "TotalLevelScore": {
     "Type": "Integer",

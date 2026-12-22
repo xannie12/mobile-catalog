@@ -8,7 +8,7 @@
   "Stats": {
    "OnlineRaceWon": {
     "Type": "Integer",
-    "PayloadField": "",
+    "PayloadField": "OnlineRaceWon",
     "SuggestedValue": "",
     "DisplayName": "Online Race Wins [count-of-event]",
     "Request1": {
@@ -20,20 +20,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"OnlineRaceWon\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"E_ACHIEVEMENT_COMPLETE_ONLINE_RACE\",\"serviceConfigId\":\"03b10100-b308-4be9-b402-0d2c3dd7389b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1037514907,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"E_ACHIEVEMENT_COMPLETE_ONLINE_RACE\",\"serviceConfigId\":\"03b10100-b308-4be9-b402-0d2c3dd7389b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1037514907,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"OnlineRaceWon\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-overlap-event+count-of-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "field=OnlineRaceWon"
    },
    "RacesWon": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Offline Race Wins [Value]",
     "Request1": {
@@ -45,16 +45,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacesWon\",\"serviceConfigId\":\"03b10100-b308-4be9-b402-0d2c3dd7389b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1037514907,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacesWon\",\"serviceConfigId\":\"03b10100-b308-4be9-b402-0d2c3dd7389b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1037514907,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Takedown": {
     "Type": "Integer",

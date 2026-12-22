@@ -7,24 +7,27 @@
   "Stats": {
    "Collector Tier": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTFM7",
-      "Replacement": "Microsoft.XboxLive.T1999574456.CarCollectionScore"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Collector Tier"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CarCollectionScore\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000772f15b8\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1999574456\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ChallengeSet0\":-1,\"ChallengeSet1\":-1,\"ChallengeSet2\":-1,\"ChallengeSet3\":-1,\"ChallengeSet4\":-1,\"ChallengeSet5\":-1,\"ChallengeSet6\":-1,\"ChallengeSet7\":-1,\"ChallengeSet8\":-1,\"ChallengeSet9\":-1,\"CollectionTier\":REPLACEVALUE,\"NumCarsOwned\":100,\"Score\":50}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collector Tier\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000772f15b8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1999574456,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "FM7 block shape (ach 364), event Microsoft.XboxLive.T1999574456.CarCollectionScore"
+    "Confidence": "FM7 block shape (ach 364), event Microsoft.XboxLive.T1999574456.CarCollectionScore",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Driver Level": {
     "Request1": {
@@ -61,19 +64,19 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumCarsOwned\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CarCollectionScore\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000772f15b8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1999574456,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCarsOwned\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CarCollectionScore\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000772f15b8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1999574456,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "SuggestedValue": 100,
     "Confidence": "FM7 block shape (ach 364), event Microsoft.XboxLive.T1999574456.CarCollectionScore",
-    "PayloadField": "NumCarsOwned",
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-set-field"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "CollectionTier": {
     "Type": "Integer",

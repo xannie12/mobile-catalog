@@ -7,92 +7,77 @@
   "Stats": {
    "Multiplayer Matches Won": {
     "Request1": {
-     "EventReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTNAME",
-      "Replacement": "MultiplayerRoundEnd"
-     },
-     "MetaDataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"LeaderId\":4}}}}},\"policies\":0}"
-     },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MultiplayerRoundEnd\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1667928394\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LeaderId\":1},\"measurements\":{}}}"
-     }
-    },
-    "SuggestedValue": 1,
-    "Confidence": "WEAK: block shape {LeaderId}; no win field in client event; likely server-side (Waypoint TotalMatchesWon); 1 event = +1 (no value field)"
-   },
-   "Units destroyed with Leader Powers": {
-    "Request1": {
-     "EventReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTNAME",
-      "Replacement": "MultiplayerUnitKilledWithPower"
-     },
-     "MetaDataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"LeaderPowerId\":4}}}}},\"policies\":0}"
-     },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MultiplayerUnitKilledWithPower\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1667928394\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LeaderPowerId\":REPLACEVALUE},\"measurements\":{}}}"
-     }
-    },
-    "SuggestedValue": 1,
-    "Confidence": "exe table: MultiplayerUnitKilledWithPower{LeaderPowerId}; never sent; built on MultiplayerUnitKilled envelope"
-   },
-   "Blitz Matches Won": {
-    "Request1": {
-     "EventReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTNAME",
-      "Replacement": "BlitzMatchEnd"
-     },
-     "MetaDataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"IsFirefight\":4,\"IsTutorial\":4,\"IsWin\":4,\"LeaderId\":4,\"Score\":4}}}}},\"policies\":0}"
-     },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlitzMatchEnd\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1667928394\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"IsFirefight\":0,\"IsTutorial\":0,\"IsWin\":REPLACEVALUE,\"LeaderId\":1,\"Score\":1},\"measurements\":{}}}"
-     }
-    },
-    "SuggestedValue": 1,
-    "Confidence": "block shape (ach 62)"
-   },
-   "Blitz Cards Played": {
-    "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "BlitzPlayCard"
+      "Replacement": "Multiplayer Matches Won"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CardId\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlitzPlayCard\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CardId\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Multiplayer Matches Won\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (ach 63); 1 event = 1 card; 1 event = +1 (no value field)",
-    "PayloadField": "CardId",
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-set-event"
+    "Confidence": "WEAK: block shape {LeaderId}; no win field in client event; likely server-side (Waypoint TotalMatchesWon); 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
-   "Highest Blitz Firefight wave reached": {
+   "Units destroyed with Leader Powers": {
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Units destroyed with Leader Powers"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Units destroyed with Leader Powers\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "SuggestedValue": 1,
+    "Confidence": "exe table: MultiplayerUnitKilledWithPower{LeaderPowerId}; never sent; built on MultiplayerUnitKilled envelope",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
+   },
+   "Blitz Matches Won": {
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Blitz Matches Won"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Blitz Matches Won\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "SuggestedValue": 1,
+    "Confidence": "block shape (ach 62)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
+   },
+   "Blitz Cards Played": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
@@ -102,19 +87,43 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Wave\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumPlayers\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FirefightMatchEnd\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Wave\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FirefightMatchEnd\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumPlayers\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "SuggestedValue": 1,
+    "Confidence": "block shape (ach 63); 1 event = 1 card; 1 event = +1 (no value field)",
+    "PayloadField": "NumPlayers",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
+   },
+   "Highest Blitz Firefight wave reached": {
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "BlitzFirefightWaveCompleted"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"WaveNumber\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlitzFirefightWaveCompleted\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"WaveNumber\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 25,
     "Confidence": "block shape (ach 7)",
-    "PayloadField": "Wave",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "PayloadField": "WaveNumber",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "BlitzCardPlayedCount": {
     "Type": "Integer",
@@ -144,28 +153,29 @@
    },
    "BlitzHighestWaveCompleted": {
     "Type": "Integer",
-    "PayloadField": "Wave",
+    "PayloadField": "WaveNumber",
     "SuggestedValue": "",
     "DisplayName": "Highest Blitz Firefight wave reached [Wave]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "FirefightMatchEnd"
+      "Replacement": "BlitzFirefightWaveCompleted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Wave\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"WaveNumber\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FirefightMatchEnd\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Wave\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlitzFirefightWaveCompleted\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"WaveNumber\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up",
+    "Source": "ProvenSchema"
    },
    "BlitzMatchCompleteCount.IsWin.1": {
     "Type": "Integer",
@@ -190,11 +200,12 @@
      }
     },
     "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-subset-field+dimension-count"
+    "OracleMatch": "token-subset-field+dimension-count",
+    "Source": "ProvenSchema"
    },
    "MPUnitKilledWithPowerCount": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Units destroyed with Leader Powers [Value]",
     "Request1": {
@@ -206,16 +217,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MPUnitKilledWithPowerCount\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MPUnitKilledWithPowerCount\",\"serviceConfigId\":\"e7c70100-92e8-4a04-8b33-b9f8636a914a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1667928394,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "RoundsCompleted.ExitStatusId.1": {
     "Type": "Integer",

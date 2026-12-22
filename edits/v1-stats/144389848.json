@@ -7,66 +7,75 @@
   "Stats": {
    "Character Power": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "\"name\": \"REPLACETITLE\"",
-      "Replacement": "\"name\": \"Microsoft.XboxLive.T144389848.UpdateCharacterPower\""
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Character Power"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "\"metadata\": {\n            \"f\": {\n                \"baseData\": {\n                    \"f\": {\n                        \"ver\": 2\n                    }\n                }\n            },\n            \"privTags\": 33554432,\n            \"policies\": 0\n        }",
-      "Replacement": "\"metadata\": {\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"CharacterPower\":4}},\"ver\":2}}},\"privTags\":33554432,\"policies\":4}"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"data\": {\n        \"baseType\": \"Microsoft.XboxLive.InGame\",\n        \"baseData\": {\n            \"measurements\": {\n                \"PlayerSessionId\": \"{00000000-0000-0000-0000-000000000000}\",\n                \"UserId\": \"1\"\n            },\n            \"name\": \"REPLACENAME\",\n            \"playerSessionId\": \"11111111-1111-1111-1111-111111111111\",\n            \"properties\": {},\n            \"serviceConfigId\": \"bcc90100-31ff-42bd-b545-90cd089b36d8\",\n            \"titleId\": 144389848,\n            \"userId\": \"REPLACEXUID\",\n            \"ver\": 1\n        }\n    }",
-      "Replacement": "\"data\": {\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{\"CharacterPower\":REPLACEVALUE},\"name\":\"UpdateCharacterPower\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{},\"serviceConfigId\":\"bcc90100-31ff-42bd-b545-90cd089b36d8\",\"titleId\":144389848,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Character Power\",\"serviceConfigId\":\"bcc90100-31ff-42bd-b545-90cd089b36d8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":144389848,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 404,
-    "Confidence": "CAPTURE"
+    "Confidence": "CAPTURE",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Character Age (Years)": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "\"name\": \"REPLACETITLE\"",
-      "Replacement": "\"name\": \"Microsoft.XboxLive.T144389848.UpdateCharacterAgeInYears\""
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Character Age (Years)"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "\"metadata\": {\n            \"f\": {\n                \"baseData\": {\n                    \"f\": {\n                        \"ver\": 2\n                    }\n                }\n            },\n            \"privTags\": 33554432,\n            \"policies\": 0\n        }",
-      "Replacement": "\"metadata\": {\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"CharacterAgeInYears\":4}},\"ver\":2}}},\"privTags\":33554432,\"policies\":4}"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"data\": {\n        \"baseType\": \"Microsoft.XboxLive.InGame\",\n        \"baseData\": {\n            \"measurements\": {\n                \"PlayerSessionId\": \"{00000000-0000-0000-0000-000000000000}\",\n                \"UserId\": \"1\"\n            },\n            \"name\": \"REPLACENAME\",\n            \"playerSessionId\": \"11111111-1111-1111-1111-111111111111\",\n            \"properties\": {},\n            \"serviceConfigId\": \"bcc90100-31ff-42bd-b545-90cd089b36d8\",\n            \"titleId\": 144389848,\n            \"userId\": \"REPLACEXUID\",\n            \"ver\": 1\n        }\n    }",
-      "Replacement": "\"data\": {\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{\"CharacterAgeInYears\":REPLACEVALUE},\"name\":\"UpdateCharacterAgeInYears\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{},\"serviceConfigId\":\"bcc90100-31ff-42bd-b545-90cd089b36d8\",\"titleId\":144389848,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Character Age (Years)\",\"serviceConfigId\":\"bcc90100-31ff-42bd-b545-90cd089b36d8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":144389848,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 0,
-    "Confidence": "CAPTURE"
+    "Confidence": "CAPTURE",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Active Triumph Score": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "\"name\": \"REPLACETITLE\"",
-      "Replacement": "\"name\": \"Microsoft.XboxLive.T144389848.UpdateActiveTriumphScore\""
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Active Triumph Score"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "\"metadata\": {\n            \"f\": {\n                \"baseData\": {\n                    \"f\": {\n                        \"ver\": 2\n                    }\n                }\n            },\n            \"privTags\": 33554432,\n            \"policies\": 0\n        }",
-      "Replacement": "\"metadata\": {\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"ActiveTriumphScore\":4}},\"ver\":2}}},\"privTags\":33554432,\"policies\":4}"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"data\": {\n        \"baseType\": \"Microsoft.XboxLive.InGame\",\n        \"baseData\": {\n            \"measurements\": {\n                \"PlayerSessionId\": \"{00000000-0000-0000-0000-000000000000}\",\n                \"UserId\": \"1\"\n            },\n            \"name\": \"REPLACENAME\",\n            \"playerSessionId\": \"11111111-1111-1111-1111-111111111111\",\n            \"properties\": {},\n            \"serviceConfigId\": \"bcc90100-31ff-42bd-b545-90cd089b36d8\",\n            \"titleId\": 144389848,\n            \"userId\": \"REPLACEXUID\",\n            \"ver\": 1\n        }\n    }",
-      "Replacement": "\"data\": {\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{\"ActiveTriumphScore\":REPLACEVALUE},\"name\":\"UpdateActiveTriumphScore\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{},\"serviceConfigId\":\"bcc90100-31ff-42bd-b545-90cd089b36d8\",\"titleId\":144389848,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Active Triumph Score\",\"serviceConfigId\":\"bcc90100-31ff-42bd-b545-90cd089b36d8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":144389848,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 740,
-    "Confidence": "CAPTURE"
+    "Confidence": "CAPTURE",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "ActiveTriumphScore": {
     "Type": "Integer",

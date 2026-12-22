@@ -80,7 +80,7 @@
    },
    "MPPLYKILLDEATHRATIO": {
     "Type": "Double",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Kill Death Ratio in GTA Online [Value]",
     "Request1": {
@@ -92,16 +92,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MPPLYKILLDEATHRATIO\",\"serviceConfigId\":\"00000000-0000-0000-0000-000069ff73ad\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1778348973,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MPPLYKILLDEATHRATIO\",\"serviceConfigId\":\"00000000-0000-0000-0000-000069ff73ad\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1778348973,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "MPPLYTOTALEVC": {
     "Type": "String",
@@ -128,7 +128,7 @@
    },
    "NUMBERSTOLENCARS": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Number Of Cars Stolen In GTA V [Value]",
     "Request1": {
@@ -140,20 +140,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NUMBERSTOLENCARS\",\"serviceConfigId\":\"00000000-0000-0000-0000-000069ff73ad\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1778348973,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NUMBERSTOLENCARS\",\"serviceConfigId\":\"00000000-0000-0000-0000-000069ff73ad\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1778348973,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "STARSATTAINED": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Stars Attained In GTA V [Value]",
     "Request1": {
@@ -165,16 +165,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"STARSATTAINED\",\"serviceConfigId\":\"00000000-0000-0000-0000-000069ff73ad\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1778348973,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"STARSATTAINED\",\"serviceConfigId\":\"00000000-0000-0000-0000-000069ff73ad\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1778348973,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TOTALCASHEARNED": {
     "Type": "String",

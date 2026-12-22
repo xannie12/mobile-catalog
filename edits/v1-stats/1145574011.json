@@ -33,28 +33,28 @@
    },
    "MatchesWon": {
     "Type": "Integer",
-    "PayloadField": "MatchesWon",
+    "PayloadField": "Value",
     "SuggestedValue": "",
     "DisplayName": "Matches won [MatchesWon]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "PlayerMatchesWon"
+      "Replacement": "MatchesWon"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"MatchesWon\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerMatchesWon\",\"serviceConfigId\":\"387a0100-dd3f-4dd2-9471-88134448127b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1145574011,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MatchesWon\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MatchesWon\",\"serviceConfigId\":\"387a0100-dd3f-4dd2-9471-88134448127b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1145574011,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-subset-event+field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer"
    },
    "SpProgress": {
     "Type": "Double",

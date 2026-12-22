@@ -8,28 +8,28 @@
   "Stats": {
    "EnemiesKilled": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "Count",
     "SuggestedValue": "",
     "DisplayName": "Enemies Killed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "India_EnemyMultiKilled"
+      "Replacement": "EnemyKilled"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"India_EnemyMultiKilled\",\"serviceConfigId\":\"1b610100-13e5-453e-8754-c75c07e72cf8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":132590840,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyKilled\",\"serviceConfigId\":\"1b610100-13e5-453e-8754-c75c07e72cf8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":132590840,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Count\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer"
    },
    "ShinyStat": {
     "Type": "Integer",

@@ -8,82 +8,84 @@
   "Stats": {
    "FavoursCompleted": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "MoneyEarned",
     "SuggestedValue": "",
     "DisplayName": "Survivor quests completed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "FavoursCompleted"
+      "Replacement": "FavourCompleted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"MoneyEarned\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FavoursCompleted\",\"serviceConfigId\":\"d5850100-5d2f-49cb-9444-8b0d078212c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":125965001,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FavourCompleted\",\"serviceConfigId\":\"d5850100-5d2f-49cb-9444-8b0d078212c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":125965001,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MoneyEarned\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "ItemsCrafted": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "ItemID",
     "SuggestedValue": "",
     "DisplayName": "Total number of items crafted [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ItemsCrafted"
+      "Replacement": "ItemCrafted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"ItemID\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItemsCrafted\",\"serviceConfigId\":\"d5850100-5d2f-49cb-9444-8b0d078212c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":125965001,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItemCrafted\",\"serviceConfigId\":\"d5850100-5d2f-49cb-9444-8b0d078212c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":125965001,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ItemID\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "MoneyEarned": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "MoneyEarned",
     "SuggestedValue": "",
     "DisplayName": "Total money earned (Campaign) [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "MoneyEarned"
+      "Replacement": "FavourCompleted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"MoneyEarned\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MoneyEarned\",\"serviceConfigId\":\"d5850100-5d2f-49cb-9444-8b0d078212c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":125965001,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FavourCompleted\",\"serviceConfigId\":\"d5850100-5d2f-49cb-9444-8b0d078212c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":125965001,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MoneyEarned\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer"
    },
    "SuccesfullEscapes": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Levels survived [Value]",
     "Request1": {
@@ -95,16 +97,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SuccesfullEscapes\",\"serviceConfigId\":\"d5850100-5d2f-49cb-9444-8b0d078212c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":125965001,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SuccesfullEscapes\",\"serviceConfigId\":\"d5850100-5d2f-49cb-9444-8b0d078212c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":125965001,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "WalkersKilled": {
     "Type": "Integer",

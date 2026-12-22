@@ -8,7 +8,7 @@
   "Stats": {
    "StatCurrencyEarned": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Amount of Credits Earned [Value]",
     "Request1": {
@@ -20,16 +20,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CurrencyEarned\",\"serviceConfigId\":\"2f4e194d-16b5-47c3-b7e8-ec284282a67a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1033012343,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CurrencyEarned\",\"serviceConfigId\":\"2f4e194d-16b5-47c3-b7e8-ec284282a67a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1033012343,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "StatEpisodeCompletedSumScore": {
     "Type": "Integer",

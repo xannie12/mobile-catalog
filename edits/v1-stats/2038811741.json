@@ -8,7 +8,7 @@
   "Stats": {
    "HSROStatDestroyHiddenObject": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Hidden objects destroyed (story) [Value]",
     "Request1": {
@@ -20,16 +20,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HSAllHiddenObjects\",\"serviceConfigId\":\"7fbb0100-3348-45b2-8572-273e7985cc5d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2038811741,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HSAllHiddenObjects\",\"serviceConfigId\":\"7fbb0100-3348-45b2-8572-273e7985cc5d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2038811741,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-overlap-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "HSROStatGroinShot": {
     "Type": "Integer",
@@ -59,7 +59,7 @@
    },
    "HSROStatHeadShot": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Headshots [Value]",
     "Request1": {
@@ -71,20 +71,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HS3000HeadShots\",\"serviceConfigId\":\"7fbb0100-3348-45b2-8572-273e7985cc5d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2038811741,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HS3000HeadShots\",\"serviceConfigId\":\"7fbb0100-3348-45b2-8572-273e7985cc5d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2038811741,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-overlap-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "HSROStatKillNme": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Kills [Value]",
     "Request1": {
@@ -96,16 +96,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HSTapKillNmes\",\"serviceConfigId\":\"7fbb0100-3348-45b2-8572-273e7985cc5d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2038811741,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HSTapKillNmes\",\"serviceConfigId\":\"7fbb0100-3348-45b2-8572-273e7985cc5d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":2038811741,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-overlap-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "HSROStatNbShootBullet": {
     "Type": "Integer",

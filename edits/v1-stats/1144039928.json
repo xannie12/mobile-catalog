@@ -7,171 +7,195 @@
   "Stats": {
    "Total Missions Completed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1144039928.MissionCompleted"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Total Missions Completed"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Multiplier\":4,\"SkullMultiplier\":4}},\"properties\":{\"f\":{\"Coop\":4,\"DatePlayedUTC\":4,\"DifficultyId\":4,\"GameCategoryId\":4,\"Kills\":4,\"MapId\":4,\"MissionScore64\":4,\"NumPlayers\":4,\"Penalties\":4,\"SkullUsedFlags\":4,\"TimePlayedMS\":4,\"TotalCoopMissionsComplete\":4,\"TotalSoloMissionsComplete\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{\"Multiplier\":39.467453002929695,\"SkullMultiplier\":3.2889544963836674},\"name\":\"MissionCompleted\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{\"Coop\":0,\"DatePlayedUTC\":134010480842810000,\"DifficultyId\":3,\"GameCategoryId\":19,\"HaloTitleId\":\"Halo1\",\"Kills\":37,\"MapId\":0,\"MissionScore64\":23022,\"NumPlayers\":1,\"Penalties\":0,\"PlayerSectionStats\":\"{\\\\\\\"scores\\\\\\\":[],\\\\\\\"interpolatedScores\\\\\\\":[],\\\\\\\"times\\\\\\\":[],\\\\\\\"sectionIDs\\\\\\\":[],\\\\\\\"deaths\\\\\\\":0,\\\\\\\"numPlayers\\\\\\\":1,\\\\\\\"skullMask\\\\\\\":78081096,\\\\\\\"skullCount\\\\\\\":12}\",\"SkullUsedFlags\":78081096,\"TimePlayedMS\":399166,\"TotalCoopMissionsComplete\":0,\"TotalSoloMissionsComplete\":6},\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Missions Completed\",\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "global MCC block (ach 783); 1 event = 1 count; 1 event = +1 (no value field)"
+    "Confidence": "global MCC block (ach 783); 1 event = 1 count; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Playlists Completed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1144039928.PlaylistCompleted"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Total Playlists Completed"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"IsCoop\":4,\"Penalties\":4,\"PlaylistId\":4,\"Score64\":4,\"TimeMS\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"PlaylistCompleted\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{\"HaloTitleId\":\"Halo3\",\"IsCoop\":0,\"MissionStats\":\"\",\"Penalties\":0,\"PlaylistId\":642665089,\"Score64\":0,\"TimeMS\":600039000},\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Playlists Completed\",\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "global MCC block (ach 109); 1 event = 1 count; 1 event = +1 (no value field)"
+    "Confidence": "global MCC block (ach 109); 1 event = 1 count; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Campaign Medals Earned": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1144039928.RealtimeMedal"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Total Campaign Medals Earned"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GameCategoryId\":4,\"GameMode\":4,\"MapId\":4,\"MatchMade\":4,\"MedalCount\":4,\"MedalType\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"RealtimeMedal\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{\"GameCategoryId\":1,\"GameMode\":3,\"HaloTitleId\":\"Groundhog\",\"MapId\":155,\"MatchMade\":1,\"MedalCount\":REPLACEVALUE,\"MedalType\":29},\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Campaign Medals Earned\",\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "global MCC block (ach 387)"
+    "Confidence": "global MCC block (ach 387)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Multiplayer Games Won": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1144039928.PlayerGameResults"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Total Multiplayer Games Won"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Assists\":4,\"CustomStat1\":4,\"CustomStat2\":4,\"CustomStat3\":4,\"CustomStat4\":4,\"DatePlayedUTC\":4,\"Deaths\":4,\"FirstPlace\":4,\"GameCategoryId\":4,\"GameIndex\":4,\"GameIndexByCategory\":4,\"GameIndexByTitle\":4,\"GameIndexByTitleCategory\":4,\"HeadShots\":4,\"Kills\":4,\"MapId\":4,\"MatchMade\":4,\"MedalCount\":4,\"MostKillsInARow\":4,\"Score64\":4,\"Standing\":4,\"TimePlayedMS\":4,\"Won\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"PlayerGameResults\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{\"Assists\":0,\"CustomStat1\":1,\"CustomStat1ID\":\"Kills\",\"CustomStat2\":0,\"CustomStat2ID\":\"\",\"CustomStat3\":0,\"CustomStat3ID\":\"\",\"CustomStat4\":0,\"CustomStat4ID\":\"\",\"DatePlayedUTC\":134011875679350000,\"Deaths\":0,\"FirstPlace\":1,\"GameCategoryId\":1,\"GameIndex\":7,\"GameIndexByCategory\":44,\"GameIndexByTitle\":44,\"GameIndexByTitleCategory\":53,\"HaloTitleId\":\"Groundhog\",\"HeadShots\":0,\"Kills\":1,\"MapId\":155,\"MatchId\":\"11111111-1111-1111-1111-111111111111\",\"MatchMade\":0,\"MedalCount\":4,\"MostKillsInARow\":1,\"Score64\":1,\"Standing\":0,\"TimePlayedMS\":20100,\"Won\":REPLACEVALUE},\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Multiplayer Games Won\",\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "global MCC block (ach 149)"
+    "Confidence": "global MCC block (ach 149)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Multiplayer Kills": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1144039928.PlayerGameResults"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Total Multiplayer Kills"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Assists\":4,\"CustomStat1\":4,\"CustomStat2\":4,\"CustomStat3\":4,\"CustomStat4\":4,\"DatePlayedUTC\":4,\"Deaths\":4,\"FirstPlace\":4,\"GameCategoryId\":4,\"GameIndex\":4,\"GameIndexByCategory\":4,\"GameIndexByTitle\":4,\"GameIndexByTitleCategory\":4,\"HeadShots\":4,\"Kills\":4,\"MapId\":4,\"MatchMade\":4,\"MedalCount\":4,\"MostKillsInARow\":4,\"Score64\":4,\"Standing\":4,\"TimePlayedMS\":4,\"Won\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"PlayerGameResults\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{\"Assists\":0,\"CustomStat1\":1,\"CustomStat1ID\":\"Kills\",\"CustomStat2\":0,\"CustomStat2ID\":\"\",\"CustomStat3\":0,\"CustomStat3ID\":\"\",\"CustomStat4\":0,\"CustomStat4ID\":\"\",\"DatePlayedUTC\":134011875679350000,\"Deaths\":0,\"FirstPlace\":1,\"GameCategoryId\":1,\"GameIndex\":7,\"GameIndexByCategory\":44,\"GameIndexByTitle\":44,\"GameIndexByTitleCategory\":53,\"HaloTitleId\":\"Groundhog\",\"HeadShots\":0,\"Kills\":REPLACEVALUE,\"MapId\":155,\"MatchId\":\"11111111-1111-1111-1111-111111111111\",\"MatchMade\":0,\"MedalCount\":4,\"MostKillsInARow\":1,\"Score64\":1,\"Standing\":0,\"TimePlayedMS\":20100,\"Won\":1},\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Multiplayer Kills\",\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "global MCC block (ach 149)"
+    "Confidence": "global MCC block (ach 149)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Multiplayer Deaths": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1144039928.PlayerGameResults"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Total Multiplayer Deaths"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Assists\":4,\"CustomStat1\":4,\"CustomStat2\":4,\"CustomStat3\":4,\"CustomStat4\":4,\"DatePlayedUTC\":4,\"Deaths\":4,\"FirstPlace\":4,\"GameCategoryId\":4,\"GameIndex\":4,\"GameIndexByCategory\":4,\"GameIndexByTitle\":4,\"GameIndexByTitleCategory\":4,\"HeadShots\":4,\"Kills\":4,\"MapId\":4,\"MatchMade\":4,\"MedalCount\":4,\"MostKillsInARow\":4,\"Score64\":4,\"Standing\":4,\"TimePlayedMS\":4,\"Won\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"PlayerGameResults\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{\"Assists\":0,\"CustomStat1\":1,\"CustomStat1ID\":\"Kills\",\"CustomStat2\":0,\"CustomStat2ID\":\"\",\"CustomStat3\":0,\"CustomStat3ID\":\"\",\"CustomStat4\":0,\"CustomStat4ID\":\"\",\"DatePlayedUTC\":134011875679350000,\"Deaths\":REPLACEVALUE,\"FirstPlace\":1,\"GameCategoryId\":1,\"GameIndex\":7,\"GameIndexByCategory\":44,\"GameIndexByTitle\":44,\"GameIndexByTitleCategory\":53,\"HaloTitleId\":\"Groundhog\",\"HeadShots\":0,\"Kills\":1,\"MapId\":155,\"MatchId\":\"11111111-1111-1111-1111-111111111111\",\"MatchMade\":0,\"MedalCount\":4,\"MostKillsInARow\":1,\"Score64\":1,\"Standing\":0,\"TimePlayedMS\":20100,\"Won\":1},\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Multiplayer Deaths\",\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "global MCC block (ach 149)"
+    "Confidence": "global MCC block (ach 149)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Game Variants saved": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1144039928.GameVarSaved"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Total Game Variants saved"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BaseGameCategory\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"GameVarSaved\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{\"BaseGameCategory\":1,\"GameVarName\":\"11111111\",\"HaloTitleId\":\"Halo2\"},\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Game Variants saved\",\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "global MCC block (ach 642); 1 event = 1 count; 1 event = +1 (no value field)"
+    "Confidence": "global MCC block (ach 642); 1 event = 1 count; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Map Variants Saved": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEEVENT",
-      "Replacement": "Microsoft.XboxLive.T1144039928.MapVarSaved"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Total Map Variants Saved"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BaseMapId\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"MapVarSaved\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"properties\":{\"BaseMapId\":155,\"HaloTitleId\":\"Groundhog\",\"MapVarName\":\"11111111\"},\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Map Variants Saved\",\"serviceConfigId\":\"77290100-225e-4768-9373-98164430a9f8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1144039928,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "global MCC block (ach 647); 1 event = 1 count; 1 event = +1 (no value field)"
+    "Confidence": "global MCC block (ach 647); 1 event = 1 count; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "TotalGameVarsSaved": {
     "Type": "Integer",

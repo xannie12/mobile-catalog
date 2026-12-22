@@ -34,7 +34,7 @@
    },
    "EpisodesCompleted": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Episodes Completed [Value]",
     "Request1": {
@@ -46,16 +46,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodesCompleted\",\"serviceConfigId\":\"89c70100-7c9c-47b0-8979-65676ea2f3aa\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1856172970,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodesCompleted\",\"serviceConfigId\":\"89c70100-7c9c-47b0-8979-65676ea2f3aa\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1856172970,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TimesDied": {
     "Type": "Integer",

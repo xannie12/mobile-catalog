@@ -55,7 +55,8 @@
      }
     },
     "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-subset-event+dimension-count"
+    "OracleMatch": "token-subset-event+dimension-count",
+    "Source": "ProvenSchema"
    },
    "TotalScore.ExitStatusId.0": {
     "Type": "Integer",
