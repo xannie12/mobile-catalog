@@ -7,66 +7,75 @@
   "Stats": {
    "Total Victories": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "BattleVictory"
+      "Replacement": "Total Victories"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumStars\":4}},\"ver\":2}}},\"privTags\":33554432,\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BattleVictory\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"NumStars\":REPLACEVALUE},\"serviceConfigId\":\"84e60100-1473-40f2-b809-a101249d6612\",\"titleId\":\"614295058\",\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Victories\",\"serviceConfigId\":\"84e60100-1473-40f2-b809-a101249d6612\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":614295058,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "emitter FUN_0049bfb0 BattleVictory{NumStars}; 1 event = 1 victory; on credited AchievementProgress envelope"
+    "Confidence": "emitter FUN_0049bfb0 BattleVictory{NumStars}; 1 event = 1 victory; on credited AchievementProgress envelope",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "3-Star Victories": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "BattleVictory"
+      "Replacement": "3-Star Victories"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumStars\":4}},\"ver\":2}}},\"privTags\":33554432,\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BattleVictory\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"NumStars\":REPLACEVALUE},\"serviceConfigId\":\"84e60100-1473-40f2-b809-a101249d6612\",\"titleId\":\"614295058\",\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"3-Star Victories\",\"serviceConfigId\":\"84e60100-1473-40f2-b809-a101249d6612\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":614295058,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 3,
-    "Confidence": "BattleVictory with NumStars 3"
+    "Confidence": "BattleVictory with NumStars 3",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Stars Earned": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "BattleVictory"
+      "Replacement": "Total Stars Earned"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumStars\":4}},\"ver\":2}}},\"privTags\":33554432,\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BattleVictory\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"NumStars\":REPLACEVALUE},\"serviceConfigId\":\"84e60100-1473-40f2-b809-a101249d6612\",\"titleId\":\"614295058\",\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total Stars Earned\",\"serviceConfigId\":\"84e60100-1473-40f2-b809-a101249d6612\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":614295058,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 3,
-    "Confidence": "sum of NumStars"
+    "Confidence": "sum of NumStars",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "TotalNumStars": {
     "Type": "Integer",

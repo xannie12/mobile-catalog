@@ -8,28 +8,28 @@
   "Stats": {
    "EnemiesKilled": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "Count",
     "SuggestedValue": "",
     "DisplayName": "Enemies killed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "EnemiesKilled"
+      "Replacement": "EnemyKilled"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemiesKilled\",\"serviceConfigId\":\"9a4c0100-674f-4508-a81d-70741e76ec02\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":511110146,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyKilled\",\"serviceConfigId\":\"9a4c0100-674f-4508-a81d-70741e76ec02\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":511110146,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Count\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer"
    },
    "GasMaskFiltersUsed": {
     "Type": "Integer",

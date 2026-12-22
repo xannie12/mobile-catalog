@@ -7,24 +7,27 @@
   "Stats": {
    "Pasts Killed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEFULLEVENT",
-      "Replacement": "Microsoft.XboxLive.T401515813.PAST_KILLED"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Pasts Killed"
      },
-     "NameReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEBASENAME",
-      "Replacement": "PAST_KILLED"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "ValueReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"Calls\": 1",
-      "Replacement": "\"Calls\": REPLACEVALUE"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Pasts Killed\",\"serviceConfigId\":\"6e400100-6c4b-4626-abe6-631f17eea525\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":401515813,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "WEAK: Gungeon TrackedStats enum name as event (same path as achievements: WriteInGameEvent name+{Calls}); stat routing unproven"
+    "Confidence": "WEAK: Gungeon TrackedStats enum name as event (same path as achievements: WriteInGameEvent name+{Calls}); stat routing unproven",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Enemies Killed": {
     "Request1": {
@@ -52,45 +55,51 @@
    },
    "Tables Flipped": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEFULLEVENT",
-      "Replacement": "Microsoft.XboxLive.T401515813.TABLES_FLIPPED"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Tables Flipped"
      },
-     "NameReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEBASENAME",
-      "Replacement": "TABLES_FLIPPED"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "ValueReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"Calls\": 1",
-      "Replacement": "\"Calls\": REPLACEVALUE"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Tables Flipped\",\"serviceConfigId\":\"6e400100-6c4b-4626-abe6-631f17eea525\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":401515813,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "WEAK: Gungeon TrackedStats enum name as event (same path as achievements: WriteInGameEvent name+{Calls}); stat routing unproven"
+    "Confidence": "WEAK: Gungeon TrackedStats enum name as event (same path as achievements: WriteInGameEvent name+{Calls}); stat routing unproven",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Number of Deaths": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEFULLEVENT",
-      "Replacement": "Microsoft.XboxLive.T401515813.NUMBER_DEATHS"
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Number of Deaths"
      },
-     "NameReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "REPLACEBASENAME",
-      "Replacement": "NUMBER_DEATHS"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "ValueReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"Calls\": 1",
-      "Replacement": "\"Calls\": REPLACEVALUE"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Number of Deaths\",\"serviceConfigId\":\"6e400100-6c4b-4626-abe6-631f17eea525\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":401515813,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "WEAK: Gungeon TrackedStats enum name as event (same path as achievements: WriteInGameEvent name+{Calls}); stat routing unproven"
+    "Confidence": "WEAK: Gungeon TrackedStats enum name as event (same path as achievements: WriteInGameEvent name+{Calls}); stat routing unproven",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Beast Mode Games Completed": {
     "Request1": {

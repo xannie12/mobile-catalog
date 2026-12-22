@@ -34,7 +34,7 @@
    },
    "Highscore": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Highscore [Value]",
     "Request1": {
@@ -46,20 +46,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Highscore\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Highscore\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "HintsUsed": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Hints Used [Value]",
     "Request1": {
@@ -71,16 +71,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HintsUsed\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HintsUsed\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Level": {
     "Type": "Integer",
@@ -188,28 +188,28 @@
    },
    "TotalKudos": {
     "Type": "Integer",
-    "PayloadField": "KudosItemsUnlockedQuantity",
+    "PayloadField": "KudosPointsSpent",
     "SuggestedValue": "",
     "DisplayName": "Kudos Points [KudosItemsUnlockedQuantity]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "KudosItemUnlocked"
+      "Replacement": "KudosPointsChanged"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"KudosItemsUnlockedQuantity\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"KudosPointsSpent\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KudosItemUnlocked\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"KudosItemsUnlockedQuantity\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KudosPointsChanged\",\"serviceConfigId\":\"3e790100-f1f3-4bd0-a45a-88eb1b3d1d45\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":456990021,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"KudosPointsSpent\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "TotalQuestions": {
     "Type": "Integer",

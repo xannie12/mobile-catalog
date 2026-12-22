@@ -8,7 +8,7 @@
   "Stats": {
    "numEnemiesDefeated": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Enemies Defeated [Value]",
     "Request1": {
@@ -20,20 +20,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numEnemiesDefeated\",\"serviceConfigId\":\"99330100-8230-4304-8448-b7b80ffcf70b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":268236555,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numEnemiesDefeated\",\"serviceConfigId\":\"99330100-8230-4304-8448-b7b80ffcf70b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":268236555,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "numSkillPointsEarned": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Skill Points Earned [Value]",
     "Request1": {
@@ -45,20 +45,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numSkillPointsEarned\",\"serviceConfigId\":\"99330100-8230-4304-8448-b7b80ffcf70b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":268236555,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numSkillPointsEarned\",\"serviceConfigId\":\"99330100-8230-4304-8448-b7b80ffcf70b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":268236555,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "numSparksInInventory": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Sparks Collected [Value]",
     "Request1": {
@@ -70,16 +70,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numSparksInInventory\",\"serviceConfigId\":\"99330100-8230-4304-8448-b7b80ffcf70b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":268236555,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"numSparksInInventory\",\"serviceConfigId\":\"99330100-8230-4304-8448-b7b80ffcf70b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":268236555,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "numUgcDownloaded": {
     "Type": "Integer",

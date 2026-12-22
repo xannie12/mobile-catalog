@@ -33,28 +33,28 @@
    },
    "UpdateStylishMaxRankCount": {
     "Type": "Integer",
-    "PayloadField": "STYLISH",
+    "PayloadField": "Stylish",
     "SuggestedValue": "",
     "DisplayName": "Stylish Max Rank Count [STYLISH]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "STYLISH"
+      "Replacement": "Stylish"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"STYLISH\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Stylish\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"STYLISH\",\"serviceConfigId\":\"37390100-2013-43fc-9614-6a701f7e47b8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":528369592,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"STYLISH\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Stylish\",\"serviceConfigId\":\"37390100-2013-43fc-9614-6a701f7e47b8\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":528369592,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Stylish\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "UpdateTotalRedOrb": {
     "Type": "Integer",

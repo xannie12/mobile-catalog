@@ -8,7 +8,7 @@
   "Stats": {
    "BlockBroken": {
     "Type": "Integer",
-    "PayloadField": "Block",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Blocks Broken [Block]",
     "Request1": {
@@ -20,41 +20,41 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Block\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlockPlaced\",\"serviceConfigId\":\"05c20100-6e60-45d5-878a-4903149e11ae\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":345903534,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Block\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BlockPlaced\",\"serviceConfigId\":\"05c20100-6e60-45d5-878a-4903149e11ae\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":345903534,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "DistanceTravelled": {
     "Type": "Integer",
-    "PayloadField": "DistanceTravelled",
+    "PayloadField": "Distance",
     "SuggestedValue": "",
     "DisplayName": "Distance Travelled [DistanceTravelled]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "MobKilled"
+      "Replacement": "OnARail"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"DistanceTravelled\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Distance\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MobKilled\",\"serviceConfigId\":\"05c20100-6e60-45d5-878a-4903149e11ae\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":345903534,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"DistanceTravelled\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnARail\",\"serviceConfigId\":\"05c20100-6e60-45d5-878a-4903149e11ae\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":345903534,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Distance\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "exact-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "MobKilledTotal": {
     "Type": "Integer",

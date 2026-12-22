@@ -34,7 +34,7 @@
    },
    "BestScore": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Battles Won [Value]",
     "Request1": {
@@ -46,16 +46,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BestScore\",\"serviceConfigId\":\"4f500100-0cc8-4a64-a25d-acc60282b147\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":42119495,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BestScore\",\"serviceConfigId\":\"4f500100-0cc8-4a64-a25d-acc60282b147\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":42119495,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "BestTimeFormatted": {
     "Type": "String",
@@ -82,7 +82,7 @@
    },
    "OnlineRank": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Best Score [Value]",
     "Request1": {
@@ -94,16 +94,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnlineRank\",\"serviceConfigId\":\"4f500100-0cc8-4a64-a25d-acc60282b147\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":42119495,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnlineRank\",\"serviceConfigId\":\"4f500100-0cc8-4a64-a25d-acc60282b147\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":42119495,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "WinGame": {
     "Type": "Integer",

@@ -40,7 +40,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Collect1BillionStuds"
+      "Replacement": "Collected1000000000Studs"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -50,11 +50,11 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collect1BillionStuds\",\"serviceConfigId\":\"99b80100-56eb-49c1-8a80-9e241c075e5d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":470244957,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collected1000000000Studs\",\"serviceConfigId\":\"99b80100-56eb-49c1-8a80-9e241c075e5d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":470244957,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event+count-of-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "CompletedLevelsFreeplay": {
     "Type": "Integer",

@@ -40,7 +40,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "MEDAL_SUPER_EASY"
+      "Replacement": "MEDAL_PREMIUM"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -50,11 +50,11 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MEDAL_SUPER_EASY\",\"serviceConfigId\":\"38730100-e4ab-49ca-a292-86f215d9ed2d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":366603565,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Medal\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MEDAL_PREMIUM\",\"serviceConfigId\":\"38730100-e4ab-49ca-a292-86f215d9ed2d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":366603565,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Medal\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Hero03Get10000": {
     "Type": "Integer",

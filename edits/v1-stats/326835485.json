@@ -7,66 +7,75 @@
   "Stats": {
    "Games Won": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "StatsUpdate"
+      "Replacement": "Games Won"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"StatsUpdate\",\"serviceConfigId\":\"c8800100-74cc-42bc-9afb-2492137b1d1d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"326835485\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Name\":\"STAT-GAMES-WON\",\"Value\":1},\"measurements\":{\"Name\":\"STAT-GAMES-WON\",\"Value\":REPLACEVALUE}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Games Won\",\"serviceConfigId\":\"c8800100-74cc-42bc-9afb-2492137b1d1d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":326835485,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape StatsUpdate{Name:STAT-GAMES-WON,Value} (props+measurements)"
+    "Confidence": "block shape StatsUpdate{Name:STAT-GAMES-WON,Value} (props+measurements)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Rares Collected": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "StatsUpdate"
+      "Replacement": "Rares Collected"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"StatsUpdate\",\"serviceConfigId\":\"c8800100-74cc-42bc-9afb-2492137b1d1d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"326835485\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Name\":\"STAT-RARES-COLLECTED\",\"Value\":1},\"measurements\":{\"Name\":\"STAT-RARES-COLLECTED\",\"Value\":REPLACEVALUE}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Rares Collected\",\"serviceConfigId\":\"c8800100-74cc-42bc-9afb-2492137b1d1d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":326835485,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape StatsUpdate{Name:STAT-RARES-COLLECTED,Value} (props+measurements)"
+    "Confidence": "block shape StatsUpdate{Name:STAT-RARES-COLLECTED,Value} (props+measurements)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Ruins Resources": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "StatsUpdate"
+      "Replacement": "Ruins Resources"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4}},\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"StatsUpdate\",\"serviceConfigId\":\"c8800100-74cc-42bc-9afb-2492137b1d1d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"326835485\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Name\":\"STAT-RUINS-RESOURCES\",\"Value\":1},\"measurements\":{\"Name\":\"STAT-RUINS-RESOURCES\",\"Value\":REPLACEVALUE}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ruins Resources\",\"serviceConfigId\":\"c8800100-74cc-42bc-9afb-2492137b1d1d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":326835485,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape StatsUpdate{Name:STAT-RUINS-RESOURCES,Value} (props+measurements)"
+    "Confidence": "block shape StatsUpdate{Name:STAT-RUINS-RESOURCES,Value} (props+measurements)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Stats.Name.STAT-GAMES-WON": {
     "Type": "String",

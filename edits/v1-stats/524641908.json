@@ -8,28 +8,29 @@
   "Stats": {
    "EnemiesKilled": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "Count",
     "SuggestedValue": "",
     "DisplayName": "Enemies Killed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "EnemyKilledInCombat"
+      "Replacement": "EnemyKilled"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyKilledInCombat\",\"serviceConfigId\":\"9a7f0100-0d4e-4f2f-af47-98d61f456674\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":524641908,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyKilled\",\"serviceConfigId\":\"9a7f0100-0d4e-4f2f-af47-98d61f456674\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":524641908,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Count\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "ShinyStat": {
     "Type": "Integer",
@@ -90,21 +91,21 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "TimesSpottedLevel11"
+      "Replacement": "China_TimesSpottedLevel11"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TimesSpottedLevel11\",\"serviceConfigId\":\"9a7f0100-0d4e-4f2f-af47-98d61f456674\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":524641908,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"China_TimesSpottedLevel11\",\"serviceConfigId\":\"9a7f0100-0d4e-4f2f-af47-98d61f456674\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":524641908,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "UpgradesUnlocked": {
     "Type": "Integer",

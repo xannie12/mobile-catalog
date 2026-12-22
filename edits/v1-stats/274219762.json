@@ -27,7 +27,8 @@
       "Target": "REPLACEDATA",
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CumulativeKills\",\"serviceConfigId\":\"773c0100-706f-4854-be1b-aa9c105842f2\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"274219762\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "Source": "ProvenSchema"
    },
    "Level": {
     "Type": "Integer",

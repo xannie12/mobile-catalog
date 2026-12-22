@@ -7,111 +7,123 @@
   "Stats": {
    "Cars Owned": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CarAddedToGarage"
+      "Replacement": "Cars Owned"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"Manufacturer\":4,\"NumCarsInGarage\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"CarId\":1218,\"Manufacturer\":22,\"NumCarsInGarage\":REPLACEVALUE},\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Cars Owned\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 50,
-    "Confidence": "credited FH2 block shape (ach 28)"
+    "Confidence": "credited FH2 block shape (ach 28)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Best Skill Chain": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "SkillChainCompleted"
+      "Replacement": "IslandSkillChainCompleted"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumChainedSkills\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Payout\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SkillChainCompleted\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumChainedSkills\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IslandSkillChainCompleted\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Payout\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 100000,
     "Confidence": "credited FH2 block shape (ach 80)",
-    "PayloadField": "NumChainedSkills",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-overlap-event"
+    "PayloadField": "Payout",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Road Trips Completed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "RoadTripEnd"
+      "Replacement": "Road Trips Completed"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CompletionPercent\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"RoadTripEnd\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"CompletionPercent\":REPLACEVALUE},\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Road Trips Completed\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 100,
-    "Confidence": "credited FH2 block shape (ach 4)"
+    "Confidence": "credited FH2 block shape (ach 4)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Championships Completed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ChampionshipEnd"
+      "Replacement": "Championships Completed"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ChampionshipId\":4,\"ChampionshipID\":4,\"CampaignId\":4,\"Place\":4,\"DestinationID\":4,\"TotalCompleted\":4,\"TotalWon\":4,\"Points\":4}}}}},\"privTags\":1,\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ChampionshipEnd\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"ChampionshipId\":1,\"ChampionshipID\":1,\"CampaignId\":1,\"Place\":1,\"DestinationID\":6,\"TotalCompleted\":REPLACEVALUE,\"TotalWon\":1,\"Points\":100},\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Championships Completed\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "credited FH2 block shape (ach 19)"
+    "Confidence": "credited FH2 block shape (ach 19)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total XP": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "XPGained"
+      "Replacement": "Total XP"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Amount\":4,\"InCarClub\":4,\"Wristband\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"XPGained\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Amount\":REPLACEVALUE,\"InCarClub\":0,\"Source\":\"Event\",\"Wristband\":1},\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Total XP\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 250000,
-    "Confidence": "credited FH2 block shape (ach 22)"
+    "Confidence": "credited FH2 block shape (ach 22)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Barn Finds Restored": {
     "Request1": {
@@ -143,24 +155,24 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ChampionshipEnd"
+      "Replacement": "CompletedEvent"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"TotalWon\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Online\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChampionshipEnd\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"TotalWon\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CompletedEvent\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Online\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "credited FH2 block shape (ach 43)",
-    "PayloadField": "TotalWon",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "PayloadField": "Online",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "BarnFindsRestored": {
     "Type": "Integer",
@@ -197,46 +209,47 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CarPurchased"
+      "Replacement": "CarAddedToGarage"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumCarsInGarage\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumCarsInGarage\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CarPurchased\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCarsInGarage\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CarAddedToGarage\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumCarsInGarage\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-set-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "ChampionshipsCompleted": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "TotalCompleted",
     "SuggestedValue": "",
     "DisplayName": "Championships Completed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ChampionshipsCompleted"
+      "Replacement": "IslandChampionshipEnd"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"TotalCompleted\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChampionshipsCompleted\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IslandChampionshipEnd\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalCompleted\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "FavouriteCar": {
     "Type": "String",
@@ -263,7 +276,7 @@
    },
    "HighScore": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Best Skill Chain [Value]",
     "Request1": {
@@ -275,16 +288,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HighScore\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HighScore\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "OnlineRacesCompleted.Place.1": {
     "Type": "Integer",
@@ -311,53 +324,53 @@
    },
    "RoadTripsCompleted": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "TotalCompleted",
     "SuggestedValue": "",
     "DisplayName": "Road Trips Completed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "RoadTripsCompleted"
+      "Replacement": "IslandChampionshipEnd"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"TotalCompleted\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RoadTripsCompleted\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IslandChampionshipEnd\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalCompleted\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "XPGained": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "XPGained",
     "SuggestedValue": "",
     "DisplayName": "Total XP [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "XPGained"
+      "Replacement": "ClubXPWon"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"XPGained\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"XPGained\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ClubXPWon\",\"serviceConfigId\":\"788f0100-a4bc-46c3-b19b-d1001a96545b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":446059611,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"XPGained\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    }
   },
   "StatsMode": "EventBased",

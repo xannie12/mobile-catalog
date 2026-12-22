@@ -29,7 +29,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LevelExit\",\"serviceConfigId\":\"b8450100-0d3d-4c63-bf5f-9ab10f4dad1a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":256748826,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"coinsCollected\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -124,7 +123,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PowerUpAcquired\",\"serviceConfigId\":\"b8450100-0d3d-4c63-bf5f-9ab10f4dad1a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":256748826,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"powerUpsAcquired\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "token-overlap-event+field"
    },
@@ -150,7 +148,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItemPurchased\",\"serviceConfigId\":\"b8450100-0d3d-4c63-bf5f-9ab10f4dad1a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":256748826,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"itemsPurchased\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "token-set-event+field"
    },
@@ -176,7 +173,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BallDestroyed\",\"serviceConfigId\":\"b8450100-0d3d-4c63-bf5f-9ab10f4dad1a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":256748826,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ballsDestroyed\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "token-set-event+field"
    },
@@ -202,7 +198,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BallDestroyed\",\"serviceConfigId\":\"b8450100-0d3d-4c63-bf5f-9ab10f4dad1a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":256748826,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ballsDestroyed\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "token-set-event+field"
    },
@@ -228,7 +224,6 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LevelExit\",\"serviceConfigId\":\"b8450100-0d3d-4c63-bf5f-9ab10f4dad1a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":256748826,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"coinsCollected\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
     "OracleConfidence": "C2-token/exact-field",
     "OracleMatch": "exact-field"
    },
@@ -254,7 +249,7 @@
       "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LevelFinished\",\"serviceConfigId\":\"b8450100-0d3d-4c63-bf5f-9ab10f4dad1a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":256748826,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"TotalLevelsFinished\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
+    "Source": "ProvenSchema",
     "OracleConfidence": "C1-exact/root-event",
     "OracleMatch": "token-set-event+field"
    }

@@ -10,48 +10,48 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "NewNumCoreAnimalTypesBred"
+      "Replacement": "Asobo_NewNumAustralianAnimalTypesBred"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumCoreTypesBred\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumAustralianTypesBred\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewNumCoreAnimalTypesBred\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCoreTypesBred\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Asobo_NewNumAustralianAnimalTypesBred\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumAustralianTypesBred\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "exe writer 0x140137550 {AnimalType string}; 1 event = 1 birth; 1 event = +1 (no value field)",
-    "PayloadField": "NumCoreTypesBred",
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "PayloadField": "NumAustralianTypesBred",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Total Animals Released to the Wild": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "NewNumCoreAnimalTypesReleased"
+      "Replacement": "Asobo_NewNumAustralianAnimalTypesReleased"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumCoreAnimalsReleased\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumAustralianAnimalsReleased\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewNumCoreAnimalTypesReleased\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCoreAnimalsReleased\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Asobo_NewNumAustralianAnimalTypesReleased\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumAustralianAnimalsReleased\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "exe writer 0x140143cb0 {AnimalType string}; 1 event = +1 (no value field)",
-    "PayloadField": "NumCoreAnimalsReleased",
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-overlap-field"
+    "PayloadField": "NumAustralianAnimalsReleased",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Total Amount of Money Earned": {
     "Request1": {
@@ -63,116 +63,122 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Amount\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EarnedMoney\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Amount\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EarnedMoney\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block shape; Amount UInt32",
-    "PayloadField": "Amount",
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-subset-event"
+    "PayloadField": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Number of Challenges Completed": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Asobo_NewNumCompletedChallengeType"
+      "Replacement": "CompletedChallenge"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NewNumCompletedChallengeType\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"ChallengeName\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Asobo_NewNumCompletedChallengeType\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NewNumCompletedChallengeType\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CompletedChallenge\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ChallengeName\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block shape {ChallengeName}; 1 event = +1 (no value field)",
-    "PayloadField": "NewNumCompletedChallengeType",
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-overlap-field"
+    "PayloadField": "ChallengeName",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Number of Awards Received": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "NewNumAwardsCurrentZoo"
+      "Replacement": "Number of Awards Received"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumAwardsCurrentZoo\":4}},\"ver\":2}}},\"policies\":0,\"privTags\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewNumAwardsCurrentZoo\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"33936946\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumAwardsCurrentZoo\":REPLACEVALUE}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Number of Awards Received\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape; per-zoo count (UI total may sum zoos)"
+    "Confidence": "block shape; per-zoo count (UI total may sum zoos)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Colour Variant Animals Bred": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "NewNumCoreColorVariantsBred"
+      "Replacement": "Asobo_NewNumAustralianColorVariantsBred"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumCoreVariantsBred\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumCoreVariantsBred\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewNumCoreColorVariantsBred\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCoreVariantsBred\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Asobo_NewNumAustralianColorVariantsBred\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumCoreVariantsBred\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block shape (zero-field); alt NewNumCoreColorVariantsBred; 1 event = +1 (no value field)",
     "PayloadField": "NumCoreVariantsBred",
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-overlap-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Number of Animal Poops Cleared Up": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ClearedUpPoop"
+      "Replacement": "Number of Animal Poops Cleared Up"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"policies\":0,\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":1}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ClearedUpPoop\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"33936946\",\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Number of Animal Poops Cleared Up\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape (1200 reqs); 1 event = +1 (no value field)"
+    "Confidence": "block shape (1200 reqs); 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Distance Ran": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "RanDistance"
+      "Replacement": "DroveDistance"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -182,21 +188,21 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RanDistance\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Distance\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DroveDistance\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Distance\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "exe writer 0x140143490 measurements{Distance double}",
     "PayloadField": "Distance",
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-set-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Distance Driven": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "RanDistance"
+      "Replacement": "DroveDistance"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -206,39 +212,41 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RanDistance\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Distance\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DroveDistance\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Distance\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "exe writer 0x14013c660 measurements{Distance double}",
     "PayloadField": "Distance",
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up",
+    "Source": "ProvenSchema"
    },
    "DistanceDriven": {
     "Type": "Double",
-    "PayloadField": "Distance",
+    "PayloadField": "StatValue",
     "SuggestedValue": "",
     "DisplayName": "Distance Driven [Distance]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "RanDistance"
+      "Replacement": "DistanceDriven"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Distance\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"StatValue\":6}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RanDistance\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Distance\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DistanceDriven\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"StatValue\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "DistanceRun": {
     "Type": "Double",
@@ -268,57 +276,57 @@
    },
    "NumAnimalsBred": {
     "Type": "Integer",
-    "PayloadField": "NumCoreTypesBred",
+    "PayloadField": "NumAustralianTypesBred",
     "SuggestedValue": "",
     "DisplayName": "Total Animals Bred [NumCoreTypesBred]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "NewNumCoreAnimalTypesBred"
+      "Replacement": "Asobo_NewNumAustralianAnimalTypesBred"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumCoreTypesBred\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumAustralianTypesBred\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewNumCoreAnimalTypesBred\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCoreTypesBred\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Asobo_NewNumAustralianAnimalTypesBred\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumAustralianTypesBred\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "NumAnimalsReleased": {
     "Type": "Integer",
-    "PayloadField": "NumCoreAnimalsReleased",
+    "PayloadField": "NumAustralianAnimalsReleased",
     "SuggestedValue": "",
     "DisplayName": "Total Animals Released to the Wild [NumCoreAnimalsReleased]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "NewNumCoreAnimalTypesReleased"
+      "Replacement": "Asobo_NewNumAustralianAnimalTypesReleased"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumCoreAnimalsReleased\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumAustralianAnimalsReleased\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NewNumCoreAnimalTypesReleased\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumCoreAnimalsReleased\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Asobo_NewNumAustralianAnimalTypesReleased\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumAustralianAnimalsReleased\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "NumAwardsReceived": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Number of Awards Received [Value]",
     "Request1": {
@@ -330,41 +338,42 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NumAwardsReceived\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NumAwardsReceived\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "NumChallengesCompleted": {
     "Type": "Integer",
-    "PayloadField": "NewNumCompletedChallengeType",
+    "PayloadField": "ChallengeName",
     "SuggestedValue": "",
     "DisplayName": "Number of Challenges Completed [NewNumCompletedChallengeType]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Asobo_NewNumCompletedChallengeType"
+      "Replacement": "CompletedChallenge"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NewNumCompletedChallengeType\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"ChallengeName\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Asobo_NewNumCompletedChallengeType\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NewNumCompletedChallengeType\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CompletedChallenge\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ChallengeName\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "NumCoreAnimalTypesBred": {
     "Type": "Integer",
@@ -394,7 +403,7 @@
    },
    "NumPoopsClearedUp": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Number of Animal Poops Cleared Up [Value]",
     "Request1": {
@@ -406,16 +415,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NumPoopsClearedUp\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NumPoopsClearedUp\",\"serviceConfigId\":\"91a60100-976e-4112-b7fb-849b0205d632\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":33936946,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalEarned": {
     "Type": "Integer",

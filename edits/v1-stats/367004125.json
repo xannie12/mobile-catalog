@@ -29,7 +29,8 @@
      }
     },
     "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "token-subset-field+dimension-count"
+    "OracleMatch": "token-subset-field+dimension-count",
+    "Source": "ProvenSchema"
    },
    "Bio-EnemyDefeat.PersistentEffect.1": {
     "Type": "Integer",
@@ -54,7 +55,8 @@
      }
     },
     "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "normalized-root-event+dimension-count"
+    "OracleMatch": "normalized-root-event+dimension-count",
+    "Source": "ProvenSchema"
    },
    "Bio-EnemyDefeat.PersistentEffect.2": {
     "Type": "Integer",
@@ -79,7 +81,8 @@
      }
     },
     "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "normalized-root-event+dimension-count"
+    "OracleMatch": "normalized-root-event+dimension-count",
+    "Source": "ProvenSchema"
    },
    "Bio-EnemyDefeat.PersistentEffect.3": {
     "Type": "Integer",
@@ -104,7 +107,8 @@
      }
     },
     "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "normalized-root-event+dimension-count"
+    "OracleMatch": "normalized-root-event+dimension-count",
+    "Source": "ProvenSchema"
    },
    "ItemsAcquired.ItemId.0": {
     "Type": "Integer",

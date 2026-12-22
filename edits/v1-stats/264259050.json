@@ -38,7 +38,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "HeroStatsDeaths"
+      "Replacement": "HeroStats_Deaths"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -48,11 +48,12 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatsDeaths\",\"serviceConfigId\":\"96430100-71ae-4488-8791-79d50fc045ea\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":264259050,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStats_Deaths\",\"serviceConfigId\":\"96430100-71ae-4488-8791-79d50fc045ea\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":264259050,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "HeroStatsTime": {
     "Type": "String",

@@ -7,31 +7,34 @@
   "Stats": {
    "Lifetime Challenges Completed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "\"name\": \"Microsoft.XboxLive.T534004979.REPLACEEVENTMUWG\"",
-      "Replacement": "\"name\": \"Microsoft.XboxLive.T534004979.DailyChallengeWonCount\""
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Lifetime Challenges Completed"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "\"metadata\": {\n            \"policies\": 1\n        }",
-      "Replacement": "\"metadata\": {\"policies\":1}"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"data\": {\n        \"baseType\": \"Microsoft.XboxLive.InGame\",\n        \"baseData\": {\n            \"name\": \"REPLACENAMEMUWG\",\n            \"serviceConfigId\": \"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\n            \"playerSessionId\": \"11111111-1111-1111-1111-111111111111\",\n            \"titleId\": \"534004979\",\n            \"userId\": \"REPLACEXUID\",\n            \"ver\": 1\n        }\n    }",
-      "Replacement": "\"data\": {\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DailyChallengeWonCount\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"534004979\",\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Lifetime Challenges Completed\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block ach 21 event; weak name match (Won vs Completed); zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "block ach 21 event; weak name match (Won vs Completed); zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Total Words Found": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "GlobalWordFoundCount"
+      "Replacement": "WordamentTotalThemedWordsFound"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -41,77 +44,86 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GlobalWordFoundCount\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WordamentTotalThemedWordsFound\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block ach 2; name matches; zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)",
     "PayloadField": "",
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event+count-of-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Wordament Player Level": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "\"name\": \"Microsoft.XboxLive.T534004979.REPLACEEVENTMUWG\"",
-      "Replacement": "\"name\": \"Microsoft.XboxLive.T534004979.WordamentPlayerLevel\""
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Wordament Player Level"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "\"metadata\": {\n            \"policies\": 1\n        }",
-      "Replacement": "\"metadata\": {\"policies\":1}"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"data\": {\n        \"baseType\": \"Microsoft.XboxLive.InGame\",\n        \"baseData\": {\n            \"name\": \"REPLACENAMEMUWG\",\n            \"serviceConfigId\": \"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\n            \"playerSessionId\": \"11111111-1111-1111-1111-111111111111\",\n            \"titleId\": \"534004979\",\n            \"userId\": \"REPLACEXUID\",\n            \"ver\": 1\n        }\n    }",
-      "Replacement": "\"data\": {\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WordamentPlayerLevel\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"534004979\",\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Wordament Player Level\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "PROBE: name guessed from block naming (Expert title events exist); no dump; zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "PROBE: name guessed from block naming (Expert title events exist); no dump; zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Crosswords Player Level": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "\"name\": \"Microsoft.XboxLive.T534004979.REPLACEEVENTMUWG\"",
-      "Replacement": "\"name\": \"Microsoft.XboxLive.T534004979.CrosswordsPlayerLevel\""
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Crosswords Player Level"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "\"metadata\": {\n            \"policies\": 1\n        }",
-      "Replacement": "\"metadata\": {\"policies\":1}"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"data\": {\n        \"baseType\": \"Microsoft.XboxLive.InGame\",\n        \"baseData\": {\n            \"name\": \"REPLACENAMEMUWG\",\n            \"serviceConfigId\": \"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\n            \"playerSessionId\": \"11111111-1111-1111-1111-111111111111\",\n            \"titleId\": \"534004979\",\n            \"userId\": \"REPLACEXUID\",\n            \"ver\": 1\n        }\n    }",
-      "Replacement": "\"data\": {\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CrosswordsPlayerLevel\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"534004979\",\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Crosswords Player Level\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "PROBE: name guessed; no dump; zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "PROBE: name guessed; no dump; zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Jumble Player Level": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
-      "Target": "\"name\": \"Microsoft.XboxLive.T534004979.REPLACEEVENTMUWG\"",
-      "Replacement": "\"name\": \"Microsoft.XboxLive.T534004979.JumblePlayerLevel\""
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "Jumble Player Level"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
-      "Target": "\"metadata\": {\n            \"policies\": 1\n        }",
-      "Replacement": "\"metadata\": {\"policies\":1}"
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
-      "Target": "\"data\": {\n        \"baseType\": \"Microsoft.XboxLive.InGame\",\n        \"baseData\": {\n            \"name\": \"REPLACENAMEMUWG\",\n            \"serviceConfigId\": \"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\n            \"playerSessionId\": \"11111111-1111-1111-1111-111111111111\",\n            \"titleId\": \"534004979\",\n            \"userId\": \"REPLACEXUID\",\n            \"ver\": 1\n        }\n    }",
-      "Replacement": "\"data\": {\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"JumblePlayerLevel\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"534004979\",\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Jumble Player Level\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "PROBE: name guessed; no dump; zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)"
+    "Confidence": "PROBE: name guessed; no dump; zero-field event (template has no properties), policies 1, 1 event = 1; 1 event = +1 (no value field)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Bronze Daily Challenge Badges Earned": {
     "Request1": {
@@ -215,7 +227,7 @@
    },
    "CrosswordLevels": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Crosswords Player Level [Value]",
     "Request1": {
@@ -227,16 +239,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CrosswordLevels\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CrosswordLevels\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "DailyChallengeTotalBronzeBadges": {
     "Type": "Integer",
@@ -370,7 +382,7 @@
    },
    "JumbleLevels": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Jumble Player Level [Value]",
     "Request1": {
@@ -382,20 +394,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"JumbleLevels\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"JumbleLevels\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "WordamentLevels": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Wordament Player Level [Value]",
     "Request1": {
@@ -407,16 +419,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WordamentLevels\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WordamentLevels\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "WordsFound": {
     "Type": "Integer",
@@ -427,7 +439,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "GlobalWordFoundCount"
+      "Replacement": "WordamentTotalThemedWordsFound"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -437,11 +449,11 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GlobalWordFoundCount\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WordamentTotalThemedWordsFound\",\"serviceConfigId\":\"1ca90100-b851-45eb-8d49-3ebc1fd444f3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":534004979,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event+count-of-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    }
   },
   "StatsMode": "EventBased",

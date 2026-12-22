@@ -29,7 +29,8 @@
      }
     },
     "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleMatch": "token-subset-event",
+    "Source": "ProvenSchema"
    },
    "EnemiesKilled.WeaponType.ANY.EnemyType.ALIEN": {
     "Type": "String",

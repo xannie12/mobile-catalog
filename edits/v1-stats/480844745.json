@@ -8,7 +8,7 @@
   "Stats": {
    "BallsThrown": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Balls Thrown [Value]",
     "Request1": {
@@ -20,16 +20,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BallsThrown\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BallsThrown\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "BestSecretLevelScore": {
     "Type": "Integer",
@@ -85,32 +85,33 @@
    },
    "GoldMedalPercentage": {
     "Type": "Double",
-    "PayloadField": "LevelIndex",
+    "PayloadField": "GoldMedalPercentage",
     "SuggestedValue": "",
     "DisplayName": "Gold Times Reached [LevelIndex]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "GoldMedalEarned"
+      "Replacement": "GoldMedalPercentage"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"LevelIndex\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"GoldMedalPercentage\":6}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GoldMedalEarned\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelIndex\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GoldMedalPercentage\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"GoldMedalPercentage\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-overlap-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "PaddleHit": {
     "Type": "Integer",
-    "PayloadField": "NumberOfAlternatingPaddleHits",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Paddle Bounces [NumberOfAlternatingPaddleHits]",
     "Request1": {
@@ -122,45 +123,46 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumberOfAlternatingPaddleHits\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LeftRightLeftRight\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumberOfAlternatingPaddleHits\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LeftRightLeftRight\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "SilverMedalPercentage": {
     "Type": "Double",
-    "PayloadField": "LevelIndex",
+    "PayloadField": "SilverMedalPercentage",
     "SuggestedValue": "",
     "DisplayName": "Silver Times Reached [LevelIndex]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "SilverMedalOnly"
+      "Replacement": "SilverMedalPercentage"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"LevelIndex\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"SilverMedalPercentage\":6}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SilverMedalOnly\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelIndex\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SilverMedalPercentage\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"SilverMedalPercentage\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-overlap-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "TotalBallAirTime": {
     "Type": "Double",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Total Ball Air Time [Value]",
     "Request1": {
@@ -172,16 +174,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalBallAirTime\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalBallAirTime\",\"serviceConfigId\":\"303a0100-f0bc-4f07-91dd-27011ca91bc9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":480844745,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    }
   },
   "StatTemplate": "{\"ver\":\"4.0\",\"name\":\"REPLACEEVENTNAME\",\"time\":\"REPLACETIME\",\"iKey\":\"o:0890af88a9ed4cc886a14f5e174a2827\",\"ext\":{\"utc\":{\"shellId\":1,\"eventFlags\":1,\"pgName\":\"XBOX\",\"flags\":1,\"epoch\":\"1\",\"seq\":REPLACESEQ},\"privacy\":{\"isRequired\":false},\"metadata\":REPLACEMETADATA,\"os\":{\"bootId\":1,\"name\":\"1\",\"ver\":\"1\",\"expId\":\"1\"},\"app\":{\"id\":\"U:VirtualAirGuitarCompany.BoomBallforKinect_5szhxr0y5cs0r!App\",\"ver\":\"1.1.2016.0_x64_!XboxOnePlayer.exe\",\"is1P\":1,\"asId\":1},\"device\":{\"localId\":\"s:11111111-1111-1111-1111-111111111111\",\"deviceClass\":\"Windows.Desktop\"},\"protocol\":{\"devMake\":\"1\",\"devModel\":\"1\",\"ticketKeys\":[\"1\"]},\"user\":{\"localId\":\"m:REPLACEXUID\"},\"loc\":{\"tz\":\"00:00\"}},\"data\":REPLACEDATA}",
