@@ -8,29 +8,28 @@
   "Stats": {
    "movesCollectedTotal": {
     "Type": "Integer",
-    "PayloadField": "MovesCollected",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Total Moves Mastered [MovesCollected]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "MoveCollected"
+      "Replacement": "CollectAllMoves"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MovesCollected\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MoveCollected\",\"serviceConfigId\":\"78d50100-4794-4634-9bcb-9d8a295f3c44\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":694107204,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MovesCollected\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CollectAllMoves\",\"serviceConfigId\":\"78d50100-4794-4634-9bcb-9d8a295f3c44\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":694107204,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "Source": "RecipeJoinOracle",
-    "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "token-set-event+field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "songPlaysTotal": {
     "Type": "Integer",

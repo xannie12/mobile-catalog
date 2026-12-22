@@ -29,7 +29,8 @@
      }
     },
     "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-root+dimension-count"
+    "OracleMatch": "pattern-root+dimension-count",
+    "Source": "ProvenSchema"
    },
    "Achievement.Type.9": {
     "Type": "Integer",
@@ -54,7 +55,8 @@
      }
     },
     "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-root+dimension-count"
+    "OracleMatch": "pattern-root+dimension-count",
+    "Source": "ProvenSchema"
    },
    "CosmoScore.BoardId.1": {
     "Type": "Integer",

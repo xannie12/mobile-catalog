@@ -243,21 +243,21 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CompletedStarClubPack"
+      "Replacement": "CompletedStarClubWorld"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CompletedStarClubPack\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CompletedStarClubWorld\",\"serviceConfigId\":\"2eba0100-c9de-47f7-bfaa-6def0518893d\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":85494077,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Count\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "GamesWon.GameMode.5.Variant.0 [Variant]": {
     "Type": "Integer",

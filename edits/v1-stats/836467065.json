@@ -5,22 +5,26 @@
   "Stats": {
    "ACH_SIDEKICKS_UNLOCKED": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "BuddyUnlocked"
+      "Replacement": "ACH_SIDEKICKS_UNLOCKED"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuddyUnlocked\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BuddyUnlocked\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuddyUnlocked\":REPLACEVALUE}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ACH_SIDEKICKS_UNLOCKED\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "BUDDYS_UNLOCKED": {
     "Request1": {
@@ -47,60 +51,72 @@
    },
    "BUDDYFOOD_HARVESTED": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "BuddyFed"
+      "Replacement": "BUDDYFOOD_HARVESTED"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuddyFed\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BuddyFed\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuddyFed\":REPLACEVALUE}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BUDDYFOOD_HARVESTED\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "BUDDYFOOD_UNIQUE_COLLECTED": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "PlantHarvested"
+      "Replacement": "BUDDYFOOD_UNIQUE_COLLECTED"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"PlantHarvested\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlantHarvested\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlantHarvested\":REPLACEVALUE}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BUDDYFOOD_UNIQUE_COLLECTED\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "ACH_FEATS_COMPLETE": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "FeatCompleted"
+      "Replacement": "ACH_FEATS_COMPLETE"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FeatCompleted\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FeatCompleted\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FeatCompleted\":REPLACEVALUE}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ACH_FEATS_COMPLETE\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "ACH_COMPLETE_ALL_INTERIOR_TUTORIALS": {
     "Request1": {
@@ -150,123 +166,120 @@
    },
    "ACH_SIDEKICK_EQUIPMENT_COLLECTED": {
     "Request1": {
-     "EventReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTNAME",
-      "Replacement": "SideKickEquipmentCollected"
-     },
-     "MetaDataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"SideKickEquipmentCollected\":4}}}}},\"policies\":0},"
-     },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SideKickEquipmentCollected\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SideKickEquipmentCollected\":REPLACEVALUE}}}"
-     }
-    }
-   },
-   "ACH_DEFEAT_ENEMY_AI": {
-    "Request1": {
-     "EventReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTNAME",
-      "Replacement": "AIDefeated"
-     },
-     "MetaDataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AIDefeated\":4}}}}},\"policies\":0},"
-     },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AIDefeated\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AIDefeated\":REPLACEVALUE}}}"
-     }
-    }
-   },
-   "ACH_NUMBER_OF_AVATARS_DESTROYED": {
-    "Request1": {
-     "EventReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTNAME",
-      "Replacement": "AIDefeated"
-     },
-     "MetaDataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AIDefeated\":4}}}}},\"policies\":0},"
-     },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AIDefeated\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AIDefeated\":REPLACEVALUE}}}"
-     }
-    }
-   },
-   "ACH_SKILLPOINT_EARNED": {
-    "Request1": {
-     "EventReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTNAME",
-      "Replacement": "SkillPointEarned"
-     },
-     "MetaDataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"SkillPointEarned\":4}}}}},\"policies\":0},"
-     },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SkillPointEarned\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SkillPointEarned\":REPLACEVALUE}}}"
-     }
-    }
-   },
-   "ACH_SAVE_NUMBER_TOYBOX_WORLDS": {
-    "Request1": {
-     "EventReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEEVENTNAME",
-      "Replacement": "ToyboxSaved"
-     },
-     "MetaDataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ToyboxSaved\":4}}}}},\"policies\":0},"
-     },
-     "DataReplacement": {
-      "ReplacementType": "Replace",
-      "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ToyboxSaved\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"836467065\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ToyboxSaved\":REPLACEVALUE}}}"
-     }
-    }
-   },
-   "ACH_RACING_WORLDS_VISITED": {
-    "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "RacingWorldsVisited"
+      "Replacement": "ACH_SIDEKICK_EQUIPMENT_COLLECTED"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"RacingWorldsVisited\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacingWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"RacingWorldsVisited\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ACH_SIDEKICK_EQUIPMENT_COLLECTED\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "PayloadField": "RacingWorldsVisited",
+    "PayloadField": "Value",
     "SuggestedValue": "",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
-   "ACH_COMBAT_WORLDS_VISITED": {
+   "ACH_DEFEAT_ENEMY_AI": {
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "ACH_DEFEAT_ENEMY_AI"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ACH_DEFEAT_ENEMY_AI\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
+   },
+   "ACH_NUMBER_OF_AVATARS_DESTROYED": {
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "ACH_NUMBER_OF_AVATARS_DESTROYED"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ACH_NUMBER_OF_AVATARS_DESTROYED\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
+   },
+   "ACH_SKILLPOINT_EARNED": {
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "ACH_SKILLPOINT_EARNED"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ACH_SKILLPOINT_EARNED\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
+   },
+   "ACH_SAVE_NUMBER_TOYBOX_WORLDS": {
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "ACH_SAVE_NUMBER_TOYBOX_WORLDS"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ACH_SAVE_NUMBER_TOYBOX_WORLDS\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "PayloadField": "Value",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
+   },
+   "ACH_RACING_WORLDS_VISITED": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
@@ -276,87 +289,110 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CombatWorldsVisited\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"CombatWorldsVisited\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CombatWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CombatWorldsVisited\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CombatWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"CombatWorldsVisited\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "PayloadField": "CombatWorldsVisited",
     "SuggestedValue": "",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
+   },
+   "ACH_COMBAT_WORLDS_VISITED": {
+    "Request1": {
+     "EventName": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEEVENTNAME",
+      "Replacement": "RacingWorldsVisited"
+     },
+     "Metadata": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEMETADATA",
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"RacingWorldsVisited\":4}}}}},\"policies\":0}"
+     },
+     "Data": {
+      "ReplacementType": "Replace",
+      "Target": "REPLACEDATA",
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacingWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"RacingWorldsVisited\":\"STATPAYLOADINPUT\"}}}"
+     }
+    },
+    "PayloadField": "RacingWorldsVisited",
+    "SuggestedValue": "",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "ACH_LOGIC_WORLDS_VISITED": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "LogicWorldsVisited"
+      "Replacement": "RacingWorldsVisited"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"LogicWorldsVisited\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"RacingWorldsVisited\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LogicWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LogicWorldsVisited\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacingWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"RacingWorldsVisited\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "PayloadField": "LogicWorldsVisited",
+    "PayloadField": "RacingWorldsVisited",
     "SuggestedValue": "",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "ACH_PLATFORM_WORLDS_VISITED": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "PlatformingWorldsVisited"
+      "Replacement": "RacingWorldsVisited"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"PlatformingWorldsVisited\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"RacingWorldsVisited\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlatformingWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlatformingWorldsVisited\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacingWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"RacingWorldsVisited\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "PayloadField": "PlatformingWorldsVisited",
+    "PayloadField": "RacingWorldsVisited",
     "SuggestedValue": "",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "ACH_BUDDY_WORLDS_VISITED": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "BuddyWorldsVisited"
+      "Replacement": "RacingWorldsVisited"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuddyWorldsVisited\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"RacingWorldsVisited\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BuddyWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuddyWorldsVisited\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacingWorldsVisited\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"RacingWorldsVisited\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "PayloadField": "BuddyWorldsVisited",
+    "PayloadField": "RacingWorldsVisited",
     "SuggestedValue": "",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "ACH_THEATER_UGC": {
     "Request1": {
@@ -432,23 +468,23 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "PartyRoomPlayed"
+      "Replacement": "UpdateInteriorRoomCount"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"PartyRoomPlayed\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"ACH_INTERIOR_ROOMS\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PartyRoomPlayed\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PartyRoomPlayed\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UpdateInteriorRoomCount\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ACH_INTERIOR_ROOMS\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "PayloadField": "PartyRoomPlayed",
+    "PayloadField": "ACH_INTERIOR_ROOMS",
     "SuggestedValue": "",
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "ACH_TOY_PRESENTS_EARNED": {
     "Request1": {
@@ -550,28 +586,29 @@
    },
    "numUgcDownloaded": {
     "Type": "Integer",
-    "PayloadField": "PlayDownloadedUGCTheater",
+    "PayloadField": "UGCDownloaded",
     "SuggestedValue": "",
     "DisplayName": "Toy Boxes Downloaded [PlayDownloadedUGCTheater]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "PlayDownloadedUGCTheater"
+      "Replacement": "UGCDownloaded"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"PlayDownloadedUGCTheater\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"UGCDownloaded\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayDownloadedUGCTheater\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlayDownloadedUGCTheater\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UGCDownloaded\",\"serviceConfigId\":\"42770100-5ee0-4274-ace9-d49e31db7979\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":836467065,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"UGCDownloaded\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    }
   },
   "TitleName": "Disney Infinity 3.0 Edition",

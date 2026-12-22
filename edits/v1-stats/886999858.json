@@ -145,7 +145,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "EnemyKilled"
+      "Replacement": "KilledAllEnemiesOneLevel"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -155,11 +155,12 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyKilled\",\"serviceConfigId\":\"b5760100-f45b-4941-ab4e-6bfa34de8b32\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":886999858,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KilledAllEnemiesOneLevel\",\"serviceConfigId\":\"b5760100-f45b-4941-ab4e-6bfa34de8b32\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":886999858,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event+count-of-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up",
+    "Source": "ProvenSchema"
    },
    "TimesLevelFinishedOnImpossible": {
     "Type": "Integer",

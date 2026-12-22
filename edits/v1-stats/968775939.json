@@ -7,87 +7,99 @@
   "Stats": {
    "Wins (Hard)": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "WinsHard"
+      "Replacement": "Wins (Hard)"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WinsHard\",\"serviceConfigId\":\"161d0100-b62d-47b9-8a16-b0f339be5903\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"968775939\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":REPLACEVALUE},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Wins (Hard)\",\"serviceConfigId\":\"161d0100-b62d-47b9-8a16-b0f339be5903\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":968775939,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "event-catalog: runs completed hard; partC Count Int32"
+    "Confidence": "event-catalog: runs completed hard; partC Count Int32",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Wins (Normal)": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "WinsNormal"
+      "Replacement": "Wins (Normal)"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WinsNormal\",\"serviceConfigId\":\"161d0100-b62d-47b9-8a16-b0f339be5903\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"968775939\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":REPLACEVALUE},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Wins (Normal)\",\"serviceConfigId\":\"161d0100-b62d-47b9-8a16-b0f339be5903\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":968775939,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "event-catalog: runs completed normal; partC Count Int32"
+    "Confidence": "event-catalog: runs completed normal; partC Count Int32",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Credits Record": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CreditsRecord"
+      "Replacement": "Credits Record"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CreditsRecord\",\"serviceConfigId\":\"161d0100-b62d-47b9-8a16-b0f339be5903\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"968775939\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":REPLACEVALUE},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Credits Record\",\"serviceConfigId\":\"161d0100-b62d-47b9-8a16-b0f339be5903\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":968775939,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "event-catalog: credits in a run; partC Count Int32"
+    "Confidence": "event-catalog: credits in a run; partC Count Int32",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Defeats Record": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "KillsRecord"
+      "Replacement": "Defeats Record"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Count\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsRecord\",\"serviceConfigId\":\"161d0100-b62d-47b9-8a16-b0f339be5903\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"968775939\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":REPLACEVALUE},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Defeats Record\",\"serviceConfigId\":\"161d0100-b62d-47b9-8a16-b0f339be5903\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":968775939,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "event-catalog: highest kills in a run (Defeats Record = enemies defeated); partC Count Int32"
+    "Confidence": "event-catalog: highest kills in a run (Defeats Record = enemies defeated); partC Count Int32",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "CreditsRecordStatRule": {
     "Type": "Integer",

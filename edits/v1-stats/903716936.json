@@ -8,7 +8,7 @@
   "Stats": {
    "Inc004DistanceWalked": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Distance walked (steps) [Value]",
     "Request1": {
@@ -20,20 +20,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Inc004DistanceWalked\",\"serviceConfigId\":\"8fb20100-7871-49ed-8c4e-2d3435dda048\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":903716936,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Inc004DistanceWalked\",\"serviceConfigId\":\"8fb20100-7871-49ed-8c4e-2d3435dda048\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":903716936,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Inc005TimeStoodStill": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Time stood still [Value]",
     "Request1": {
@@ -45,16 +45,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Inc005TimeStoodStill\",\"serviceConfigId\":\"8fb20100-7871-49ed-8c4e-2d3435dda048\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":903716936,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Inc005TimeStoodStill\",\"serviceConfigId\":\"8fb20100-7871-49ed-8c4e-2d3435dda048\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":903716936,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "Inc006StoryUncovered": {
     "Type": "Integer",

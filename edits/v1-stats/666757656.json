@@ -8,7 +8,7 @@
   "Stats": {
    "GoalsScored": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Goals scored in Kung Foot [Value]",
     "Request1": {
@@ -20,20 +20,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GoalsScored\",\"serviceConfigId\":\"eb970100-1ba4-4575-9fe1-13c827bdea18\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":666757656,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GoalsScored\",\"serviceConfigId\":\"eb970100-1ba4-4575-9fe1-13c827bdea18\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":666757656,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "HeartsCollected": {
     "Type": "Integer",
-    "PayloadField": "CollectedTotal",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Hearts collected [CollectedTotal]",
     "Request1": {
@@ -45,20 +45,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CollectedTotal\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CollectibleCollectedTotal\",\"serviceConfigId\":\"eb970100-1ba4-4575-9fe1-13c827bdea18\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":666757656,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CollectedTotal\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CollectibleCollectedTotal\",\"serviceConfigId\":\"eb970100-1ba4-4575-9fe1-13c827bdea18\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":666757656,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "SkullcoinsCollected": {
     "Type": "Integer",
-    "PayloadField": "CollectedTotal",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Skull Coins collected [CollectedTotal]",
     "Request1": {
@@ -70,16 +70,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CollectedTotal\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CollectibleCollectedTotal\",\"serviceConfigId\":\"eb970100-1ba4-4575-9fe1-13c827bdea18\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":666757656,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CollectedTotal\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CollectibleCollectedTotal\",\"serviceConfigId\":\"eb970100-1ba4-4575-9fe1-13c827bdea18\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":666757656,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TurnipsPulled": {
     "Type": "Integer",

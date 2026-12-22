@@ -8,7 +8,7 @@
   "Stats": {
    "CampaignFurthestProgression": {
     "Type": "Double",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Campaign Progress [Value]",
     "Request1": {
@@ -20,41 +20,41 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CampaignFurthestProgression\",\"serviceConfigId\":\"9cf40100-c61f-4a81-a353-d8b12dbb840f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":767263759,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CampaignFurthestProgression\",\"serviceConfigId\":\"9cf40100-c61f-4a81-a353-d8b12dbb840f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":767263759,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "HeroStatStarsEarned": {
     "Type": "Integer",
-    "PayloadField": "Stars",
+    "PayloadField": "StarCount",
     "SuggestedValue": "",
     "DisplayName": "Total Stars Earned [Stars]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "SongPerformed"
+      "Replacement": "StarsEarned"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Stars\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"StarCount\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SongPerformed\",\"serviceConfigId\":\"9cf40100-c61f-4a81-a353-d8b12dbb840f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":767263759,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Stars\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"StarsEarned\",\"serviceConfigId\":\"9cf40100-c61f-4a81-a353-d8b12dbb840f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":767263759,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"StarCount\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "TotalSongPlays": {
     "Type": "Integer",

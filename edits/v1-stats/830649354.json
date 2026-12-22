@@ -33,28 +33,29 @@
    },
    "EnemyDefeats": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "PlayerWeaponId",
     "SuggestedValue": "",
     "DisplayName": "Infected killed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "EnemyDefeats"
+      "Replacement": "EnemyDefeated"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"PlayerWeaponId\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeats\",\"serviceConfigId\":\"b5fe0100-c634-4d68-870b-7bc83182b40a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":830649354,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeated\",\"serviceConfigId\":\"b5fe0100-c634-4d68-870b-7bc83182b40a\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":830649354,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"PlayerWeaponId\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "sibling transfer",
+    "Source": "ProvenSchema"
    },
    "HeightClimbed": {
     "Type": "Integer",

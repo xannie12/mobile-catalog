@@ -8,7 +8,7 @@
   "Stats": {
    "TotalDecisions": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Decisions made [Value]",
     "Request1": {
@@ -20,20 +20,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalDecisions\",\"serviceConfigId\":\"95430100-cb84-41b9-be81-7a4f377c4e36\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":930893366,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalDecisions\",\"serviceConfigId\":\"95430100-cb84-41b9-be81-7a4f377c4e36\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":930893366,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalEndings": {
     "Type": "Integer",
-    "PayloadField": "Endings",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Endings unlocked [Endings]",
     "Request1": {
@@ -45,16 +45,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Endings\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EndingViewed\",\"serviceConfigId\":\"95430100-cb84-41b9-be81-7a4f377c4e36\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":930893366,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Endings\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EndingViewed\",\"serviceConfigId\":\"95430100-cb84-41b9-be81-7a4f377c4e36\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":930893366,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "exact-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalEpisodes": {
     "Type": "Integer",

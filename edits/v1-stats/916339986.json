@@ -158,28 +158,28 @@
    },
    "StatNumKills": {
     "Type": "Integer",
-    "PayloadField": "AchKill1KPeople",
+    "PayloadField": "AchKill5PeopleInRow",
     "SuggestedValue": "",
     "DisplayName": "Kills [AchKill1KPeople]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "SetAchKill1KPeople"
+      "Replacement": "SetAchKill5PeopleInRow"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"AchKill1KPeople\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"AchKill5PeopleInRow\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SetAchKill1KPeople\",\"serviceConfigId\":\"173c0100-cf9c-453c-9460-a096369e3d12\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":916339986,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"AchKill1KPeople\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SetAchKill5PeopleInRow\",\"serviceConfigId\":\"173c0100-cf9c-453c-9460-a096369e3d12\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":916339986,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"AchKill5PeopleInRow\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "StatNumPoisonPeople": {
     "Type": "Integer",

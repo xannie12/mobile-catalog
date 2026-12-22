@@ -18,21 +18,21 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "SetStatMax"
+      "Replacement": "AddStat"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatId\":4,\"StatValue\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatId\":4}},\"measurements\":{\"f\":{\"StatValue\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SetStatMax\",\"serviceConfigId\":\"8e690100-627d-45a5-993a-c64728eef282\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":686748290,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatId\":0,\"StatValue\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AddStat\",\"serviceConfigId\":\"8e690100-627d-45a5-993a-c64728eef282\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":686748290,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatId\":0},\"measurements\":{\"StatValue\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "exact-field+dimension-value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "StatValue.StatId.1": {
     "Type": "Integer",
@@ -45,21 +45,21 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "SetStatMax"
+      "Replacement": "AddStat"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatId\":4,\"StatValue\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatId\":4}},\"measurements\":{\"f\":{\"StatValue\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SetStatMax\",\"serviceConfigId\":\"8e690100-627d-45a5-993a-c64728eef282\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":686748290,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatId\":1,\"StatValue\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AddStat\",\"serviceConfigId\":\"8e690100-627d-45a5-993a-c64728eef282\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":686748290,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatId\":1},\"measurements\":{\"StatValue\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "exact-field+dimension-value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "StatValue.StatId.2": {
     "Type": "Integer",
@@ -72,21 +72,21 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "SetStatMax"
+      "Replacement": "AddStat"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatId\":4,\"StatValue\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatId\":4}},\"measurements\":{\"f\":{\"StatValue\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SetStatMax\",\"serviceConfigId\":\"8e690100-627d-45a5-993a-c64728eef282\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":686748290,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatId\":2,\"StatValue\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AddStat\",\"serviceConfigId\":\"8e690100-627d-45a5-993a-c64728eef282\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":686748290,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatId\":2},\"measurements\":{\"StatValue\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "exact-field+dimension-value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "StatValue.StatId.3": {
     "Type": "Integer",
@@ -99,21 +99,21 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "SetStatMax"
+      "Replacement": "AddStat"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatId\":4,\"StatValue\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatId\":4}},\"measurements\":{\"f\":{\"StatValue\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SetStatMax\",\"serviceConfigId\":\"8e690100-627d-45a5-993a-c64728eef282\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":686748290,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatId\":3,\"StatValue\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AddStat\",\"serviceConfigId\":\"8e690100-627d-45a5-993a-c64728eef282\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":686748290,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatId\":3},\"measurements\":{\"StatValue\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C2-token/exact-field",
-    "OracleMatch": "exact-field+dimension-value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    }
   },
   "OracleSchema": true,

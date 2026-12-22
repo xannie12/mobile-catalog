@@ -8,7 +8,7 @@
   "Stats": {
    "RacesCompleted": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Races Completed [Value]",
     "Request1": {
@@ -20,16 +20,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacesCompleted\",\"serviceConfigId\":\"9bb50100-c0d7-4041-b98e-7e4a3a87b454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":981972052,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RacesCompleted\",\"serviceConfigId\":\"9bb50100-c0d7-4041-b98e-7e4a3a87b454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":981972052,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalCompletedObjectives": {
     "Type": "Integer",

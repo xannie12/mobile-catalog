@@ -8,7 +8,7 @@
   "Stats": {
    "NakedTime": {
     "Type": "Double",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Time Spent Naked. [Value]",
     "Request1": {
@@ -20,16 +20,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":6}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NakedTime\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NakedTime\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "NumItemsCrafted": {
     "Type": "Integer",
@@ -59,7 +59,7 @@
    },
    "TotalCashEarned": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Cash Earned. [Value]",
     "Request1": {
@@ -71,20 +71,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalCashEarned\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalCashEarned\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalDaysServed": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Total Days Served. [Value]",
     "Request1": {
@@ -96,20 +96,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalDaysServed\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalDaysServed\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalEscapes": {
     "Type": "Integer",
-    "PayloadField": "EscapeMethodID",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Total Escapes Completed. [EscapeMethodID]",
     "Request1": {
@@ -121,16 +121,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EscapeMethodID\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PrisonCompleted\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EscapeMethodID\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PrisonCompleted\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalFavoursCompleted": {
     "Type": "Integer",
@@ -167,7 +167,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "InmateKnockedOut"
+      "Replacement": "GuardKnockedOut"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -177,15 +177,15 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"InmateKnockedOut\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GuardKnockedOut\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event+count-of-event"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "TotalLockdownsTriggered": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Lock Downs Triggered. [Value]",
     "Request1": {
@@ -197,20 +197,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalLockdownsTriggered\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalLockdownsTriggered\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalSolitaryVisits": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Solitary Visits. [Value]",
     "Request1": {
@@ -222,20 +222,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalSolitaryVisits\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalSolitaryVisits\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "TotalTimesMauled": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "Mauled By Dogs. [Value]",
     "Request1": {
@@ -247,16 +247,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalTimesMauled\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TotalTimesMauled\",\"serviceConfigId\":\"3e9f0100-d8b1-4797-9034-c63d2d44d57b\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":759485819,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    }
   },
   "StatTemplate": "{\"ver\":\"4.0\",\"name\":\"REPLACEEVENTNAME\",\"time\":\"REPLACETIME\",\"iKey\":\"o:0890af88a9ed4cc886a14f5e174a2827\",\"ext\":{\"utc\":{\"shellId\":1,\"eventFlags\":514,\"pgName\":\"XBOX\",\"flags\":51875152432,\"epoch\":\"1\",\"seq\":REPLACESEQ},\"privacy\":{\"dataType\":33554432,\"isRequired\":false},\"metadata\":REPLACEMETADATA,\"os\":{\"bootId\":1,\"name\":\"Windows\",\"ver\":\"10.0.17134.0.amd64fre\",\"expId\":\"1\"},\"app\":{\"id\":\"U:Team17DigitalLimited.TheEscapists2_j5x4vj4y67jhc!App\",\"ver\":\"1.0.0.15_x64_!TheEscapists2.exe\",\"is1P\":1,\"asId\":1},\"device\":{\"localId\":\"s:11111111-1111-1111-1111-111111111111\",\"deviceClass\":\"Windows.Desktop\"},\"protocol\":{\"devMake\":\"1\",\"devModel\":\"1\",\"ticketKeys\":[\"1\"]},\"user\":{\"localId\":\"m:1111111111111111\"},\"loc\":{\"tz\":\"00:00\"}},\"data\":REPLACEDATA}",

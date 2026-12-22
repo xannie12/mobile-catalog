@@ -7,93 +7,99 @@
   "Stats": {
    "Time Spent Forging": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ForgeEnd"
+      "Replacement": "Time Spent Forging"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"SecondsPlayed\":4,\"ObjectsPlaced\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ForgeEnd\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"766737132\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SecondsPlayed\":REPLACEVALUE,\"ObjectsPlaced\":1},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Time Spent Forging\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "bond: ForgeEnd{uint64 SecondsPlayed,int32 ObjectsPlaced}; never sent"
+    "Confidence": "bond: ForgeEnd{uint64 SecondsPlayed,int32 ObjectsPlaced}; never sent",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Objects Placed": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ForgeEnd"
+      "Replacement": "Objects Placed"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "\"metadata\":{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"SecondsPlayed\":4,\"ObjectsPlaced\":4}}}}},\"policies\":0},"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ForgeEnd\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"766737132\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SecondsPlayed\":60,\"ObjectsPlaced\":REPLACEVALUE},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Objects Placed\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "bond: ForgeEnd"
+    "Confidence": "bond: ForgeEnd",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "Custom Games Played in a Fireteam of 4+": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CustomGameComplete"
+      "Replacement": "PartyRosterUpdated"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumPlayers\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumPlayers\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CustomGameComplete\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumPlayers\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PartyRosterUpdated\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumPlayers\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block shape; NumPlayers>=4",
     "PayloadField": "NumPlayers",
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "Custom Games Won in a Fireteam of 4+": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CustomGameComplete"
+      "Replacement": "MultiplayerGameComplete"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Won\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Won\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CustomGameComplete\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Won\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MultiplayerGameComplete\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Won\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block shape; NumPlayers>=4 and Won=1",
     "PayloadField": "Won",
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "CustomGameScriptedEventMet.EventId.PlayedWith3Friends": {
     "Type": "String",
@@ -143,7 +149,8 @@
      }
     },
     "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "OracleMatch": "token-subset-event",
+    "Source": "ProvenSchema"
    },
    "ForgeObjectsPlaced": {
     "Type": "Integer",
@@ -179,21 +186,21 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CustomGameComplete"
+      "Replacement": "PartyRosterUpdated"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NumPlayers\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumPlayers\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CustomGameComplete\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NumPlayers\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PartyRosterUpdated\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumPlayers\":\"STATPAYLOADINPUT\"}}}"
      }
     },
-    "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    }
   },
   "StatsMode": "EventBased",

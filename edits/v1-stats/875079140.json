@@ -7,90 +7,99 @@
   "Stats": {
    "[Reflexes] Best record": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Reflexes_Min"
+      "Replacement": "[Reflexes] Best record"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Age\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Reflexes_Min\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"875079140\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Age\":REPLACEVALUE},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"[Reflexes] Best record\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape; value=best (lower=better?)"
+    "Confidence": "block shape; value=best (lower=better?)",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "[Order] Best record": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Order_Min"
+      "Replacement": "[Order] Best record"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Age\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Order_Min\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"875079140\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Age\":REPLACEVALUE},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"[Order] Best record\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape"
+    "Confidence": "block shape",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "[Jump] Distance to Goal": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Jump_Distance_to_goal"
+      "Replacement": "JumpGoal"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"CompletionPercent\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"GoalTime\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Jump_Distance_to_goal\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"CompletionPercent\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"JumpGoal\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"GoalTime\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block shape measurements{CompletionPercent double}",
-    "PayloadField": "CompletionPercent",
-    "OracleConfidence": "C1-exact/root-event",
-    "OracleMatch": "normalized-event"
+    "PayloadField": "GoalTime",
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "csv runner-up"
    },
    "[SyaWatch] Best record": {
     "Request1": {
-     "EventReplacement": {
+     "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Syawatch_Max"
+      "Replacement": "[SyaWatch] Best record"
      },
-     "MetaDataReplacement": {
+     "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Num\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
      },
-     "DataReplacement": {
+     "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Syawatch_Max\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"875079140\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Num\":REPLACEVALUE},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"[SyaWatch] Best record\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 1,
-    "Confidence": "block shape"
+    "Confidence": "block shape",
+    "PayloadField": "Value",
+    "OracleConfidence": "expand-A-unsent",
+    "OracleMatch": "unsent pattern root+Value"
    },
    "JumpPercent": {
     "Type": "Double",
@@ -120,7 +129,7 @@
    },
    "OrderStat": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "[Order] Best record [Value]",
     "Request1": {
@@ -132,20 +141,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Order\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Order\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "ReflexesStat": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "[Reflexes] Best record [Value]",
     "Request1": {
@@ -157,20 +166,20 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Reflexes\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Reflexes\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    },
    "SyaBestRecord": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "",
     "SuggestedValue": "",
     "DisplayName": "[SyaWatch] Best record [Value]",
     "Request1": {
@@ -182,16 +191,16 @@
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SyaBestRecord\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SyaBestRecord\",\"serviceConfigId\":\"de700100-1df5-4a10-b1fd-07a93428a5e4\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":875079140,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{}}}"
      }
     },
-    "OracleConfidence": "C3-inferred-pattern",
-    "OracleMatch": "pattern-producer-stat/root+Value"
+    "OracleConfidence": "expand-B-variant",
+    "OracleMatch": "count-of-event"
    }
   },
   "StatsMode": "EventBased",
