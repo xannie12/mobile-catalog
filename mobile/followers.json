@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "enabled": true,
+  "available": 0,
+  "apiBase": "https://softball-agrees-viewing-telecommunications.trycloudflare.com",
+  "statusPath": "/v1/service/status",
+  "submitPath": "/v1/service/request"
+}
