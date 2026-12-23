@@ -15,7 +15,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Complete"
+      "Replacement": "Hero"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -25,11 +25,12 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Complete\",\"serviceConfigId\":\"e1c40100-ceca-48d9-9b3f-2de51c29f600\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":472512000,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Hero\",\"serviceConfigId\":\"e1c40100-ceca-48d9-9b3f-2de51c29f600\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":472512000,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
     "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleMatch": "token-subset-field",
+    "Source": "ProvenSchema"
    },
    "HeroDefeat.Type.2": {
     "Type": "Integer",
@@ -40,7 +41,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Complete"
+      "Replacement": "Hero"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -50,11 +51,12 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Complete\",\"serviceConfigId\":\"e1c40100-ceca-48d9-9b3f-2de51c29f600\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":472512000,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Hero\",\"serviceConfigId\":\"e1c40100-ceca-48d9-9b3f-2de51c29f600\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":472512000,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
     "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleMatch": "token-subset-field",
+    "Source": "ProvenSchema"
    },
    "HeroDefeat.Type.3": {
     "Type": "Integer",
@@ -65,7 +67,7 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Complete"
+      "Replacement": "Hero"
      },
      "Metadata": {
       "ReplacementType": "Replace",
@@ -75,11 +77,12 @@
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Complete\",\"serviceConfigId\":\"e1c40100-ceca-48d9-9b3f-2de51c29f600\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":472512000,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Hero\",\"serviceConfigId\":\"e1c40100-ceca-48d9-9b3f-2de51c29f600\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":472512000,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
     "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field"
+    "OracleMatch": "token-subset-field",
+    "Source": "ProvenSchema"
    },
    "HeroTime.Type.4": {
     "Type": "Integer",

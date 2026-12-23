@@ -10,72 +10,75 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "RaceEnd"
+      "Replacement": "DriverLevel"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"DriverLevel\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatValue\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"RaceEnd\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000735efb1c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1935604508,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"DriverLevel\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DriverLevel\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000735efb1c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1935604508,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatValue\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "CAPTURE (StatValue int, meta 4)",
-    "PayloadField": "DriverLevel",
+    "PayloadField": "StatValue",
     "OracleConfidence": "expand-A-unsent",
-    "OracleMatch": "unsent sibling transfer"
+    "OracleMatch": "unsent sibling transfer",
+    "Source": "ProvenSchema"
    },
    "Distance Driven": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Distance Driven"
+      "Replacement": "DroveDistance"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Distance\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Distance Driven\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000735efb1c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1935604508,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DroveDistance\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000735efb1c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1935604508,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Distance\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "SuggestedValue": 6.625066757202148,
     "Confidence": "CAPTURE (StatValue double, meta 6)",
-    "PayloadField": "Value",
+    "PayloadField": "Distance",
     "OracleConfidence": "expand-A-unsent",
-    "OracleMatch": "unsent pattern root+Value"
+    "OracleMatch": "unsent pattern root+Value",
+    "Source": "ProvenSchema"
    },
    "Distance Driven (route BR411)": {
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Distance Driven (route BR411)"
+      "Replacement": "DistanceDriven"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"StatValue\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Distance Driven (route BR411)\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000735efb1c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1935604508,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DistanceDriven\",\"serviceConfigId\":\"00000000-0000-0000-0000-0000735efb1c\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1935604508,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"StatValue\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
     "SuggestedValue": 3.6100498164159936e-06,
     "Confidence": "CAPTURE; per-route variant <Route>_DistanceDriven",
-    "PayloadField": "Value",
+    "PayloadField": "StatValue",
     "OracleConfidence": "expand-A-unsent",
-    "OracleMatch": "unsent pattern root+Value"
+    "OracleMatch": "unsent pattern root+Value",
+    "Source": "ProvenSchema"
    },
    "DistanceDriven": {
     "Type": "Double",

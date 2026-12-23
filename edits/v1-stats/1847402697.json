@@ -8,28 +8,29 @@
   "Stats": {
    "MyUGCTotalDownloads.ContentType.Level": {
     "Type": "String",
-    "PayloadField": "ContentType",
-    "SuggestedValue": "Level",
+    "PayloadField": "TotalDownloads",
+    "SuggestedValue": 7,
     "DisplayName": "Downloads for my Shared Levels [ContentType]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "UGCDownloaded"
+      "Replacement": "MyUGCLatestDetails"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ContentType\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ContentType\":4,\"TotalDownloads\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UGCDownloaded\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ContentType\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyUGCLatestDetails\",\"serviceConfigId\":\"86080100-49a6-4cd1-a4ef-03f06e1d20c9\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1847402697,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ContentType\":\"Level\",\"TotalDownloads\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
     "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-event"
+    "OracleMatch": "token-subset-event",
+    "Source": "ProvenSchema"
    },
    "TotalEventScore": {
     "Type": "Integer",

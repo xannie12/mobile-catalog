@@ -8,26 +8,27 @@
   "Stats": {
    "EnemyDefeats": {
     "Type": "Integer",
-    "PayloadField": "Value",
+    "PayloadField": "PlayerWeaponId",
     "SuggestedValue": "",
     "DisplayName": "Enemies Killed [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "EnemyDefeats"
+      "Replacement": "EnemyDefeated"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"PlayerWeaponId\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeats\",\"serviceConfigId\":\"0bc90100-fe1f-4125-bc58-5f0e3a170172\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"974586226\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyDefeated\",\"serviceConfigId\":\"0bc90100-fe1f-4125-bc58-5f0e3a170172\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":974586226,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"PlayerWeaponId\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "Source": "ProvenSchema"
    },
    "GameProgress": {
     "Type": "Double",

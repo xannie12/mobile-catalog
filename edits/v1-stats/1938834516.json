@@ -178,24 +178,25 @@
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "Daybreak Victories"
+      "Replacement": "DaybreakVictory"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NUMCLEODROPSOPENED\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Daybreak Victories\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DaybreakVictory\",\"serviceConfigId\":\"e0f40100-a32e-42ff-9d9a-222473904454\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1938834516,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NUMCLEODROPSOPENED\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
     "SuggestedValue": 1,
     "Confidence": "block shape (ach 87); 1 event = 1; 1 event = +1 (no value field)",
-    "PayloadField": "Value",
+    "PayloadField": "NUMCLEODROPSOPENED",
     "OracleConfidence": "expand-A-unsent",
-    "OracleMatch": "unsent pattern root+Value"
+    "OracleMatch": "unsent pattern root+Value",
+    "Source": "ProvenSchema"
    },
    "CommunityMembersDied": {
     "Type": "Integer",

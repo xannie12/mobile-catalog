@@ -57,26 +57,27 @@
    },
    "MainScenarioClearRate": {
     "Type": "Double",
-    "PayloadField": "Value",
+    "PayloadField": "ParallelQuestClearRate",
     "SuggestedValue": "",
     "DisplayName": "Goku's Dream is Super-Huge! [Value]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "MainScenarioClearRate"
+      "Replacement": "ParallelQuestClearRate"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"ParallelQuestClearRate\":6}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MainScenarioClearRate\",\"serviceConfigId\":\"7d520100-d0dd-470e-ae79-336d3cc3bcfc\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"1019460860\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Value\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ParallelQuestClearRate\",\"serviceConfigId\":\"7d520100-d0dd-470e-ae79-336d3cc3bcfc\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":1019460860,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ParallelQuestClearRate\":\"STATPAYLOADINPUT\"}}}"
      }
-    }
+    },
+    "Source": "ProvenSchema"
    },
    "MetSkillCompleteRate": {
     "Type": "Integer",

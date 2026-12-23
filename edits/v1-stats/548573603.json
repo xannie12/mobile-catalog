@@ -33,28 +33,29 @@
    },
    "CubeHit": {
     "Type": "Integer",
-    "PayloadField": "NumberOfCubesHit",
+    "PayloadField": "NewCubesHit",
     "SuggestedValue": "",
     "DisplayName": "Cubes Hit [NumberOfCubesHit]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "ExplosiveCubeHit"
+      "Replacement": "FrequentEventBatch"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"NumberOfCubesHit\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"NewCubesHit\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ExplosiveCubeHit\",\"serviceConfigId\":\"b6640100-e802-4d8e-b40c-a34720b291a3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":548573603,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"NumberOfCubesHit\":\"STATPAYLOADINPUT\"}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FrequentEventBatch\",\"serviceConfigId\":\"b6640100-e802-4d8e-b40c-a34720b291a3\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":548573603,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"NewCubesHit\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
      }
     },
     "OracleConfidence": "expand-B-variant",
-    "OracleMatch": "csv runner-up"
+    "OracleMatch": "csv runner-up",
+    "Source": "ProvenSchema"
    },
    "GoldMedalPercentage": {
     "Type": "Double",

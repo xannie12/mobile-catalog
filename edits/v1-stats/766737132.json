@@ -103,28 +103,29 @@
    },
    "CustomGameScriptedEventMet.EventId.PlayedWith3Friends": {
     "Type": "String",
-    "PayloadField": "NumPlayers",
+    "PayloadField": "EventId",
     "SuggestedValue": "PlayedWith3Friends",
     "DisplayName": "Custom Games Played in a Fireteam of 4+ [NumPlayers]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CustomGameComplete"
+      "Replacement": "CustomGameScriptedEvent"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"NumPlayers\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"measurements\":{\"f\":{\"EventId\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CustomGameComplete\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EventId\":\"PlayedWith3Friends\",\"NumPlayers\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CustomGameScriptedEvent\",\"serviceConfigId\":\"e51a0100-805a-4b6c-b777-5d492db37aec\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":766737132,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"EventId\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "OracleConfidence": "C4-ambiguous/weak",
-    "OracleMatch": "token-subset-field+dimension-static"
+    "OracleMatch": "token-subset-field+dimension-static",
+    "Source": "ProvenSchema"
    },
    "CustomGameScriptedEventMet.EventId.WonWith3Friends": {
     "Type": "String",

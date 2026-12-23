@@ -34,28 +34,29 @@
    },
    "EnemiesKilled.WeaponType.ANY.EnemyType.ALIEN": {
     "Type": "String",
-    "PayloadField": "WeaponCount",
-    "SuggestedValue": "ANY",
+    "PayloadField": "EnemyType",
+    "SuggestedValue": "ALIEN",
     "DisplayName": "Aliens Killed [WeaponCount]",
     "Request1": {
      "EventName": {
       "ReplacementType": "Replace",
       "Target": "REPLACEEVENTNAME",
-      "Replacement": "CustomWeaponsEquipped"
+      "Replacement": "EnemyKilled"
      },
      "Metadata": {
       "ReplacementType": "Replace",
       "Target": "REPLACEMETADATA",
-      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"WeaponType\":4,\"EnemyType\":4,\"WeaponCount\":4}}}}},\"policies\":0}"
+      "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"WeaponType\":4}},\"measurements\":{\"f\":{\"EnemyType\":4}}}}},\"policies\":0}"
      },
      "Data": {
       "ReplacementType": "Replace",
       "Target": "REPLACEDATA",
-      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CustomWeaponsEquipped\",\"serviceConfigId\":\"45fa0100-33fe-4ea9-a004-2361199309df\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":429066719,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WeaponType\":\"ANY\",\"EnemyType\":\"ALIEN\",\"WeaponCount\":\"STATPAYLOADINPUT\"},\"measurements\":{}}}"
+      "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EnemyKilled\",\"serviceConfigId\":\"45fa0100-33fe-4ea9-a004-2361199309df\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":429066719,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WeaponType\":\"ANY\"},\"measurements\":{\"EnemyType\":\"STATPAYLOADINPUT\"}}}"
      }
     },
     "OracleConfidence": "C3-weak-oracle",
-    "OracleMatch": "token-subset-field+dimension-static"
+    "OracleMatch": "token-subset-field+dimension-static",
+    "Source": "ProvenSchema"
    },
    "NonPersistentStats.StatName.CHALLENGES": {
     "Type": "String",
