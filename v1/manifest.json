@@ -1,7 +1,7 @@
 {
   "commit": "294954c5d34a97a6c8678995b266ed76394dc52e",
   "generatedUtc": "2026-12-18T23:04:20Z",
-  "revision": 53,
+  "revision": 54,
   "schema": 1,
   "statsTitles": {
     "1000604311": {
@@ -62,10 +62,10 @@
     },
     "1019460860": {
       "name": "DRAGON BALL XENOVERSE 2",
-      "path": "titles/1019460860.5c9eb9d19b2b.json",
+      "path": "titles/1019460860.e2d42c19392a.json",
       "revision": 2,
-      "sha256": "5c9eb9d19b2be11a96b57de4c6510026fc51057467eb4ae60443daedddc8843e",
-      "size": 7356
+      "sha256": "e2d42c19392a12c62ce877820faccc23875d84e3c84315d613d5674b691835ea",
+      "size": 7499
     },
     "1019936697": {
       "name": "#IDARB",
@@ -1014,10 +1014,10 @@
     },
     "1763742865": {
       "name": "Train Sim World\u00ae 2",
-      "path": "titles/1763742865.278e87a169bf.json",
+      "path": "titles/1763742865.2387b48aa224.json",
       "revision": 2,
-      "sha256": "278e87a169bf540472c620c7752a57804c782275b7d340c63dfe682bf8a08786",
-      "size": 4408
+      "sha256": "2387b48aa22476610ddab4c228559ca881527e19857849b0c2013e270d83545f",
+      "size": 4612
     },
     "1764536463": {
       "name": "LEGO The Hobbit",
@@ -1189,10 +1189,10 @@
     },
     "1847402697": {
       "name": "ScreamRide",
-      "path": "titles/1847402697.3ecedf490faa.json",
+      "path": "titles/1847402697.a8b90b2889a8.json",
       "revision": 2,
-      "sha256": "3ecedf490faa04e93c7e02022d59cdb673931684ad2c50edbc30439b5bfd4bab",
-      "size": 5646
+      "sha256": "a8b90b2889a83f9136efdd4b30fe4be9bfcca248ea0be3b27624e20d401edafc",
+      "size": 5727
     },
     "1847979820": {
       "name": "FIFA 22 Xbox Series X|S",
@@ -1329,10 +1329,10 @@
     },
     "1935604508": {
       "name": "Train Sim World\u00ae 5: Free Starter Pack",
-      "path": "titles/1935604508.9225f82d2629.json",
+      "path": "titles/1935604508.d69a320288f7.json",
       "revision": 2,
-      "sha256": "9225f82d26294b532e02634778907fedd7275673019b0b611a254e152cf6a1ca",
-      "size": 5641
+      "sha256": "d69a320288f73c9110e9aba1efc7659b7aa61246220d4f8d8440fcf4ff230d93",
+      "size": 5698
     },
     "1935747145": {
       "name": "PROTOTYPE 2",
@@ -1350,10 +1350,10 @@
     },
     "1938834516": {
       "name": "State of Decay 2: Juggernaut Edition",
-      "path": "titles/1938834516.5317c3ba4390.json",
+      "path": "titles/1938834516.8d5d89e3a626.json",
       "revision": 2,
-      "sha256": "5317c3ba43903407ad38af1f094c7c1e35217a9fed0b11778a1e4de7c77cbe29",
-      "size": 15013
+      "sha256": "8d5d89e3a6267d1504e44a4554735c703de24600073afc8dd8983e3a1e51c4ea",
+      "size": 15068
     },
     "1944307183": {
       "name": "Minecraft for Kindle Fire",
@@ -2260,10 +2260,10 @@
     },
     "412294483": {
       "name": "Boom Ball 2 for Kinect",
-      "path": "titles/412294483.1d45f461cc18.json",
+      "path": "titles/412294483.a89cf68fac31.json",
       "revision": 2,
-      "sha256": "1d45f461cc18ae1711868468d3b98f56c58bdc4ceb445ba52ea78b5da5206bfd",
-      "size": 6235
+      "sha256": "a89cf68fac311ce905970698d9baab662341dd12085efb05ef4f2928e9859c5c",
+      "size": 6246
     },
     "413691677": {
       "name": "ACA NEOGEO CYBER-LIP",
@@ -2351,10 +2351,10 @@
     },
     "429066719": {
       "name": "Saints Row IV: Re-Elected (AUS)",
-      "path": "titles/429066719.6501df9f482d.json",
+      "path": "titles/429066719.5ffc145f4d27.json",
       "revision": 2,
-      "sha256": "6501df9f482dbf9b230282d42a7ca5446275764ec797bdf78fb92593568a6900",
-      "size": 4996
+      "sha256": "5ffc145f4d271ae3e9da4c80a6422b21c7d9a0c7d03ec24d165339e340de5b82",
+      "size": 4982
     },
     "432277292": {
       "name": "6180 the moon",
@@ -2477,10 +2477,10 @@
     },
     "472512000": {
       "name": "Resident Evil Revelations",
-      "path": "titles/472512000.93468f81baf8.json",
+      "path": "titles/472512000.d533691cefbd.json",
       "revision": 2,
-      "sha256": "93468f81baf8bbf32683694f3b12639a8c837557bcb2b7372b4c94c263066ab8",
-      "size": 5361
+      "sha256": "d533691cefbdaeda281b1920de4c0894b545316ad9aa15a50849b547b1091a2a",
+      "size": 5409
     },
     "474481668": {
       "name": "ACA NEOGEO NINJA COMMANDO",
@@ -2736,10 +2736,10 @@
     },
     "548573603": {
       "name": "Boom Ball 3 for Kinect",
-      "path": "titles/548573603.5616c5e1f690.json",
+      "path": "titles/548573603.7f3d66e0dbeb.json",
       "revision": 2,
-      "sha256": "5616c5e1f6904db957fa7d836682bf1fa71c1866a7cdf92182affcd633ada565",
-      "size": 6235
+      "sha256": "7f3d66e0dbeba205213462ef2f99dd350fbb2b8404db7231ed0b90cecbae0306",
+      "size": 6246
     },
     "551470178": {
       "name": "ACA NEOGEO TOP PLAYERS GOLF",
@@ -3170,10 +3170,10 @@
     },
     "694107204": {
       "name": "Dance Central Spotlight",
-      "path": "titles/694107204.df19d34f57ed.json",
+      "path": "titles/694107204.30eb3cb3f0c0.json",
       "revision": 2,
-      "sha256": "df19d34f57ed450d0c6ca2db342b79e1ea668fa37b66ed05ee2f63d187f101bb",
-      "size": 3308
+      "sha256": "30eb3cb3f0c061b971f2afad2a6c941437e1da71e72423229fa97c5cdc474b90",
+      "size": 3476
     },
     "699731308": {
       "name": "BioShock Infinite: The Complete Edition",
@@ -3359,10 +3359,10 @@
     },
     "766737132": {
       "name": "Halo 5: Forge",
-      "path": "titles/766737132.c309da07da62.json",
+      "path": "titles/766737132.1c608cb3242c.json",
       "revision": 2,
-      "sha256": "c309da07da62e6bc6ed7b623623b2b5541ee94ae90a599385396186669b2b3e4",
-      "size": 8489
+      "sha256": "1c608cb3242cdfd8957d68af9a1de267a136d23e4d462b831d2f179f0a99a13d",
+      "size": 8467
     },
     "767263759": {
       "name": "Rock Band 4",
@@ -3926,10 +3926,10 @@
     },
     "964214247": {
       "name": "Saints Row IV: Re-Elected",
-      "path": "titles/964214247.26e6e9b1391b.json",
+      "path": "titles/964214247.19f0530176ca.json",
       "revision": 2,
-      "sha256": "26e6e9b1391b91cb7aa47e40e4e9a3fda189c54ff6505a7ac51891c424d978eb",
-      "size": 5002
+      "sha256": "19f0530176ca14a5fb564d74f25817fd3905e8c28eb66a58333bd10a7f1f556f",
+      "size": 4988
     },
     "968268482": {
       "name": "Atari Flashback Classics Vol. 3",
@@ -3954,10 +3954,10 @@
     },
     "974586226": {
       "name": "We Happy Few",
-      "path": "titles/974586226.343898fba6c3.json",
+      "path": "titles/974586226.2076a9902c1d.json",
       "revision": 2,
-      "sha256": "343898fba6c334a4d4eb5800a20622d828e170a231c23809a3483f645b001f72",
-      "size": 3508
+      "sha256": "2076a9902c1d4730708fb8cda9ac9b611db5757aadd350338a8b5a8102400b89",
+      "size": 3627
     },
     "974778520": {
       "name": "ACA NEOGEO SUPER SIDEKICKS",
